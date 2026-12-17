@@ -1,0 +1,31 @@
+{
+  "run": "https://github.com/nazeeh111/inkproof/actions/runs/50045210793/job/154277366494",
+  "commit": "925f745fc951f2754653f1ee27bef478685d0daa",
+  "engineering": {
+    "architecture": "x86_64",
+    "comparisons": 10374,
+    "criteria": {
+      "agreement": null,
+      "alert": false,
+      "punctuation": true,
+      "ranking": false,
+      "selective": false
+    },
+    "differences": {
+      "score": 3891
+    },
+    "discrete_changes": 0,
+    "fields": 741,
+    "first_20": [],
+    "max_abs_score_difference": 0.000009000000000036756,
+    "reference": "c90147574771452f913ed97c67b7348a9c53a9627639eb50bec17db9f70721b9",
+    "replica": "c75835dda23e7e70867747674a14393111878659281cb90800f97fa0fed09c15",
+    "system": "Linux",
+    "table_ap": 0.9272554962980026,
+    "timing": {
+      "cpu_s": 4.671944071999996,
+      "fields": 741,
+      "wall_s": 4.672188547000047
+    }
+  }
+}

@@ -1,0 +1,8 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://nazeeh111.github.io/inkproof/api/boxes.schema.json",
+  "title": "Forecast inputs for one page",
+  "description": "Map field IDs to integer pixel boxes. Supply the target ID separately and include its rectangle here.",
+  "type": "object", "minProperties": 1, "maxProperties": 4000,
+  "additionalProperties": {"$ref": "types.schema.json#/$defs/box"}
+}

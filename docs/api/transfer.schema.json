@@ -1,0 +1,86 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://nazeeh111.github.io/inkproof/api/transfer.schema.json",
+  "title": "Two-field transfer test",
+  "type": "object",
+  "required": [
+    "schema", "source_sha256", "source_type", "claims_sha256", "ids", "boxes",
+    "difference_box", "different_pixels", "max_delta", "settings", "conditions"
+  ],
+  "properties": {
+    "schema": {"const": "inkproof.transfer/1"},
+    "source_sha256": {"$ref": "types.schema.json#/$defs/sha256"},
+    "source_type": {"$ref": "types.schema.json#/$defs/sourceType"},
+    "claims_sha256": {"$ref": "types.schema.json#/$defs/sha256"},
+    "ids": {
+      "type": "array", "minItems": 2, "maxItems": 2, "uniqueItems": true,
+      "items": {"$ref": "types.schema.json#/$defs/id"}
+    },
+    "boxes": {
+      "type": "array", "minItems": 2, "maxItems": 2,
+      "items": {"$ref": "types.schema.json#/$defs/box"}
+    },
+    "difference_box": {
+      "$ref": "types.schema.json#/$defs/box",
+      "description": "Bounding box of differing pixels relative to either field's top left."
+    },
+    "different_pixels": {"$ref": "types.schema.json#/$defs/positive"},
+    "max_delta": {"$ref": "types.schema.json#/$defs/byte", "minimum": 1},
+    "settings": {
+      "type": "object",
+      "required": ["dpi", "adapt", "check_edges"],
+      "properties": {
+        "dpi": {"$ref": "types.schema.json#/$defs/dpi"},
+        "adapt": {"type": "boolean"},
+        "check_edges": {"type": "boolean"}
+      }
+    },
+    "conditions": {
+      "type": "array", "minItems": 4, "maxItems": 4,
+      "prefixItems": [
+        {
+          "$ref": "#/$defs/trial",
+          "properties": {"condition": {"const": "original"}, "source_indices": {"const": [0, 1]}, "changed_pixels": {"const": 0}}
+        },
+        {
+          "$ref": "#/$defs/trial",
+          "properties": {"condition": {"const": "remove"}, "source_indices": {"const": [1, 1]}}
+        },
+        {
+          "$ref": "#/$defs/trial",
+          "properties": {"condition": {"const": "copy"}, "source_indices": {"const": [0, 0]}}
+        },
+        {
+          "$ref": "#/$defs/trial",
+          "properties": {"condition": {"const": "swap"}, "source_indices": {"const": [1, 0]}}
+        }
+      ]
+    }
+  },
+  "$defs": {
+    "trial": {
+      "type": "object",
+      "required": ["condition", "raster_sha256", "source_indices", "changed_pixels", "observations", "summary"],
+      "properties": {
+        "raster_sha256": {"$ref": "types.schema.json#/$defs/sha256"},
+        "changed_pixels": {"$ref": "types.schema.json#/$defs/count"},
+        "summary": {"$ref": "types.schema.json#/$defs/summary"},
+        "observations": {
+          "type": "array", "minItems": 2, "maxItems": 2,
+          "items": {
+            "type": "object",
+            "required": ["id", "input", "proposal", "status", "score", "gap"],
+            "properties": {
+              "id": {"$ref": "types.schema.json#/$defs/id"},
+              "input": {"$ref": "types.schema.json#/$defs/literal"},
+              "proposal": {"type": ["string", "null"]},
+              "status": {"$ref": "types.schema.json#/$defs/status"},
+              "score": {"type": ["number", "null"]},
+              "gap": {"type": ["integer", "null"]}
+            }
+          }
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,47 @@
+{
+  "coverage_exceptions": {
+    "us-001/2/1": {
+      "complete_flags": 1,
+      "complete_with_no_box_overlap": 1
+    },
+    "us-018/3/1": {
+      "miss_ious": [
+        0.489394
+      ]
+    },
+    "us-033/1/1": {
+      "miss_ious": [
+        0.181132,
+        0.181132
+      ]
+    },
+    "us-035a/1/1": {
+      "miss_ious": [
+        0.40404
+      ]
+    },
+    "us-035a/3/1": {
+      "miss_ious": []
+    }
+  },
+  "padded_row_slip": {
+    "both_extend": 690,
+    "median_height_ratio": 2.263158,
+    "median_padded_offset_in_heights": 0.290698,
+    "median_source_offset_in_heights": 1.736842,
+    "restore_column": {
+      "supported": 151
+    },
+    "restore_row": {
+      "abstain": 151
+    },
+    "restore_value": {
+      "abstain": 151
+    },
+    "restore_value_and_row": {
+      "flag": 151
+    },
+    "supported_both_extend": 151,
+    "wrong_row_supported": 151
+  }
+}

@@ -11,3 +11,6 @@ docs/index.html linguist-generated=true
 benchmarks/results/**/*.json linguist-generated=true
 benchmarks/results/**/*.jsonl linguist-generated=true
 docs/aberdeen.html -diff linguist-generated=true
+docs/wells.html -diff linguist-generated=true
+*.tif binary
+*.gz binary

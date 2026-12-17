@@ -2,6 +2,10 @@
 
 A table can contain every number in an extraction and still have the wrong number in a particular cell. InkProof accepts explicit claims about local placement, checks them against visible ink and returns coordinates for review. It also checks whether a structured field repeats the cited transcript exactly. That last question has a different evidence source.
 
+## Test on 37 published tables
+
+The [ICDAR experiment](../benchmarks/results/structure/README.md) includes 1,198 numeric cells with independently annotated row and column addresses. The original boxes already carried enough information for both geometry-only controls to solve every clean association pair. Under asymmetric padding, the visual rules wrongly supported 151 incorrect row assignments. Inspect tight and overlapping boxes before relying on a relation. Of 37 complete deletions, the ink check located 33, with an alert on one control table. The gap rule located 36, with alerts on 14 complete tables.
+
 ## Example
 
 Suppose the printed row label has ID `r7`, its Q3 heading has ID `q3` and a reported value has ID `rate`. To test the placement and the transcription separately, use two claims.

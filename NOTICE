@@ -10,3 +10,7 @@ experiments are not included.
 The supplementary CORD v2 test is provided under CC BY 4.0. The source
 credits and adaptation record in benchmarks/receipts/NOTICE.md are part
 of the dataset distribution.
+
+The historical well pages are credited to the U.S. Geological Survey,
+Leland K. Wenzel and Vinton C. Fishel. Packaged case credits and
+alterations are documented in src/inkproof/demo/NOTICE.md.

@@ -1,0 +1,64 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://nazeeh111.github.io/inkproof/api/types.schema.json",
+  "title": "Shared InkProof types",
+  "description": "Reference the named definitions from the sibling schemas.",
+  "$defs": {
+    "count": {"type": "integer", "minimum": 0},
+    "positive": {"type": "integer", "minimum": 1},
+    "byte": {"type": "integer", "minimum": 0, "maximum": 255},
+    "dpi": {"type": "integer", "minimum": 50, "maximum": 600, "default": 180},
+    "sha256": {"type": "string", "pattern": "^[0-9a-f]{64}$", "maxLength": 64},
+    "base64": {
+      "description": "Standard base64 without a data URL prefix. Decode and check lengths separately.",
+      "type": "string",
+      "contentEncoding": "base64",
+      "minLength": 4,
+      "pattern": "^[A-Za-z0-9+/]+={0,2}$"
+    },
+    "png": {"type": "string", "pattern": "^data:image/png;base64,[A-Za-z0-9+/]+={0,2}$"},
+    "literal": {
+      "type": "string",
+      "maxLength": 128,
+      "not": {"pattern": "[\\u0000-\\u001f\\ud800-\\udfff]"}
+    },
+    "id": {"$ref": "#/$defs/literal", "pattern": "\\S"},
+    "labels": {
+      "description": "Readings in A, B order.",
+      "type": "array", "minItems": 2, "maxItems": 2,
+      "items": {"type": "string"}
+    },
+    "pair": {
+      "type": "array", "minItems": 2, "maxItems": 2,
+      "items": {"type": "number"}
+    },
+    "xy": {
+      "type": "array", "minItems": 2, "maxItems": 2,
+      "items": {"$ref": "#/$defs/count"}
+    },
+    "box": {
+      "description": "Half-open [left, top, right, bottom] pixel coordinates from the top left.",
+      "type": "array", "minItems": 4, "maxItems": 4,
+      "prefixItems": [
+        {"$ref": "#/$defs/count"}, {"$ref": "#/$defs/count"},
+        {"$ref": "#/$defs/positive"}, {"$ref": "#/$defs/positive"}
+      ]
+    },
+    "sourceType": {"enum": ["image", "pdf", "gray8"]},
+    "status": {"enum": ["flag", "abstain", "supported"]},
+    "summary": {
+      "type": "object",
+      "required": ["fields", "observations", "flag", "abstain", "supported"],
+      "properties": {
+        "fields": {"$ref": "#/$defs/count"},
+        "observations": {"$ref": "#/$defs/count"},
+        "flag": {"$ref": "#/$defs/count"},
+        "abstain": {"$ref": "#/$defs/count"},
+        "supported": {"$ref": "#/$defs/count"}
+      }
+    },
+    "probe": {
+      "enum": ["nominal", "shift(0.5,0)", "shift(-0.5,0)", "shift(0,0.5)", "shift(0,-0.5)", "blur(0.65)"]
+    }
+  }
+}

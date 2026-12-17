@@ -49,10 +49,13 @@ jobs:
           python -m unittest benchmarks.reproduction.test_audit
           python -m benchmarks.equivalence
           python -m benchmarks.followup lock
-          python -B -S -m unittest benchmarks.reproduction.test_table
+          python -B -S -m unittest benchmarks.reproduction.test_table benchmarks.reproduction.test_structure
           python -B -S -m benchmarks.reproduction.table
           python -m benchmarks.vfv.diagnostics.report
           python -I -S tools/check_window.py examples/aberdeen/window.json --witness examples/aberdeen/witness.json
+          python -I -S tools/check_window.py examples/wells/caught-window.json --witness examples/wells/caught-witness.json
+          python -I -S tools/check_window.py examples/wells/missed-window.json --witness examples/wells/missed-witness.json
+          python -I -S tools/check_opening.py src/inkproof/demo/opening.json --comparison examples/wells/comparison.json
           python benchmarks/vfv/audit.py benchmarks/extractors/relay
           python -m unittest discover -s benchmarks/vfv -p test_adapter.py
       - name: Test edits and offline reports in Chromium

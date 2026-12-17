@@ -108,6 +108,11 @@ def test_service_on_loopback():
         assert request("/api/health", headers={"Host": "unrelated.example"})[0] == 403
         assert request("/")[0] == 200
         assert request("/not-a-file")[0] == 404
+        assert request("/api/examples/unknown")[0] == 404
+        assert request("/api/examples/relay", headers={"Host": "unrelated.example"})[0] == 403
+        example_status, example_body = request("/api/examples/relay")
+        assert example_status == 200
+        assert Report(json.loads(example_body)).replay()["witnesses"] > 0
         data = json.dumps({"claims": claims, "source": base64.b64encode(raw).decode()})
         opt = {"Content-Type": "application/json", "X-InkProof": "1"}
         assert request("/api/verify", data)[0] == 403

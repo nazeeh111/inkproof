@@ -1,0 +1,132 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://nazeeh111.github.io/inkproof/api/comparison.schema.json",
+  "title": "Rendered comparison or numeric duel",
+  "description": "A finding can contain a rendered comparison. A duel also reports a decision and can abstain before alignment.",
+  "oneOf": [
+    {"$ref": "#/$defs/rendered"},
+    {
+      "type": "object",
+      "required": ["labels", "status", "preference", "stable", "reason"],
+      "additionalProperties": false,
+      "properties": {
+        "labels": {"$ref": "types.schema.json#/$defs/labels"},
+        "status": {"const": "abstain"},
+        "preference": {"const": 0},
+        "stable": {"const": false},
+        "reason": {"type": "string"}
+      }
+    }
+  ],
+  "$defs": {
+    "rendered": {
+      "type": "object",
+      "required": ["labels", "box", "models", "visible_difference", "preference", "stable", "scale"],
+      "properties": {
+        "labels": {"$ref": "types.schema.json#/$defs/labels"},
+        "box": {"$ref": "types.schema.json#/$defs/box"},
+        "models": {"$ref": "#/$defs/models"},
+        "visible_difference": {"type": "boolean"},
+        "preference": {"enum": [-1, 0, 1], "description": "Negative favors A, zero ties, positive favors B."},
+        "stable": {"type": "boolean"},
+        "scale": {"type": "number"},
+        "probes": {"$ref": "#/$defs/probes"},
+        "flip_pixels": {"$ref": "types.schema.json#/$defs/count"},
+        "flip_side": {"$ref": "types.schema.json#/$defs/count"},
+        "envelope": {"$ref": "#/$defs/envelope"},
+        "witness": {"$ref": "witness.schema.json"},
+        "status": {"enum": ["a", "b", "abstain"], "description": "Decision for a duel only."}
+      },
+      "dependentRequired": {"envelope": ["witness"]},
+      "allOf": [
+        {
+          "if": {"properties": {"visible_difference": {"const": true}}},
+          "then": {"required": ["probes", "flip_pixels", "flip_side"]},
+          "else": {
+            "properties": {
+              "preference": {"const": 0}, "probes": false, "flip_pixels": false,
+              "flip_side": false, "envelope": false, "witness": false
+            }
+          }
+        },
+        {
+          "if": {"properties": {"preference": {"const": 0}}},
+          "then": {
+            "properties": {
+              "stable": {"const": false}, "scale": {"const": 0},
+              "flip_pixels": {"const": 0}, "flip_side": {"const": 0}
+            }
+          }
+        },
+        {
+          "if": {"required": ["status"], "properties": {"status": {"const": "a"}}},
+          "then": {"properties": {"preference": {"const": -1}, "stable": {"const": true}}}
+        },
+        {
+          "if": {"required": ["status"], "properties": {"status": {"const": "b"}}},
+          "then": {"properties": {"preference": {"const": 1}, "stable": {"const": true}}}
+        }
+      ]
+    },
+    "probes": {
+      "type": "object", "minProperties": 6,
+      "propertyNames": {"$ref": "types.schema.json#/$defs/probe"},
+      "additionalProperties": {"type": "integer"}
+    },
+    "envelope": {
+      "type": "object",
+      "required": ["lower_gap", "upper_gap", "first_failure", "uniform_flip_pixels", "by_probe"],
+      "properties": {
+        "lower_gap": {"type": "integer"},
+        "upper_gap": {"type": "integer"},
+        "first_failure": {"$ref": "types.schema.json#/$defs/probe"},
+        "uniform_flip_pixels": {"$ref": "types.schema.json#/$defs/count"},
+        "by_probe": {"$ref": "#/$defs/probes", "additionalProperties": {"minimum": 0}}
+      }
+    },
+    "models": {
+      "type": "object",
+      "required": ["paper"],
+      "properties": {
+        "paper": {"$ref": "types.schema.json#/$defs/byte"},
+        "dark": {"$ref": "types.schema.json#/$defs/byte"},
+        "face": {"type": "string"},
+        "fit": {"enum": ["disjoint source marks", "common source support", "closed pair", "held-out gap", "withheld cell"]},
+        "fold": {"enum": [0, 1, 2, 3, "leave-field-out"]},
+        "a": {"type": "array", "items": {"$ref": "#/$defs/operation"}},
+        "b": {"type": "array", "items": {"$ref": "#/$defs/operation"}},
+        "scope": {"$ref": "types.schema.json#/$defs/box"},
+        "observed_box": {"$ref": "types.schema.json#/$defs/box"},
+        "line_x": {"anyOf": [{"type": "null"}, {"$ref": "types.schema.json#/$defs/pair"}]},
+        "line_y": {"anyOf": [{"type": "null"}, {"$ref": "types.schema.json#/$defs/pair"}]},
+        "column_donors": {"$ref": "#/$defs/donors"}
+      }
+    },
+    "operation": {
+      "type": "object",
+      "required": ["slot", "glyph", "method"],
+      "properties": {
+        "slot": {"$ref": "types.schema.json#/$defs/count"},
+        "glyph": {"type": "string"},
+        "method": {"type": "string"},
+        "box": {"$ref": "types.schema.json#/$defs/box"},
+        "opacity": {"type": "number", "minimum": 0, "maximum": 1},
+        "space_ratio": {"type": "number"},
+        "donors": {"$ref": "#/$defs/donors"}
+      }
+    },
+    "donors": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["page", "id", "mark", "box"],
+        "properties": {
+          "page": {"$ref": "types.schema.json#/$defs/positive"},
+          "id": {"$ref": "types.schema.json#/$defs/id"},
+          "mark": {"$ref": "types.schema.json#/$defs/count"},
+          "box": {"$ref": "types.schema.json#/$defs/box"}
+        }
+      }
+    }
+  }
+}

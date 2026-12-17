@@ -1,0 +1,164 @@
+{
+  "openapi": "3.1.0",
+  "jsonSchemaDialect": "https://json-schema.org/draft/2020-12/schema",
+  "info": {
+    "title": "InkProof local workbench",
+    "version": "0.1.0",
+    "description": "Single-user loopback server started by inkproof serve. Host must be 127.0.0.1 or localhost with the listening port. When present, Origin must equal http:// followed by that exact Host. Paths are literal and accept no query string. The server has no account authentication. Keep it local and treat reports as sensitive."
+  },
+  "servers": [
+    {
+      "url": "http://127.0.0.1:{port}",
+      "variables": {"port": {"default": "8765", "description": "Port chosen at startup."}}
+    }
+  ],
+  "paths": {
+    "/": {
+      "get": {
+        "operationId": "getWorkbench",
+        "summary": "Open the workbench with its initial report",
+        "responses": {
+          "200": {
+            "description": "Interactive HTML including the initial report and its embedded pages.",
+            "content": {"text/html": {"schema": {"type": "string"}}}
+          },
+          "403": {"$ref": "#/components/responses/Forbidden"},
+          "404": {"$ref": "#/components/responses/UnknownRoute"}
+        }
+      }
+    },
+    "/api/health": {
+      "get": {
+        "operationId": "getHealth",
+        "summary": "Read the version recorded in the initial report",
+        "responses": {
+          "200": {
+            "description": "With --report, this can be the version that produced a saved report.",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "object",
+                  "required": ["version"],
+                  "properties": {"version": {"type": "string"}}
+                },
+                "example": {"version": "0.1.0"}
+              }
+            }
+          },
+          "403": {"$ref": "#/components/responses/Forbidden"},
+          "404": {"$ref": "#/components/responses/UnknownRoute"}
+        }
+      }
+    },
+    "/api/examples/{name}": {
+      "get": {
+        "operationId": "getExample",
+        "summary": "Load one packaged demonstration as a report",
+        "description": "Relay checks two identical delay readings. Aberdeen tests a separator in a historical table. Wells contains two pages with a detected discrepancy and a missed one. This GET uses the same Host and Origin checks as the health endpoint.",
+        "parameters": [
+          {
+            "name": "name",
+            "in": "path",
+            "required": true,
+            "schema": {"type": "string", "enum": ["relay", "aberdeen", "wells"]},
+            "example": "wells"
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "The selected report including the example metadata and embedded pages.",
+            "content": {
+              "application/json": {
+                "schema": {"$ref": "./report.schema.json", "required": ["example"]}
+              }
+            }
+          },
+          "403": {"$ref": "#/components/responses/Forbidden"},
+          "404": {"$ref": "#/components/responses/UnknownRoute"},
+          "422": {
+            "description": "The selected example could not be prepared.",
+            "content": {"application/json": {"schema": {"$ref": "#/components/schemas/Error"}}}
+          }
+        }
+      }
+    },
+    "/api/verify": {
+      "post": {
+        "operationId": "verifyDocument",
+        "summary": "Check a transcription against uploaded page bytes",
+        "description": "Send UTF-8 JSON with a Content-Length from 1 through 50331648 bytes. Base64 and claims count toward the limit. The response includes full page images and detailed evidence. It does not replace the initial report.",
+        "parameters": [
+          {
+            "name": "X-InkProof",
+            "in": "header",
+            "required": true,
+            "schema": {"type": "string", "const": "1"},
+            "example": "1"
+          }
+        ],
+        "requestBody": {
+          "required": true,
+          "content": {
+            "application/json": {
+              "schema": {"$ref": "./request.schema.json"},
+              "examples": {
+                "relayA3": {
+                  "summary": "One extracted delay from the relay worksheet",
+                  "description": "The lossless crop of src/inkproof/demo/relay.png at [730, 465, 806, 501] is now the entire 76 by 36 source. The claim uses crop coordinates.",
+                  "value": {
+                    "source": "iVBORw0KGgoAAAANSUhEUgAAAEwAAAAkCAAAAAAGW4PAAAADUUlEQVR42uWWzWtUZxTGn3Pee5N0ZpoaY2NUCBaaNn5DpVWMSBRdFDNpbQWLi1IsFUWQ/gEuRIRuuxCCmxZsKEVJtBWkpZtQxEmsoqFWNCmUaAu20SQT8zUz9z2nizszTu5HyoCLQu/qcg73d5/znq+X5vH8HsZ/FebEepQibACVXiofWhwmYNIwv2gjCv5jEZhadzbb6IZ0TU692AAA+b+k0l7fsAjMsnfv/PCpNo8X6nr02a0Dnxgj5rcTE/TM7O0/7JgYmJD8+V3f6Mu5QJgyd+6H3LgCQP6Pv7XkFZeY45QpTXz/zYhlDiTAav95KR94S2vx3HR2aNmuWi8apnK152FbuudBUBcNd0+Yoh6mzkN1PizfP7RndcHEKCuMbmtfOXMpVBjZ7rHNt4tWNW0v+SWqc5fr0wkbEybVHoQrWQkIs7kLP33MN9QPsuGDja4QAEs/X9/3qmfiOoCYbMhs6eaXb75XtJKuOtLi1zRP9SbffYHi24kNBWNUfngmdaxRSg4qfmaRyex8Xbmq3pTpL0aOrXNN2WB8Kmd7695JalWNbuXK5f27ISG7ZgZ3rBdTDUzol7MbPkqGG5+zvU5XSqsZQUpjZ/R4s4YF68Bg+xtqqoHJbM/Q0Q3KFCGM0vVSzXC06P9679sMK6JQFZGKE3trS4Wwf4cJjXSvOZJ0HMdRB2zEMWVhfdJVKWyRSVuq4adnf//w7q9GIToMPLhqGjcav44zg5vbGVXA1Izdyn91DqQALKg/U2j/PEUAePKil26wJhJWnu9BnOuGhz5g6drAph0cs1CIJSpKXXFy3p/8oj/2acf7pjFBAHjiUiG9dIGwMkwl+zS5JCJoTW0vpSI3CrRsT7D6wgbXdjiRq05p/H6upnWFEGDhd66KKAzUlvPqQSx7hgHw5LfzncvERIc5mXPy2eUAAE/stDJmph02AMofkGGwYQZgMXD9tV01MUuYEiyUYIEWrtyZGn8yah+fblqy9JWuenm2hzyr1hfDTy7k9zYHhJVgpE12KrVcCRCvtrnJdJB6SlSZEzJbP8WmGgKgbLdu6awLppjKtyCyxnda6y98BcDOghGZh+tPWKUCmVApOZXrsug0cc1gGcLFSDiiLOn/cT97rrB/AOa6XdoDtyRDAAAAAElFTkSuQmCC",
+                    "claims": [{"id": "r3c2", "box": [0, 0, 76, 36], "text": "147"}]
+                  }
+                }
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "A completed check. Inspect the findings for flags and abstentions.",
+            "content": {"application/json": {"schema": {"$ref": "./report.schema.json"}}}
+          },
+          "400": {
+            "description": "Malformed JSON, invalid base64 or a rejected input or option.",
+            "content": {"application/json": {"schema": {"$ref": "#/components/schemas/Error"}}}
+          },
+          "403": {"$ref": "#/components/responses/Forbidden"},
+          "404": {"$ref": "#/components/responses/UnknownRoute"},
+          "413": {
+            "description": "Content-Length is missing, nonpositive or above 48 MiB.",
+            "content": {"application/json": {"schema": {"$ref": "#/components/schemas/Error"}}}
+          },
+          "415": {
+            "description": "Expected application/json.",
+            "content": {"application/json": {"schema": {"$ref": "#/components/schemas/Error"}}}
+          },
+          "422": {
+            "description": "The server encountered another failure reading or processing the document.",
+            "content": {"application/json": {"schema": {"$ref": "#/components/schemas/Error"}}}
+          }
+        }
+      }
+    }
+  },
+  "components": {
+    "schemas": {
+      "Error": {
+        "type": "object",
+        "required": ["error"],
+        "properties": {"error": {"type": "string", "maxLength": 280}},
+        "examples": [{"error": "Expected a base64 source and optional claims"}]
+      }
+    },
+    "responses": {
+      "Forbidden": {
+        "description": "Rejected Host or Origin, or missing or invalid X-InkProof on POST.",
+        "content": {"application/json": {"schema": {"$ref": "#/components/schemas/Error"}}}
+      },
+      "UnknownRoute": {
+        "description": "The exact path is unknown for this method.",
+        "content": {"application/json": {"schema": {"$ref": "#/components/schemas/Error"}}}
+      }
+    }
+  }
+}

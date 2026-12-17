@@ -382,3 +382,94 @@ body:has(#modal.challenge[open])>:is(header,#body){visibility:hidden}
   #fPatches h4{font-size:12px}
   #forecast .forecastRail{justify-content:space-around;gap:4px}
 }
+/* Actual scans and a separately verifiable intervention on one component. */
+#samples button{display:flex;justify-content:space-between;width:100%;border-bottom:1px solid var(--line)}
+#modal.wells{width:min(1066px,96vw);max-height:94dvh}
+#modal.wells .modalhead{padding-inline:26px}
+#modal.wells #modalContent{padding:0}
+#well .forecastRail{gap:28px}
+#well .forecastRail button{gap:7px;min-width:0}
+#well .forecastRail button span{font-family:var(--mono);font-size:12px}
+.caseGrid{display:grid;grid-template-columns:minmax(0,1.6fr) minmax(320px,1fr);gap:36px;padding:28px;align-items:center}
+#casePicture{overflow:hidden;min-width:0}
+#well #casePicture canvas{margin:0;width:100%;border-radius:4px}
+.caseCaption,.caseFoot,#inkFinding,.wellSlider,.wellPresets,.caseClaim{display:flex;align-items:center;justify-content:space-between;gap:12px}
+.caseCaption,.caseFoot{color:var(--muted);font-size:12px}
+.caseCaption{margin-top:8px}
+.caseClaim{margin-top:18px;border:1px solid var(--edge);padding:18px 24px;border-radius:8px;background:var(--soft);color:var(--muted);line-height:1.5}
+.caseClaim strong{display:block;font:42px/1.1 var(--mono);color:var(--ink);margin-top:6px}
+.caseClaim strong i{font:20px "IBM Plex Sans", sans-serif}
+#well .caseStory{min-width:0;font-size:15px}
+#well .caseStory .small{font-size:13px;color:var(--muted);margin:12px auto}
+#well .caseStory h3{font-size:27px;letter-spacing:-.65px;line-height:1.15;margin-bottom:16px}
+#caseWords p{line-height:1.6}
+#well .model{grid-template-columns:minmax(94px,1fr) minmax(60px,max-content) 80px;font-size:13px;border-bottom:1px solid var(--line);min-height:36px}
+#well .model.head{font-size:12px;color:var(--muted)}
+#well .model span:last-child{text-align:right}
+#well .model span:nth-child(2){text-align:right}
+#well .caseErrors{border-top:1px solid var(--line)}
+#well #inkFinding{padding:12px 0;border-bottom:1px solid var(--edge);margin-bottom:16px;font-size:14px}
+#inkFinding .supported{color:var(--ok)}
+#inkFinding .flag{color:var(--issue)}
+#caseActions{display:flex;align-items:center;gap:10px;flex-wrap:wrap;margin-top:20px}
+#caseActions button{min-height:42px}
+.caseLink{color:var(--accent);padding:0}
+.caseLink:hover:enabled{background:none;text-decoration:underline}
+#caseOpen{color:var(--ink)}
+.caseFoot{padding:12px 26px;border-top:1px solid var(--edge);flex-wrap:wrap}
+#well .wellSlider{margin-top:18px}
+#well .wellSlider label{margin:0}
+#fadeOut{font-family:var(--mono);font-size:15px}
+#well #fade{margin-top:5px;margin-left:6px;width:calc(100% - 12px);min-height:32px}
+.wellPresets{gap:6px}
+.wellPresets button{font-size:13px;color:var(--accent)}
+.wellPresets button[aria-pressed=true]{background:#e9f0fc;color:#144b93}
+#well .caseBorder{display:flex;gap:9px;align-items:center;margin:18px 0 0;padding:14px;background:var(--soft);border-radius:6px;font-size:14px}
+.caseBorder input{width:16px;height:16px;margin:0;flex:none}
+#sourceFigures{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin-top:12px}
+#sourceFigures div{padding:15px 6px 9px;text-align:center;background:var(--soft);border-radius:8px;font-size:13px}
+#well #casePicture #sourceFigures canvas,#well #casePicture #seedPreview{margin:0 auto 10px;image-rendering:pixelated;width:clamp(40px,6vw,80px);border:0;border-radius:0}
+.wellTest{display:grid;grid-template-columns:minmax(0,1fr) minmax(120px,28%);align-items:center;gap:18px;background:#f3f5f7;padding:20px;border-radius:10px}
+#well #strongNote{border-left:3px solid #d07705;padding:4px 0 4px 12px;color:var(--ink)}
+#well #casePicture #walk{cursor:crosshair;touch-action:manipulation;margin:auto;width:min(100%,282px);border:0;outline:1px solid var(--control);border-radius:0}
+#well #casePicture #walk:focus-visible{outline:3px solid var(--accent);outline-offset:4px}
+.traceTools{display:grid;gap:8px;align-items:center;min-width:0}
+.traceTools button{min-height:42px;white-space:normal;padding:0 6px}
+.traceTools button[aria-pressed=true]{border-color:var(--accent);color:var(--accent);background:#e9f1ff}
+.tracePreview{text-align:center;color:var(--muted);font-size:13px;padding-bottom:16px}
+#walkStatus{font:13px/1.4 var(--mono);margin:12px 0 6px}
+#well #gridHelp{margin:0;font-size:13px}
+#well details{padding:10px 0;border-block:1px solid var(--edge)}
+#well details summary{font-size:14px;color:var(--accent)}
+#well #damaged{width:75%;margin:auto}
+@media(max-width:800px){
+  #modal.wells .modalhead{padding:10px 14px}
+  .caseGrid{grid-template-columns:1fr;padding:16px;gap:18px}
+  #well .forecastRail{gap:12px;justify-content:space-between}
+  #well .forecastRail button{font-size:13px;padding:0}
+  .caseFoot{padding:12px 16px}
+  .caseClaim{margin-top:10px;padding:10px 14px;font-size:13px}
+  .caseClaim strong{font-size:30px}
+  #well .caseStory h3{font-size:22px;margin-bottom:10px}
+  #well .caseStory{font-size:14px}
+  #caseActions{margin-top:14px}
+  .wellTest{padding:12px;grid-template-columns:minmax(0,1fr) 112px;gap:14px}
+  #well #casePicture #walk{width:min(100%,196px)}
+  #caseActions button,.wellPresets button{min-height:44px}
+  #well .caseBorder{margin-top:6px;font-size:13px}
+}
+@media(max-width:550px){
+  #well .forecastRail button span{display:none}
+  #well .forecastRail{gap:8px;padding:0 14px}
+  #well .forecastRail button{font-size:12px}
+  #well .model{grid-template-columns:1fr 78px 70px}
+  .caseFoot{display:grid;grid-template-columns:1fr auto}
+  .traceTools button{font-size:13px}.tracePreview{display:none}
+  .tracePreview{padding-bottom:2px}
+}
+@media(max-width:370px){
+  #well .forecastRail{gap:4px;padding:0 8px}
+  #well .forecastRail button{font-size:11px}
+  .caseGrid{padding:12px}.caseFoot{display:flex;padding:10px 12px}
+  .wellTest{grid-template-columns:minmax(0,1fr) 96px}
+}

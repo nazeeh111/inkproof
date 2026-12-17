@@ -2,7 +2,11 @@
 
 **Check a transcription against the page that produced it.** InkProof is a local review tool for printed numbers, short text and document layout. It compares competing readings against the same image and lets you inspect the pixels that change the result.
 
-[**Predict a hidden cell in a 1922 scan**](https://nazeeh111.github.io/inkproof/aberdeen.html#challenge) · [Try the blind challenge](https://nazeeh111.github.io/inkproof/#challenge) · [Check the scientific worksheet](https://nazeeh111.github.io/inkproof/science.html) · [Review the study design](benchmarks/STUDY.md) · [Explore the source evidence](benchmarks/extractors/README.md)
+[**Inspect a tenfold error and a wrong verification**](https://nazeeh111.github.io/inkproof/wells.html#challenge) · [Predict a hidden cell in a 1922 scan](https://nazeeh111.github.io/inkproof/aberdeen.html#challenge) · [Try the blind challenge](https://nazeeh111.github.io/inkproof/#challenge) · [Check the scientific worksheet](https://nazeeh111.github.io/inkproof/science.html) · [Review the study design](benchmarks/STUDY.md) · [Explore the source evidence](benchmarks/extractors/README.md)
+
+## Even a correct proof can favor the wrong digit
+
+The most useful case we found includes a mistake by InkProof itself. Try [two well measurements from 1942](examples/wells/). Uncover the missing point, fade its 22 pixels, then add a single pixel of paper to the inspection border. In the second measurement, try blocking the six paths that contradict the verifier’s own reading of an 8.
 
 ## Before you uncover the paper
 
@@ -43,6 +47,7 @@ Open [the local workbench](http://127.0.0.1:8765/). Select **Compare A3 and B1**
 To make a self-contained report, use the command line.
 
 ```sh
+inkproof demo --case wells -o wells.html
 inkproof demo --case aberdeen -o weather.html
 inkproof demo -o review.html -o proof.json
 inkproof replay proof.json --source src/inkproof/demo/relay.png --refit
@@ -92,6 +97,9 @@ On 1,402 localized numbers in six publication series, the independent visual sco
 
 | Resource | What you can check |
 | --- | --- |
+| [API and JSON schemas](docs/api/) | Local HTTP, Python SDK, replay and export |
+| [Matched receipt comparison](benchmarks/locus/) | LOCUS and PARSeq did substantially better on 924 Tesseract claims |
+| [Placement and omission study](benchmarks/results/structure/) | Paired trials on 1,198 cell neighborhoods from 37 tables |
 | [Prior work](docs/research/prior-art.md) | Related systems, 13 patent publications, and limits on novelty claims |
 | [Differentiable registration](docs/research/inverse.md) | Why fitting blur and contrast can hide an error |
 | [Published visual baseline](benchmarks/vfv/README.md) | Reproduce a word-level comparison and its sensitivity to thresholding |

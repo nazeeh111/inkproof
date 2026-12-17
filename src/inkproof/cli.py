@@ -135,12 +135,19 @@ def parser():
     forecast.add_argument("id", help="ID of the field to withhold")
     forecast.add_argument("--page", type=int, default=1)
     forecast.add_argument("--dpi", type=int, default=180)
-    for command in (pair, box, transfer, forecast):
+    opening = commands.add_parser(
+        "opening", help="Inspect openings in a digit that differs from a fitted rival."
+    )
+    opening.add_argument("report", type=Path)
+    opening.add_argument("id", help="Field with a single aligned digit substitution")
+    opening.add_argument("--page", type=int, default=1)
+    opening.add_argument("--source", type=Path, help="Bind to original source bytes too")
+    for command in (pair, box, transfer, forecast, opening):
         command.add_argument(
             "-o", "--output", type=Path, help="Write JSON here. Default is stdout."
         )
     show = commands.add_parser("demo", help="Rerun one of the captured two-engine examples.")
-    show.add_argument("--case", choices=("relay", "aberdeen"), default="relay")
+    show.add_argument("--case", choices=("relay", "aberdeen", "wells"), default="relay")
     show.add_argument(
         "-o", "--output", type=Path, action="append", help="Default is inkproof-demo.html"
     )
@@ -161,9 +168,9 @@ def parser():
     render.add_argument("-o", "--output", type=Path, required=True)
     serve = commands.add_parser("serve", help="Start the local workbench on 127.0.0.1.")
     serve.add_argument("--port", type=int, default=8765)
-    serve.add_argument(
-        "--report", type=Path, help="Initial JSON report instead of the demonstration"
-    )
+    initial = serve.add_mutually_exclusive_group()
+    initial.add_argument("--report", type=Path, help="Initial verification report JSON")
+    initial.add_argument("--case", choices=("relay", "aberdeen", "wells"), help="Open an example")
     serve.add_argument(
         "--open", action="store_true", help="Open the loopback URL in your default browser"
     )
@@ -244,7 +251,7 @@ def main(argv=None):
                 dpi=args.dpi,
             )
             _json_result(result, args.output, args.source)
-        elif args.command == "window":
+        elif args.command in ("window", "opening"):
             r = Report.read(args.report)
             r.replay(args.source)
             target = next(
@@ -257,6 +264,16 @@ def main(argv=None):
             )
             if target is None:
                 raise ValueError("Unknown word on the selected page")
+            if args.command == "opening":
+                from .opening import opening_certificate
+
+                try:
+                    result = opening_certificate(target["evidence"].get("comparison"))
+                except ValueError as exc:
+                    print(f"No opening test. {exc}", file=sys.stderr)
+                    return 2
+                _json_result(result, args.output, args.report, args.source)
+                return 0
             result = sufficient_window(
                 target["evidence"].get("comparison"), tolerance=args.tolerance, diagnostics=True
             )
@@ -273,10 +290,9 @@ def main(argv=None):
             result = transfer_test(args.source, args.claims, args.first, args.second, dpi=args.dpi)
             _json_result(result, args.output, args.source, args.claims)
         elif args.command == "demo":
-            from .archive import archive_demo
-            from .webapp import demo
+            from .webapp import example
 
-            sample = archive_demo(validate=True) if args.case == "aberdeen" else demo()
+            sample = example(args.case, validate=True)
             _write(sample, args.output or [Path("inkproof-demo.html")], [])
         elif args.command == "replay":
             data = Report.read(args.report)
@@ -294,9 +310,11 @@ def main(argv=None):
             item.replay()
             _write(item, [args.output], [args.report])
         elif args.command == "serve":
-            from .webapp import server
+            from .webapp import example, server
 
             report = Report.read(args.report) if args.report else None
+            if args.case:
+                report = example(args.case, validate=True)
             if report is not None:
                 report.replay()
             with server(args.port, report) as app:

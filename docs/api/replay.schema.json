@@ -1,0 +1,22 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://nazeeh111.github.io/inkproof/api/replay.schema.json",
+  "title": "Report replay or refit result",
+  "type": "object",
+  "required": ["pages", "witnesses", "external_source"],
+  "additionalProperties": false,
+  "properties": {
+    "pages": {"type": "integer", "minimum": 1, "maximum": 50},
+    "witnesses": {"$ref": "types.schema.json#/$defs/count"},
+    "external_source": {"type": "boolean"},
+    "refitted": {"const": true},
+    "pdf_layer_reextracted": {"type": "boolean"},
+    "observations": {"$ref": "types.schema.json#/$defs/count"}
+  },
+  "if": {"required": ["refitted"]},
+  "then": {
+    "required": ["pdf_layer_reextracted", "observations"],
+    "properties": {"external_source": {"const": true}}
+  },
+  "else": {"properties": {"pdf_layer_reextracted": false, "observations": false}}
+}

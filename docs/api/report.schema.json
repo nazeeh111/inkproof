@@ -1,0 +1,311 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://nazeeh111.github.io/inkproof/api/report.schema.json",
+  "title": "InkProof verification report",
+  "description": "Normalized claims, findings and append-only review events. Validate the source and arithmetic separately with Report.replay.",
+  "type": "object",
+  "required": ["schema", "version", "title", "source", "settings", "pages", "reviews", "summary"],
+  "properties": {
+    "schema": {"const": "inkproof.report/1"},
+    "version": {"type": "string", "minLength": 1},
+    "title": {"type": "string", "maxLength": 256},
+    "source": {
+      "type": "object",
+      "required": ["sha256", "type", "dpi"],
+      "properties": {
+        "sha256": {"$ref": "types.schema.json#/$defs/sha256"},
+        "type": {"$ref": "types.schema.json#/$defs/sourceType"},
+        "dpi": {"$ref": "types.schema.json#/$defs/dpi"}
+      }
+    },
+    "settings": {
+      "type": "object",
+      "required": ["adapt", "share_typography", "detail", "embed", "check_edges"],
+      "properties": {
+        "adapt": {"type": "boolean"},
+        "share_typography": {"type": "boolean"},
+        "detail": {"type": "boolean"},
+        "envelope": {"type": "boolean"},
+        "embed": {"type": "boolean"},
+        "check_edges": {"type": "boolean"},
+        "profile": {"const": "table/1"},
+        "points": {"enum": ["auto", "row", "gap", "off"]},
+        "replicated": {"type": "boolean"}
+      },
+      "dependentRequired": {
+        "profile": ["points", "replicated"], "points": ["profile"], "replicated": ["profile"]
+      }
+    },
+    "pages": {
+      "type": "array", "minItems": 1, "maxItems": 50,
+      "items": {"$ref": "#/$defs/page"}
+    },
+    "reviews": {"type": "array", "items": {"$ref": "#/$defs/review"}},
+    "summary": {"$ref": "types.schema.json#/$defs/summary"},
+    "example": {
+      "description": "Supplemental demonstration metadata attached after verification. Replay and refit do not check it.",
+      "type": "object",
+      "required": ["kind", "target", "engines"],
+      "properties": {
+        "kind": {"type": "string"},
+        "target": {"$ref": "types.schema.json#/$defs/id"},
+        "control": {"$ref": "types.schema.json#/$defs/id"},
+        "missed": {"$ref": "types.schema.json#/$defs/id"},
+        "references": {"type": "object", "additionalProperties": {"type": "string"}},
+        "intervention": {"$ref": "transfer.schema.json"},
+        "engines": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "required": ["name", "version", "predictions"],
+            "properties": {
+              "name": {"type": "string"},
+              "version": {"type": "string"},
+              "predictions": {
+                "type": "object",
+                "additionalProperties": {
+                  "type": "object", "required": ["text", "score"],
+                  "properties": {"text": {"type": "string"}, "score": {"type": ["number", "null"]}}
+                }
+              }
+            }
+          }
+        }
+      },
+      "if": {"properties": {"kind": {"const": "wells"}}},
+      "then": {
+        "required": ["members", "missed", "references", "experiment"],
+        "properties": {
+          "members": {
+            "type": "array", "minItems": 2, "maxItems": 2,
+            "items": {
+              "type": "object",
+              "required": ["page", "original", "track", "png_sha256", "gray"],
+              "properties": {
+                "page": {"$ref": "types.schema.json#/$defs/positive"},
+                "original": {"type": "string"},
+                "track": {"enum": ["ppocr", "controlled"]},
+                "png_sha256": {"$ref": "types.schema.json#/$defs/sha256"},
+                "gray": {"$ref": "types.schema.json#/$defs/sha256"}
+              }
+            }
+          },
+          "experiment": {
+            "type": "object",
+            "required": ["mark", "runs"],
+            "properties": {
+              "mark": {"$ref": "types.schema.json#/$defs/box"},
+              "runs": {"type": "array", "items": {"type": "object"}}
+            }
+          }
+        }
+      }
+    }
+  },
+  "allOf": [
+    {
+      "if": {"properties": {"settings": {"properties": {"embed": {"const": true}}}}},
+      "then": {"properties": {"pages": {"items": {"required": ["image"]}}}},
+      "else": {"properties": {"pages": {"items": {"properties": {"image": false}}}}}
+    },
+    {
+      "if": {"properties": {"settings": {"properties": {"detail": {"const": true}}}}},
+      "then": {"properties": {"pages": {"items": {"$ref": "#/$defs/detailedPage"}}}}
+    }
+  ],
+  "$defs": {
+    "page": {
+      "$ref": "claims.schema.json#/$defs/page",
+      "required": ["page", "size", "words", "relations", "coverage", "localization", "claims_sha256", "sha256", "findings"],
+      "properties": {
+        "size": {"items": {"type": "integer", "minimum": 1, "maximum": 25000}},
+        "words": {
+          "items": {
+            "required": ["id", "mode", "alternatives"],
+            "properties": {
+              "box": {"$ref": "types.schema.json#/$defs/box"},
+              "alternatives": {"uniqueItems": true}
+            }
+          }
+        },
+        "claims_sha256": {"$ref": "types.schema.json#/$defs/sha256"},
+        "sha256": {"$ref": "types.schema.json#/$defs/sha256"},
+        "image": {"$ref": "types.schema.json#/$defs/png"},
+        "findings": {"type": "array", "items": {"$ref": "#/$defs/finding"}}
+      }
+    },
+    "detailedPage": {
+      "properties": {
+        "findings": {
+          "items": {
+            "properties": {
+              "evidence": {
+                "if": {
+                  "required": ["comparison"],
+                  "properties": {"comparison": {"properties": {"visible_difference": {"const": true}}}}
+                },
+                "then": {
+                  "required": ["rasters"],
+                  "properties": {
+                    "rasters": {"items": {"type": "string"}},
+                    "comparison": {"required": ["witness"]}
+                  }
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "finding": {
+      "type": "object",
+      "required": ["key", "page", "kind", "ids", "box", "status", "reason", "evidence"],
+      "properties": {
+        "key": {"type": "string", "pattern": "^[1-9][0-9]*\\.[1-9][0-9]*$"},
+        "page": {"$ref": "types.schema.json#/$defs/positive"},
+        "ids": {"type": "array", "uniqueItems": true, "items": {"$ref": "types.schema.json#/$defs/id"}},
+        "box": {"$ref": "types.schema.json#/$defs/box"},
+        "input_box": {"$ref": "types.schema.json#/$defs/box"},
+        "status": {"$ref": "types.schema.json#/$defs/status"},
+        "reason": {"type": "string"},
+        "text": {"$ref": "types.schema.json#/$defs/literal"},
+        "suggestion": {"type": ["string", "null"]},
+        "evidence": {"$ref": "#/$defs/evidence"}
+      },
+      "oneOf": [
+        {
+          "required": ["text", "suggestion"],
+          "properties": {
+            "kind": {"enum": ["text", "number", "region", "point", "empty", "blank", "omission"]},
+            "ids": {"minItems": 1, "maxItems": 1},
+            "evidence": {
+              "required": ["warnings", "ranking", "review_score"],
+              "properties": {"basis": {"const": "pixels"}}
+            }
+          }
+        },
+        {
+          "properties": {
+            "kind": {"enum": ["order", "cell", "script", "link", "field", "blank", "omission"]},
+            "ids": {"minItems": 1},
+            "text": false, "suggestion": false
+          }
+        },
+        {
+          "properties": {
+            "kind": {"const": "unclaimed"},
+            "ids": {"maxItems": 0},
+            "text": false, "suggestion": false
+          }
+        }
+      ],
+      "allOf": [
+        {
+          "if": {"properties": {"kind": {"const": "point"}}},
+          "then": {
+            "properties": {
+              "status": {"const": "flag"},
+              "suggestion": {"type": "null"},
+              "evidence": {
+                "required": ["comparison", "proposal", "scope", "minimum_split_margin", "shape_similarity"],
+                "properties": {"scope": {"const": "point"}}
+              }
+            }
+          }
+        },
+        {
+          "if": {"properties": {"kind": {"const": "field"}}},
+          "then": {"properties": {"evidence": {"properties": {"basis": {"const": "transcript"}}}}}
+        },
+        {
+          "if": {"properties": {"kind": {"enum": ["cell", "order", "script"]}}},
+          "then": {"properties": {"evidence": {"properties": {"basis": {"const": "ink_geometry"}}}}}
+        }
+      ]
+    },
+    "evidence": {
+      "type": "object",
+      "required": ["basis"],
+      "properties": {
+        "basis": {"enum": ["pixels", "ink_geometry", "transcript"]},
+        "scope": {"enum": ["offered", "shape neighbors", "point"]},
+        "warnings": {"type": "array", "items": {"type": "string"}},
+        "review_score": {"type": "number", "description": "Signed ranking signal. Negative scores are possible."},
+        "ranking": {
+          "type": "array",
+          "items": {
+            "type": "object", "required": ["text", "cost"],
+            "properties": {"text": {"type": "string"}, "cost": {"type": "number"}}
+          }
+        },
+        "proposal": {"type": "string"},
+        "generic": {"type": "string"},
+        "changes": {"$ref": "types.schema.json#/$defs/count"},
+        "minimum_quality": {"type": "number"},
+        "shape_similarity": {"type": "number"},
+        "minimum_split_margin": {"type": "number"},
+        "outside": {"type": "array", "items": {"$ref": "types.schema.json#/$defs/box"}},
+        "rasters": {
+          "type": "array", "minItems": 2, "maxItems": 2,
+          "prefixItems": [
+            {"$ref": "types.schema.json#/$defs/png"},
+            {"anyOf": [{"$ref": "types.schema.json#/$defs/png"}, {"type": "null"}]}
+          ]
+        },
+        "comparison": {"$ref": "comparison.schema.json#/$defs/rendered"},
+        "forecast": {"$ref": "forecast.schema.json#/$defs/prediction"},
+        "mark_evidence": {
+          "type": "object",
+          "required": ["from", "to", "box", "basis", "donors", "column_donors"],
+          "properties": {
+            "from": {"type": "string"}, "to": {"enum": [".", "·"]},
+            "box": {"$ref": "types.schema.json#/$defs/box"},
+            "basis": {"enum": ["held-out gap", "withheld cell"]},
+            "donors": {"$ref": "comparison.schema.json#/$defs/donors"},
+            "column_donors": {"$ref": "comparison.schema.json#/$defs/donors"}
+          }
+        },
+        "transcription": {"type": "string"},
+        "value": {"type": "string"},
+        "ink_boxes": {
+          "type": "array",
+          "items": {"anyOf": [{"$ref": "types.schema.json#/$defs/box"}, {"type": "null"}]}
+        },
+        "segment": {
+          "type": "array", "minItems": 2, "maxItems": 2,
+          "items": {"$ref": "types.schema.json#/$defs/xy"}
+        }
+      },
+      "allOf": [
+        {
+          "if": {"properties": {"basis": {"const": "transcript"}}},
+          "then": {"required": ["transcription", "value"]}
+        },
+        {
+          "if": {"properties": {"basis": {"const": "ink_geometry"}}},
+          "then": {"required": ["ink_boxes"]}
+        }
+      ]
+    },
+    "review": {
+      "type": "object",
+      "oneOf": [
+        {
+          "required": ["action", "page", "id", "text"],
+          "additionalProperties": false,
+          "properties": {
+            "action": {"enum": ["keep", "edit"]},
+            "page": {"$ref": "types.schema.json#/$defs/positive"},
+            "id": {"$ref": "types.schema.json#/$defs/id"},
+            "text": {"type": "string", "maxLength": 256}
+          }
+        },
+        {
+          "required": ["action"],
+          "additionalProperties": false,
+          "properties": {"action": {"enum": ["undo", "redo"]}}
+        }
+      ]
+    }
+  }
+}

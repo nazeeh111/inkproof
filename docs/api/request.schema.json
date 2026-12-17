@@ -1,0 +1,44 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://nazeeh111.github.io/inkproof/api/request.schema.json",
+  "title": "POST /api/verify request",
+  "description": "The entire UTF-8 JSON body, including base64 overhead, must fit within 48 MiB. Unrecognized options are excluded so clients can catch misspellings.",
+  "type": "object",
+  "required": ["source"],
+  "additionalProperties": false,
+  "properties": {
+    "source": {
+      "$ref": "types.schema.json#/$defs/base64",
+      "description": "Base64 of the original image or PDF bytes.",
+      "maxLength": 50331648
+    },
+    "claims": {
+      "description": "Omit or use null to check a PDF text layer. A string carries the contents of a claims file.",
+      "oneOf": [
+        {"type": "null"},
+        {"type": "string", "maxLength": 8388608},
+        {"$ref": "claims.schema.json"}
+      ]
+    },
+    "format": {
+      "description": "Applies to string claims only.",
+      "enum": ["auto", "json", "txt", "tsv", "alto", "xml"],
+      "default": "auto"
+    },
+    "title": {"type": ["string", "null"], "maxLength": 256, "default": "Document"},
+    "profile": {"enum": ["visual", "table"], "default": "visual"},
+    "dpi": {"$ref": "types.schema.json#/$defs/dpi"},
+    "pages": {
+      "description": "Distinct one-based source page numbers in the requested order. Omit or use null for all pages.",
+      "type": ["array", "null"], "minItems": 1, "maxItems": 50, "uniqueItems": true,
+      "items": {"$ref": "types.schema.json#/$defs/positive"}
+    },
+    "coverage": {
+      "description": "Override every page's coverage flag. Null preserves page settings.",
+      "type": ["boolean", "null"], "default": null
+    },
+    "adapt": {"type": ["boolean", "null"], "default": true},
+    "check_edges": {"type": ["boolean", "null"], "default": true},
+    "share_typography": {"type": ["boolean", "null"], "default": false}
+  }
+}

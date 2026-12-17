@@ -1,0 +1,72 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://nazeeh111.github.io/inkproof/api/witness.schema.json",
+  "title": "Fixed-pair witness",
+  "description": "Replay the arithmetic with inkproof.witness.replay. The outer box uses page coordinates. Locations inside metrics are relative to that box.",
+  "type": "object",
+  "required": ["schema", "box", "labels", "source_sha256", "planes", "metrics"],
+  "additionalProperties": false,
+  "properties": {
+    "schema": {"const": "inkproof.witness/1"},
+    "box": {"$ref": "types.schema.json#/$defs/box"},
+    "labels": {"$ref": "types.schema.json#/$defs/labels"},
+    "source_sha256": {"$ref": "types.schema.json#/$defs/sha256"},
+    "planes": {
+      "description": "Source, A, B. Each plane is row-major uint8 luminance at the box dimensions, up to 1,000,000 pixels.",
+      "type": "array", "minItems": 3, "maxItems": 3,
+      "items": {"$ref": "types.schema.json#/$defs/base64", "maxLength": 1333336}
+    },
+    "metrics": {
+      "type": "object",
+      "required": [
+        "loss_a", "loss_b", "gap", "separation", "favor_a", "favor_b",
+        "flip_pixels", "pin_pixels", "flip_patch", "strongest"
+      ],
+      "additionalProperties": false,
+      "properties": {
+        "loss_a": {"$ref": "types.schema.json#/$defs/count"},
+        "loss_b": {"$ref": "types.schema.json#/$defs/count"},
+        "gap": {"type": "integer", "description": "loss_a minus loss_b. Positive favors B."},
+        "separation": {"$ref": "types.schema.json#/$defs/count"},
+        "favor_a": {"$ref": "types.schema.json#/$defs/count"},
+        "favor_b": {"$ref": "types.schema.json#/$defs/count"},
+        "flip_pixels": {"$ref": "types.schema.json#/$defs/count"},
+        "pin_pixels": {"$ref": "types.schema.json#/$defs/count"},
+        "flip_patch": {
+          "type": ["object", "null"],
+          "required": ["side", "intersection", "capacity"],
+          "additionalProperties": false,
+          "properties": {
+            "side": {"$ref": "types.schema.json#/$defs/positive"},
+            "intersection": {"$ref": "types.schema.json#/$defs/box"},
+            "capacity": {"$ref": "types.schema.json#/$defs/positive"}
+          }
+        },
+        "strongest": {
+          "type": ["object", "null"],
+          "required": ["xy", "observed", "replacement", "capacity"],
+          "additionalProperties": false,
+          "properties": {
+            "xy": {"$ref": "types.schema.json#/$defs/xy"},
+            "observed": {"$ref": "types.schema.json#/$defs/byte"},
+            "replacement": {"enum": [0, 255]},
+            "capacity": {"$ref": "types.schema.json#/$defs/positive"}
+          }
+        }
+      },
+      "if": {"properties": {"gap": {"const": 0}}},
+      "then": {
+        "properties": {
+          "flip_pixels": {"const": 0}, "pin_pixels": {"const": 0},
+          "flip_patch": {"type": "null"}, "strongest": {"type": "null"}
+        }
+      },
+      "else": {
+        "properties": {
+          "flip_pixels": {"minimum": 1}, "pin_pixels": {"minimum": 1},
+          "flip_patch": {"type": "object"}, "strongest": {"type": "object"}
+        }
+      }
+    }
+  }
+}

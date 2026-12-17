@@ -1,0 +1,7 @@
+# Post hoc check for possible overlap with training receipts
+
+We added this sensitivity after seeing the full results and counting geometry matches, before summarizing any reduced sample. The [analysis plan](PLAN.md) and its results keep all 100 receipts. The [LOCUS supplement](https://irojournals.com/iroiip/article/download/2484/2291/4330#page=29) reports 79 pixel-identical test crops across the train and test splits. We do not have those crop hashes.
+
+Compare source image width, height and all eight ordered quadrilateral coordinates at their original resolution. Use no claim, label, score or product category for this check. Replay the seeded training shuffle, then take its first 8,000 positions. There are 79 test words with matching geometry in this training pool, including 39 of the selected 924. Matching counts cannot establish that these are precisely the duplicates the authors found.
+
+Remove each whole receipt containing any such match, including matches outside the numeric selection. This excludes nine receipts. As a stricter check use the full 21,553-word training and validation pool before the cap. This excludes 12 receipts. For each reduced sample, keep the existing scores, count the remaining receipts, words, errors and blanks, and report the same descriptive rankings. Neither comparison proves the absence of shared images, exposure during model development or other dependence.

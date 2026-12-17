@@ -1,0 +1,117 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://nazeeh111.github.io/inkproof/api/window-result.schema.json",
+  "title": "Window search or inspection",
+  "description": "The search includes tolerance. Inspection measures a supplied rectangle. Only a certified result carries a standalone certificate.",
+  "oneOf": [
+    {"$ref": "#/$defs/search"},
+    {"$ref": "#/$defs/inspection"}
+  ],
+  "$defs": {
+    "area": {"type": "integer", "minimum": 1, "maximum": 16384},
+    "measurement": {
+      "type": "object",
+      "required": ["window", "area", "vertex_min", "blend_bound"],
+      "properties": {
+        "window": {"$ref": "types.schema.json#/$defs/box"},
+        "area": {"$ref": "#/$defs/area"},
+        "vertex_min": {"type": "integer"},
+        "blend_bound": {"type": "integer"}
+      }
+    },
+    "unavailable": {
+      "type": "object",
+      "required": ["status", "reason"],
+      "properties": {
+        "status": {"const": "abstain"},
+        "reason": {"enum": ["missing_pair", "frame_limit", "tie"]}
+      }
+    },
+    "search": {
+      "type": "object",
+      "required": ["status", "reason", "tolerance"],
+      "properties": {"tolerance": {"$ref": "types.schema.json#/$defs/byte"}},
+      "oneOf": [
+        {"$ref": "#/$defs/unavailable"},
+        {
+          "required": ["preference", "frame_area"],
+          "properties": {
+            "preference": {"enum": [-1, 1]},
+            "frame_area": {"$ref": "#/$defs/area"},
+            "controls": {
+              "type": "object",
+              "required": ["frame", "heatmap", "nominal"],
+              "properties": {
+                "frame": {"$ref": "#/$defs/measurement"},
+                "heatmap": {"$ref": "#/$defs/measurement"},
+                "nominal": {"anyOf": [{"$ref": "#/$defs/measurement"}, {"type": "null"}]}
+              }
+            }
+          },
+          "oneOf": [
+            {"properties": {"status": {"const": "abstain"}, "reason": {"const": "vertex_failure"}}},
+            {
+              "required": ["vertices", "lower_area"],
+              "properties": {
+                "vertices": {"$ref": "#/$defs/measurement"},
+                "lower_area": {"$ref": "#/$defs/area"}
+              },
+              "oneOf": [
+                {"properties": {"status": {"const": "abstain"}, "reason": {"const": "inconclusive_bound"}}},
+                {
+                  "required": ["window", "upper_area", "optimal", "minimum_gap", "certificate"],
+                  "properties": {
+                    "status": {"const": "certified"},
+                    "reason": {"type": "null"},
+                    "window": {"$ref": "types.schema.json#/$defs/box"},
+                    "upper_area": {"$ref": "#/$defs/area"},
+                    "optimal": {"type": "boolean"},
+                    "minimum_gap": {"$ref": "types.schema.json#/$defs/positive"},
+                    "certificate": {"$ref": "window.schema.json"}
+                  }
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "unevaluatedProperties": false
+    },
+    "inspection": {
+      "type": "object",
+      "oneOf": [
+        {"$ref": "#/$defs/unavailable"},
+        {
+          "$ref": "#/$defs/measurement",
+          "required": ["status"],
+          "oneOf": [
+            {
+              "required": ["certificate"],
+              "properties": {
+                "status": {"const": "certified"},
+                "vertex_min": {"minimum": 1}, "blend_bound": {"minimum": 1},
+                "certificate": {"$ref": "window.schema.json"}
+              }
+            },
+            {
+              "required": ["probe", "completion"],
+              "properties": {
+                "status": {"const": "counterexample"},
+                "vertex_min": {"maximum": 0}, "blend_bound": {"maximum": 0},
+                "probe": {"$ref": "types.schema.json#/$defs/probe"},
+                "completion": {"$ref": "window.schema.json#/$defs/plane"}
+              }
+            },
+            {
+              "properties": {
+                "status": {"const": "inconclusive"},
+                "vertex_min": {"minimum": 1}, "blend_bound": {"maximum": 0}
+              }
+            }
+          ]
+        }
+      ],
+      "unevaluatedProperties": false
+    }
+  }
+}

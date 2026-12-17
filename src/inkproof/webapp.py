@@ -51,6 +51,24 @@ def demo():
     return report
 
 
+EXAMPLES = ("relay", "aberdeen", "wells")
+
+
+def example(name, *, validate=False):
+    """Build a shipped example from its own registered input and recorded claims."""
+    if name == "relay":
+        return demo()
+    if name == "aberdeen":
+        from .archive import archive_demo
+
+        return archive_demo(validate=validate)
+    if name == "wells":
+        from .wells import wells_demo
+
+        return wells_demo(validate=validate)
+    raise ValueError("Unknown example")
+
+
 def _embed(path):
     return base64.b64encode(path.read_bytes()).decode("ascii")
 
@@ -60,7 +78,8 @@ def html(report: Report, *, live=False):
     if any("image" not in p for p in report["pages"]):
         raise ValueError("A visual report needs embedded page images")
     script = "\n".join(
-        (WEB / file).read_text(encoding="utf8") for file in ("window.js", "forecast.js", "app.js")
+        (WEB / file).read_text(encoding="utf8")
+        for file in ("window.js", "forecast.js", "wells.js", "app.js")
     )
     css = (WEB / "app.css").read_text(encoding="utf8")
     for name in ("IBMPlexSans", "IBMPlexMono"):
@@ -150,6 +169,12 @@ def server(port=8765, initial=None):
                 return self.answer(403, {"error": "Loopback clients only"})
             if self.path == "/":
                 return self.answer(200, html(initial, live=True).encode(), "text/html")
+            if self.path in {"/api/examples/" + name for name in EXAMPLES}:
+                try:
+                    report = example(self.path.rsplit("/", 1)[1], validate=True)
+                except Exception:
+                    return self.answer(422, {"error": "Could not reproduce this example."})
+                return self.answer(200, report)
             if self.path == "/api/health":
                 return self.answer(200, {"version": initial["version"]})
             return self.answer(404, {"error": "Unknown route"})

@@ -40,7 +40,7 @@ const reviewKey=(p,id)=>JSON.stringify([p,id]);
 const editable=f=>f.text!==undefined && f.kind!=='region';
 const displayed=f=>f.text===undefined?undefined:history.values.get(reviewKey(f.page,f.ids[0]));
 const lookup=f=>rowByKey.get(reviewKey(f.page,f.ids[0]));
-const label=f=>(f.kind==='number'||f.kind==='text'||f.kind==='region'||f.kind==='blank'||f.kind==='omission')
+const label=f=>(f.kind==='point'||f.kind==='number'||f.kind==='text'||f.kind==='region'||f.kind==='blank'||f.kind==='omission')
   ? (lookup(f)?.label || f.ids[0] || 'Unclaimed ink') : f.kind[0].toUpperCase()+f.kind.slice(1);
 const literal=f=>f.text===undefined?f.ids.join(' · '):f.text;
 const status=f=>(f.text!==undefined && displayed(f))?'done':f.status;
@@ -99,7 +99,8 @@ function activate(r){
   all=r.pages.flatMap(p=>p.findings).sort((a,b)=>rank[a.status]-rank[b.status]||score(b)-score(a)||a.page-b.page);
   $('title').textContent=r.title;
   document.title=String(r.title)+' · InkProof';
-  $('sample').hidden=!r.example?.intervention && r.example?.kind!=='archive';
+  $('sample').hidden=!r.example?.intervention && !['archive','wells'].includes(r.example?.kind);
+  $('sample').textContent=r.example?.kind==='wells'?'Explore cases':'Try blind';
   $('search').value='';
   $('filter').innerHTML=['all','flag','abstain','supported','done'].map(k=>`<option value="${k}">${nameOf[k]||'All findings'}</option>`).join('');
   history=reviewState(r.reviews);
@@ -226,7 +227,7 @@ async function selectItem(f,reset=false){
     $('load').hidden=true;
     updateLens();renderLinks();
     if(changed||reset||view!=='source')renderPage();
-    if(reset&&report.example?.kind==='archive'&&f.ids[0]===report.example.target){
+    if(reset && ['archive','wells'].includes(report.example?.kind) && [report.example.target,report.example.missed].includes(f.ids[0])){
       fitMode=false;zoom=Math.max(.2,Math.min(2,$('scroll').clientWidth/560,$('scroll').clientHeight/210));
     }
     sizePage();if(!fitMode)centerSelection();
@@ -439,6 +440,7 @@ function choice(label,text,idx){
 }
 function lead(f){
   const info=f.evidence;
+  if(report.example?.kind==='wells' && report.example.missed===f.ids[0])return 'An incorrect support';
   if(f.kind==='point')return report.example?.target===f.ids[0]?'A point read as a dash':'Check the separator';
   if(report.example?.target && report.example.target===f.ids[0])return 'A missing decimal point';
   if(report.example?.control && report.example.control===f.ids[0])return 'The second 147';
@@ -459,15 +461,20 @@ function renderEvidence(){
   const f=focus,e=f.evidence,cmp=e.comparison,r=displayed(f),example=report.example;
   const engines=example?.engines?.filter(o=>o.predictions[f.ids[0]])||[];
   const s=status(f),name=esc(label(f));
-  const archive=example?.kind==='archive';
+  const archive=example?.kind==='archive',wells=example?.kind==='wells';
+  const anError=wells&&example.missed===f.ids[0];
   const target=!!example?.target && example.target===f.ids[0],control=!!example?.control && example.control===f.ids[0];
-  const caption=target&&archive?'A compact mark sits between the 8 and the last 0. It appears where the rest of the table predicts a raised point.':target?'A faint mark precedes the 1. If it is a decimal, the extracted delay is 1,000 times too large.':
+  const caption=target&&wells?'Both engines reported 4. A point to the left makes the printed number ten times smaller. Inspect the mark before deciding.':
+    anError?'The submitted 5.87 is a planted error. The source reads 5.37. InkProof favored the wrong digit, even under every stability check. Inspect the openings in the 3.':
+    target&&archive?'A compact mark sits between the 8 and the last 0. It appears where the rest of the table predicts a raised point.':target?'A faint mark precedes the 1. If it is a decimal, the extracted delay is 1,000 times too large.':
     control?'This delay has the same three digits as A3, without the leading mark.':f.reason;
   let body=`<div class="line"><span class="status ${s}">${icon(s==='done'||s==='supported'?'check':s,16)}${nameOf[s]}</span><span class="meta">${name}</span></div><h2>${esc(lead(f))}</h2><p class="intro">${esc(caption)}</p>`;
   if(cmp?.labels?.length===2 && e.rasters?.[1]){
-    body+=`<div class="readings">${choice('Extracted',cmp.labels[0],0)}${icon('arrow',20)}${choice('Alternative',cmp.labels[1],1)}</div>
+    body+=`<div class="readings">${choice(wells&&f.page===2?'Submitted':'Extracted',cmp.labels[0],0)}${icon('arrow',20)}${choice('Alternative',cmp.labels[1],1)}</div>
       <p class="small">Select a reading to inspect its reconstruction.</p>`;
   }else if(f.text!==undefined){body+=fact('Extracted',literal(f)||'∅');}
+  if(wells&&(target||anError))body+='<button id="wellStudy" class="comparelink">'+(target?'Vary the point contrast':'Trace the open strokes')+icon('right')+'</button>';
+  if(wells&&f.page===2)body+='<p class="small">Controlled trial. The submitted text can differ from both original readings.</p>';
   if(e.forecast)body+='<button id="forecastLink" class="comparelink">Cover this cell and predict the mark '+icon('right')+'</button>';
   if(f.kind==='point')body+='<p class="small">Only the separator is compared. Unchanged digits are shown for context.</p>';
   if(r && f.text!==undefined)body+=`<section><h3>Review decision</h3>${fact(r.action==='keep'?'Kept':'Edited',r.text||'∅')}<p class="small">Evidence refers to the original entry.</p></section>`;
@@ -480,7 +487,7 @@ function renderEvidence(){
     }
     body+='<p class="small">Raw model scores. InkProof uses neither score.</p>';
     if(archive&&engines[0].predictions[f.ids[0]].glyph_scores?.length)body+=fact('Weakest PP character',Math.min(...engines[0].predictions[f.ids[0]].glyph_scores).toFixed(3));
-    if(!archive&&(target||control))body+=`<button class="comparelink" id="twins">Compare A3 and B1 ${icon('compare')}</button>`;
+    if(example?.intervention&&(target||control))body+=`<button class="comparelink" id="twins">Compare A3 and B1 ${icon('compare')}</button>`;
     body+='</section>';
   }
   if(cmp?.witness){
@@ -518,7 +525,7 @@ function renderEvidence(){
   }
   body+=accordion('Source and coordinates',fact('Page',f.page)+fact('Inspected box',f.box.join(', '))+(f.input_box?fact('Supplied box',f.input_box.join(', ')):'')+fact('Origin','Top left · pixels')+fact('Location',page.localization.replaceAll('_',' '))+
        `<p class="small">SHA-256 of input</p><div class="raw">${esc(report.source.sha256)}</div>`+
-       (archive?'<p class="small">Selected after the first study. The table profile was developed with this example. The frozen verifier abstained. '+esc(example.source_note)+'</p>':example?'<p class="small">Selected synthetic example with deliberately faded punctuation. Both recognizers ran on identical localized crops. This is a demonstration, not an estimate of natural error rates.</p>':''));
+       (wells?'<p class="small">USGS Water-Supply Paper 887, page '+(f.page===1?'120':'144')+'. Two cases selected after evaluation. The first page uses PP-OCRv6 readings. The second includes deliberate transcription errors.</p>':archive?'<p class="small">Selected after the first study. The table profile was developed with this example. The frozen verifier abstained. '+esc(example.source_note)+'</p>':example?'<p class="small">Selected synthetic example with deliberately faded punctuation. Both recognizers ran on identical localized crops. Its selection precludes estimating natural error rates.</p>':''));
   $('evidence').innerHTML=body;
   $('evidence').scrollTop=0;
   $('decisions').hidden=f.text===undefined||f.kind==='region';
@@ -557,7 +564,7 @@ function record(action){
   say(action==='edit'?'Correction saved':action==='keep'?'Kept the original entry':action==='undo'?'Undone':'Redone');
 }
 function modal(title,body,wide=false){
-  $('modal').classList.remove('challenge','forecast');
+  $('modal').classList.remove('challenge','forecast','wells','sampling');
   $('modalTitle').textContent=title;
   $('modalContent').innerHTML=body;
   $('modal').classList.toggle('wide',wide);
@@ -574,7 +581,12 @@ function revealForecast(item){
   showForecast({report,item,modal,close:()=>$('modal').close(),proof:cropProof,
     readImage:p=>pages.get(p)||getImage(p.image),jump:f=>selectItem(f,true),icon,esc,download}).catch(fail);
 }
+function wellChallenge(initial=0){
+  showWells({report,initial,modal,proof:cropProof,readImage:p=>pages.get(p)||getImage(p.image),
+    open:f=>{$('modal').close();selectItem(f,true);},icon,esc,download}).catch(fail);
+}
 function challenge(){
+  if(report.example?.kind==='wells'){wellChallenge();return;}
   if(report.example?.kind==='archive'){
     revealForecast(all.find(f=>f.ids[0]===report.example.target&&f.evidence.forecast));return;
   }
@@ -823,7 +835,26 @@ function openDialog(){
     <div id="error" class="error" role="alert"></div>
     <div class="line group"><span class="small">${live?'Processed on this device':'Offline report'}</span><button id="submitFile" class="dark">${live?'Open and verify':'Open report'}</button></div>`);
   if(location.origin==='https://nazeeh111.github.io' && !live){
-    $('modalContent').insertAdjacentHTML('beforeend','<div class="group"><h3>Try another example</h3><p><a href="./aberdeen.html#challenge">A masked cell from 1922</a> · <a href="./#challenge">The missing decimal</a> · <a href="./science.html">Scientific notation and layout</a></p><p class="small"><a href="https://github.com/nazeeh111/inkproof">Get the local workbench</a> to verify your own scans.</p></div>');
+    $('modalContent').insertAdjacentHTML('beforeend','<div class="group"><h3>Try another example</h3><p><a href="./wells.html#challenge">A tenfold error in a well record</a> · <a href="./aberdeen.html#challenge">A masked cell from 1922</a> · <a href="./#challenge">The missing decimal</a> · <a href="./science.html">Scientific notation and layout</a></p><p class="small"><a href="https://github.com/nazeeh111/inkproof">Get the local workbench</a> to verify your own scans.</p></div>');
+  }
+  if(live){
+    $('modalContent').insertAdjacentHTML('beforeend','<section class="group"><h3>Explore a case</h3><div id="samples"><button data-case="wells" class="option">Well measurements · 1942 '+icon('right')+'</button><button data-case="aberdeen" class="option">Air pressure · 1922 '+icon('right')+'</button><button data-case="relay" class="option">Relay calibration · Synthetic '+icon('right')+'</button></div></section>');
+    $('samples').onclick=async event=>{
+      const button=event.target.closest('[data-case]');
+      if(!button||!button.isConnected)return;
+      if(pending&&!window.confirm('Open another report and discard unexported decisions?'))return;
+      const name=button.dataset.case;
+      modal('Open an example','<p role="status" id="preparing">Comparing the recorded readings with the original scans…</p>');
+      const preparing=$('preparing');
+      try{
+        const response=await fetch('/api/examples/'+name);
+        const data=await response.json();
+        if(!preparing.isConnected||!$('modal').open)return;
+        if(!response.ok)throw new Error(data.error);
+        activate(data);pending=false;
+        challenge();
+      }catch(error){if(preparing.isConnected)fail(error);}
+    };
   }
   $('submitFile').onclick=async()=>{
     const file=$('inputPage').files[0],btn=$('submitFile'),err=$('error');
@@ -924,6 +955,7 @@ $('evidence').onclick=e=>{
     if(link)selectItem(link);
   }
   if(e.target.closest('#twins'))twins();
+  if(e.target.closest('#wellStudy'))wellChallenge(focus.page===1?1:3);
   if(e.target.closest('#forecastLink'))revealForecast(focus);
   if(e.target.closest('#recheck'))recheck();
   if(e.target.closest('#sensitivity'))sensitivity();
@@ -955,7 +987,7 @@ document.addEventListener('keydown',e=>{
 });
 window.addEventListener('resize',()=>{
   clearTimeout(timer);
-  timer=setTimeout(()=>{if(innerWidth>1070)showRail(false);sizePage();updateLens();},100);
+  timer=setTimeout(()=>{if(innerWidth>1070)showRail(false);sizePage();if(!fitMode&&imageData)centerSelection();updateLens();},100);
 });
 try{activate(JSON.parse($('payload').textContent));if(location.hash==='#challenge')challenge();}catch(error){fail(error);}
 

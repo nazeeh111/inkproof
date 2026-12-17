@@ -1,0 +1,112 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://nazeeh111.github.io/inkproof/api/claims.schema.json",
+  "title": "Localized transcription",
+  "description": "A word list or page describes one selected page. A document includes one record per selected page in selection order. Empty word lists require effective coverage.",
+  "oneOf": [
+    {"$ref": "#/$defs/words"},
+    {"$ref": "#/$defs/page"},
+    {
+      "type": "object",
+      "required": ["pages"],
+      "properties": {
+        "pages": {
+          "type": "array", "minItems": 1, "maxItems": 50,
+          "items": {"$ref": "#/$defs/page"}
+        }
+      }
+    }
+  ],
+  "$defs": {
+    "page": {
+      "type": "object",
+      "required": ["words"],
+      "properties": {
+        "page": {"$ref": "types.schema.json#/$defs/positive"},
+        "size": {
+          "description": "Width and height in the same units as the input boxes. Omit for rendered pixels.",
+          "type": "array", "minItems": 2, "maxItems": 2,
+          "items": {"type": "number", "exclusiveMinimum": 0, "maximum": 100000000}
+        },
+        "words": {"$ref": "#/$defs/words"},
+        "relations": {
+          "type": "array", "maxItems": 4000,
+          "items": {"$ref": "#/$defs/relation"}
+        },
+        "coverage": {"type": "boolean", "default": false},
+        "localization": {"enum": ["supplied", "estimated", "pdf_layer"], "default": "supplied"}
+      }
+    },
+    "words": {
+      "type": "array", "maxItems": 4000,
+      "items": {"$ref": "#/$defs/word"}
+    },
+    "word": {
+      "type": "object",
+      "required": ["text", "box"],
+      "properties": {
+        "id": {"$ref": "types.schema.json#/$defs/id"},
+        "text": {"$ref": "types.schema.json#/$defs/literal"},
+        "label": {"$ref": "types.schema.json#/$defs/literal"},
+        "box": {
+          "description": "Half-open [left, top, right, bottom] in page units. The engine checks ordering and page bounds.",
+          "type": "array", "minItems": 4, "maxItems": 4,
+          "prefixItems": [
+            {"type": "number", "minimum": 0, "maximum": 100000000},
+            {"type": "number", "minimum": 0, "maximum": 100000000},
+            {"type": "number", "exclusiveMinimum": 0, "maximum": 100000000},
+            {"type": "number", "exclusiveMinimum": 0, "maximum": 100000000}
+          ]
+        },
+        "mode": {"enum": ["auto", "number", "text", "region"], "default": "auto"},
+        "alternatives": {
+          "type": "array", "maxItems": 16,
+          "items": {"$ref": "types.schema.json#/$defs/literal"}
+        }
+      }
+    },
+    "relation": {
+      "type": "object",
+      "required": ["kind", "ids"],
+      "properties": {
+        "ids": {
+          "type": "array", "minItems": 1, "maxItems": 4000, "uniqueItems": true,
+          "items": {"$ref": "types.schema.json#/$defs/id"}
+        }
+      },
+      "oneOf": [
+        {
+          "properties": {
+            "kind": {"const": "order"},
+            "ids": {"minItems": 2},
+            "axis": {"enum": ["x", "y"], "default": "x"}
+          }
+        },
+        {
+          "properties": {
+            "kind": {"const": "cell"},
+            "ids": {"minItems": 3, "maxItems": 3, "description": "Value, row anchor, column anchor."}
+          }
+        },
+        {
+          "properties": {
+            "kind": {"const": "script"},
+            "ids": {"minItems": 2, "maxItems": 2, "description": "Base, operand."},
+            "position": {"enum": ["super", "sub", "baseline"]}
+          },
+          "required": ["position"]
+        },
+        {
+          "properties": {
+            "kind": {"const": "link"},
+            "ids": {"minItems": 2, "maxItems": 2}
+          }
+        },
+        {
+          "properties": {"kind": {"const": "field"}, "value": {"type": "string"}},
+          "required": ["value"]
+        }
+      ]
+    }
+  }
+}

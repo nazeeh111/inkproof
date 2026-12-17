@@ -1,0 +1,123 @@
+{
+  "box": [
+    1770,
+    1619,
+    1790,
+    1645
+  ],
+  "labels": [
+    "5.87",
+    "5.37"
+  ],
+  "visible_difference": true,
+  "preference": -1,
+  "scale": -0.15351,
+  "stable": true,
+  "probes": {
+    "nominal": -500545,
+    "shift(0.5,0)": -202019,
+    "shift(-0.5,0)": -296879,
+    "shift(0,0.5)": -428225,
+    "shift(0,-0.5)": -445886,
+    "blur(0.65)": -460509
+  },
+  "models": {
+    "face": "Tinos-Bold",
+    "fold": 1,
+    "fit": "disjoint source marks",
+    "paper": 255,
+    "dark": 0,
+    "a": [
+      {
+        "slot": 2,
+        "glyph": "8",
+        "method": "Tinos-Bold",
+        "opacity": 1.0,
+        "box": [
+          1772,
+          1620,
+          1788,
+          1645
+        ]
+      }
+    ],
+    "b": [
+      {
+        "slot": 2,
+        "glyph": "3",
+        "method": "SourceSerif4",
+        "opacity": 1.0,
+        "box": [
+          1772,
+          1620,
+          1788,
+          1645
+        ]
+      }
+    ]
+  },
+  "flip_pixels": 5,
+  "flip_side": 3,
+  "envelope": {
+    "lower_gap": -500545,
+    "upper_gap": -202019,
+    "first_failure": "shift(0.5,0)",
+    "uniform_flip_pixels": 2,
+    "by_probe": {
+      "nominal": 5,
+      "shift(0.5,0)": 2,
+      "shift(-0.5,0)": 3,
+      "shift(0,0.5)": 4,
+      "shift(0,-0.5)": 4,
+      "blur(0.65)": 4
+    }
+  },
+  "witness": {
+    "schema": "inkproof.witness/1",
+    "box": [
+      1770,
+      1619,
+      1790,
+      1645
+    ],
+    "labels": [
+      "5.87",
+      "5.37"
+    ],
+    "source_sha256": "fb4d7b86061edf247a12f0216752c5f58ef5a6c7b9a95355ca1f67e5623f5921",
+    "planes": [
+      "//////////////////////////////////8AAAAAAAAA////////////////AAAAAAAAAAAAAP///////////wAAAAD//wAAAAAAAP////////8AAAAAAP////8AAAAA/////////wAAAAAA/////wAAAAD/////////AAAAAAD/////AAAAAP////////8AAAAA//////8AAAAA//////////8AAP///////wAAAAD/////////////////////AAAAAP///////////////////wAAAAD//////////////////wAAAAAA////////////////AAAAAAAAAAD///////////////8AAAAAAAAAAP////////////////////8AAAAAAP//////////////////////AAAAAP////////////////////8AAAAA/////////wAAAAD//////wAAAAAA//////8AAAAAAP//////AAAAAAD//////wAAAAAA//////8AAAAAAP//////AAAAAAD//////wAAAAAA////////AAAAAAD//////wAAAAAA//////8AAAAAAP//////AAAAAP////////8AAAAA/////wAAAAAA//////////8AAAAAAAAAAAAAAP//////////////AAAAAAAAAP///////w==",
+      "///////////////////////////////+9dmodlRCQVN2qdv2/v///////vO/ZiUPFSwqEw8maMH0/v/////3w1EPAw1WqqVOCwMQVMb4/////+FyEQECKbD086smAgESdeL/////wzMDAARH0v390EQEAAM1xf////+qHQEABljb/v7aVwUAAR6r/////6AZAQAGXd3+/t1cBgABGaH/////rx8BAAZX2v7+2lYFAAEfr//////QRQYABEPP/f3NQAQABkXQ/////+yWIwQCI6Tv7J0gAgQkl+3//////N+ALAkJRZSQPgcKLYHf/P//////+dFtFwIKGRcIAhlw0vn///////zjlDwLDT9wazYJDD6W4/z/////6pYuCAU6q+HeoDEECC+X6v////+7OgYBC3fl/fzgbgkBBzu8/////3sQAQEYmPL///GUFgEBEX3/////SQYAAiOm9f//9aQhAgAGSv////8yBAACJ6v3///3qiYCAAQz/////zcEAAImqfb///apJQIABTf/////UAcAAR+h9f//9J8dAQAHUP////9+EQEBE47v//7tiBEBARJ//////7s6BgAIXtX5981TBgAGPLz/////6pUtBwMfc7OtZxkCBy2X6v/////85Z1IGg4bLiwYDRlHnOX8///////87cmXak4/Pk1ql8nt/P///w==",
+      "/////////////////////////////+XGjlgyIBwZEw4XMFiOxOP/////y6JiMCA0S09BLBoYL2Cfxv////+eaywRJGWfrpt1QhgPKWWW/////3dCEQ47jdPp3bt9Ng0OOGj/////azoVIFut6Pv446pVFgchS/////+LZUlYjczz/v7ywWccBhk//////8WypKzI6fv//vLBZxwGHET/////8ezp6/L6/v/75qxVFgosWv/////+/v79/Pz79ujCfzUPGlKF/////////vbq4NrNroFHHR5Hirf////////75bmVhXdbOiMqToW/3/////////rZk1Q7MSIXIENyo9Ps////////+t2hbFhPPislM1F/s9L////////87tK+tKqScEYkHz1znP////////779fLv6dq7hUMXFDhg//////////7+/v79+Oi8cSgJFTD/////9vX1+f3////++dyWPQsHEv/////HwcTW7fv////86KhIDQMG/////29ka5TM8v7///znpUcNBAj/////JxwkWKjl/P/+99iROgoKGf////8cDAs1iNX2/PfmuW4mCRk3/////zobCSJquuHm17iCQBUTO2b/////bUMZGEeDo6SPbUEdGThzn/////+pgUkpLD9JRzorICdGebLT/////86sd0owJB0YFhssSnao1u3//w=="
+    ],
+    "metrics": {
+      "loss_a": 3605278,
+      "loss_b": 4105823,
+      "gap": -500545,
+      "separation": 3260669,
+      "favor_a": 246,
+      "favor_b": 143,
+      "flip_pixels": 5,
+      "pin_pixels": 171,
+      "flip_patch": {
+        "side": 3,
+        "intersection": [
+          4,
+          17,
+          7,
+          20
+        ],
+        "capacity": 884850
+      },
+      "strongest": {
+        "xy": [
+          5,
+          17
+        ],
+        "observed": 0,
+        "replacement": 255,
+        "capacity": 125970
+      }
+    }
+  }
+}

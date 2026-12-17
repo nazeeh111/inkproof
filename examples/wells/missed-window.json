@@ -1,0 +1,53 @@
+{
+  "schema": "inkproof.window/1",
+  "box": [
+    1770,
+    1619,
+    1790,
+    1645
+  ],
+  "window": [
+    1772,
+    1620,
+    1789,
+    1645
+  ],
+  "labels": [
+    "5.87",
+    "5.37"
+  ],
+  "templates": [
+    "///////////////////////////////+9dmodlRCQVN2qdv2/v///////vO/ZiUPFSwqEw8maMH0/v/////3w1EPAw1WqqVOCwMQVMb4/////+FyEQECKbD086smAgESdeL/////wzMDAARH0v390EQEAAM1xf////+qHQEABljb/v7aVwUAAR6r/////6AZAQAGXd3+/t1cBgABGaH/////rx8BAAZX2v7+2lYFAAEfr//////QRQYABEPP/f3NQAQABkXQ/////+yWIwQCI6Tv7J0gAgQkl+3//////N+ALAkJRZSQPgcKLYHf/P//////+dFtFwIKGRcIAhlw0vn///////zjlDwLDT9wazYJDD6W4/z/////6pYuCAU6q+HeoDEECC+X6v////+7OgYBC3fl/fzgbgkBBzu8/////3sQAQEYmPL///GUFgEBEX3/////SQYAAiOm9f//9aQhAgAGSv////8yBAACJ6v3///3qiYCAAQz/////zcEAAImqfb///apJQIABTf/////UAcAAR+h9f//9J8dAQAHUP////9+EQEBE47v//7tiBEBARJ//////7s6BgAIXtX5981TBgAGPLz/////6pUtBwMfc7OtZxkCBy2X6v/////85Z1IGg4bLiwYDRlHnOX8///////87cmXak4/Pk1ql8nt/P///w==",
+    "/////////////////////////////+XGjlgyIBwZEw4XMFiOxOP/////y6JiMCA0S09BLBoYL2Cfxv////+eaywRJGWfrpt1QhgPKWWW/////3dCEQ47jdPp3bt9Ng0OOGj/////azoVIFut6Pv446pVFgchS/////+LZUlYjczz/v7ywWccBhk//////8WypKzI6fv//vLBZxwGHET/////8ezp6/L6/v/75qxVFgosWv/////+/v79/Pz79ujCfzUPGlKF/////////vbq4NrNroFHHR5Hirf////////75bmVhXdbOiMqToW/3/////////rZk1Q7MSIXIENyo9Ps////////+t2hbFhPPislM1F/s9L////////87tK+tKqScEYkHz1znP////////779fLv6dq7hUMXFDhg//////////7+/v79+Oi8cSgJFTD/////9vX1+f3////++dyWPQsHEv/////HwcTW7fv////86KhIDQMG/////29ka5TM8v7///znpUcNBAj/////JxwkWKjl/P/+99iROgoKGf////8cDAs1iNX2/PfmuW4mCRk3/////zobCSJquuHm17iCQBUTO2b/////bUMZGEeDo6SPbUEdGThzn/////+pgUkpLD9JRzorICdGebLT/////86sd0owJB0YFhssSnao1u3//w=="
+  ],
+  "paper": 255,
+  "rounding": "half_even",
+  "pixels": "/////wAAAAAAAAD///////////8AAAAAAAAAAAAA////////AAAAAP//AAAAAAAA/////wAAAAAA/////wAAAAD/////AAAAAAD/////AAAAAP////8AAAAAAP////8AAAAA/////wAAAAD//////wAAAAD//////wAA////////AAAAAP////////////////8AAAAA////////////////AAAAAP//////////////AAAAAAD///////////8AAAAAAAAAAP///////////wAAAAAAAAAA/////////////////wAAAAAA//////////////////8AAAAA/////////////////wAAAAD/////AAAAAP//////AAAAAAD//wAAAAAA//////8AAAAAAP//AAAAAAD//////wAAAAAA//8AAAAAAP//////AAAAAAD///8AAAAAAP//////AAAAAAD//wAAAAAA//////8AAAAA/////wAAAAD/////AAAAAAD//////wAAAAAAAAAAAAAA//////////8AAAAAAAAA//////8=",
+  "crop_sha256": "a05243ee0ec6db8921a90a79700b5b4fac01079ad5f747f88d371e356c0d47ed",
+  "witness_source_sha256": "fb4d7b86061edf247a12f0216752c5f58ef5a6c7b9a95355ca1f67e5623f5921",
+  "tolerance": 0,
+  "preference": -1,
+  "lower_bounds": [
+    500545,
+    438095,
+    369449,
+    461424,
+    277070,
+    301420,
+    202019,
+    469950,
+    388259,
+    199663,
+    228041,
+    63299,
+    315756,
+    134330,
+    158688,
+    428225,
+    284088,
+    258433,
+    124076,
+    129470,
+    125949
+  ]
+}

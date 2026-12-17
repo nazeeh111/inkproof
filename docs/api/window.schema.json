@@ -1,0 +1,38 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://nazeeh111.github.io/inkproof/api/window.schema.json",
+  "title": "Sufficient window certificate",
+  "description": "Use tools/check_window.py to recompute all 21 bounds. The frame has at most 16,384 pixels and no side longer than 512 pixels.",
+  "type": "object",
+  "required": [
+    "schema", "box", "window", "labels", "templates", "paper", "rounding", "pixels",
+    "crop_sha256", "witness_source_sha256", "tolerance", "preference", "lower_bounds"
+  ],
+  "additionalProperties": false,
+  "properties": {
+    "schema": {"const": "inkproof.window/1"},
+    "box": {"$ref": "types.schema.json#/$defs/box", "description": "Full witness frame on the page."},
+    "window": {"$ref": "types.schema.json#/$defs/box", "description": "Revealed rectangle on the page."},
+    "labels": {"$ref": "types.schema.json#/$defs/labels"},
+    "templates": {
+      "description": "Full A and B planes over the frame, in label order.",
+      "type": "array", "minItems": 2, "maxItems": 2,
+      "items": {"$ref": "#/$defs/plane"}
+    },
+    "paper": {"$ref": "types.schema.json#/$defs/byte"},
+    "rounding": {"enum": ["half_even", "half_up"]},
+    "pixels": {"$ref": "#/$defs/plane", "description": "Revealed source luminances only."},
+    "crop_sha256": {"$ref": "types.schema.json#/$defs/sha256"},
+    "witness_source_sha256": {"$ref": "types.schema.json#/$defs/sha256"},
+    "tolerance": {"$ref": "types.schema.json#/$defs/byte"},
+    "preference": {"enum": [-1, 1]},
+    "lower_bounds": {
+      "description": "Signed coefficient bounds in lexicographic (j, k) order for 0 <= j <= k < 6.",
+      "type": "array", "minItems": 21, "maxItems": 21,
+      "items": {"$ref": "types.schema.json#/$defs/positive"}
+    }
+  },
+  "$defs": {
+    "plane": {"$ref": "types.schema.json#/$defs/base64", "maxLength": 21848}
+  }
+}

@@ -1,0 +1,68 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://nazeeh111.github.io/inkproof/api/forecast.schema.json",
+  "title": "Masked-cell forecast",
+  "description": "predict_mark adds the digest of the masked grayscale page. A finding embeds the prediction without that digest.",
+  "type": "object",
+  "required": ["masked_page_sha256"],
+  "properties": {"masked_page_sha256": {"$ref": "types.schema.json#/$defs/sha256"}},
+  "oneOf": [
+    {"$ref": "#/$defs/prediction"},
+    {
+      "required": ["schema", "status"],
+      "properties": {"schema": {"const": "inkproof.forecast/1"}, "status": {"const": "abstain"}}
+    }
+  ],
+  "unevaluatedProperties": false,
+  "$defs": {
+    "prediction": {
+      "type": "object",
+      "required": [
+        "schema", "status", "page", "id", "field", "box", "paper", "dark", "height",
+        "digit_count", "after_digits", "glyph", "x", "y", "row", "column", "half_ink", "sha256"
+      ],
+      "properties": {
+        "schema": {"const": "inkproof.forecast/1"},
+        "status": {"const": "predicted"},
+        "page": {"$ref": "types.schema.json#/$defs/positive"},
+        "id": {"type": "string"},
+        "field": {"$ref": "types.schema.json#/$defs/box", "description": "Entire withheld cell."},
+        "box": {"$ref": "types.schema.json#/$defs/box", "description": "Predicted mark aperture."},
+        "paper": {"$ref": "types.schema.json#/$defs/byte"},
+        "dark": {"$ref": "types.schema.json#/$defs/byte"},
+        "height": {"$ref": "types.schema.json#/$defs/positive"},
+        "digit_count": {"type": "integer", "minimum": 2, "maximum": 32},
+        "after_digits": {"type": "integer", "minimum": 0, "maximum": 32},
+        "glyph": {"enum": [".", "·"]},
+        "x": {"$ref": "types.schema.json#/$defs/pair"},
+        "y": {"$ref": "types.schema.json#/$defs/pair"},
+        "row": {"$ref": "#/$defs/donors"},
+        "column": {"$ref": "#/$defs/donors"},
+        "half_ink": {
+          "description": "Two row-major little-endian float32 ink planes at the aperture dimensions, one per split.",
+          "type": "array", "minItems": 2, "maxItems": 2,
+          "items": {"$ref": "types.schema.json#/$defs/base64"}
+        },
+        "sha256": {
+          "$ref": "types.schema.json#/$defs/sha256",
+          "description": "Digest of the canonical prediction before adding sha256 or masked_page_sha256."
+        }
+      }
+    },
+    "donors": {
+      "type": "array", "minItems": 6, "maxItems": 16,
+      "items": {
+        "type": "object",
+        "required": ["page", "id", "box", "field", "split", "patch_sha256"],
+        "properties": {
+          "page": {"$ref": "types.schema.json#/$defs/positive"},
+          "id": {"type": "string"},
+          "box": {"$ref": "types.schema.json#/$defs/box"},
+          "field": {"$ref": "types.schema.json#/$defs/box"},
+          "split": {"enum": [0, 1]},
+          "patch_sha256": {"$ref": "types.schema.json#/$defs/sha256"}
+        }
+      }
+    }
+  }
+}
