@@ -1,0 +1,291 @@
+{
+  "size": [
+    1360,
+    1120
+  ],
+  "words": [
+    {
+      "id": "sample",
+      "text": "Sample",
+      "mode": "region",
+      "box": [
+        108,
+        278,
+        236,
+        322
+      ],
+      "label": "Column Sample"
+    },
+    {
+      "id": "lambda-450",
+      "text": "450",
+      "mode": "region",
+      "box": [
+        542,
+        279,
+        609,
+        314
+      ],
+      "label": "Column 450"
+    },
+    {
+      "id": "lambda-610",
+      "text": "610",
+      "mode": "region",
+      "box": [
+        1036,
+        279,
+        1103,
+        314
+      ],
+      "label": "Column 610"
+    },
+    {
+      "id": "A1",
+      "text": "A1",
+      "mode": "region",
+      "box": [
+        142,
+        360,
+        201,
+        396
+      ],
+      "label": "Row A1"
+    },
+    {
+      "id": "A1-450",
+      "text": "0.672",
+      "mode": "number",
+      "box": [
+        526,
+        360,
+        626,
+        396
+      ],
+      "label": "A1 · 450"
+    },
+    {
+      "id": "A1-610",
+      "text": "0.081",
+      "mode": "number",
+      "box": [
+        1020,
+        360,
+        1120,
+        396
+      ],
+      "label": "A1 · 610"
+    },
+    {
+      "id": "A2",
+      "text": "A2",
+      "mode": "region",
+      "box": [
+        142,
+        440,
+        201,
+        476
+      ],
+      "label": "Row A2"
+    },
+    {
+      "id": "A2-450",
+      "text": "0.672",
+      "mode": "number",
+      "box": [
+        526,
+        440,
+        626,
+        476
+      ],
+      "label": "A2 · 450"
+    },
+    {
+      "id": "A2-610",
+      "text": "0.106",
+      "mode": "number",
+      "box": [
+        1020,
+        440,
+        1120,
+        476
+      ],
+      "label": "A2 · 610"
+    },
+    {
+      "id": "B1",
+      "text": "B1",
+      "mode": "region",
+      "box": [
+        143,
+        520,
+        200,
+        556
+      ],
+      "label": "Row B1"
+    },
+    {
+      "id": "B1-450",
+      "text": "0.481",
+      "mode": "number",
+      "box": [
+        526,
+        520,
+        626,
+        556
+      ],
+      "label": "B1 · 450"
+    },
+    {
+      "id": "B1-610",
+      "text": "0.123",
+      "mode": "number",
+      "box": [
+        1020,
+        520,
+        1120,
+        556
+      ],
+      "label": "B1 · 610"
+    },
+    {
+      "id": "base",
+      "text": "10",
+      "mode": "number",
+      "box": [
+        222,
+        684,
+        282,
+        727
+      ],
+      "label": "Base"
+    },
+    {
+      "id": "power",
+      "text": "−3",
+      "mode": "number",
+      "box": [
+        281,
+        676,
+        323,
+        705
+      ],
+      "label": "Exponent"
+    },
+    {
+      "id": "offset",
+      "text": "",
+      "mode": "number",
+      "box": [
+        570,
+        684,
+        696,
+        727
+      ],
+      "label": "Offset"
+    },
+    {
+      "id": "invented",
+      "label": "Reserve",
+      "box": [
+        1018,
+        677,
+        1145,
+        731
+      ],
+      "text": "299",
+      "mode": "number"
+    },
+    {
+      "id": "source",
+      "text": "Source",
+      "label": "Source",
+      "box": [
+        68,
+        873,
+        340,
+        977
+      ],
+      "mode": "region"
+    },
+    {
+      "id": "filter",
+      "text": "Filter",
+      "label": "Filter",
+      "box": [
+        537,
+        873,
+        809,
+        977
+      ],
+      "mode": "region"
+    },
+    {
+      "id": "sensor",
+      "text": "Sensor",
+      "label": "Sensor",
+      "box": [
+        1006,
+        873,
+        1278,
+        977
+      ],
+      "mode": "region"
+    }
+  ],
+  "relations": [
+    {
+      "kind": "cell",
+      "ids": [
+        "A2-450",
+        "A1",
+        "lambda-450"
+      ]
+    },
+    {
+      "kind": "cell",
+      "ids": [
+        "A1-450",
+        "A1",
+        "lambda-450"
+      ]
+    },
+    {
+      "kind": "order",
+      "ids": [
+        "lambda-610",
+        "lambda-450"
+      ],
+      "axis": "x"
+    },
+    {
+      "kind": "script",
+      "ids": [
+        "base",
+        "power"
+      ],
+      "position": "baseline"
+    },
+    {
+      "kind": "field",
+      "ids": [
+        "A1-610"
+      ],
+      "value": "0.81"
+    },
+    {
+      "kind": "link",
+      "ids": [
+        "source",
+        "filter"
+      ]
+    },
+    {
+      "kind": "link",
+      "ids": [
+        "filter",
+        "sensor"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,175 @@
+{
+  "schema": "inkproof.transfer/1",
+  "source_sha256": "6bc77da472d46d0d7c3eba250fcb27cdf2b9627046be1d8d1d28a7fe0736d1f5",
+  "source_type": "image",
+  "claims_sha256": "63508d3c5de41de58d874163418e7ae8e2882eb028b5ff94fb86d678df2314a1",
+  "ids": [
+    "r3c2",
+    "r5c2"
+  ],
+  "boxes": [
+    [
+      730,
+      465,
+      806,
+      501
+    ],
+    [
+      730,
+      593,
+      806,
+      629
+    ]
+  ],
+  "difference_box": [
+    6,
+    23,
+    15,
+    32
+  ],
+  "different_pixels": 46,
+  "max_delta": 67,
+  "settings": {
+    "dpi": 180,
+    "adapt": true,
+    "check_edges": true
+  },
+  "conditions": [
+    {
+      "condition": "original",
+      "raster_sha256": "dd08a617a2b85ee46232e3f7123527a01efc8f12c7eefe676c6ead61c4555947",
+      "source_indices": [
+        0,
+        1
+      ],
+      "changed_pixels": 0,
+      "observations": [
+        {
+          "id": "r3c2",
+          "input": "147",
+          "proposal": ".147",
+          "status": "flag",
+          "score": 0.78,
+          "gap": 35710
+        },
+        {
+          "id": "r5c2",
+          "input": "147",
+          "proposal": "147",
+          "status": "supported",
+          "score": -1.0,
+          "gap": -2241017
+        }
+      ],
+      "summary": {
+        "fields": 24,
+        "observations": 24,
+        "flag": 1,
+        "abstain": 0,
+        "supported": 23
+      }
+    },
+    {
+      "condition": "remove",
+      "raster_sha256": "b8147004003e2bdfea78de1e3e74ceecb34bb12ea69f2826271d95d1abc7ca0f",
+      "source_indices": [
+        1,
+        1
+      ],
+      "changed_pixels": 46,
+      "observations": [
+        {
+          "id": "r3c2",
+          "input": "147",
+          "proposal": "147",
+          "status": "supported",
+          "score": -1.0,
+          "gap": -2241017
+        },
+        {
+          "id": "r5c2",
+          "input": "147",
+          "proposal": "147",
+          "status": "supported",
+          "score": -1.0,
+          "gap": -2241017
+        }
+      ],
+      "summary": {
+        "fields": 24,
+        "observations": 24,
+        "flag": 0,
+        "abstain": 0,
+        "supported": 24
+      }
+    },
+    {
+      "condition": "copy",
+      "raster_sha256": "0a12926feb6a2021c6c9525d8f9db556b232f924a31eede20216fe799caa3fb1",
+      "source_indices": [
+        0,
+        0
+      ],
+      "changed_pixels": 46,
+      "observations": [
+        {
+          "id": "r3c2",
+          "input": "147",
+          "proposal": ".147",
+          "status": "flag",
+          "score": 0.78,
+          "gap": 35710
+        },
+        {
+          "id": "r5c2",
+          "input": "147",
+          "proposal": ".147",
+          "status": "flag",
+          "score": 0.78,
+          "gap": 35710
+        }
+      ],
+      "summary": {
+        "fields": 24,
+        "observations": 24,
+        "flag": 2,
+        "abstain": 0,
+        "supported": 22
+      }
+    },
+    {
+      "condition": "swap",
+      "raster_sha256": "1301838447e6727a1fdbfded7f8e0419e93fc71b2adbb13e1c0721f299a80988",
+      "source_indices": [
+        1,
+        0
+      ],
+      "changed_pixels": 92,
+      "observations": [
+        {
+          "id": "r3c2",
+          "input": "147",
+          "proposal": "147",
+          "status": "supported",
+          "score": -1.0,
+          "gap": -2241017
+        },
+        {
+          "id": "r5c2",
+          "input": "147",
+          "proposal": ".147",
+          "status": "flag",
+          "score": 0.78,
+          "gap": 35710
+        }
+      ],
+      "summary": {
+        "fields": 24,
+        "observations": 24,
+        "flag": 1,
+        "abstain": 0,
+        "supported": 23
+      }
+    }
+  ]
+}

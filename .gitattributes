@@ -6,3 +6,5 @@
 *.pdf binary
 *.OFL.txt -text
 docs/index.html -diff
+docs/science.html -diff linguist-generated=true
+docs/index.html linguist-generated=true

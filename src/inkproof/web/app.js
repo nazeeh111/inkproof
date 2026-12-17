@@ -34,10 +34,11 @@ const nameOf = {flag:'Flagged',abstain:'Undecided',supported:'Supported',done:'R
 const rank = {flag:0,abstain:1,supported:2};
 let report, all, page, focus, chosen, work, zoom=1, fitMode=true;
 let view='source', lens='overlay', reading=0, imageData, selected, history, rowByKey;
-let cycle=0,paint=0, timer=0, pending=false;
+let cycle=0,paint=0, timer=0, pending=false, bySource=false;
 const pages=new Map();
 const reviewKey=(p,id)=>JSON.stringify([p,id]);
-const displayed=f=>history.values.get(reviewKey(f.page,f.ids[0]));
+const editable=f=>f.text!==undefined && f.kind!=='region';
+const displayed=f=>f.text===undefined?undefined:history.values.get(reviewKey(f.page,f.ids[0]));
 const lookup=f=>rowByKey.get(reviewKey(f.page,f.ids[0]));
 const label=f=>(f.kind==='number'||f.kind==='text'||f.kind==='region'||f.kind==='blank'||f.kind==='omission')
   ? (lookup(f)?.label || f.ids[0] || 'Unclaimed ink') : f.kind[0].toUpperCase()+f.kind.slice(1);
@@ -58,29 +59,47 @@ function reviewState(log){
 function validate(r){
   if(!r || r.schema!=='inkproof.report/1'||!Array.isArray(r.pages)||!r.pages.length||r.pages.length>50)throw new Error('Choose an InkProof report with embedded pages.');
   let count=0;
+  const unique=new Set(), keys=new Set(), fields=new Map();
   for(const p of r.pages){
+    if(unique.has(p.page)||p.page<1||!Array.isArray(p.relations))throw new Error('Invalid page index or relations.');
+    unique.add(p.page);
     if(!p.image?.startsWith('data:image/png;base64,')||!Array.isArray(p.words)||!Array.isArray(p.findings))throw new Error('This viewer needs a full report with embedded page images.');
     const [w,h]=p.size;
     if(![w,h,p.page].every(Number.isSafeInteger)||w<1||h<1||w*h>35000000)throw new Error('Invalid page dimensions.');
     count+=w*h;
+    for(const word of p.words){
+      const key=reviewKey(p.page,word.id);
+      if(fields.has(key)||typeof word.id!=='string'||typeof word.text!=='string')throw new Error('Invalid claim.');
+      fields.set(key,word.text);
+    }
     for(const f of p.findings){
       if(!Object.hasOwn(rank,f.status)||typeof f.kind!=='string'||!Array.isArray(f.ids)||typeof f.key!=='string'||f.page!==p.page||!f.evidence)throw new Error('Invalid finding.');
+      if(keys.has(f.key)||f.ids.some(id=>!fields.has(reviewKey(f.page,id)))||
+         (f.text!==undefined && f.text!==fields.get(reviewKey(f.page,f.ids[0]))))throw new Error('Unknown or inconsistent field reference.');
+      keys.add(f.key);
       const [x,y,r,b]=f.box;
       if(![x,y,r,b].every(Number.isSafeInteger)||x<0||y<0||x>=r||y>=b||r>w||b>h)throw new Error('Invalid source coordinates.');
     }
   }
   if(count>90000000 || !r.pages.some(p=>p.findings.length))throw new Error('No displayable findings, or document too large.');
+  if(!Array.isArray(r.reviews))throw new Error('Missing review history.');
+  for(const event of r.reviews){
+    if(event.action!=='edit'&&event.action!=='keep')continue;
+    const key=reviewKey(event.page,event.id);
+    if(!fields.has(key)||typeof event.text!=='string'||event.text.length>256||
+       (event.action==='keep'&&fields.get(key)!==event.text))throw new Error('Invalid review decision.');
+  }
   reviewState(r.reviews);
 }
 function activate(r){
   validate(r);
-  report=r;pages.clear();selected=null;page=null;imageData=null;view='source';lens='overlay';
+  report=r;bySource=false;pages.clear();selected=null;page=null;imageData=null;view='source';lens='overlay';
   rowByKey=new Map();
   for(const p of r.pages)for(const w of p.words)rowByKey.set(reviewKey(p.page,w.id),w);
   all=r.pages.flatMap(p=>p.findings).sort((a,b)=>rank[a.status]-rank[b.status]||score(b)-score(a)||a.page-b.page);
   $('title').textContent=r.title;
   document.title=String(r.title)+' · InkProof';
-  $('sample').hidden=!r.example;
+  $('sample').hidden=!r.example?.intervention;
   $('search').value='';
   $('filter').innerHTML=['all','flag','abstain','supported','done'].map(k=>`<option value="${k}">${nameOf[k]||'All findings'}</option>`).join('');
   history=reviewState(r.reviews);
@@ -92,11 +111,12 @@ function refresh(){
   history=reviewState(report.reviews);
   $('undo').disabled=!history.undo.length;
   $('redo').disabled=!history.redo.length;
-  const count=history.values.size,total=report.pages.reduce((n,p)=>n+p.words.length,0);
-  $('progress').textContent=count+' of '+total+' reviewed';
+  const reviewable=all.filter(editable);
+  const count=reviewable.filter(f=>displayed(f)).length,total=reviewable.length;
+  $('progress').textContent=total?count+' of '+total+' reviewed':'Layout only';
   $('percent').textContent=(total?Math.round(100*count/total):0)+'%';
   $('meter').max=Math.max(1,total);$('meter').value=count;
-  $('total').textContent=total+' fields';
+  $('total').textContent=report.pages.reduce((n,p)=>n+p.words.length,0)+' fields';
   for(const el of $('filter').options){
     const n=el.value==='all'?all.length:all.filter(f=>status(f)===el.value).length;
     el.textContent=(nameOf[el.value]||'All findings')+' ('+n+')';
@@ -110,14 +130,21 @@ function renderQueue(){
   const search=$('search').value.toLowerCase().trim(), filter=$('filter').value;
   work=all.filter(f=>(filter==='all'||status(f)===filter) && [label(f),literal(f),f.page,f.evidence.proposal,displayed(f)?.text,f.kind].join(' ').toLowerCase().includes(search));
   let html='';
-  for(const state of ['flag','abstain','supported','done']){
-    const group=work.filter(f=>status(f)===state);
+  $('order').lastChild.textContent=bySource?'Page order':'Ranked findings';
+  $('order').title=bySource?'Sort by priority':'Sort by source position';
+  if(bySource){
+    const position=new Map();
+    for(const p of report.pages)p.words.forEach((w,i)=>position.set(reviewKey(p.page,w.id),i));
+    work.sort((a,b)=>a.page-b.page||(position.get(reviewKey(a.page,a.ids[0]))??Infinity)-(position.get(reviewKey(b.page,b.ids[0]))??Infinity));
+  }
+  for(const state of (bySource?['page']:['flag','abstain','supported','done'])){
+    const group=bySource?work:work.filter(f=>status(f)===state);
     if(!group.length)continue;
-    html+=`<h3>${nameOf[state]} · ${group.length}</h3>`;
+    if(!bySource)html+=`<h3>${nameOf[state]} · ${group.length}</h3>`;
     for(const f of group){
       const w=displayed(f),value=w?.text??literal(f);
       const show=(report.pages.length>1?'p'+f.page+' · ':'') + label(f);
-      html+=`<button class="row" title="${esc(show+' · '+value)}" data-key="${esc(f.key)}" aria-current="${focus===f}" aria-label="${esc(nameOf[state]+' '+show+' '+value)}">${statusIcon(state)}<span>${esc(show)}</span><span class="value">${esc(value||'∅')}</span></button>`;
+      html+=`<button class="row" title="${esc(show+' · '+value)}" data-key="${esc(f.key)}" aria-current="${focus===f}" aria-label="${esc(nameOf[status(f)]+' '+show+' '+value)}">${statusIcon(status(f))}<span>${esc(show)}</span><span class="value">${esc(value||'∅')}</span></button>`;
     }
   }
   $('queue').innerHTML=html||'<p class="empty">No matches in this view.</p>';
@@ -131,7 +158,7 @@ function scrollToRow(){
 }
 function step(d){
   if(!work.length)return;
-  const filtered=['flag','abstain','supported','done'].flatMap(s=>work.filter(f=>status(f)===s));
+  const filtered=bySource?work:['flag','abstain','supported','done'].flatMap(s=>work.filter(f=>status(f)===s));
   let i=filtered.indexOf(focus);
   selectItem(filtered[i<0?0:(i+d+filtered.length)%filtered.length]);
 }
@@ -140,7 +167,8 @@ function showRail(open){
   if(open)$('search').focus();
 }
 function setPage(delta){
-  const target=report.pages[report.pages.indexOf(page)+delta];
+  const available=report.pages.filter(p=>p.findings.length);
+  const target=available[available.indexOf(page)+delta];
   if(target?.findings.length)selectItem(target.findings[0],true);
 }
 function getImage(uri){
@@ -177,8 +205,8 @@ async function selectItem(f,reset=false){
   scrollToRow();
   const idx=report.pages.indexOf(page);
   $('pageNo').textContent='Page '+page.page+(report.pages.length>1?' · '+(idx+1)+' of '+report.pages.length:'');
-  $('pgprev').disabled=idx===0;
-  $('pgnext').disabled=idx===report.pages.length-1;
+  $('pgprev').disabled=!report.pages.slice(0,idx).some(p=>p.findings.length);
+  $('pgnext').disabled=!report.pages.slice(idx+1).some(p=>p.findings.length);
   $('position').textContent=f.box.join(', ')+' px';
   $('load').hidden=!!imageData;
   renderEvidence();
@@ -226,8 +254,19 @@ function renderLinks(){
   $('links').innerHTML=page.findings.filter(f=>f.text!==undefined||f===focus||!f.ids.length).map(f=>{
     const [x,y,r,b]=f.box;
     const title=label(f)+' · '+(displayed(f)?.text??literal(f));
-    return `<button class="hit ${status(f)}" data-key="${esc(f.key)}" tabindex="-1" aria-label="${esc(title)}" title="${esc(title)}" aria-current="${f===focus}" style="left:${x/w*100}%;top:${y/h*100}%;width:${(r-x)/w*100}%;height:${(b-y)/h*100}%"></button>`;
+    return `<button class="hit ${status(f)} ${f.text===undefined?'geometry':''}" data-key="${esc(f.key)}" tabindex="-1" aria-label="${esc(title)}" title="${esc(title)}" aria-current="${f===focus}" style="left:${x/w*100}%;top:${y/h*100}%;width:${(r-x)/w*100}%;height:${(b-y)/h*100}%"></button>`;
   }).join('');
+  if(focus.text===undefined && focus.ids.length>1){
+    for(const id of focus.ids){
+      const word=rowByKey.get(reviewKey(focus.page,id));
+      if(!word)continue;
+      const [x,y,r,b]=word.box;
+      const outline=document.createElement('span');
+      outline.className='anchorBox';
+      outline.style.cssText='left:'+x/w*100+'%;top:'+y/h*100+'%;width:'+(r-x)/w*100+'%;height:'+(b-y)/h*100+'%';
+      $('links').append(outline);
+    }
+  }
 }
 function rgbCanvas(w,h,at){
   const c=buffer(w,h),ctx=c.getContext('2d'),im=ctx.createImageData(w,h);
@@ -312,6 +351,23 @@ function gainImage(){
   ctx.drawImage(tile,p.rec.box[0]-focus.box[0],p.rec.box[1]-focus.box[1]);
   return result;
 }
+function drawInset(ctx,image,w,h,mainRight,area){
+  const [x,y,r,b]=area;
+  const side=Math.max(image.height*Math.min(0.75,(h-18)/image.height), Math.floor(Math.min(h-24,(w-mainRight)*.75)));
+  const z=Math.max(1,Math.floor(side/Math.max(r-x,b-y)));
+  const sw=(r-x)*z,sh=(b-y)*z,start=Math.floor(w-sw-32),top=Math.floor((h-sh)/2);
+  if(sw<=0||sh<=0||start<mainRight+16||z<3)return;
+  ctx.beginPath();ctx.moveTo(mainRight+8,h*.5);ctx.lineTo(start-14,h*.5);
+  ctx.lineTo(start-19,h*.5-4);ctx.moveTo(start-14,h*.5);ctx.lineTo(start-19,h*.5+4);
+  ctx.strokeStyle='#b1bbc2';ctx.lineWidth=1.1;ctx.stroke();
+  ctx.imageSmoothingEnabled=false;ctx.drawImage(image,x,y,r-x,b-y,start,top,sw,sh);
+  ctx.strokeStyle='#9faab4';ctx.lineWidth=1;ctx.strokeRect(start-.5,top-.5,sw+1,sh+1);
+  ctx.strokeStyle='rgba(24,42,64,.12)';ctx.beginPath();
+  for(let i=1;i<r-x;i++){ctx.moveTo(start+i*z+.5,top);ctx.lineTo(start+i*z+.5,top+sh);}
+  for(let i=1;i<b-y;i++){ctx.moveTo(start,top+i*z+.5);ctx.lineTo(start+sw,top+i*z+.5);}
+  ctx.lineWidth=.75;ctx.stroke();
+}
+
 function lensCanvas(target){
   if(!chosen)return;
   const {source,rasters}=chosen;
@@ -326,7 +382,8 @@ function lensCanvas(target){
   else if(lens==='overlay')image=overlay(source,rasters[reading],'overlay',Number($('mix').value)/100,+$('dx').value,+$('dy').value,cmp?.models?.paper);
   else image=source;
   const scale=Math.max(.001,Math.min((w-36)/image.width,(h-8)/image.height));
-  const dx=(w-image.width*scale)/2,dy=(h-image.height*scale)/2;
+  const inset=Boolean(w>=495 && focus.status==='flag' && cmp?.visible_difference && (cmp.box[2]-cmp.box[0])<source.width*.45 && image.width*scale<w*.6);
+  const dx=Math.max(8,(w-image.width*scale-(inset?Math.min(w*.27,h*1.25):0))/2),dy=(h-image.height*scale)/2;
   ctx.fillStyle=lens==='source'?'#fafbfb':'white';ctx.fillRect(0,0,w,h);
   ctx.imageSmoothingEnabled=scale<3;ctx.drawImage(image,dx,dy,scale*image.width,scale*image.height);
   if(cmp?.box && focus.status==='flag' && cmp.visible_difference){
@@ -337,6 +394,7 @@ function lensCanvas(target){
       ctx.moveTo(x+Math.min(width/3,8)*s,y);ctx.lineTo(x,y);ctx.lineTo(x,y+Math.min(height/3,8)*t);
     }
     ctx.stroke();
+    if(inset)drawInset(ctx,image,w,h,dx+image.width*scale,[a-focus.box[0],b-focus.box[1],c-focus.box[0],d-focus.box[1]]);
   }
 }
 function updateLens(){
@@ -375,7 +433,7 @@ function lead(f){
   if(info.outside)return 'Ink outside the box';
   if(f.kind==='blank')return 'No visible text';
   if(f.kind==='omission'||f.kind==='unclaimed')return 'Unclaimed ink';
-  if(f.kind==='field')return 'Field binding';
+  if(f.kind==='field')return 'Extracted field';
   if(f.kind==='link')return 'Diagram connection';
   if(f.kind==='cell')return 'Table position';
   if(f.kind==='order')return 'Reading order';
@@ -398,6 +456,7 @@ function renderEvidence(){
       <p class="small">Select a reading to inspect its reconstruction.</p>`;
   }else if(f.text!==undefined){body+=fact('Extracted',literal(f)||'∅');}
   if(r && f.text!==undefined)body+=`<section><h3>Review decision</h3>${fact(r.action==='keep'?'Kept':'Edited',r.text||'∅')}<p class="small">Evidence refers to the original entry.</p></section>`;
+  if(r && r.action==='edit' && f.text!==undefined && live)body+='<button id="recheck" class="comparelink">Recheck edited text '+icon('right')+'</button>';
   if(engines.length){
     body+='<section><h3>Extractor agreement</h3><div class="model head"><span>Engine</span><span>Text</span><span>Score</span></div>';
     for(const o of engines){
@@ -432,7 +491,13 @@ function renderEvidence(){
     body+=accordion('Reconstruction details',models);
   }
   if(f.text===undefined){
-    body+=`<section><h3>Evidence</h3>${fact('Basis',String(e.basis).replaceAll('_',' '))}${fact('Fields',f.ids.join(', ')||'No field')}<pre class="raw">${esc(JSON.stringify(e,null,2))}</pre></section>`;
+    const links=f.ids.map(id=>rowByKey.get(reviewKey(f.page,id))).filter(Boolean);
+    if(links.length){
+      body+='<section><h3>Source fields</h3>'+links.map(w=>fact(w.label||w.id,w.text||'∅')).join('')+'</section>';
+    }
+    if(f.kind==='script')body+=fact('Submitted',e.position)+fact('Detected',e.observed);
+    if(f.kind==='field')body+=fact('Submitted value',e.value)+fact('Cited text',e.transcription);
+    body+=`<section><h3>Evidence</h3>${fact('Basis',String(e.basis).replaceAll('_',' '))}${fact('Fields',f.ids.join(', ')||'No field')}<details><summary>Measurements ${icon('right')}</summary><pre class="raw">${esc(JSON.stringify(e,null,2))}</pre></details></section>`;
   }
   body+=accordion('Source and coordinates',fact('Page',f.page)+fact('Inspected box',f.box.join(', '))+(f.input_box?fact('Supplied box',f.input_box.join(', ')):'')+fact('Origin','Top left · pixels')+fact('Location',page.localization.replaceAll('_',' '))+
        `<p class="small">SHA-256 of input</p><div class="raw">${esc(report.source.sha256)}</div>`+
@@ -460,6 +525,9 @@ function edit(enabled){
   }else $('reviewNote').textContent=displayed(focus)?'Decision recorded · Undo available':'Edits stay in memory until you export.';
 }
 function record(action){
+  if(action==='edit'&&(/[\x00-\x1f]/.test($('editText').value)||$('editText').value.length>128)){
+    $('reviewNote').textContent='Use at most 128 characters on a single line.';return;
+  }
   if((action==='undo'&&!history.undo.length)||(action==='redo'&&!history.redo.length))return;
   const event={action};
   if(action==='keep'||action==='edit'){
@@ -472,6 +540,7 @@ function record(action){
   say(action==='edit'?'Correction saved':action==='keep'?'Kept the original entry':action==='undo'?'Undone':'Redone');
 }
 function modal(title,body,wide=false){
+  $('modal').classList.remove('challenge');
   $('modalTitle').textContent=title;
   $('modalContent').innerHTML=body;
   $('modal').classList.toggle('wide',wide);
@@ -483,6 +552,28 @@ function fail(error){
   modal('Could not open this document',`<p class="error">${esc(error.message||error)}</p><button class="outline" id="again">Choose another file</button>`);
   $('again').onclick=openDialog;
 }
+function challenge(){
+  if(!report.example?.intervention)return;
+  const [a,b]=report.example.intervention.ids;
+  const engines=report.example.engines;
+  const matched=report.pages[0].words.filter(w=>engines.every(o=>o.predictions[w.id].text===w.text)).length;
+  const agreement=engines.map(o=>`<div class="model"><span>${esc(o.name)}</span><span>${esc(o.predictions[a].text)}</span><span>${Number(o.predictions[a].score).toFixed(3)}</span></div>`).join('');
+  const peer=engines.map(o=>`<div class="model"><span>${esc(o.name)}</span><span>${esc(o.predictions[b].text)}</span><span>${Number(o.predictions[b].score).toFixed(3)}</span></div>`).join('');
+  modal('InkProof · Controlled example',`<div class="introcase">
+    <img src="${esc(report.pages[0].image)}" alt="A synthetic relay calibration worksheet with eight channels and three timing values per channel.">
+    <div><h3>Two readers agree</h3>
+    <p>PP-OCRv6 and Tesseract returned the same text for all ${matched} fields. Look at the delays for A3 and B1.</p>
+    <div class="model head"><span>A3 · Delay</span><span>Text</span><span>Score</span></div>${agreement}
+    <div class="model head"><span>B1 · Delay</span><span>Text</span><span>Score</span></div>${peer}
+    <button class="dark" id="reveal">Check the pixels ${icon('arrow')}</button>
+    </div></div><p class="small">These are captured scores on identical source regions in a deliberately difficult synthetic test. The two engines use different scoring rules.</p>`,true);
+  $('modal').classList.add('challenge');
+  $('reveal').onclick=async()=>{
+    const f=all.find(r=>r.ids[0]===a);
+    if(f)await selectItem(f,true);
+    await twins();
+  };
+}
 async function twins(){
   const a=all.find(f=>f.ids[0]===report.example.target),b=all.find(f=>f.ids[0]===report.example.control);
   if(!a||!b)return;
@@ -491,23 +582,39 @@ async function twins(){
   if(ca.width!==cb.width||ca.height!==cb.height)return;
   const left=values(ca),right=values(cb);
   const count=left.reduce((n,v,i)=>n+Number(v!==right[i]),0);
-  modal('Both machines read 147',`<p>The same digits appear in A3 and B1. Compare the pixels before the 1. Only <strong>${count} pixels</strong> differ between the crops.</p>
-    <div class="duo"><div><h3>A3 · Delay</h3><canvas id="twinA" aria-label="A3 source, faint point before 147"></canvas></div>
-    <div><h3>B1 · Delay</h3><canvas id="twinB" aria-label="B1 source, 147"></canvas></div></div>
+  const experiment=report.example.intervention;
+  const runs=experiment?.conditions;
+  const trialNames=['Original','Remove point','Copy point','Swap points'];
+  modal('The point both readers missed',`<p>The delays read <b>.147</b> and <b>147</b> ms. Only <strong>${count} pixels</strong> differ between the source crops. The point changes the value by a factor of 1,000.</p>
+    ${runs?`<div class="switch trialTabs" aria-label="Pixel transfer experiment">${trialNames.map((t,i)=>`<button data-trial="${i}" aria-pressed="${i===0}">${t}</button>`).join('')}</div>`:''}
+    <div class="duo"><div><h3>A3 · Delay</h3><canvas id="twinA" aria-label="A3 source"></canvas><div id="aOutcome"></div></div>
+    <div><h3>B1 · Delay</h3><canvas id="twinB" aria-label="B1 source"></canvas><div id="bOutcome"></div></div></div>
+    <p class="small" id="intervention" aria-live="polite"></p>
     <div class="line"><button class="outline" id="blink" aria-pressed="false">Highlight differences</button><button class="dark" id="gotoTwin">Inspect ${focus===a?'B1':'A3'} ${icon('arrow')}</button></div>
-    <p class="small">A selected stress test using a fictional lab worksheet. The point in A3 was printed at 30% contrast. A similarly faint mark could be damage in a real scan.</p>`,true);
-  function draw(on){
-    const marked=rgbCanvas(ca.width,ca.height,i=>on&&left[i]!==right[i]?[12,89,199]:[left[i],left[i],left[i]]);
-    for(const [id,c] of [['twinA',marked],['twinB',cb]]){
-      const cv=$(id);cv.width=c.width*7;cv.height=c.height*7;
-      const ctx=cv.getContext('2d');ctx.imageSmoothingEnabled=false;ctx.drawImage(c,0,0,cv.width,cv.height);
+    <p class="small">A selected stress test using a fictional worksheet. A3’s point was printed at 30% contrast. A faint spot on a real scan could also be damage.</p>`,true);
+  let trial=0,show=false;
+  function draw(){
+    const run=runs?.[trial];
+    const which=run?.source_indices||[0,1];
+    const x=which[0]===0?left:right,y=which[1]===0?left:right;
+    for(const [id,s,i] of [['twinA',x,0],['twinB',y,1]]){
+      const patch=rgbCanvas(ca.width,ca.height,j=>show && x[j]!==y[j] && s[j]<Math.max(x[j],y[j])?[12,89,199]:[s[j],s[j],s[j]]);
+      const cv=$(id);cv.width=patch.width*7;cv.height=patch.height*7;
+      const ctx=cv.getContext('2d');ctx.imageSmoothingEnabled=false;ctx.drawImage(patch,0,0,cv.width,cv.height);
+      const reading=run?.observations?.[i];
+      if(reading && Object.hasOwn(nameOf,reading.status)){
+        $(i?'bOutcome':'aOutcome').innerHTML=`<span class="status ${reading.status}">${icon(reading.status==='flag'?'flag':reading.status==='supported'?'check':'abstain')}${nameOf[reading.status]}</span> · ${esc(reading.proposal)}`;
+      }
     }
+    $('blink').disabled=which[0]===which[1];
+    $('blink').setAttribute('aria-pressed',show);
+    $('blink').textContent=show?'Show original pixels':'Highlight differences';
+    if(run)$('intervention').textContent=trial===0?'The original scan. Change just the point above to see the result of rerunning InkProof.':'Edited source · '+run.changed_pixels+' pixels changed. InkProof reran with the original 24 claims. The OCR engines were not rerun.';
+    for(const button of document.querySelectorAll('[data-trial]'))button.setAttribute('aria-pressed',+button.dataset.trial===trial);
   }
-  draw(false);
-  $('blink').onclick=()=>{
-    const on=$('blink').getAttribute('aria-pressed')!=='true';draw(on);$('blink').setAttribute('aria-pressed',on);
-    $('blink').textContent=on?'Show original pixels':'Highlight differences';
-  };
+  draw();
+  for(const button of document.querySelectorAll('[data-trial]'))button.onclick=()=>{trial=+button.dataset.trial;show=false;draw();};
+  $('blink').onclick=()=>{show=!show;draw();};
   $('gotoTwin').onclick=()=>{$('modal').close();selectItem(focus===a?b:a);};
 }
 function sensitivity(){
@@ -551,6 +658,36 @@ function sensitivity(){
   $('nChanges').oninput=update;
   $('flip').onclick=()=>{$('nChanges').value=minimum;update();};update();
 }
+async function recheck(){
+  if(!live)return;
+  const current=focus;
+  const claimPage=reviewed().pages.find(r=>r.page===current.page);
+  const original=page;
+  const word=claimPage.words.find(w=>w.id===current.ids[0]);
+  if(!word)return;
+  if(word.text.length>128 || /[\x00-\x1f]/.test(word.text)){
+    modal('Split the field','<p>Use a single-line field of up to 128 characters for a new check.</p>');return;
+  }
+  modal('Recheck the edited page','<p id="checking" role="status">Comparing the edited text against the original pixels…</p>');
+  const loading=$('checking');
+  const payload={source:original.image.split(',')[1],claims:{...claimPage,page:1},title:report.title,
+    adapt:report.settings.adapt,check_edges:report.settings.check_edges};
+  try{
+    const response=await fetch('/api/verify',{method:'POST',headers:{'Content-Type':'application/json','X-InkProof':'1'},body:JSON.stringify(payload)});
+    const next=await response.json();
+    if(!loading.isConnected||!$('modal').open)return;
+    if(!response.ok)throw new Error(next.error);
+    const pageResult=next.pages[0];
+    if(pageResult.sha256!==original.sha256)throw new Error('Source pixels changed while rechecking.');
+    const result=pageResult.findings.find(f=>f.text!==undefined && f.ids[0]===word.id);
+    modal('Edited reading',fact('Original',current.text||'∅')+fact('Reviewed',result.text||'∅')+
+      fact('New assessment',nameOf[result.status])+
+      '<p class="group">'+esc(result.reason)+'</p><p class="small">This is a new check on this page only. The original evidence and your edit history have not changed.</p>'+
+      '<button class="outline" id="saveCheck">Save separate page report '+icon('download')+'</button>');
+    $('saveCheck').onclick=()=>download(JSON.stringify(next),'application/json','inkproof-recheck.json');
+  }catch(error){if(loading.isConnected)loading.textContent=String(error.message||error);}
+}
+
 function openDialog(){
   const instructions=live?'Choose a scan and its transcription. For a PDF with embedded text, you can leave the transcription empty.':
     'Open a saved InkProof JSON report. To check a new source, start the local workbench with the command below.';
@@ -558,6 +695,9 @@ function openDialog(){
     ${live?'<label for="inputPage">Image, PDF or saved report</label><input id="inputPage" type="file" accept=".json,.pdf,.jpg,.jpeg,.png,.tif,.tiff,.webp,.bmp"><label for="inputClaims">Transcription file</label><input type="file" id="inputClaims" accept=".json,.tsv,.txt,.xml,.alto"><label for="plain">Or paste text</label><textarea id="plain" rows="3" placeholder="One line per source line" spellcheck="false"></textarea><label><input type="checkbox" id="coverage"> Check for unclaimed ink across the page</label>':'<pre class="raw">inkproof serve</pre><label for="inputPage">Report JSON</label><input id="inputPage" type="file" accept=".json">'}
     <div id="error" class="error" role="alert"></div>
     <div class="line group"><span class="small">${live?'Processed on this device':'Offline report'}</span><button id="submitFile" class="dark">${live?'Open and verify':'Open report'}</button></div>`);
+  if(location.origin==='https://nazeeh111.github.io' && !live){
+    $('modalContent').insertAdjacentHTML('beforeend','<div class="group"><h3>Try another example</h3><p><a href="./#challenge">Two agreeing OCR systems</a> · <a href="./science.html">Scientific notation and layout</a></p><p class="small"><a href="https://github.com/nazeeh111/inkproof">Get the local workbench</a> to verify your own scans.</p></div>');
+  }
   $('submitFile').onclick=async()=>{
     const file=$('inputPage').files[0],btn=$('submitFile'),err=$('error');
     err.textContent='';
@@ -625,6 +765,8 @@ function help(){
     <p class="small">Edits stay in memory until you export. A saved report contains the immutable source and review history. Use corrected claims as new input to check edits.</p>
     <p class="small">InkProof ${esc(report.version)} · ${live?'Local workbench':'Offline report'}</p>`);
 }
+$('order').onclick=()=>{bySource=!bySource;renderQueue();scrollToRow();};
+$('sample').onclick=challenge;
 $('search').oninput=renderQueue;$('filter').onchange=renderQueue;
 $('menu').onclick=()=>showRail(true);$('closeRail').onclick=$('veil').onclick=()=>showRail(false);
 $('queue').onclick=$('links').onclick=e=>{const el=e.target.closest('[data-key]');if(el)selectItem(all.find(f=>f.key===el.dataset.key));};
@@ -655,12 +797,15 @@ $('evidence').onclick=e=>{
     if(link)selectItem(link);
   }
   if(e.target.closest('#twins'))twins();
+  if(e.target.closest('#recheck'))recheck();
   if(e.target.closest('#sensitivity'))sensitivity();
 };
 $('edit').onclick=()=>edit(true);$('cancelEdit').onclick=()=>edit(false);$('saveEdit').onclick=()=>record('edit');
 $('keep').onclick=()=>record('keep');$('undo').onclick=()=>record('undo');$('redo').onclick=()=>record('redo');
 $('open').onclick=openDialog;$('export').onclick=exportMenu;$('help').onclick=help;
 $('closeModal').onclick=()=>$('modal').close();
+window.addEventListener('beforeunload',e=>{if(pending){e.preventDefault();e.returnValue=true;}});
+window.addEventListener('hashchange',()=>{if(location.hash==='#challenge')challenge();});
 document.addEventListener('keydown',e=>{
   if($('modal').open)return;
   if(e.target===$('editText')&&e.key==='Enter'){e.preventDefault();record('edit');return;}
@@ -683,6 +828,6 @@ window.addEventListener('resize',()=>{
   clearTimeout(timer);
   timer=setTimeout(()=>{if(innerWidth>1070)showRail(false);sizePage();updateLens();},100);
 });
-try{activate(JSON.parse($('payload').textContent));}catch(error){fail(error);}
+try{activate(JSON.parse($('payload').textContent));if(location.hash==='#challenge')challenge();}catch(error){fail(error);}
 
 })();

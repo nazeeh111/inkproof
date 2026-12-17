@@ -1,0 +1,55 @@
+{
+  "gradient_max_abs_error": 3.9470471335789625e-10,
+  "seed": 43071,
+  "per_family": {
+    "Barlow-Medium": {
+      "fixed": 37,
+      "grid_shared": 36,
+      "grid_separate": 40,
+      "continuous_xy": 37,
+      "continuous_full": 48,
+      "separate_full": 48
+    },
+    "CrimsonText": {
+      "fixed": 12,
+      "grid_shared": 0,
+      "grid_separate": 0,
+      "continuous_xy": 0,
+      "continuous_full": 0,
+      "separate_full": 0
+    },
+    "Inconsolata": {
+      "fixed": 39,
+      "grid_shared": 1,
+      "grid_separate": 1,
+      "continuous_xy": 1,
+      "continuous_full": 0,
+      "separate_full": 1
+    },
+    "Lato": {
+      "fixed": 35,
+      "grid_shared": 0,
+      "grid_separate": 0,
+      "continuous_xy": 0,
+      "continuous_full": 0,
+      "separate_full": 0
+    },
+    "Lora": {
+      "fixed": 35,
+      "grid_shared": 6,
+      "grid_separate": 6,
+      "continuous_xy": 2,
+      "continuous_full": 9,
+      "separate_full": 15
+    }
+  },
+  "pairs_per_family": 352,
+  "mistakes": {
+    "fixed": 158,
+    "grid_shared": 43,
+    "grid_separate": 47,
+    "continuous_xy": 40,
+    "continuous_full": 57,
+    "separate_full": 64
+  }
+}

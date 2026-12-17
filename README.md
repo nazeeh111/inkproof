@@ -2,7 +2,7 @@
 
 **Check a transcription against the page that produced it.** InkProof is a local review tool for printed numbers, short text and document layout. It compares competing readings against the same image and lets you inspect the pixels that change the result.
 
-[**Open the interactive demo**](https://nazeeh111.github.io/inkproof/) · [Review the study design](benchmarks/STUDY.md) · [Explore the source evidence](benchmarks/extractors/README.md)
+[**Try the blind challenge**](https://nazeeh111.github.io/inkproof/#challenge) · [Check the scientific worksheet](https://nazeeh111.github.io/inkproof/science.html) · [Review the study design](benchmarks/STUDY.md) · [Explore the source evidence](benchmarks/extractors/README.md)
 
 ## Two recognizers. One missing point.
 
@@ -14,6 +14,8 @@ In a [controlled laboratory worksheet](benchmarks/extractors/relay/relay.png), P
 | B1 | 147 | 147 | 147 |
 
 [Inspect the captured reads and reproduce the example](benchmarks/extractors/README.md). This synthetic case was selected after varying punctuation contrast. It illustrates a real failure of two local recognizers. It cannot estimate how often they agree incorrectly on naturally occurring documents.
+
+See how the flag follows the point when it moves between cells. [Inspect all four reruns and the hidden-layer PDF](examples/README.md).
 
 ## Try it
 
@@ -65,6 +67,9 @@ InkProof never trains glyphs on the submitted values. A bank of rendered digits 
 | Resource | What you can check |
 | --- | --- |
 | [Prior work](docs/research/prior-art.md) | Related systems, 13 patent publications, and limits on novelty claims |
+| [Differentiable registration](docs/research/inverse.md) | Why fitting blur and contrast can hide an error |
+| [Published visual baseline](benchmarks/vfv/README.md) | Reproduce a word-level comparison and its sensitivity to thresholding |
+| [Adoption](docs/adoption.md) | Two pilot designs and a working IIIF review export |
 | [Registration experiment](docs/research/translation.md) | Five approaches to small positioning errors |
 | [Benchmark protocol](benchmarks/PROTOCOL.md) | Scope, held-out rules and decision thresholds |
 | [Document corpus](benchmarks/corpus/README.md) | 1,402 held-out fields from six publication series, annotation procedure and exclusions |

@@ -1,0 +1,150 @@
+"""Exercise the installed application's local web contract with a real browser.
+
+Run after pip install . playwright and python -m playwright install chromium.
+Uses only a loopback URL. Test artifacts live in a temporary directory.
+"""
+
+from __future__ import annotations
+
+import json
+import threading
+from contextlib import contextmanager
+from pathlib import Path
+from tempfile import TemporaryDirectory
+
+from playwright.sync_api import expect, sync_playwright
+
+from inkproof import Report
+from inkproof.webapp import server
+
+ROOT = Path(__file__).resolve().parents[1]
+SOURCE = ROOT / "src/inkproof/demo/relay.png"
+
+
+@contextmanager
+def start():
+    with server(0) as app:
+        task = threading.Thread(target=app.serve_forever, daemon=True)
+        task.start()
+        try:
+            yield f"http://127.0.0.1:{app.server_port}/"
+        finally:
+            app.shutdown()
+            task.join(timeout=2)
+
+
+def exercise(browser, url, directory):
+    page = browser.new_page(viewport={"width": 1440, "height": 930}, accept_downloads=True)
+    page.set_default_timeout(12000)
+    errors = []
+    requests = []
+    page.on("pageerror", lambda error: errors.append(str(error)))
+    page.on("request", lambda request: requests.append(request.url))
+
+    def el(name):
+        return page.locator("#" + name)
+
+    def click(name):
+        el(name).click()
+
+    def download(name):
+        with page.expect_download() as result:
+            click(name)
+        item = result.value
+        target = directory / item.suggested_filename
+        item.save_as(target)
+        return target
+
+    page.goto(url + "#challenge")
+    expect(el("modal")).to_be_visible()
+    click("reveal")
+    for i, (a, b) in enumerate(
+        [
+            ("Flagged", "Supported"),
+            ("Supported", "Supported"),
+            ("Flagged", "Flagged"),
+            ("Supported", "Flagged"),
+        ]
+    ):
+        page.locator(f"[data-trial='{i}']").click()
+        expect(el("aOutcome")).to_contain_text(a)
+        expect(el("bOutcome")).to_contain_text(b)
+    click("blink")
+    click("closeModal")
+    expect(el("progress")).to_have_text("0 of 24 reviewed")
+    for mode in ("overlay", "heat", "text", "source"):
+        button = page.locator(f"[data-view='{mode}']")
+        button.click()
+        expect(button).to_have_attribute("aria-pressed", "true")
+    page.locator("[data-reading='1']").click()
+    click("edit")
+    expect(el("editText")).to_have_value(".147")
+    click("saveEdit")
+    expect(el("progress")).to_have_text("1 of 24 reviewed")
+    click("undo")
+    expect(el("progress")).to_have_text("0 of 24 reviewed")
+    click("redo")
+    click("recheck")
+    expect(el("modalTitle")).to_have_text("Edited reading", timeout=30000)
+    expect(el("modalContent")).to_contain_text("Supported")
+    recheck = Report.read(download("saveCheck"))
+    assert recheck.replay()["pages"] == 1
+    assert recheck["summary"]["flag"] == 0
+    click("closeModal")
+    click("export")
+    original = Report.read(download("opt-json"))
+    assert original.replay(SOURCE)["witnesses"] > 0
+    changes = json.loads(download("opt-claims").read_text())
+    assert original.transcription() == changes
+    assert next(w for w in changes["pages"][0]["words"] if w["id"] == "r3c2")["text"] == ".147"
+    assert [event["action"] for event in original["reviews"]] == ["edit", "undo", "redo"]
+    patch = json.loads(download("opt-witness").read_text())
+    assert patch["labels"] == ["147", ".147"]
+    archive = download("opt-archive")
+    assert "connect-src 'none'" in archive.read_text()
+    click("closeModal")
+    click("open")
+    el("inputPage").set_input_files(ROOT / "examples/text-layer/worksheet.pdf")
+    click("submitFile")
+    expect(el("modal")).not_to_be_visible(timeout=30000)
+    expect(el("filter")).to_contain_text("Flagged (1)")
+    expect(el("title")).to_contain_text("worksheet.pdf")
+    click("open")
+    el("inputPage").set_input_files(ROOT / "examples/science/record.png")
+    el("inputClaims").set_input_files(ROOT / "examples/science/claims.json")
+    click("submitFile")
+    expect(el("modal")).not_to_be_visible(timeout=30000)
+    expect(el("filter")).to_contain_text("Flagged (7)")
+    expect(el("progress")).to_have_text("0 of 10 reviewed")
+    for width in (1440, 768, 390):
+        page.set_viewport_size({"width": width, "height": 880})
+        expect(el("page")).to_be_visible()
+        assert page.locator("body").evaluate("body => body.scrollWidth <= window.innerWidth"), width
+    for request in requests:
+        assert request.startswith((url, "blob:", "data:")), request
+    # Reopen the downloaded bytes through an in-memory route. Any network
+    # request from this point indicates the static export isn't standalone.
+    preview = url + "review"
+    page.route(
+        preview, lambda route: route.fulfill(content_type="text/html", body=archive.read_bytes())
+    )
+    requests.clear()
+    page.goto(preview)
+    expect(el("progress")).to_have_text("1 of 24 reviewed")
+    expect(el("title")).to_have_text("Relay calibration")
+    click("open")
+    expect(el("inputClaims")).not_to_be_attached()
+    expect(el("modalContent")).to_contain_text("Open a saved InkProof JSON report")
+    click("closeModal")
+    assert [r for r in requests if not r.startswith(("blob:", "data:"))] == [preview], requests
+    assert not errors, errors
+    print(
+        "UI passed. Transfer, page views, edit, undo, redo, recheck, five downloads, PDF, "
+        "JSON, layout, three widths, offline HTML and source replay."
+    )
+
+
+if __name__ == "__main__":
+    with start() as app_url, TemporaryDirectory() as output, sync_playwright() as p:
+        with p.chromium.launch() as chromium:
+            exercise(chromium, app_url, Path(output))

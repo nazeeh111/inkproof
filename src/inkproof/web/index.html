@@ -23,7 +23,7 @@
     </svg>
     <span>InkProof</span>
   </div>
-  <div id="docinfo"><i data-ic="file"></i><h1 id="title"></h1><span id="sample" hidden>Controlled example</span></div>
+  <div id="docinfo"><i data-ic="file"></i><h1 id="title"></h1><button id="sample" hidden title="Try the demonstration before seeing the result">Try blind</button></div>
   <nav aria-label="Document actions">
     <button id="undo" class="icon history" data-ic="undo" title="Undo (Ctrl or Command Z)" aria-label="Undo" disabled></button>
     <button id="redo" class="icon history" data-ic="redo" title="Redo (Ctrl or Command Shift Z)" aria-label="Redo" disabled></button>
@@ -40,6 +40,7 @@
       <div class="search"><i data-ic="search"></i><input id="search" type="search" placeholder="Find a value or field" aria-label="Find a value or field" autocomplete="off"><kbd>/</kbd></div>
       <div class="line"><select id="filter" aria-label="Filter findings"></select><div class="pair"><button id="prev" class="icon" data-ic="up" aria-label="Previous finding" title="Previous (K)"></button><button id="next" class="icon" data-ic="down" aria-label="Next finding" title="Next (J)"></button></div></div>
     </div>
+    <button id="order" data-ic="list" aria-label="Change sort order">Ranked findings</button>
     <div id="queue" aria-label="Ranked findings"></div>
     <div class="railfoot"><div class="line"><span id="progress"></span><span id="percent"></span></div><progress id="meter" value="0" max="1" aria-label="Review progress"></progress></div>
   </aside>
@@ -97,7 +98,7 @@
       <div id="evidence"></div>
       <div id="decide">
         <div id="editform" hidden>
-          <label for="editText">Your transcription</label><input type="text" maxlength="256" id="editText" autocomplete="off" spellcheck="false">
+          <label for="editText">Your transcription</label><input type="text" maxlength="128" id="editText" autocomplete="off" spellcheck="false">
           <div class="line"><button id="cancelEdit">Cancel</button><button id="saveEdit" data-ic="check" class="dark">Save correction</button></div>
         </div>
         <div id="decisions" class="line"><button class="outline" id="keep" data-ic="check">Keep text</button><button class="dark" id="edit" data-ic="pen">Edit text</button></div>

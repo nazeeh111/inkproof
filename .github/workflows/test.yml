@@ -40,3 +40,15 @@ jobs:
           cd "$RUNNER_TEMP"
           inkproof demo -o proof.html -o proof.json
           inkproof replay proof.json --source "$GITHUB_WORKSPACE/src/inkproof/demo/relay.png"
+      - name: Verify study inputs and visual reference adapter
+        if: matrix.python-version == '3.12'
+        run: |
+          python benchmarks/study/lock.py
+          python benchmarks/vfv/audit.py benchmarks/extractors/relay
+          python -m unittest discover -s benchmarks/vfv -p test_adapter.py
+      - name: Test edits and offline reports in Chromium
+        if: matrix.python-version == '3.12'
+        run: |
+          python -m pip install playwright
+          python -m playwright install chromium
+          python tools/check_ui.py

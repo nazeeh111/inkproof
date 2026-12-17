@@ -39,6 +39,14 @@ def demo():
         "target": "r3c2",
         "control": "r5c2",
     }
+    record = directory / "intervention.json"
+    if record.is_file():
+        history = json.loads(record.read_text())
+        if (
+            history["source_sha256"] == report["source"]["sha256"]
+            and history["claims_sha256"] == report["pages"][0]["claims_sha256"]
+        ):
+            report["example"]["intervention"] = history
     return report
 
 
