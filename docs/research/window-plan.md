@@ -1,0 +1,28 @@
+# What is the smallest source crop that can settle a comparison?
+
+## Supplemental experiment, after the main freeze
+
+The original [protocol](../../benchmarks/PROTOCOL.md) and [study](../../benchmarks/STUDY.md) stand. This question arose during the main run after checking the demonstration. No test rankings, errors, individual predictions or candidate-crop outcomes were consulted in this design. One author also designed the system. Treat the exercise as exploratory. Its outcome cannot amend the primary criteria.
+
+An absolute residual map can highlight pixels where *both* reconstructions are wrong. A contribution map can focus attention on discriminating pixels and still leave a question open. Could undisplayed pixels reverse the comparison? Test a stronger and still limited condition.
+
+Given two **fixed** aligned renders in a report, find a smallest-area rectangle of source pixels that suffices for the same strict squared-error preference. Allow every undisplayed pixel to be chosen adversarially in [0,255]. The registered pair, not the fit, is held fixed. Disclose the displayed source rectangle, both comparison templates and an independently checkable bound. Do not claim that the cropped pixels determine the actual text. Do not transfer a preference to a different crop, fitted model or candidate set.
+
+## Two inference problems
+
+1. Require the same preference for all six fixed render pairs used by the engine. Use the exact adversarial completion for each pair. This gives a necessary area lower bound for any test that also includes all six vertices.
+2. Require it for all **shared convex blends** of those six pairs. Apply identical nonnegative weights summing to one to both sets of intensities, before computing the losses. This admits intermediate rasters. It does not encompass arbitrary physical motion or a separate fit of each string. Expand the difference of squared losses into the 21 degree-two coefficients on the simplex. Minimize each coefficient over hidden pixels separately. Requiring all 21 minima positive gives a sufficient area upper bound. When the two areas meet, the rectangle has optimal area for the continuous uncertainty set. Otherwise report bounds and abstain from claiming optimality. A tie or sign change at a vertex precludes certification. Failure of the sufficient condition alone does not disprove stability.
+
+Area is number of lattice pixels in a nonempty axis-aligned rectangle contained in the recorded witness. Coordinates have a top-left origin with exclusive right and bottom edges. The six comparisons use exactly the same frame. The announced preference is the nominal one. No search for a more convenient rival after a failed certificate. Primary tolerance is zero gray levels inside the displayed region. A second pass allows every disclosed pixel an independent deviation of four levels in either direction clipped to [0,255]. All other pixels remain arbitrary.
+
+## Evidence to collect
+
+- Use all 1,402 controlled fields of the six publication series with the verifier settings of the main study, producing detailed records for this pass. No reference strings enter the fit. Include both flagged and unflagged fields. Count missing pairs, unstable or tied pairs, resource exclusions (more than 16,384 comparison pixels or either dimension over 512), and each kind of certificate failure. Report denominators.
+- On every eligible pair, compare the whole registered comparison region, the smallest nominal-only sufficient rectangle, a rectangle around the strongest nominal pixels accounting for 90% of absolute signed contributions (descending order, row-major ties), the exact six-vertex optimum and the continuous upper bound. Test the first three for genuine reversals at a vertex using worst-case completion. Count failures under the sufficient continuous test separately.
+- Report certificate rate, percentage with exact area proved, median and interquartile range of certified area relative to the recorded region and supplied field, individually by family too. Count errors in the *reading preferred* on certified cases, including examples where neither candidate is correct. Also distinguish incorrect proposals on clean claims. Showing a wrong preferred reading with a valid mathematical certificate is an important negative control.
+- At zero tolerance a useful result would have a continuous certificate on ≥80% of stable eligible pairs, ≥50% of those provably optimal, and median certified area ≤50% of the recorded comparison rectangle. At least 10% of the heatmap rectangles failing the six-vertex test would be a useful warning against treating localization as proof. Report each test separately. Area cannot estimate human review effort.
+- Check tiny arrays by exhaustive rectangle and endpoint enumeration. Include ties, competing winners across probes, mixed terms with the opposite sign, and both boundary conventions. Recheck every issued zero-tolerance crop in a second implementation that uses Python's standard library only. On small cases demonstrate explicit worst completions for rejected rectangles. Publish a replay command and the frozen code identity.
+
+## Precedents
+
+[Deletion and pinning for linear classifiers](https://proceedings.neurips.cc/paper/2020/file/eccd2a86bae4728b38627162ba297828-Paper.pdf), [minimum explanations involving two affine inequalities](https://arxiv.org/abs/2603.14096) and [positivity certificates on simplices](https://doi.org/10.1016/j.cam.2022.114430) inform this construction. The intended contribution is a testable combination for local transcription comparisons, with an explicit gap between necessary and sufficient crop sizes. No priority claim.
