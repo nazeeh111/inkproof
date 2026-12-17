@@ -55,6 +55,7 @@ def compare(source, box, pair: Pair, paper, *, detail=True):
     direction = int(np.sign(stats["gap"]))
     scale = float(stats["gap"] / max(1, stats["separation"]))
     probes = [("nominal", stats["gap"])]
+    thresholds = {"nominal": stats["flip_pixels"]}
     for dx, dy in ((0.5, 0), (-0.5, 0), (0, 0.5), (0, -0.5), (0, 0)):
         if dx or dy:
             a, b = (_shift(im, dx, dy, paper) for im in (crop_a, r))
@@ -65,6 +66,11 @@ def compare(source, box, pair: Pair, paper, *, detail=True):
         xx = src.astype(np.int32)
         gap = int(((xx - a) ** 2 - (xx - b) ** 2).sum())
         probes.append((label, gap))
+        if detail:
+            # For a common unknown nuisance state, one counterexample is
+            # enough to invalidate uniform preference. The union of finite
+            # pairwise attack sets has distance equal to their minimum.
+            thresholds[label] = _sparse_limit(xx, a, b, direction, gap)
     out = {
         "box": region,
         "labels": [pair.a, pair.b],
@@ -78,5 +84,23 @@ def compare(source, box, pair: Pair, paper, *, detail=True):
         "flip_side": stats["flip_patch"]["side"] if stats["flip_patch"] else 0,
     }
     if detail:
+        smallest = min(thresholds, key=thresholds.get)
+        out["envelope"] = {
+            "lower_gap": min(v for _, v in probes),
+            "upper_gap": max(v for _, v in probes),
+            "first_failure": smallest,
+            "uniform_flip_pixels": thresholds[smallest],
+            "by_probe": thresholds,
+        }
         out["witness"] = make_witness(src, crop_a, r, box=region, labels=(pair.a, pair.b))
     return out
+
+
+def _sparse_limit(src, a, b, direction, gap):
+    """First number of replacements for which one shared probe can fail."""
+    if direction * gap <= 0:
+        return 0
+    slope = 2 * direction * (b.astype(np.int32) - a)
+    capacity = np.maximum(slope * src, slope * (src - 255))
+    total = np.sort(capacity.ravel())[::-1].cumsum(dtype=np.int64)
+    return int(np.searchsorted(total, abs(gap))) + 1

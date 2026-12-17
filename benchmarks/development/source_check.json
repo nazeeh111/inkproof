@@ -1,0 +1,50 @@
+{
+  "alignable": {
+    "atlas_available": 66,
+    "atlas_preferred": 12,
+    "atlas_stable": 0,
+    "mixture_available": 64,
+    "mixture_preferred": 55,
+    "mixture_stable": 8,
+    "n": 66,
+    "source_available": 64,
+    "source_preferred": 52,
+    "source_stable": 32
+  },
+  "all": {
+    "atlas_available": 92,
+    "atlas_preferred": 22,
+    "atlas_stable": 2,
+    "mixture_available": 90,
+    "mixture_preferred": 65,
+    "mixture_stable": 9,
+    "n": 92,
+    "source_available": 90,
+    "source_preferred": 63,
+    "source_stable": 35
+  },
+  "corrected": {
+    "atlas_available": 65,
+    "atlas_preferred": 12,
+    "atlas_stable": 0,
+    "mixture_available": 63,
+    "mixture_preferred": 55,
+    "mixture_stable": 8,
+    "n": 65,
+    "source_available": 63,
+    "source_preferred": 52,
+    "source_stable": 32
+  },
+  "still_wrong": {
+    "atlas_available": 1,
+    "atlas_preferred": 0,
+    "atlas_stable": 0,
+    "mixture_available": 1,
+    "mixture_preferred": 0,
+    "mixture_stable": 0,
+    "n": 1,
+    "source_available": 1,
+    "source_preferred": 0,
+    "source_stable": 0
+  }
+}

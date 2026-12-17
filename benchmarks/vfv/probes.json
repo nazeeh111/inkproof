@@ -1,0 +1,249 @@
+[
+  {
+    "anomaly": 0.19134691298514528,
+    "export_anomaly": 0.09807471682059943,
+    "metrics": {
+      "projection_similarity": 0.9719399534213552,
+      "hu_similarity": 0.999998122840843,
+      "jaccard_similarity": 0.7082152974504249,
+      "chamfer_similarity": 0.9090908765792847,
+      "black_pixel_similarity": 0.9203821656050956
+    },
+    "fit": {
+      "typeface": "Tinos",
+      "fontsize": 35,
+      "degradation_threshold": 0
+    },
+    "empty": false,
+    "id": "r3c2",
+    "text": "147"
+  },
+  {
+    "anomaly": 0.19134691298514528,
+    "export_anomaly": 0.09807471682059943,
+    "metrics": {
+      "projection_similarity": 0.9719399534213552,
+      "hu_similarity": 0.999998122840843,
+      "jaccard_similarity": 0.7082152974504249,
+      "chamfer_similarity": 0.9090908765792847,
+      "black_pixel_similarity": 0.9203821656050956
+    },
+    "fit": {
+      "typeface": "Tinos",
+      "fontsize": 35,
+      "degradation_threshold": 0
+    },
+    "empty": false,
+    "id": "r5c2",
+    "text": "147"
+  },
+  {
+    "anomaly": 0.33393877065243505,
+    "export_anomaly": 0.14732782135445976,
+    "metrics": {
+      "projection_similarity": 0.9727640641387976,
+      "hu_similarity": 0.9999968617432542,
+      "jaccard_similarity": 0.46632124352331605,
+      "chamfer_similarity": 0.865801215171814,
+      "black_pixel_similarity": 0.9584775086505191
+    },
+    "fit": {
+      "typeface": "Tinos",
+      "fontsize": 33,
+      "degradation_threshold": 0
+    },
+    "empty": false,
+    "id": "r3c2",
+    "text": ".147"
+  },
+  {
+    "anomaly": 0.5685997085996193,
+    "export_anomaly": 0.2396128450567364,
+    "metrics": {
+      "projection_similarity": 0.9460106524756614,
+      "hu_similarity": 0.999997391673572,
+      "jaccard_similarity": 0.1485148514851485,
+      "chamfer_similarity": 0.7142857313156128,
+      "black_pixel_similarity": 0.993127147766323
+    },
+    "fit": {
+      "typeface": "IBMPlexMono",
+      "fontsize": 31,
+      "degradation_threshold": 0
+    },
+    "empty": false,
+    "id": "r3c2",
+    "text": "167"
+  },
+  {
+    "anomaly": 0.32439540052038485,
+    "export_anomaly": 0.18762890242595842,
+    "metrics": {
+      "projection_similarity": 0.9631989019202554,
+      "hu_similarity": 0.809559188232958,
+      "jaccard_similarity": 0.47401574803149604,
+      "chamfer_similarity": 0.8771934509277344,
+      "black_pixel_similarity": 0.937888198757764
+    },
+    "fit": {
+      "typeface": "SourceSerif4",
+      "fontsize": 35,
+      "degradation_threshold": 0
+    },
+    "empty": false,
+    "id": "r1c1",
+    "text": "15.92"
+  },
+  {
+    "anomaly": 0.630876031968411,
+    "export_anomaly": 0.3028197592133314,
+    "metrics": {
+      "projection_similarity": 0.8487153062640407,
+      "hu_similarity": 0.9999832577733714,
+      "jaccard_similarity": 0.12836438923395446,
+      "chamfer_similarity": 0.6098835468292236,
+      "black_pixel_similarity": 0.8989547038327527
+    },
+    "fit": {
+      "typeface": "Cousine",
+      "fontsize": 17,
+      "degradation_threshold": 1
+    },
+    "empty": false,
+    "id": "nics-01-r01c01",
+    "text": "4,144"
+  },
+  {
+    "anomaly": 0.5156750894544131,
+    "export_anomaly": 0.2804705422512811,
+    "metrics": {
+      "projection_similarity": 0.8750136761958531,
+      "hu_similarity": 0.8043713883557928,
+      "jaccard_similarity": 0.2543640897755611,
+      "chamfer_similarity": 0.7142857313156128,
+      "black_pixel_similarity": 0.9496124031007752
+    },
+    "fit": {
+      "typeface": "IBMPlexSans",
+      "fontsize": 21,
+      "degradation_threshold": 0
+    },
+    "empty": false,
+    "id": "nics-01-r01c01",
+    "text": "04,144"
+  },
+  {
+    "anomaly": 0.523603243699687,
+    "export_anomaly": 0.24539700225377314,
+    "metrics": {
+      "projection_similarity": 0.9113898823060054,
+      "hu_similarity": 0.9999996849925938,
+      "jaccard_similarity": 0.28598848368522073,
+      "chamfer_similarity": 0.6668050289154053,
+      "black_pixel_similarity": 0.9088319088319088
+    },
+    "fit": {
+      "typeface": "Tinos-Bold",
+      "fontsize": 21,
+      "degradation_threshold": 0
+    },
+    "empty": false,
+    "id": "nics-01-r01c02",
+    "text": "19,784"
+  },
+  {
+    "anomaly": 0.6205128072673439,
+    "export_anomaly": 0.2839772016733353,
+    "metrics": {
+      "projection_similarity": 0.8269350585705455,
+      "hu_similarity": 0.9998702699770694,
+      "jaccard_similarity": 0.20341880341880342,
+      "chamfer_similarity": 0.5555555820465088,
+      "black_pixel_similarity": 0.9943342776203966
+    },
+    "fit": {
+      "typeface": "IBMPlexSans",
+      "fontsize": 13,
+      "degradation_threshold": 1
+    },
+    "empty": false,
+    "id": "nics-01-r01c02",
+    "text": "019,784"
+  },
+  {
+    "anomaly": 0.5433487847713057,
+    "export_anomaly": 0.24885841872714543,
+    "metrics": {
+      "projection_similarity": 0.8477753019651457,
+      "hu_similarity": 0.9999777675246262,
+      "jaccard_similarity": 0.20907617504051865,
+      "chamfer_similarity": 0.7042262554168701,
+      "black_pixel_similarity": 0.9946524064171123
+    },
+    "fit": {
+      "typeface": "IBMPlexMono",
+      "fontsize": 15,
+      "degradation_threshold": 1
+    },
+    "empty": false,
+    "id": "nics-01-r01c03",
+    "text": "16,082"
+  },
+  {
+    "anomaly": 0.5097628027149929,
+    "export_anomaly": 0.2459246120364753,
+    "metrics": {
+      "projection_similarity": 0.8889180042032727,
+      "hu_similarity": 0.9999150223277588,
+      "jaccard_similarity": 0.21124361158432708,
+      "chamfer_similarity": 0.7692307829856873,
+      "black_pixel_similarity": 0.9010695187165776
+    },
+    "fit": {
+      "typeface": "Tinos-Bold",
+      "fontsize": 19,
+      "degradation_threshold": 0
+    },
+    "empty": false,
+    "id": "nics-01-r01c03",
+    "text": "016,082"
+  },
+  {
+    "anomaly": 0.3911571787617312,
+    "export_anomaly": 0.3452679326894158,
+    "metrics": {
+      "projection_similarity": 0.8405288849271049,
+      "hu_similarity": 0.4249052686087378,
+      "jaccard_similarity": 0.3695090439276486,
+      "chamfer_similarity": 0.8481765985488892,
+      "black_pixel_similarity": 0.7905405405405406
+    },
+    "fit": {
+      "typeface": "Arimo",
+      "fontsize": 19,
+      "degradation_threshold": 1
+    },
+    "empty": false,
+    "id": "nics-01-r01c04",
+    "text": "932"
+  },
+  {
+    "anomaly": 0.5574346109850323,
+    "export_anomaly": 0.2678449570743875,
+    "metrics": {
+      "projection_similarity": 0.7841685800528664,
+      "hu_similarity": 0.999950432816447,
+      "jaccard_similarity": 0.18090452261306533,
+      "chamfer_similarity": 0.7042262554168701,
+      "black_pixel_similarity": 0.9915254237288136
+    },
+    "fit": {
+      "typeface": "Arimo",
+      "fontsize": 13,
+      "degradation_threshold": 1
+    },
+    "empty": false,
+    "id": "nics-01-r01c04",
+    "text": "0932"
+  }
+]

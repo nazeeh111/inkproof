@@ -172,6 +172,7 @@ async function selectItem(f,reset=false){
   selected=lookup(f);
   if(changed||reset){fitMode=true;zoom=1;imageData=null;}
   resetAlign();edit(false);
+  if(matchMedia('(max-width:800px)').matches && scrollY>40)window.scrollTo(0,0);
   for(const el of $('queue').querySelectorAll('[data-key]'))el.setAttribute('aria-current',el.dataset.key===f.key);
   scrollToRow();
   const idx=report.pages.indexOf(page);
@@ -311,7 +312,7 @@ function gainImage(){
   ctx.drawImage(tile,p.rec.box[0]-focus.box[0],p.rec.box[1]-focus.box[1]);
   return result;
 }
-function lensCanvas(target,large=false){
+function lensCanvas(target){
   if(!chosen)return;
   const {source,rasters}=chosen;
   const rect=target.getBoundingClientRect();
@@ -387,7 +388,7 @@ function lead(f){
 function renderEvidence(){
   const f=focus,e=f.evidence,cmp=e.comparison,r=displayed(f),example=report.example;
   const engines=example?.engines?.filter(o=>o.predictions[f.ids[0]])||[];
-  const s=status(f),name=escapeLabel(label(f));
+  const s=status(f),name=esc(label(f));
   const target=example?.target===f.ids[0],control=example?.control===f.ids[0];
   const caption=target?'A faint mark precedes the 1. If it is a decimal, the extracted delay is 1,000 times too large.':
     control?'This delay has the same three digits as A3, without the leading mark.':f.reason;
@@ -410,7 +411,7 @@ function renderEvidence(){
   if(cmp?.witness){
     const stat=cmp.witness.metrics;
     const verdict=stat.gap>0?'Alternative':stat.gap<0?'Extracted':'Tie';
-    body+=`<section><h3>Pixel comparison</h3>${fact('Closer fit',verdict)}${fact('Stable under shifts and blur',cmp.stable?'Yes':'No')}${fact('Pixels to erase the lead',stat.flip_pixels)}
+    body+=`<section><h3>Pixel comparison</h3>${fact('Closer fit',verdict)}${fact('Stable under shifts and blur',cmp.stable?'Yes':'No')}${fact('Pixel changes to tie or reverse',stat.flip_pixels)}
       <button class="comparelink" id="sensitivity">Test the pixel evidence ${icon('right')}</button></section>`;
   }
   if(e.ranking?.length>1){
@@ -426,6 +427,7 @@ function renderEvidence(){
       for(const ref of refs)models+=`<button class="outline" data-reference="${esc(reviewKey(ref.page,ref.id))}">p${esc(ref.page)} · ${esc(ref.id)} [${esc(ref.mark+1)}]</button>`;
       models+='</div>';
     }
+    if(cmp.envelope)models+=fact('Fewest changes across all probes',cmp.envelope.uniform_flip_pixels)+fact('Most sensitive setting',cmp.envelope.first_failure);
     if(cmp.probes)models+='<p class="small">Signed squared-error gaps. Positive values favor the alternative.</p>'+Object.entries(cmp.probes).map(([n,v])=>fact(n,String(v))).join('');
     body+=accordion('Reconstruction details',models);
   }
@@ -441,7 +443,7 @@ function renderEvidence(){
   $('reviewNote').textContent=f.text===undefined||f.kind==='region'?'Layout evidence is read-only.':
     r?'Decision recorded · Undo available':'Edits stay in memory until you export.';
 }
-function escapeLabel(value){return esc(value);}
+
 function pickReading(idx){
   reading=idx;lens='overlay';
   for(const el of document.querySelectorAll('[data-reading]'))el.setAttribute('aria-pressed',Number(el.dataset.reading)===idx);
@@ -526,7 +528,8 @@ function sensitivity(){
    <label for="nChanges" id="changeLabel"></label><input id="nChanges" min="0" max="${Math.min(list.length,minimum+2)}" value="0" type="range">
    <div class="line"><output id="reGap" aria-live="polite"></output><button class="outline" id="flip">Show minimum change</button></div>
    <div class="group">${fact('Fewest changes to tie or reverse',minimum)}${fact('Smallest square that could do it',stat.flip_patch?stat.flip_patch.side+' × '+stat.flip_patch.side+' px':'Tie')}${fact('Fewest pixels to hold fixed to preserve the lead',stat.pin_pixels)}</div>
-   <p class="small">This is a sensitivity test of one fixed pair. It keeps the crop, registration and type unchanged. It cannot certify the full algorithm or the truth of the text.</p>`,true);
+   ${focus.evidence.comparison.envelope ? fact('Fewest changes to break agreement across the six tested settings',focus.evidence.comparison.envelope.uniform_flip_pixels) : ''}
+   <p class="small">This test uses the unshifted pair of images. It keeps the crop, registration and type unchanged. It cannot certify the full algorithm or the truth of the text.</p>`,true);
   function update(){
     const k=+$('nChanges').value,t=p.x.slice();
     for(const item of list.slice(0,k))t[item.i]=item.value;
@@ -642,7 +645,7 @@ $('align').onclick=()=>{$('adjust').hidden=!$('adjust').hidden;sizePage();};
 $('resetAlign').onclick=()=>{resetAlign();updateLens();sizePage();};
 $('enlarge').onclick=()=>{
   modal('Magnified evidence','<canvas id="huge" style="width:100%;height:min(50dvh,380px)"></canvas><p class="small">Blue brackets mark the region where the candidate images differ, with a small margin.</p>',true);
-  lensCanvas($('huge'),true);
+  lensCanvas($('huge'));
 };
 $('evidence').onclick=e=>{
   const choice=e.target.closest('[data-reading]'),ref=e.target.closest('[data-reference]');

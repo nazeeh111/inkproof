@@ -2,6 +2,7 @@
 
 from __future__ import annotations
 
+import hashlib
 from dataclasses import dataclass
 
 import cv2
@@ -21,6 +22,7 @@ class Mark:
     kind: str
     fragile: bool = False
     faint: bool = False
+    fingerprint: bytes = b""
 
 
 @dataclass
@@ -153,34 +155,16 @@ def segment(gray: np.ndarray) -> Strip:
                 kind = "·"
             else:
                 kind = "?"
-        elif hh <= 1.015 * height and ww >= 0.74 * hh and ww >= height * 0.46:
-            mid_y, mid_x = hh // 2, ww // 2
-            cross = min(
-                np.max(cut[max(mid_y - 1, 0) : mid_y + 2].mean(1)),
-                np.max(cut[:, max(mid_x - 1, 0) : mid_x + 2].mean(0)),
-            )
-            corner = max(1, round(hh * 0.24))
-            corners = np.array(
-                [
-                    cut[:corner, :corner],
-                    cut[:corner, -corner:],
-                    cut[-corner:, :corner],
-                    cut[-corner:, -corner:],
-                ]
-            )
-            kind = (
-                "+"
-                if cross > 0.59
-                and corners.mean() < 0.22
-                and abs(float(cut[:, :mid_x].sum() - cut[:, mid_x + 1 :].sum())) < 0.27 * cut.sum()
-                else "digit"
-            )
         else:
-            kind = "digit"
+            kind = "+" if plus_shape(cut, height) else "digit"
         marks.append(Mark((x0, y0, x1, y1), stretch(cut, PW, PH), ww / hh, hh, kind, fragile))
     faint = _faint_marks(ink, marks, height, baseline)
     if faint:
         marks = sorted(marks + faint, key=lambda m: m.rect[0])
+    for mark in marks:
+        x0, y0, x1, y1 = mark.rect
+        patch = gray[y0:y1, x0:x1]
+        mark.fingerprint = hashlib.sha256(str(patch.shape).encode() + patch.tobytes()).digest()
     return Strip(ink, paper, dark, marks, height, tuple(sorted(set(warnings))))
 
 
@@ -253,3 +237,16 @@ def _faint_marks(ink, marks, height, baseline):
             continue
         out.append(Mark((x, y, x + w, y + h), stretch(local, PW, PH), w / h, h, kind, False, True))
     return out
+
+
+def plus_shape(cut, height):
+    """Check both crossing strokes and leave tall fours to the digit model."""
+    h, w = cut.shape
+    if not (0.49 * height <= h <= 0.80 * height and 0.70 * h <= w <= 1.4 * h):
+        return False
+    cx = cut[:, int(w * 0.36) : max(int(w * 0.36) + 1, round(w * 0.64))]
+    cy = cut[int(h * 0.36) : max(int(h * 0.36) + 1, round(h * 0.64)), :]
+    beams = min(cx.mean(0).max(), cy.mean(1).max())
+    k = max(1, round(min(w, h) * 0.23))
+    corners = (cut[:k, :k], cut[-k:, :k], cut[:k, -k:], cut[-k:, -k:])
+    return bool(beams > 0.6 and sum(v.mean() for v in corners) / 4 < 0.26)

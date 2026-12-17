@@ -1,0 +1,22 @@
+{
+  "arch": "arm64",
+  "catalog_sha256": "0a7c3c9fc7e44d32ab49105d38e791969cf0025d05f78f3abbe6953bd1bfdbd9",
+  "field_sha256": "d0cacec1b975a4e98413b58cdf4325bafaea6934c512a36f3f69e4c3ef9ea864",
+  "full_render": true,
+  "inkproof": "0.1.0",
+  "max_rss_mib": 104.0,
+  "natural": true,
+  "numpy": "2.5.5",
+  "opencv": "5.1.0",
+  "pillow": "13.0.0",
+  "platform": "Darwin",
+  "python": "3.12.13",
+  "rows": 375,
+  "timing": {
+    "nics-01": {
+      "cpu_s": 0.6533660000000001,
+      "n": 125,
+      "wall_s": 26.21242783400521
+    }
+  }
+}

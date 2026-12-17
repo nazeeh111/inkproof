@@ -2,6 +2,8 @@
 
 **Check a transcription against the page that produced it.** InkProof is a local review tool for printed numbers, short text and document layout. It compares competing readings against the same image and lets you inspect the pixels that change the result.
 
+[**Open the interactive demo**](https://nazeeh111.github.io/inkproof/) · [Review the study design](benchmarks/STUDY.md) · [Explore the source evidence](benchmarks/extractors/README.md)
+
 ## Two recognizers. One missing point.
 
 In a [controlled laboratory worksheet](benchmarks/extractors/relay/relay.png), PP-OCRv6 and Tesseract both read **147** at A3 and B1. The two crops differ by just 46 pixels. The heading says milliseconds. A point before the 1 makes A3 a thousand times smaller than B1.
@@ -77,5 +79,7 @@ python -m pip install -e '.[dev]'
 python -m pytest
 python benchmarks/corpus/audit.py
 ```
+
+The [CORD receipt test](benchmarks/receipts/README.md) has separate human annotation provenance and [CC BY 4.0 credits](benchmarks/receipts/NOTICE.md).
 
 Code is [Apache-2.0](LICENSE). [Packaged typefaces](docs/fonts.md) and [source pages](benchmarks/corpus/README.md#reuse) retain their own licenses and credits.

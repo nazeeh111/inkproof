@@ -1,0 +1,700 @@
+{
+  "summary": {
+    "Tinos": {
+      "fields": 96,
+      "positions": 333,
+      "true_positive_marks": 47,
+      "old_missed": 8,
+      "new_missed": 0,
+      "old_false": 1,
+      "new_false": 0,
+      "unaligned": 1
+    },
+    "Arimo": {
+      "fields": 96,
+      "positions": 336,
+      "true_positive_marks": 48,
+      "old_missed": 11,
+      "new_missed": 0,
+      "old_false": 1,
+      "new_false": 0
+    },
+    "Tinos-Bold": {
+      "fields": 96,
+      "positions": 336,
+      "true_positive_marks": 48,
+      "old_missed": 11,
+      "new_missed": 0,
+      "old_false": 0,
+      "new_false": 0
+    },
+    "Cousine": {
+      "fields": 96,
+      "positions": 336,
+      "true_positive_marks": 48,
+      "old_missed": 11,
+      "new_missed": 2,
+      "old_false": 0,
+      "new_false": 0
+    },
+    "IBMPlexSans": {
+      "fields": 96,
+      "positions": 336,
+      "true_positive_marks": 48,
+      "old_missed": 3,
+      "new_missed": 0,
+      "old_false": 0,
+      "new_false": 0
+    },
+    "IBMPlexMono": {
+      "fields": 96,
+      "positions": 336,
+      "true_positive_marks": 48,
+      "old_missed": 2,
+      "new_missed": 0,
+      "old_false": 0,
+      "new_false": 0
+    },
+    "SourceSerif4": {
+      "fields": 96,
+      "positions": 336,
+      "true_positive_marks": 48,
+      "old_missed": 14,
+      "new_missed": 0,
+      "old_false": 0,
+      "new_false": 0
+    }
+  },
+  "mismatch": [
+    {
+      "face": "Tinos",
+      "cap": 11,
+      "text": "44.4",
+      "truth": "4",
+      "new": false,
+      "old": true,
+      "height": 1.0,
+      "aspect": 0.8
+    },
+    {
+      "face": "Tinos",
+      "cap": 14,
+      "text": "9+80",
+      "truth": "+",
+      "new": true,
+      "old": false,
+      "height": 0.6,
+      "aspect": 1.1111111111111112
+    },
+    {
+      "face": "Tinos",
+      "cap": 17,
+      "text": "9+80",
+      "truth": "+",
+      "new": true,
+      "old": false,
+      "height": 0.6470588235294118,
+      "aspect": 1.0909090909090908
+    },
+    {
+      "face": "Tinos",
+      "cap": 17,
+      "text": "+46",
+      "truth": "+",
+      "new": true,
+      "old": false,
+      "height": 0.6470588235294118,
+      "aspect": 1.0909090909090908
+    },
+    {
+      "face": "Tinos",
+      "cap": 17,
+      "text": "9+80",
+      "truth": "+",
+      "new": true,
+      "old": false,
+      "height": 0.6470588235294118,
+      "aspect": 1.0909090909090908
+    },
+    {
+      "face": "Tinos",
+      "cap": 20,
+      "text": "+46",
+      "truth": "+",
+      "new": true,
+      "old": false,
+      "height": 0.65,
+      "aspect": 1.0769230769230769
+    },
+    {
+      "face": "Tinos",
+      "cap": 20,
+      "text": "9+80",
+      "truth": "+",
+      "new": true,
+      "old": false,
+      "height": 0.6190476190476191,
+      "aspect": 1.0769230769230769
+    },
+    {
+      "face": "Tinos",
+      "cap": 20,
+      "text": "+46",
+      "truth": "+",
+      "new": true,
+      "old": false,
+      "height": 0.7,
+      "aspect": 1.0
+    },
+    {
+      "face": "Tinos",
+      "cap": 20,
+      "text": "9+80",
+      "truth": "+",
+      "new": true,
+      "old": false,
+      "height": 0.6666666666666666,
+      "aspect": 1.0
+    },
+    {
+      "face": "Arimo",
+      "cap": 11,
+      "text": "9+80",
+      "truth": "+",
+      "new": true,
+      "old": false,
+      "height": 0.6363636363636364,
+      "aspect": 1.1428571428571428
+    },
+    {
+      "face": "Arimo",
+      "cap": 11,
+      "text": "44.4",
+      "truth": "4",
+      "new": false,
+      "old": true,
+      "height": 1.0,
+      "aspect": 0.8
+    },
+    {
+      "face": "Arimo",
+      "cap": 14,
+      "text": "+46",
+      "truth": "+",
+      "new": true,
+      "old": false,
+      "height": 0.7142857142857143,
+      "aspect": 1.0
+    },
+    {
+      "face": "Arimo",
+      "cap": 14,
+      "text": "9+80",
+      "truth": "+",
+      "new": true,
+      "old": false,
+      "height": 0.7142857142857143,
+      "aspect": 1.0
+    },
+    {
+      "face": "Arimo",
+      "cap": 17,
+      "text": "9+80",
+      "truth": "+",
+      "new": true,
+      "old": false,
+      "height": 0.6666666666666666,
+      "aspect": 1.0
+    },
+    {
+      "face": "Arimo",
+      "cap": 17,
+      "text": "+46",
+      "truth": "+",
+      "new": true,
+      "old": false,
+      "height": 0.6470588235294118,
+      "aspect": 1.0909090909090908
+    },
+    {
+      "face": "Arimo",
+      "cap": 20,
+      "text": "+46",
+      "truth": "+",
+      "new": true,
+      "old": false,
+      "height": 0.7,
+      "aspect": 1.0
+    },
+    {
+      "face": "Arimo",
+      "cap": 20,
+      "text": "+46",
+      "truth": "+",
+      "new": true,
+      "old": false,
+      "height": 0.7,
+      "aspect": 1.0
+    },
+    {
+      "face": "Arimo",
+      "cap": 20,
+      "text": "9+80",
+      "truth": "+",
+      "new": true,
+      "old": false,
+      "height": 0.6666666666666666,
+      "aspect": 1.0
+    },
+    {
+      "face": "Arimo",
+      "cap": 20,
+      "text": "9+80",
+      "truth": "+",
+      "new": true,
+      "old": false,
+      "height": 0.7,
+      "aspect": 1.0
+    },
+    {
+      "face": "Arimo",
+      "cap": 32,
+      "text": "+46",
+      "truth": "+",
+      "new": true,
+      "old": false,
+      "height": 0.7096774193548387,
+      "aspect": 1.0
+    },
+    {
+      "face": "Arimo",
+      "cap": 32,
+      "text": "9+80",
+      "truth": "+",
+      "new": true,
+      "old": false,
+      "height": 0.6875,
+      "aspect": 1.0
+    },
+    {
+      "face": "Tinos-Bold",
+      "cap": 11,
+      "text": "9+80",
+      "truth": "+",
+      "new": true,
+      "old": false,
+      "height": 0.6363636363636364,
+      "aspect": 1.1428571428571428
+    },
+    {
+      "face": "Tinos-Bold",
+      "cap": 11,
+      "text": "+46",
+      "truth": "+",
+      "new": true,
+      "old": false,
+      "height": 0.6363636363636364,
+      "aspect": 1.1428571428571428
+    },
+    {
+      "face": "Tinos-Bold",
+      "cap": 14,
+      "text": "+46",
+      "truth": "+",
+      "new": true,
+      "old": false,
+      "height": 0.7142857142857143,
+      "aspect": 1.0
+    },
+    {
+      "face": "Tinos-Bold",
+      "cap": 14,
+      "text": "9+80",
+      "truth": "+",
+      "new": true,
+      "old": false,
+      "height": 0.7142857142857143,
+      "aspect": 1.0
+    },
+    {
+      "face": "Tinos-Bold",
+      "cap": 14,
+      "text": "+46",
+      "truth": "+",
+      "new": true,
+      "old": false,
+      "height": 0.7142857142857143,
+      "aspect": 1.0
+    },
+    {
+      "face": "Tinos-Bold",
+      "cap": 17,
+      "text": "+46",
+      "truth": "+",
+      "new": true,
+      "old": false,
+      "height": 0.7058823529411765,
+      "aspect": 1.0
+    },
+    {
+      "face": "Tinos-Bold",
+      "cap": 17,
+      "text": "9+80",
+      "truth": "+",
+      "new": true,
+      "old": false,
+      "height": 0.6470588235294118,
+      "aspect": 1.0909090909090908
+    },
+    {
+      "face": "Tinos-Bold",
+      "cap": 20,
+      "text": "+46",
+      "truth": "+",
+      "new": true,
+      "old": false,
+      "height": 0.7,
+      "aspect": 1.0
+    },
+    {
+      "face": "Tinos-Bold",
+      "cap": 20,
+      "text": "9+80",
+      "truth": "+",
+      "new": true,
+      "old": false,
+      "height": 0.7,
+      "aspect": 1.0
+    },
+    {
+      "face": "Tinos-Bold",
+      "cap": 20,
+      "text": "+46",
+      "truth": "+",
+      "new": true,
+      "old": false,
+      "height": 0.75,
+      "aspect": 0.9333333333333333
+    },
+    {
+      "face": "Tinos-Bold",
+      "cap": 20,
+      "text": "9+80",
+      "truth": "+",
+      "new": true,
+      "old": false,
+      "height": 0.7142857142857143,
+      "aspect": 0.9333333333333333
+    },
+    {
+      "face": "Cousine",
+      "cap": 11,
+      "text": "+46",
+      "truth": "+",
+      "new": true,
+      "old": false,
+      "height": 0.7272727272727273,
+      "aspect": 1.0
+    },
+    {
+      "face": "Cousine",
+      "cap": 11,
+      "text": "9+80",
+      "truth": "+",
+      "new": true,
+      "old": false,
+      "height": 0.7272727272727273,
+      "aspect": 1.0
+    },
+    {
+      "face": "Cousine",
+      "cap": 11,
+      "text": "9+80",
+      "truth": "+",
+      "new": true,
+      "old": false,
+      "height": 0.6666666666666666,
+      "aspect": 1.0
+    },
+    {
+      "face": "Cousine",
+      "cap": 11,
+      "text": "+46",
+      "truth": "+",
+      "new": false,
+      "old": false,
+      "height": 0.8181818181818182,
+      "aspect": 0.8888888888888888
+    },
+    {
+      "face": "Cousine",
+      "cap": 11,
+      "text": "9+80",
+      "truth": "+",
+      "new": false,
+      "old": true,
+      "height": 0.8181818181818182,
+      "aspect": 0.8888888888888888
+    },
+    {
+      "face": "Cousine",
+      "cap": 14,
+      "text": "9+80",
+      "truth": "+",
+      "new": true,
+      "old": false,
+      "height": 0.7142857142857143,
+      "aspect": 1.0
+    },
+    {
+      "face": "Cousine",
+      "cap": 14,
+      "text": "9+80",
+      "truth": "+",
+      "new": true,
+      "old": false,
+      "height": 0.6666666666666666,
+      "aspect": 1.0
+    },
+    {
+      "face": "Cousine",
+      "cap": 14,
+      "text": "+46",
+      "truth": "+",
+      "new": true,
+      "old": false,
+      "height": 0.7857142857142857,
+      "aspect": 0.9090909090909091
+    },
+    {
+      "face": "Cousine",
+      "cap": 14,
+      "text": "+46",
+      "truth": "+",
+      "new": true,
+      "old": false,
+      "height": 0.7142857142857143,
+      "aspect": 1.0
+    },
+    {
+      "face": "Cousine",
+      "cap": 17,
+      "text": "9+80",
+      "truth": "+",
+      "new": true,
+      "old": false,
+      "height": 0.7058823529411765,
+      "aspect": 1.0
+    },
+    {
+      "face": "Cousine",
+      "cap": 17,
+      "text": "+46",
+      "truth": "+",
+      "new": true,
+      "old": false,
+      "height": 0.7058823529411765,
+      "aspect": 1.0
+    },
+    {
+      "face": "Cousine",
+      "cap": 20,
+      "text": "9+80",
+      "truth": "+",
+      "new": true,
+      "old": false,
+      "height": 0.7142857142857143,
+      "aspect": 0.9333333333333333
+    },
+    {
+      "face": "IBMPlexSans",
+      "cap": 11,
+      "text": "9+80",
+      "truth": "+",
+      "new": true,
+      "old": false,
+      "height": 0.7272727272727273,
+      "aspect": 0.75
+    },
+    {
+      "face": "IBMPlexSans",
+      "cap": 14,
+      "text": "+46",
+      "truth": "+",
+      "new": true,
+      "old": false,
+      "height": 0.6428571428571429,
+      "aspect": 0.8888888888888888
+    },
+    {
+      "face": "IBMPlexSans",
+      "cap": 14,
+      "text": "9+80",
+      "truth": "+",
+      "new": true,
+      "old": false,
+      "height": 0.6428571428571429,
+      "aspect": 0.8888888888888888
+    },
+    {
+      "face": "IBMPlexMono",
+      "cap": 24,
+      "text": "9+80",
+      "truth": "+",
+      "new": true,
+      "old": false,
+      "height": 0.6666666666666666,
+      "aspect": 1.0
+    },
+    {
+      "face": "IBMPlexMono",
+      "cap": 24,
+      "text": "+46",
+      "truth": "+",
+      "new": true,
+      "old": false,
+      "height": 0.6956521739130435,
+      "aspect": 1.0
+    },
+    {
+      "face": "SourceSerif4",
+      "cap": 11,
+      "text": "+46",
+      "truth": "+",
+      "new": true,
+      "old": false,
+      "height": 0.7272727272727273,
+      "aspect": 1.125
+    },
+    {
+      "face": "SourceSerif4",
+      "cap": 11,
+      "text": "9+80",
+      "truth": "+",
+      "new": true,
+      "old": false,
+      "height": 0.6666666666666666,
+      "aspect": 1.0
+    },
+    {
+      "face": "SourceSerif4",
+      "cap": 11,
+      "text": "+46",
+      "truth": "+",
+      "new": true,
+      "old": false,
+      "height": 0.6363636363636364,
+      "aspect": 1.1428571428571428
+    },
+    {
+      "face": "SourceSerif4",
+      "cap": 14,
+      "text": "+46",
+      "truth": "+",
+      "new": true,
+      "old": false,
+      "height": 0.7857142857142857,
+      "aspect": 0.9090909090909091
+    },
+    {
+      "face": "SourceSerif4",
+      "cap": 14,
+      "text": "9+80",
+      "truth": "+",
+      "new": true,
+      "old": false,
+      "height": 0.7142857142857143,
+      "aspect": 1.0
+    },
+    {
+      "face": "SourceSerif4",
+      "cap": 14,
+      "text": "+46",
+      "truth": "+",
+      "new": true,
+      "old": false,
+      "height": 0.7692307692307693,
+      "aspect": 1.0
+    },
+    {
+      "face": "SourceSerif4",
+      "cap": 17,
+      "text": "9+80",
+      "truth": "+",
+      "new": true,
+      "old": false,
+      "height": 0.7647058823529411,
+      "aspect": 0.9230769230769231
+    },
+    {
+      "face": "SourceSerif4",
+      "cap": 20,
+      "text": "+46",
+      "truth": "+",
+      "new": true,
+      "old": false,
+      "height": 0.75,
+      "aspect": 0.9333333333333333
+    },
+    {
+      "face": "SourceSerif4",
+      "cap": 20,
+      "text": "9+80",
+      "truth": "+",
+      "new": true,
+      "old": false,
+      "height": 0.75,
+      "aspect": 0.9333333333333333
+    },
+    {
+      "face": "SourceSerif4",
+      "cap": 20,
+      "text": "9+80",
+      "truth": "+",
+      "new": true,
+      "old": false,
+      "height": 0.7142857142857143,
+      "aspect": 0.9333333333333333
+    },
+    {
+      "face": "SourceSerif4",
+      "cap": 20,
+      "text": "+46",
+      "truth": "+",
+      "new": true,
+      "old": false,
+      "height": 0.75,
+      "aspect": 0.9333333333333333
+    },
+    {
+      "face": "SourceSerif4",
+      "cap": 24,
+      "text": "+46",
+      "truth": "+",
+      "new": true,
+      "old": false,
+      "height": 0.782608695652174,
+      "aspect": 0.8888888888888888
+    },
+    {
+      "face": "SourceSerif4",
+      "cap": 32,
+      "text": "+46",
+      "truth": "+",
+      "new": true,
+      "old": false,
+      "height": 0.71875,
+      "aspect": 0.9565217391304348
+    },
+    {
+      "face": "SourceSerif4",
+      "cap": 32,
+      "text": "9+80",
+      "truth": "+",
+      "new": true,
+      "old": false,
+      "height": 0.75,
+      "aspect": 0.9166666666666666
+    }
+  ]
+}

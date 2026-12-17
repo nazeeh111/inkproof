@@ -1,0 +1,92 @@
+{
+  "arch": "arm64",
+  "catalog_sha256": "0dad7f62f6552f7a1296b5a8066dfafe54df2f709eddd446f8ddd64d07d7113e",
+  "field_sha256": "0f4466ed9b2ed6747742f3e1a38e36e42bba6391865311ba5d32d73f5a5ab895",
+  "full_render": true,
+  "inkproof": "0.1.0",
+  "max_rss_mib": 73.64,
+  "natural": false,
+  "numpy": "2.5.5",
+  "opencv": "5.1.0",
+  "pillow": "13.0.0",
+  "platform": "Darwin",
+  "python": "3.12.13",
+  "rows": 1350,
+  "timing": {
+    "synthetic-Barlow-Medium-fax": {
+      "cpu_s": 0.34758900000000015,
+      "n": 90,
+      "wall_s": 10.486275167000713
+    },
+    "synthetic-Barlow-Medium-micro": {
+      "cpu_s": 0.3169789999999999,
+      "n": 90,
+      "wall_s": 9.866942624998046
+    },
+    "synthetic-Barlow-Medium-print": {
+      "cpu_s": 0.563009,
+      "n": 90,
+      "wall_s": 16.90328287499142
+    },
+    "synthetic-CrimsonText-fax": {
+      "cpu_s": 0.3785360000000004,
+      "n": 90,
+      "wall_s": 11.302763500003493
+    },
+    "synthetic-CrimsonText-micro": {
+      "cpu_s": 0.3257870000000018,
+      "n": 90,
+      "wall_s": 7.884539334001602
+    },
+    "synthetic-CrimsonText-print": {
+      "cpu_s": 0.38315800000000166,
+      "n": 90,
+      "wall_s": 12.54757683299249
+    },
+    "synthetic-Inconsolata-fax": {
+      "cpu_s": 0.3214189999999988,
+      "n": 90,
+      "wall_s": 9.104753624997102
+    },
+    "synthetic-Inconsolata-micro": {
+      "cpu_s": 0.3289689999999936,
+      "n": 90,
+      "wall_s": 9.298131749994354
+    },
+    "synthetic-Inconsolata-print": {
+      "cpu_s": 0.38967699999999894,
+      "n": 90,
+      "wall_s": 11.878372708990355
+    },
+    "synthetic-Lato-fax": {
+      "cpu_s": 0.33844799999999964,
+      "n": 90,
+      "wall_s": 9.75238525000168
+    },
+    "synthetic-Lato-micro": {
+      "cpu_s": 0.34134500000000045,
+      "n": 90,
+      "wall_s": 10.646198125003139
+    },
+    "synthetic-Lato-print": {
+      "cpu_s": 0.4315579999999999,
+      "n": 90,
+      "wall_s": 13.763304583000718
+    },
+    "synthetic-Lora-fax": {
+      "cpu_s": 0.3389400000000009,
+      "n": 90,
+      "wall_s": 10.140293332995498
+    },
+    "synthetic-Lora-micro": {
+      "cpu_s": 0.3220199999999984,
+      "n": 90,
+      "wall_s": 9.465384249997442
+    },
+    "synthetic-Lora-print": {
+      "cpu_s": 0.36973500000000037,
+      "n": 90,
+      "wall_s": 9.903363042001729
+    }
+  }
+}

@@ -12,6 +12,7 @@ import numpy as np
 from PIL import Image
 
 from . import source as media
+from .comparison import Pair, compare
 from .witness import replay
 
 
@@ -30,6 +31,20 @@ def canonical(value):
 
 def digest(value):
     return hashlib.sha256(canonical(value)).hexdigest()
+
+
+def _reconstruction(url, width, height):
+    if not isinstance(url, str) or not url.startswith("data:image/png;base64,"):
+        raise ValueError("Missing reconstruction PNG")
+    try:
+        with Image.open(
+            io.BytesIO(base64.b64decode(url.split(",", 1)[1], validate=True)), formats=["PNG"]
+        ) as image:
+            if image.size != (width, height) or image.mode != "L" or width * height > 1_000_000:
+                raise ValueError("Reconstruction must be an original-size grayscale crop")
+            return np.asarray(image).copy()
+    except OSError as exc:
+        raise ValueError("Bad reconstruction PNG") from exc
 
 
 def _journal(report):
@@ -207,6 +222,23 @@ class Report(dict):
                     or cmp["flip_pixels"] != stats["flip_pixels"]
                 ):
                     raise ValueError("Reported sensitivity disagrees with witness")
+                layers = item["evidence"].get("rasters", [])
+                if len(layers) != 2 or item["text"] != word["text"]:
+                    raise ValueError("Witness and displayed claim do not match")
+                a, b_plane = (_reconstruction(layer, r - x, b - y) for layer in layers)
+                # Compare the entire displayed planes. Re-cropping the region
+                # also catches differences inserted outside the stored patch.
+                model = cmp["models"]
+                check = compare(
+                    gray[y:b, x:r],
+                    item["box"],
+                    Pair(word["text"], cmp["labels"][1], a, b_plane, model),
+                    model["paper"],
+                )
+                if "envelope" not in cmp and "envelope" not in self["settings"]:
+                    check.pop("envelope", None)  # early v1 receipts
+                if check != cmp:
+                    raise ValueError("Displayed rasters or stability probes disagree with witness")
                 witnesses += 1
         _journal(self)
         return {

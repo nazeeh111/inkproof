@@ -53,9 +53,9 @@ nav .dark{margin-left:8px}
 #queue{flex:1;overflow:auto;overscroll-behavior:contain;padding:0 8px 16px}
 #queue>h3{font-size:12px;font-weight:500;color:var(--muted);padding:16px 8px 6px}
 #queue>h3:first-child{padding-top:4px}
-.row{width:100%;display:grid;grid-template-columns:12px minmax(0,1fr) minmax(0,44%);gap:8px;text-align:left;padding:0 10px;height:40px;align-items:center;border-radius:6px;font-weight:400}
+.row{width:100%;display:grid;grid-template-columns:12px minmax(0,1fr) minmax(0,max-content);gap:8px;text-align:left;padding:0 10px;height:40px;align-items:center;border-radius:6px;font-weight:400}
 .row>span{overflow:hidden;white-space:nowrap;text-overflow:ellipsis}
-.row .value{font-family:var(--mono);text-align:right;font-size:13px}
+.row .value{max-width:94px;font-family:var(--mono);text-align:right;font-size:13px}
 .row[aria-current=true]{background:#e3e5e4;font-weight:600}
 .row:hover:enabled{background:#e9ebe9}
 .status{display:inline-flex;align-items:center;gap:6px;font-size:13px;font-weight:500;color:var(--muted)}
@@ -190,7 +190,7 @@ details[open] summary{margin-bottom:8px}
 }
 @media(max-width:800px){
   :root{--ctrl:40px;--pad:20px}
-  html,body{height:auto;min-height:100dvh;overflow:auto}
+  html{height:auto;min-height:100dvh;overflow:auto}body{height:auto;min-height:100dvh;overflow:visible}
   body{display:block}#bar{height:52px;position:sticky;top:0;z-index:3;background:var(--bg);padding-right:8px}
   #body{display:block;padding:0}
   main{display:flex;flex-direction:column;border-radius:0;border:0}
@@ -252,4 +252,17 @@ details[open] summary{margin-bottom:8px}
   .duo{gap:8px}
   .model.head{font-size:12px}
   #decisions button{min-height:44px}
+}
+
+@media (max-width:560px){
+  #rail .row{height:44px}
+  #detail .switch button{min-height:40px}
+  #align{min-height:44px}
+  #menu:focus-visible{outline-offset:-3px}
+  .zoom .icon{width:38px}
+  #evidence h2{font-size:20px}
+  #decide{border-top:1px solid var(--control)}
+  #inspector{display:block;overflow:visible}
+  main{overflow:visible}
+  .tools{min-height:42px}
 }

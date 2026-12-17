@@ -42,6 +42,7 @@ class Field:
     fold: int = 0
     readings: dict = field(default_factory=dict)
     face: str = FACES[0]
+    identity: int | None = None
 
 
 @dataclass
@@ -108,19 +109,59 @@ def _set_folds(fields):
         return i
 
     active = []
-    order = sorted(range(len(fields)), key=lambda i: (fields[i].page, fields[i].box))
+
+    def identity(f):
+        return f.page if f.identity is None else f.identity
+
+    order = sorted(range(len(fields)), key=lambda i: (identity(fields[i]), fields[i].box))
     for i in order:
         item = fields[i]
         x, y, r, b = item.box
-        active = [j for j in active if fields[j].page == item.page and fields[j].box[2] > x]
+        active = [
+            j for j in active if identity(fields[j]) == identity(item) and fields[j].box[2] > x
+        ]
         for j in active:
             if fields[j].box[1] < b and fields[j].box[3] > y:
                 parents[root(i)] = root(j)
         active.append(i)
+    # Hash the actual marks, never a mutable ID, claim or the blank margin.
+    # Keep overlapping crops in the same fold, independent of input order.
+    hashes = {}
     for i, f in enumerate(fields):
-        anchor = fields[root(i)]
-        token = f"{anchor.page}-{'-'.join(map(str, anchor.box))}"
-        f.fold = hashlib.sha256(token.encode()).digest()[0] % 4
+        value = hashlib.sha256(b"".join(m.fingerprint for m in f.strip.marks)).digest()
+        component = root(i)
+        hashes[component] = min(value, hashes.get(component, value))
+    for i, f in enumerate(fields):
+        f.fold = hashes[root(i)][0] % 4
+
+
+def _independent_marks(atom, fields, folds, fold):
+    """Limit copies to one vote. No exact target patch may serve as a donor."""
+    seen = {m.fingerprint for j, (_, _, m) in enumerate(atom) if folds[j] == fold}
+    allowed = np.zeros(len(atom), bool)
+    # The first authorized copy is chosen by source order, without reading
+    # a label. Repetitions within the same source word are also collapsed.
+    for j in sorted(
+        range(len(atom)),
+        key=lambda a: (fields[atom[a][0]].page, fields[atom[a][0]].box, atom[a][1]),
+    ):
+        if folds[j] == fold:
+            continue
+        mark = atom[j][2]
+        if mark.fingerprint in seen:
+            continue
+        seen.add(mark.fingerprint)
+        allowed[j] = True
+    return allowed
+
+
+def _donor_weight(excess):
+    """Continuous influence with a monotone resulting cost for every donor.
+
+    For positive excess d, d*w(d) has derivative
+    0.15 + 0.55/(1 + d/0.06)^2. A worse donor can never earn a discount.
+    """
+    return 0.15 + 0.55 / (1.0 + max(0.0, float(excess)) / 0.06)
 
 
 def _centroid(samples, costs, indices):
@@ -181,7 +222,7 @@ def fit(fields: list[Field], *, adapt: bool = True) -> None:
         ix = np.where(folds == fold)[0]
         if not ix.size:
             continue
-        train = folds != fold
+        train = _independent_marks(atom, fields, folds, fold)
         style = np.zeros(len(FACES), np.float32)
         if adapt and (train & reliable).sum() >= 6:
             style = np.median(base_face[train & reliable], axis=0)
@@ -214,8 +255,7 @@ def fit(fields: list[Field], *, adapt: bool = True) -> None:
                 for j in kept
             ]
             prototypes[digit] = (avg, proto_cost)
-        # Use one common mixing weight across all represented classes. Never
-        # train a new shape on the suspected occurrence or on an OCR label.
+        # One common influence function, with no OCR labels or target patches.
         for row, index in enumerate(ix):
             i, k, mark = atom[index]
             f = fields[i]
@@ -223,9 +263,7 @@ def fit(fields: list[Field], *, adapt: bool = True) -> None:
             sources = [FACES[j] for j in face_choices[row]]
             render = bank[bidx[row]].copy()
             for d, (template, dcost) in prototypes.items():
-                blend = 0.70
-                if dcost[row] > costs[row, d] + 0.06:
-                    blend = 0.15
+                blend = _donor_weight(dcost[row] - costs[row, d])
                 costs[row, d] = (1 - blend) * costs[row, d] + blend * dcost[row]
                 render[d] = (1 - blend) * render[d] + blend * template
                 sources[d] = f"{sources[d]}+{blend:.2f} donor"

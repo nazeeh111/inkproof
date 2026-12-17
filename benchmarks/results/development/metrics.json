@@ -1,0 +1,1641 @@
+{
+  "agreement": {
+    "calibration": {
+      "bins": [
+        {
+          "error_rate": 0.0,
+          "hi": 0.1,
+          "lo": 0.0,
+          "mean_p": 0.0001532164360534777,
+          "n": 125,
+          "observed": 0
+        },
+        {
+          "error_rate": null,
+          "hi": 0.2,
+          "lo": 0.1,
+          "mean_p": null,
+          "n": 0,
+          "observed": 0
+        },
+        {
+          "error_rate": null,
+          "hi": 0.3,
+          "lo": 0.2,
+          "mean_p": null,
+          "n": 0,
+          "observed": 0
+        },
+        {
+          "error_rate": null,
+          "hi": 0.4,
+          "lo": 0.3,
+          "mean_p": null,
+          "n": 0,
+          "observed": 0
+        },
+        {
+          "error_rate": null,
+          "hi": 0.5,
+          "lo": 0.4,
+          "mean_p": null,
+          "n": 0,
+          "observed": 0
+        },
+        {
+          "error_rate": null,
+          "hi": 0.6,
+          "lo": 0.5,
+          "mean_p": null,
+          "n": 0,
+          "observed": 0
+        },
+        {
+          "error_rate": null,
+          "hi": 0.7,
+          "lo": 0.6,
+          "mean_p": null,
+          "n": 0,
+          "observed": 0
+        },
+        {
+          "error_rate": null,
+          "hi": 0.8,
+          "lo": 0.7,
+          "mean_p": null,
+          "n": 0,
+          "observed": 0
+        },
+        {
+          "error_rate": null,
+          "hi": 0.9,
+          "lo": 0.8,
+          "mean_p": null,
+          "n": 0,
+          "observed": 0
+        },
+        {
+          "error_rate": null,
+          "hi": 1.0,
+          "lo": 0.9,
+          "mean_p": null,
+          "n": 0,
+          "observed": 0
+        }
+      ],
+      "brier": 4.651547305121935e-08,
+      "ece": 0.0001532164360534777
+    },
+    "condition": {
+      "born-digital": {
+        "decisions": {
+          "clean": 125,
+          "coverage": 0.96,
+          "errors": 0,
+          "exact_repairs": 0,
+          "false_correction_rate": 0.0,
+          "false_flags": 0,
+          "false_support": 0,
+          "flagged": 0,
+          "n": 125,
+          "precision": null,
+          "recall": null,
+          "selective_accuracy": 1.0,
+          "suggestion_precision": null,
+          "suggestions": 0,
+          "support_error_rate": 0.0,
+          "supported": 120,
+          "true_flags": 0,
+          "undecided": 5,
+          "undecided_errors": 0,
+          "wrong_on_clean": 0,
+          "wrong_on_error": 0
+        },
+        "empty_claims": 0,
+        "ranking": {
+          "ap": null,
+          "effort_at_80": null,
+          "prevalence": 0.0,
+          "recall_at_10": null
+        }
+      }
+    },
+    "decisions": {
+      "clean": 125,
+      "coverage": 0.96,
+      "errors": 0,
+      "exact_repairs": 0,
+      "false_correction_rate": 0.0,
+      "false_flags": 0,
+      "false_support": 0,
+      "flagged": 0,
+      "n": 125,
+      "precision": null,
+      "recall": null,
+      "selective_accuracy": 1.0,
+      "suggestion_precision": null,
+      "suggestions": 0,
+      "support_error_rate": 0.0,
+      "supported": 120,
+      "true_flags": 0,
+      "undecided": 5,
+      "undecided_errors": 0,
+      "wrong_on_clean": 0,
+      "wrong_on_error": 0
+    },
+    "empty_claims": 0,
+    "family": {
+      "nics": {
+        "decisions": {
+          "clean": 125,
+          "coverage": 0.96,
+          "errors": 0,
+          "exact_repairs": 0,
+          "false_correction_rate": 0.0,
+          "false_flags": 0,
+          "false_support": 0,
+          "flagged": 0,
+          "n": 125,
+          "precision": null,
+          "recall": null,
+          "selective_accuracy": 1.0,
+          "suggestion_precision": null,
+          "suggestions": 0,
+          "support_error_rate": 0.0,
+          "supported": 120,
+          "true_flags": 0,
+          "undecided": 5,
+          "undecided_errors": 0,
+          "wrong_on_clean": 0,
+          "wrong_on_error": 0
+        },
+        "empty_claims": 0,
+        "ranking": {
+          "ap": null,
+          "effort_at_80": null,
+          "prevalence": 0.0,
+          "recall_at_10": null
+        }
+      }
+    },
+    "mapping_mid_dot_to_period": {
+      "clean": 125,
+      "coverage": 0.96,
+      "errors": 0,
+      "exact_repairs": 0,
+      "false_correction_rate": 0.0,
+      "false_flags": 0,
+      "false_support": 0,
+      "flagged": 0,
+      "n": 125,
+      "precision": null,
+      "recall": null,
+      "selective_accuracy": 1.0,
+      "suggestion_precision": null,
+      "suggestions": 0,
+      "support_error_rate": 0.0,
+      "supported": 120,
+      "true_flags": 0,
+      "undecided": 5,
+      "undecided_errors": 0,
+      "wrong_on_clean": 0,
+      "wrong_on_error": 0
+    },
+    "methods": {
+      "disagreement": {
+        "ap": null,
+        "effort_at_80": null,
+        "prevalence": 0.0,
+        "recall_at_10": null
+      },
+      "inkproof": {
+        "ap": null,
+        "effort_at_80": null,
+        "prevalence": 0.0,
+        "recall_at_10": null
+      },
+      "other_reader": {
+        "ap": null,
+        "effort_at_80": null,
+        "prevalence": 0.0,
+        "recall_at_10": null
+      },
+      "pooled_uncertainty": {
+        "ap": null,
+        "effort_at_80": null,
+        "prevalence": 0.0,
+        "recall_at_10": null
+      },
+      "uncertainty": {
+        "ap": null,
+        "effort_at_80": null,
+        "prevalence": 0.0,
+        "recall_at_10": null
+      }
+    },
+    "ranking": {
+      "ap": null,
+      "effort_at_80": null,
+      "prevalence": 0.0,
+      "recall_at_10": null
+    },
+    "warnings": {
+      "touching": 3
+    }
+  },
+  "controlled": {
+    "ablation_no_adaptation": {
+      "clean": 100,
+      "coverage": 0.968,
+      "errors": 25,
+      "exact_repairs": 20,
+      "false_correction_rate": 0.0,
+      "false_flags": 0,
+      "false_support": 0,
+      "flagged": 25,
+      "n": 125,
+      "precision": 1.0,
+      "recall": 1.0,
+      "selective_accuracy": 1.0,
+      "suggestion_precision": 1.0,
+      "suggestions": 20,
+      "support_error_rate": 0.0,
+      "supported": 96,
+      "true_flags": 25,
+      "undecided": 4,
+      "undecided_errors": 0,
+      "wrong_on_clean": 0,
+      "wrong_on_error": 0
+    },
+    "augmented_calibration": {
+      "bins": [
+        {
+          "error_rate": 0.0,
+          "hi": 0.1,
+          "lo": 0.0,
+          "mean_p": 0.0001135850574593753,
+          "n": 100,
+          "observed": 0
+        },
+        {
+          "error_rate": null,
+          "hi": 0.2,
+          "lo": 0.1,
+          "mean_p": null,
+          "n": 0,
+          "observed": 0
+        },
+        {
+          "error_rate": null,
+          "hi": 0.3,
+          "lo": 0.2,
+          "mean_p": null,
+          "n": 0,
+          "observed": 0
+        },
+        {
+          "error_rate": null,
+          "hi": 0.4,
+          "lo": 0.3,
+          "mean_p": null,
+          "n": 0,
+          "observed": 0
+        },
+        {
+          "error_rate": null,
+          "hi": 0.5,
+          "lo": 0.4,
+          "mean_p": null,
+          "n": 0,
+          "observed": 0
+        },
+        {
+          "error_rate": null,
+          "hi": 0.6,
+          "lo": 0.5,
+          "mean_p": null,
+          "n": 0,
+          "observed": 0
+        },
+        {
+          "error_rate": null,
+          "hi": 0.7,
+          "lo": 0.6,
+          "mean_p": null,
+          "n": 0,
+          "observed": 0
+        },
+        {
+          "error_rate": null,
+          "hi": 0.8,
+          "lo": 0.7,
+          "mean_p": null,
+          "n": 0,
+          "observed": 0
+        },
+        {
+          "error_rate": null,
+          "hi": 0.9,
+          "lo": 0.8,
+          "mean_p": null,
+          "n": 0,
+          "observed": 0
+        },
+        {
+          "error_rate": 1.0,
+          "hi": 1.0,
+          "lo": 0.9,
+          "mean_p": 0.9934793641879829,
+          "n": 25,
+          "observed": 25
+        }
+      ],
+      "brier": 8.903922927598032e-06,
+      "ece": 0.0013949952083709325
+    },
+    "by_error": {
+      "clean": {
+        "clean": 100,
+        "coverage": 0.96,
+        "errors": 0,
+        "exact_repairs": 0,
+        "false_correction_rate": 0.0,
+        "false_flags": 0,
+        "false_support": 0,
+        "flagged": 0,
+        "n": 100,
+        "precision": null,
+        "recall": null,
+        "selective_accuracy": 1.0,
+        "suggestion_precision": null,
+        "suggestions": 0,
+        "support_error_rate": 0.0,
+        "supported": 96,
+        "true_flags": 0,
+        "undecided": 4,
+        "undecided_errors": 0,
+        "wrong_on_clean": 0,
+        "wrong_on_error": 0
+      },
+      "digit": {
+        "clean": 0,
+        "coverage": 1.0,
+        "errors": 12,
+        "exact_repairs": 12,
+        "false_correction_rate": null,
+        "false_flags": 0,
+        "false_support": 0,
+        "flagged": 12,
+        "n": 12,
+        "precision": 1.0,
+        "recall": 1.0,
+        "selective_accuracy": 1.0,
+        "suggestion_precision": 1.0,
+        "suggestions": 12,
+        "support_error_rate": null,
+        "supported": 0,
+        "true_flags": 12,
+        "undecided": 0,
+        "undecided_errors": 0,
+        "wrong_on_clean": 0,
+        "wrong_on_error": 0
+      },
+      "extra_mark": {
+        "clean": 0,
+        "coverage": 1.0,
+        "errors": 7,
+        "exact_repairs": 2,
+        "false_correction_rate": null,
+        "false_flags": 0,
+        "false_support": 0,
+        "flagged": 7,
+        "n": 7,
+        "precision": 1.0,
+        "recall": 1.0,
+        "selective_accuracy": 1.0,
+        "suggestion_precision": 1.0,
+        "suggestions": 2,
+        "support_error_rate": null,
+        "supported": 0,
+        "true_flags": 7,
+        "undecided": 0,
+        "undecided_errors": 0,
+        "wrong_on_clean": 0,
+        "wrong_on_error": 0
+      },
+      "omitted_mark": {
+        "clean": 0,
+        "coverage": 1.0,
+        "errors": 2,
+        "exact_repairs": 2,
+        "false_correction_rate": null,
+        "false_flags": 0,
+        "false_support": 0,
+        "flagged": 2,
+        "n": 2,
+        "precision": 1.0,
+        "recall": 1.0,
+        "selective_accuracy": 1.0,
+        "suggestion_precision": 1.0,
+        "suggestions": 2,
+        "support_error_rate": null,
+        "supported": 0,
+        "true_flags": 2,
+        "undecided": 0,
+        "undecided_errors": 0,
+        "wrong_on_clean": 0,
+        "wrong_on_error": 0
+      },
+      "transpose": {
+        "clean": 0,
+        "coverage": 1.0,
+        "errors": 4,
+        "exact_repairs": 4,
+        "false_correction_rate": null,
+        "false_flags": 0,
+        "false_support": 0,
+        "flagged": 4,
+        "n": 4,
+        "precision": 1.0,
+        "recall": 1.0,
+        "selective_accuracy": 1.0,
+        "suggestion_precision": 1.0,
+        "suggestions": 4,
+        "support_error_rate": null,
+        "supported": 0,
+        "true_flags": 4,
+        "undecided": 0,
+        "undecided_errors": 0,
+        "wrong_on_clean": 0,
+        "wrong_on_error": 0
+      }
+    },
+    "calibration": {
+      "bins": [
+        {
+          "error_rate": 0.0,
+          "hi": 0.1,
+          "lo": 0.0,
+          "mean_p": 0.00015229506953370027,
+          "n": 100,
+          "observed": 0
+        },
+        {
+          "error_rate": null,
+          "hi": 0.2,
+          "lo": 0.1,
+          "mean_p": null,
+          "n": 0,
+          "observed": 0
+        },
+        {
+          "error_rate": null,
+          "hi": 0.3,
+          "lo": 0.2,
+          "mean_p": null,
+          "n": 0,
+          "observed": 0
+        },
+        {
+          "error_rate": null,
+          "hi": 0.4,
+          "lo": 0.3,
+          "mean_p": null,
+          "n": 0,
+          "observed": 0
+        },
+        {
+          "error_rate": null,
+          "hi": 0.5,
+          "lo": 0.4,
+          "mean_p": null,
+          "n": 0,
+          "observed": 0
+        },
+        {
+          "error_rate": null,
+          "hi": 0.6,
+          "lo": 0.5,
+          "mean_p": null,
+          "n": 0,
+          "observed": 0
+        },
+        {
+          "error_rate": null,
+          "hi": 0.7,
+          "lo": 0.6,
+          "mean_p": null,
+          "n": 0,
+          "observed": 0
+        },
+        {
+          "error_rate": null,
+          "hi": 0.8,
+          "lo": 0.7,
+          "mean_p": null,
+          "n": 0,
+          "observed": 0
+        },
+        {
+          "error_rate": null,
+          "hi": 0.9,
+          "lo": 0.8,
+          "mean_p": null,
+          "n": 0,
+          "observed": 0
+        },
+        {
+          "error_rate": 1.0,
+          "hi": 1.0,
+          "lo": 0.9,
+          "mean_p": 0.9689793650983148,
+          "n": 25,
+          "observed": 25
+        }
+      ],
+      "brier": 0.00029193475897644586,
+      "ece": 0.006325963035963997
+    },
+    "closed_pair": {
+      "coverage": 0.992,
+      "decisions": 124,
+      "n": 125,
+      "selective_accuracy": 1.0,
+      "strict_accuracy": 1.0,
+      "strict_correct": 125,
+      "ties": 0
+    },
+    "condition": {
+      "born-digital": {
+        "decisions": {
+          "clean": 100,
+          "coverage": 0.968,
+          "errors": 25,
+          "exact_repairs": 20,
+          "false_correction_rate": 0.0,
+          "false_flags": 0,
+          "false_support": 0,
+          "flagged": 25,
+          "n": 125,
+          "precision": 1.0,
+          "recall": 1.0,
+          "selective_accuracy": 1.0,
+          "suggestion_precision": 1.0,
+          "suggestions": 20,
+          "support_error_rate": 0.0,
+          "supported": 96,
+          "true_flags": 25,
+          "undecided": 4,
+          "undecided_errors": 0,
+          "wrong_on_clean": 0,
+          "wrong_on_error": 0
+        },
+        "empty_claims": 0,
+        "ranking": {
+          "ap": 1.0,
+          "effort_at_80": 0.16,
+          "prevalence": 0.2,
+          "recall_at_10": 0.5
+        }
+      }
+    },
+    "decisions": {
+      "clean": 100,
+      "coverage": 0.968,
+      "errors": 25,
+      "exact_repairs": 20,
+      "false_correction_rate": 0.0,
+      "false_flags": 0,
+      "false_support": 0,
+      "flagged": 25,
+      "n": 125,
+      "precision": 1.0,
+      "recall": 1.0,
+      "selective_accuracy": 1.0,
+      "suggestion_precision": 1.0,
+      "suggestions": 20,
+      "support_error_rate": 0.0,
+      "supported": 96,
+      "true_flags": 25,
+      "undecided": 4,
+      "undecided_errors": 0,
+      "wrong_on_clean": 0,
+      "wrong_on_error": 0
+    },
+    "empty_claims": 0,
+    "family": {
+      "nics": {
+        "decisions": {
+          "clean": 100,
+          "coverage": 0.968,
+          "errors": 25,
+          "exact_repairs": 20,
+          "false_correction_rate": 0.0,
+          "false_flags": 0,
+          "false_support": 0,
+          "flagged": 25,
+          "n": 125,
+          "precision": 1.0,
+          "recall": 1.0,
+          "selective_accuracy": 1.0,
+          "suggestion_precision": 1.0,
+          "suggestions": 20,
+          "support_error_rate": 0.0,
+          "supported": 96,
+          "true_flags": 25,
+          "undecided": 4,
+          "undecided_errors": 0,
+          "wrong_on_clean": 0,
+          "wrong_on_error": 0
+        },
+        "empty_claims": 0,
+        "ranking": {
+          "ap": 1.0,
+          "effort_at_80": 0.16,
+          "prevalence": 0.2,
+          "recall_at_10": 0.5
+        }
+      }
+    },
+    "methods": {
+      "augmented": {
+        "ap": 1.0,
+        "effort_at_80": 0.16,
+        "prevalence": 0.2,
+        "recall_at_10": 0.5
+      },
+      "bounded": {
+        "ap": 1.0,
+        "effort_at_80": 0.16,
+        "prevalence": 0.2,
+        "recall_at_10": 0.5
+      },
+      "discriminant": {
+        "ap": 1.0,
+        "effort_at_80": 0.16,
+        "prevalence": 0.2,
+        "recall_at_10": 0.5
+      },
+      "inkproof": {
+        "ap": 1.0,
+        "effort_at_80": 0.16,
+        "prevalence": 0.2,
+        "recall_at_10": 0.5
+      },
+      "jaccard": {
+        "ap": 0.6992514302559701,
+        "effort_at_80": 0.328,
+        "prevalence": 0.2,
+        "recall_at_10": 0.3
+      },
+      "margin": {
+        "ap": 1.0,
+        "effort_at_80": 0.16,
+        "prevalence": 0.2,
+        "recall_at_10": 0.5
+      },
+      "no_adaptation": {
+        "ap": 1.0,
+        "effort_at_80": 0.16,
+        "prevalence": 0.2,
+        "recall_at_10": 0.5
+      },
+      "ocr_stack": {
+        "ap": 1.0,
+        "effort_at_80": 0.16,
+        "prevalence": 0.2,
+        "recall_at_10": 0.5
+      },
+      "ocr_sum": {
+        "ap": 1.0,
+        "effort_at_80": 0.16,
+        "prevalence": 0.2,
+        "recall_at_10": 0.5
+      },
+      "one_font": {
+        "ap": 0.6742220903916808,
+        "effort_at_80": 0.232,
+        "prevalence": 0.2,
+        "recall_at_10": 0.36
+      },
+      "overlap_chamfer": {
+        "ap": 0.6989610702095125,
+        "effort_at_80": 0.328,
+        "prevalence": 0.2,
+        "recall_at_10": 0.3
+      },
+      "pair_disagreement": {
+        "ap": 0.2,
+        "effort_at_80": 0.8,
+        "prevalence": 0.2,
+        "recall_at_10": 0.1
+      },
+      "ppocr": {
+        "ap": 1.0,
+        "effort_at_80": 0.16,
+        "prevalence": 0.2,
+        "recall_at_10": 0.5
+      },
+      "raw_mismatch": {
+        "ap": 1.0,
+        "effort_at_80": 0.16,
+        "prevalence": 0.2,
+        "recall_at_10": 0.5
+      },
+      "residual": {
+        "ap": 0.6701565990117666,
+        "effort_at_80": 0.336,
+        "prevalence": 0.2,
+        "recall_at_10": 0.32
+      },
+      "sse_contrast": {
+        "ap": 1.0,
+        "effort_at_80": 0.16,
+        "prevalence": 0.2,
+        "recall_at_10": 0.5
+      },
+      "template_only": {
+        "ap": 1.0,
+        "effort_at_80": 0.16,
+        "prevalence": 0.2,
+        "recall_at_10": 0.5
+      },
+      "tesseract": {
+        "ap": 1.0,
+        "effort_at_80": 0.16,
+        "prevalence": 0.2,
+        "recall_at_10": 0.5
+      }
+    },
+    "ocr_stack_calibration": {
+      "bins": [
+        {
+          "error_rate": 0.0,
+          "hi": 0.1,
+          "lo": 0.0,
+          "mean_p": 0.0003384569585759561,
+          "n": 100,
+          "observed": 0
+        },
+        {
+          "error_rate": null,
+          "hi": 0.2,
+          "lo": 0.1,
+          "mean_p": null,
+          "n": 0,
+          "observed": 0
+        },
+        {
+          "error_rate": null,
+          "hi": 0.3,
+          "lo": 0.2,
+          "mean_p": null,
+          "n": 0,
+          "observed": 0
+        },
+        {
+          "error_rate": null,
+          "hi": 0.4,
+          "lo": 0.3,
+          "mean_p": null,
+          "n": 0,
+          "observed": 0
+        },
+        {
+          "error_rate": null,
+          "hi": 0.5,
+          "lo": 0.4,
+          "mean_p": null,
+          "n": 0,
+          "observed": 0
+        },
+        {
+          "error_rate": null,
+          "hi": 0.6,
+          "lo": 0.5,
+          "mean_p": null,
+          "n": 0,
+          "observed": 0
+        },
+        {
+          "error_rate": null,
+          "hi": 0.7,
+          "lo": 0.6,
+          "mean_p": null,
+          "n": 0,
+          "observed": 0
+        },
+        {
+          "error_rate": null,
+          "hi": 0.8,
+          "lo": 0.7,
+          "mean_p": null,
+          "n": 0,
+          "observed": 0
+        },
+        {
+          "error_rate": null,
+          "hi": 0.9,
+          "lo": 0.8,
+          "mean_p": null,
+          "n": 0,
+          "observed": 0
+        },
+        {
+          "error_rate": 1.0,
+          "hi": 1.0,
+          "lo": 0.9,
+          "mean_p": 0.9897600722259554,
+          "n": 25,
+          "observed": 25
+        }
+      ],
+      "brier": 2.1082179883569522e-05,
+      "ece": 0.0023187511216696825
+    },
+    "plus_one_pixel": {
+      "changed": 0,
+      "changed_to_abstain": 0,
+      "changes_from_abstain": 0,
+      "clean": 100,
+      "coverage": 0.968,
+      "decisions_flipped": 0,
+      "errors": 25,
+      "exact_repairs": 20,
+      "false_correction_rate": 0.0,
+      "false_flags": 0,
+      "false_support": 0,
+      "flagged": 25,
+      "n": 125,
+      "precision": 1.0,
+      "recall": 1.0,
+      "selective_accuracy": 1.0,
+      "suggestion_precision": 1.0,
+      "suggestions": 20,
+      "suggestions_changed": 0,
+      "support_error_rate": 0.0,
+      "supported": 96,
+      "true_flags": 25,
+      "undecided": 4,
+      "undecided_errors": 0,
+      "wrong_on_clean": 0,
+      "wrong_on_error": 0
+    },
+    "proposal_errors": {
+      "bounded_reading": 0,
+      "projection": 0,
+      "proposal": 0
+    },
+    "ranking": {
+      "ap": 1.0,
+      "effort_at_80": 0.16,
+      "prevalence": 0.2,
+      "recall_at_10": 0.5
+    },
+    "strongest_comparator": "ppocr",
+    "warnings": {
+      "tight_edge": 5,
+      "touching": 3
+    }
+  },
+  "high_agreement": {
+    "calibration": {
+      "bins": [
+        {
+          "error_rate": 0.0,
+          "hi": 0.1,
+          "lo": 0.0,
+          "mean_p": 0.0001532164360534777,
+          "n": 125,
+          "observed": 0
+        },
+        {
+          "error_rate": null,
+          "hi": 0.2,
+          "lo": 0.1,
+          "mean_p": null,
+          "n": 0,
+          "observed": 0
+        },
+        {
+          "error_rate": null,
+          "hi": 0.3,
+          "lo": 0.2,
+          "mean_p": null,
+          "n": 0,
+          "observed": 0
+        },
+        {
+          "error_rate": null,
+          "hi": 0.4,
+          "lo": 0.3,
+          "mean_p": null,
+          "n": 0,
+          "observed": 0
+        },
+        {
+          "error_rate": null,
+          "hi": 0.5,
+          "lo": 0.4,
+          "mean_p": null,
+          "n": 0,
+          "observed": 0
+        },
+        {
+          "error_rate": null,
+          "hi": 0.6,
+          "lo": 0.5,
+          "mean_p": null,
+          "n": 0,
+          "observed": 0
+        },
+        {
+          "error_rate": null,
+          "hi": 0.7,
+          "lo": 0.6,
+          "mean_p": null,
+          "n": 0,
+          "observed": 0
+        },
+        {
+          "error_rate": null,
+          "hi": 0.8,
+          "lo": 0.7,
+          "mean_p": null,
+          "n": 0,
+          "observed": 0
+        },
+        {
+          "error_rate": null,
+          "hi": 0.9,
+          "lo": 0.8,
+          "mean_p": null,
+          "n": 0,
+          "observed": 0
+        },
+        {
+          "error_rate": null,
+          "hi": 1.0,
+          "lo": 0.9,
+          "mean_p": null,
+          "n": 0,
+          "observed": 0
+        }
+      ],
+      "brier": 4.651547305121935e-08,
+      "ece": 0.0001532164360534777
+    },
+    "condition": {
+      "born-digital": {
+        "decisions": {
+          "clean": 125,
+          "coverage": 0.96,
+          "errors": 0,
+          "exact_repairs": 0,
+          "false_correction_rate": 0.0,
+          "false_flags": 0,
+          "false_support": 0,
+          "flagged": 0,
+          "n": 125,
+          "precision": null,
+          "recall": null,
+          "selective_accuracy": 1.0,
+          "suggestion_precision": null,
+          "suggestions": 0,
+          "support_error_rate": 0.0,
+          "supported": 120,
+          "true_flags": 0,
+          "undecided": 5,
+          "undecided_errors": 0,
+          "wrong_on_clean": 0,
+          "wrong_on_error": 0
+        },
+        "empty_claims": 0,
+        "ranking": {
+          "ap": null,
+          "effort_at_80": null,
+          "prevalence": 0.0,
+          "recall_at_10": null
+        }
+      }
+    },
+    "decisions": {
+      "clean": 125,
+      "coverage": 0.96,
+      "errors": 0,
+      "exact_repairs": 0,
+      "false_correction_rate": 0.0,
+      "false_flags": 0,
+      "false_support": 0,
+      "flagged": 0,
+      "n": 125,
+      "precision": null,
+      "recall": null,
+      "selective_accuracy": 1.0,
+      "suggestion_precision": null,
+      "suggestions": 0,
+      "support_error_rate": 0.0,
+      "supported": 120,
+      "true_flags": 0,
+      "undecided": 5,
+      "undecided_errors": 0,
+      "wrong_on_clean": 0,
+      "wrong_on_error": 0
+    },
+    "empty_claims": 0,
+    "family": {
+      "nics": {
+        "decisions": {
+          "clean": 125,
+          "coverage": 0.96,
+          "errors": 0,
+          "exact_repairs": 0,
+          "false_correction_rate": 0.0,
+          "false_flags": 0,
+          "false_support": 0,
+          "flagged": 0,
+          "n": 125,
+          "precision": null,
+          "recall": null,
+          "selective_accuracy": 1.0,
+          "suggestion_precision": null,
+          "suggestions": 0,
+          "support_error_rate": 0.0,
+          "supported": 120,
+          "true_flags": 0,
+          "undecided": 5,
+          "undecided_errors": 0,
+          "wrong_on_clean": 0,
+          "wrong_on_error": 0
+        },
+        "empty_claims": 0,
+        "ranking": {
+          "ap": null,
+          "effort_at_80": null,
+          "prevalence": 0.0,
+          "recall_at_10": null
+        }
+      }
+    },
+    "mapping_mid_dot_to_period": {
+      "clean": 125,
+      "coverage": 0.96,
+      "errors": 0,
+      "exact_repairs": 0,
+      "false_correction_rate": 0.0,
+      "false_flags": 0,
+      "false_support": 0,
+      "flagged": 0,
+      "n": 125,
+      "precision": null,
+      "recall": null,
+      "selective_accuracy": 1.0,
+      "suggestion_precision": null,
+      "suggestions": 0,
+      "support_error_rate": 0.0,
+      "supported": 120,
+      "true_flags": 0,
+      "undecided": 5,
+      "undecided_errors": 0,
+      "wrong_on_clean": 0,
+      "wrong_on_error": 0
+    },
+    "methods": {
+      "disagreement": {
+        "ap": null,
+        "effort_at_80": null,
+        "prevalence": 0.0,
+        "recall_at_10": null
+      },
+      "inkproof": {
+        "ap": null,
+        "effort_at_80": null,
+        "prevalence": 0.0,
+        "recall_at_10": null
+      },
+      "other_reader": {
+        "ap": null,
+        "effort_at_80": null,
+        "prevalence": 0.0,
+        "recall_at_10": null
+      },
+      "pooled_uncertainty": {
+        "ap": null,
+        "effort_at_80": null,
+        "prevalence": 0.0,
+        "recall_at_10": null
+      },
+      "uncertainty": {
+        "ap": null,
+        "effort_at_80": null,
+        "prevalence": 0.0,
+        "recall_at_10": null
+      }
+    },
+    "ranking": {
+      "ap": null,
+      "effort_at_80": null,
+      "prevalence": 0.0,
+      "recall_at_10": null
+    },
+    "warnings": {
+      "touching": 3
+    }
+  },
+  "ppocr": {
+    "calibration": {
+      "bins": [
+        {
+          "error_rate": 0.0,
+          "hi": 0.1,
+          "lo": 0.0,
+          "mean_p": 0.0001532164360534777,
+          "n": 125,
+          "observed": 0
+        },
+        {
+          "error_rate": null,
+          "hi": 0.2,
+          "lo": 0.1,
+          "mean_p": null,
+          "n": 0,
+          "observed": 0
+        },
+        {
+          "error_rate": null,
+          "hi": 0.3,
+          "lo": 0.2,
+          "mean_p": null,
+          "n": 0,
+          "observed": 0
+        },
+        {
+          "error_rate": null,
+          "hi": 0.4,
+          "lo": 0.3,
+          "mean_p": null,
+          "n": 0,
+          "observed": 0
+        },
+        {
+          "error_rate": null,
+          "hi": 0.5,
+          "lo": 0.4,
+          "mean_p": null,
+          "n": 0,
+          "observed": 0
+        },
+        {
+          "error_rate": null,
+          "hi": 0.6,
+          "lo": 0.5,
+          "mean_p": null,
+          "n": 0,
+          "observed": 0
+        },
+        {
+          "error_rate": null,
+          "hi": 0.7,
+          "lo": 0.6,
+          "mean_p": null,
+          "n": 0,
+          "observed": 0
+        },
+        {
+          "error_rate": null,
+          "hi": 0.8,
+          "lo": 0.7,
+          "mean_p": null,
+          "n": 0,
+          "observed": 0
+        },
+        {
+          "error_rate": null,
+          "hi": 0.9,
+          "lo": 0.8,
+          "mean_p": null,
+          "n": 0,
+          "observed": 0
+        },
+        {
+          "error_rate": null,
+          "hi": 1.0,
+          "lo": 0.9,
+          "mean_p": null,
+          "n": 0,
+          "observed": 0
+        }
+      ],
+      "brier": 4.651547305121935e-08,
+      "ece": 0.0001532164360534777
+    },
+    "condition": {
+      "born-digital": {
+        "decisions": {
+          "clean": 125,
+          "coverage": 0.96,
+          "errors": 0,
+          "exact_repairs": 0,
+          "false_correction_rate": 0.0,
+          "false_flags": 0,
+          "false_support": 0,
+          "flagged": 0,
+          "n": 125,
+          "precision": null,
+          "recall": null,
+          "selective_accuracy": 1.0,
+          "suggestion_precision": null,
+          "suggestions": 0,
+          "support_error_rate": 0.0,
+          "supported": 120,
+          "true_flags": 0,
+          "undecided": 5,
+          "undecided_errors": 0,
+          "wrong_on_clean": 0,
+          "wrong_on_error": 0
+        },
+        "empty_claims": 0,
+        "ranking": {
+          "ap": null,
+          "effort_at_80": null,
+          "prevalence": 0.0,
+          "recall_at_10": null
+        }
+      }
+    },
+    "decisions": {
+      "clean": 125,
+      "coverage": 0.96,
+      "errors": 0,
+      "exact_repairs": 0,
+      "false_correction_rate": 0.0,
+      "false_flags": 0,
+      "false_support": 0,
+      "flagged": 0,
+      "n": 125,
+      "precision": null,
+      "recall": null,
+      "selective_accuracy": 1.0,
+      "suggestion_precision": null,
+      "suggestions": 0,
+      "support_error_rate": 0.0,
+      "supported": 120,
+      "true_flags": 0,
+      "undecided": 5,
+      "undecided_errors": 0,
+      "wrong_on_clean": 0,
+      "wrong_on_error": 0
+    },
+    "empty_claims": 0,
+    "family": {
+      "nics": {
+        "decisions": {
+          "clean": 125,
+          "coverage": 0.96,
+          "errors": 0,
+          "exact_repairs": 0,
+          "false_correction_rate": 0.0,
+          "false_flags": 0,
+          "false_support": 0,
+          "flagged": 0,
+          "n": 125,
+          "precision": null,
+          "recall": null,
+          "selective_accuracy": 1.0,
+          "suggestion_precision": null,
+          "suggestions": 0,
+          "support_error_rate": 0.0,
+          "supported": 120,
+          "true_flags": 0,
+          "undecided": 5,
+          "undecided_errors": 0,
+          "wrong_on_clean": 0,
+          "wrong_on_error": 0
+        },
+        "empty_claims": 0,
+        "ranking": {
+          "ap": null,
+          "effort_at_80": null,
+          "prevalence": 0.0,
+          "recall_at_10": null
+        }
+      }
+    },
+    "mapping_mid_dot_to_period": {
+      "clean": 125,
+      "coverage": 0.96,
+      "errors": 0,
+      "exact_repairs": 0,
+      "false_correction_rate": 0.0,
+      "false_flags": 0,
+      "false_support": 0,
+      "flagged": 0,
+      "n": 125,
+      "precision": null,
+      "recall": null,
+      "selective_accuracy": 1.0,
+      "suggestion_precision": null,
+      "suggestions": 0,
+      "support_error_rate": 0.0,
+      "supported": 120,
+      "true_flags": 0,
+      "undecided": 5,
+      "undecided_errors": 0,
+      "wrong_on_clean": 0,
+      "wrong_on_error": 0
+    },
+    "methods": {
+      "disagreement": {
+        "ap": null,
+        "effort_at_80": null,
+        "prevalence": 0.0,
+        "recall_at_10": null
+      },
+      "inkproof": {
+        "ap": null,
+        "effort_at_80": null,
+        "prevalence": 0.0,
+        "recall_at_10": null
+      },
+      "other_reader": {
+        "ap": null,
+        "effort_at_80": null,
+        "prevalence": 0.0,
+        "recall_at_10": null
+      },
+      "pooled_uncertainty": {
+        "ap": null,
+        "effort_at_80": null,
+        "prevalence": 0.0,
+        "recall_at_10": null
+      },
+      "uncertainty": {
+        "ap": null,
+        "effort_at_80": null,
+        "prevalence": 0.0,
+        "recall_at_10": null
+      }
+    },
+    "ranking": {
+      "ap": null,
+      "effort_at_80": null,
+      "prevalence": 0.0,
+      "recall_at_10": null
+    },
+    "warnings": {
+      "touching": 3
+    }
+  },
+  "tesseract": {
+    "calibration": {
+      "bins": [
+        {
+          "error_rate": 0.0,
+          "hi": 0.1,
+          "lo": 0.0,
+          "mean_p": 0.0001532164360534777,
+          "n": 125,
+          "observed": 0
+        },
+        {
+          "error_rate": null,
+          "hi": 0.2,
+          "lo": 0.1,
+          "mean_p": null,
+          "n": 0,
+          "observed": 0
+        },
+        {
+          "error_rate": null,
+          "hi": 0.3,
+          "lo": 0.2,
+          "mean_p": null,
+          "n": 0,
+          "observed": 0
+        },
+        {
+          "error_rate": null,
+          "hi": 0.4,
+          "lo": 0.3,
+          "mean_p": null,
+          "n": 0,
+          "observed": 0
+        },
+        {
+          "error_rate": null,
+          "hi": 0.5,
+          "lo": 0.4,
+          "mean_p": null,
+          "n": 0,
+          "observed": 0
+        },
+        {
+          "error_rate": null,
+          "hi": 0.6,
+          "lo": 0.5,
+          "mean_p": null,
+          "n": 0,
+          "observed": 0
+        },
+        {
+          "error_rate": null,
+          "hi": 0.7,
+          "lo": 0.6,
+          "mean_p": null,
+          "n": 0,
+          "observed": 0
+        },
+        {
+          "error_rate": null,
+          "hi": 0.8,
+          "lo": 0.7,
+          "mean_p": null,
+          "n": 0,
+          "observed": 0
+        },
+        {
+          "error_rate": null,
+          "hi": 0.9,
+          "lo": 0.8,
+          "mean_p": null,
+          "n": 0,
+          "observed": 0
+        },
+        {
+          "error_rate": null,
+          "hi": 1.0,
+          "lo": 0.9,
+          "mean_p": null,
+          "n": 0,
+          "observed": 0
+        }
+      ],
+      "brier": 4.651547305121935e-08,
+      "ece": 0.0001532164360534777
+    },
+    "condition": {
+      "born-digital": {
+        "decisions": {
+          "clean": 125,
+          "coverage": 0.96,
+          "errors": 0,
+          "exact_repairs": 0,
+          "false_correction_rate": 0.0,
+          "false_flags": 0,
+          "false_support": 0,
+          "flagged": 0,
+          "n": 125,
+          "precision": null,
+          "recall": null,
+          "selective_accuracy": 1.0,
+          "suggestion_precision": null,
+          "suggestions": 0,
+          "support_error_rate": 0.0,
+          "supported": 120,
+          "true_flags": 0,
+          "undecided": 5,
+          "undecided_errors": 0,
+          "wrong_on_clean": 0,
+          "wrong_on_error": 0
+        },
+        "empty_claims": 0,
+        "ranking": {
+          "ap": null,
+          "effort_at_80": null,
+          "prevalence": 0.0,
+          "recall_at_10": null
+        }
+      }
+    },
+    "decisions": {
+      "clean": 125,
+      "coverage": 0.96,
+      "errors": 0,
+      "exact_repairs": 0,
+      "false_correction_rate": 0.0,
+      "false_flags": 0,
+      "false_support": 0,
+      "flagged": 0,
+      "n": 125,
+      "precision": null,
+      "recall": null,
+      "selective_accuracy": 1.0,
+      "suggestion_precision": null,
+      "suggestions": 0,
+      "support_error_rate": 0.0,
+      "supported": 120,
+      "true_flags": 0,
+      "undecided": 5,
+      "undecided_errors": 0,
+      "wrong_on_clean": 0,
+      "wrong_on_error": 0
+    },
+    "empty_claims": 0,
+    "family": {
+      "nics": {
+        "decisions": {
+          "clean": 125,
+          "coverage": 0.96,
+          "errors": 0,
+          "exact_repairs": 0,
+          "false_correction_rate": 0.0,
+          "false_flags": 0,
+          "false_support": 0,
+          "flagged": 0,
+          "n": 125,
+          "precision": null,
+          "recall": null,
+          "selective_accuracy": 1.0,
+          "suggestion_precision": null,
+          "suggestions": 0,
+          "support_error_rate": 0.0,
+          "supported": 120,
+          "true_flags": 0,
+          "undecided": 5,
+          "undecided_errors": 0,
+          "wrong_on_clean": 0,
+          "wrong_on_error": 0
+        },
+        "empty_claims": 0,
+        "ranking": {
+          "ap": null,
+          "effort_at_80": null,
+          "prevalence": 0.0,
+          "recall_at_10": null
+        }
+      }
+    },
+    "mapping_mid_dot_to_period": {
+      "clean": 125,
+      "coverage": 0.96,
+      "errors": 0,
+      "exact_repairs": 0,
+      "false_correction_rate": 0.0,
+      "false_flags": 0,
+      "false_support": 0,
+      "flagged": 0,
+      "n": 125,
+      "precision": null,
+      "recall": null,
+      "selective_accuracy": 1.0,
+      "suggestion_precision": null,
+      "suggestions": 0,
+      "support_error_rate": 0.0,
+      "supported": 120,
+      "true_flags": 0,
+      "undecided": 5,
+      "undecided_errors": 0,
+      "wrong_on_clean": 0,
+      "wrong_on_error": 0
+    },
+    "methods": {
+      "disagreement": {
+        "ap": null,
+        "effort_at_80": null,
+        "prevalence": 0.0,
+        "recall_at_10": null
+      },
+      "inkproof": {
+        "ap": null,
+        "effort_at_80": null,
+        "prevalence": 0.0,
+        "recall_at_10": null
+      },
+      "other_reader": {
+        "ap": null,
+        "effort_at_80": null,
+        "prevalence": 0.0,
+        "recall_at_10": null
+      },
+      "pooled_uncertainty": {
+        "ap": null,
+        "effort_at_80": null,
+        "prevalence": 0.0,
+        "recall_at_10": null
+      },
+      "uncertainty": {
+        "ap": null,
+        "effort_at_80": null,
+        "prevalence": 0.0,
+        "recall_at_10": null
+      }
+    },
+    "ranking": {
+      "ap": null,
+      "effort_at_80": null,
+      "prevalence": 0.0,
+      "recall_at_10": null
+    },
+    "warnings": {
+      "touching": 3
+    }
+  },
+  "throughput": {
+    "all_seconds": 26.21242783400521,
+    "first_page": "nics-01",
+    "first_seconds": 26.21242783400521,
+    "peak_process_mib": 104.0,
+    "steady_cpu_fields_s": null,
+    "steady_wall_fields_s": null
+  }
+}

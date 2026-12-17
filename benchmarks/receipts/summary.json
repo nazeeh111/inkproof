@@ -1,0 +1,54 @@
+{
+  "archive_sha256": "2dd48e2cc1412d4cdcb41314f1ccad70901fc0c3f8126f7cf1554ed3fab3a900",
+  "catalog_sha256": "6abf91e2cf939b508115f851a661fde9bc993af2702acbbb5cb8b1997f08033a",
+  "category_counts": {
+    "menu.cnt": 189,
+    "menu.discountprice": 4,
+    "menu.itemsubtotal": 6,
+    "menu.price": 239,
+    "menu.sub.cnt": 17,
+    "menu.sub.price": 20,
+    "menu.unitprice": 55,
+    "sub_total.discount_price": 5,
+    "sub_total.service_price": 13,
+    "sub_total.subtotal_price": 66,
+    "sub_total.tax_price": 45,
+    "total.cashprice": 67,
+    "total.changeprice": 55,
+    "total.creditcardprice": 17,
+    "total.emoneyprice": 1,
+    "total.menuqty_cnt": 25,
+    "total.menutype_cnt": 6,
+    "total.total_price": 94
+  },
+  "fields": 924,
+  "fields_resized": 198,
+  "fields_with_comma": 416,
+  "fields_with_leading_zero": 3,
+  "fields_with_period": 203,
+  "height_px_min_median_max": [
+    12,
+    34.0,
+    113
+  ],
+  "key_flag": 6,
+  "literal_length_counts": {
+    "1": 273,
+    "2": 7,
+    "3": 4,
+    "4": 14,
+    "5": 82,
+    "6": 413,
+    "7": 97,
+    "8": 17,
+    "9": 17
+  },
+  "receipts": 100,
+  "receipts_resized": 17,
+  "selection": {
+    "candidates": 2356,
+    "invalid_geometry": 0,
+    "other_category": 791,
+    "other_literal": 641
+  }
+}

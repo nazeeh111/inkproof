@@ -1,0 +1,48 @@
+{
+  "augmented": {
+    "coefficients": [
+      -2.0147818267,
+      2.9872245768,
+      2.2437063286,
+      2.0867299871
+    ],
+    "development_only": true,
+    "errors": 295,
+    "keys": [
+      "ppocr",
+      "tesseract",
+      "inkproof"
+    ],
+    "support": 1475
+  },
+  "independent": {
+    "coefficients": [
+      -2.6406530356,
+      6.7807018364
+    ],
+    "development_only": true,
+    "errors": 295,
+    "keys": [
+      "inkproof"
+    ],
+    "support": 1475
+  },
+  "inputs": {
+    "development": "d0cacec1b975a4e98413b58cdf4325bafaea6934c512a36f3f69e4c3ef9ea864",
+    "generated-dev": "0f4466ed9b2ed6747742f3e1a38e36e42bba6391865311ba5d32d73f5a5ab895"
+  },
+  "ocr_stack": {
+    "coefficients": [
+      -1.7086591948,
+      3.7614425355,
+      2.6427984156
+    ],
+    "development_only": true,
+    "errors": 295,
+    "keys": [
+      "ppocr",
+      "tesseract"
+    ],
+    "support": 1475
+  }
+}

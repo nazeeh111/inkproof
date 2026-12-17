@@ -6,3 +6,7 @@ their adjacent SIL Open Font License notices. See docs/fonts.md.
 Benchmark source pages retain their original terms and credits. See
 benchmarks/corpus/README.md. Model weights for the independent recognition
 experiments are not included.
+
+The supplementary CORD v2 test is provided under CC BY 4.0. The source
+credits and adaptation record in benchmarks/receipts/NOTICE.md are part
+of the dataset distribution.

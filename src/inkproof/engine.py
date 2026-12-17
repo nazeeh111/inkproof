@@ -157,6 +157,7 @@ def verify(
             "adapt": bool(adapt),
             "share_typography": bool(share_typography),
             "detail": bool(detail),
+            "envelope": bool(detail),
             "embed": bool(embed),
             "check_edges": bool(check_edges),
         },
@@ -172,7 +173,10 @@ def verify(
     for image, record in zip(images, records, strict=True):
         identity = identities.setdefault(image.digest, image.index)
         for word in record["words"]:
-            if _is_number(word):
+            # Build the adaptation pool from source regions before selecting
+            # a verifier. Changing an OCR digit into a letter must not change
+            # which regions contribute to another field's fitted templates.
+            if word["mode"] in ("auto", "number"):
                 inside = segment(_crop(image.gray, word))
                 edge = (
                     inspect_edges(image.gray, word, record["words"], inside)
@@ -181,12 +185,14 @@ def verify(
                 )
                 if edge:
                     rect, inside, extra = edge
-                    outside[(image.index, word["id"])] = extra
+                    if _is_number(word):
+                        outside[(image.index, word["id"])] = extra
                 else:
                     rect = tuple(word["box"])
-                f = atlas.Field(identity, word["id"], rect, inside)
-                fields[(image.index, word["id"])] = f
-                if len(f.strip.marks) <= 128:
+                f = atlas.Field(image.index, word["id"], rect, inside, identity=identity)
+                if _is_number(word):
+                    fields[(image.index, word["id"])] = f
+                if 0 < len(f.strip.marks) <= 128:
                     groups.setdefault(0 if share_typography else image.index, []).append(f)
     for group in groups.values():
         atlas.fit(group, adapt=adapt)

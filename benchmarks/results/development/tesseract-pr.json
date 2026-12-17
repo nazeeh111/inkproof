@@ -1,0 +1,158 @@
+{
+  "inkproof": [
+    {
+      "found": 0,
+      "precision": 0.0,
+      "recall": null,
+      "reviewed": 1,
+      "threshold": -0.569257
+    },
+    {
+      "found": 0,
+      "precision": 0.0,
+      "recall": null,
+      "reviewed": 3,
+      "threshold": -0.68
+    },
+    {
+      "found": 0,
+      "precision": 0.0,
+      "recall": null,
+      "reviewed": 19,
+      "threshold": -0.837143
+    },
+    {
+      "found": 0,
+      "precision": 0.0,
+      "recall": null,
+      "reviewed": 21,
+      "threshold": -0.862761
+    },
+    {
+      "found": 0,
+      "precision": 0.0,
+      "recall": null,
+      "reviewed": 26,
+      "threshold": -0.868097
+    },
+    {
+      "found": 0,
+      "precision": 0.0,
+      "recall": null,
+      "reviewed": 28,
+      "threshold": -0.86998
+    },
+    {
+      "found": 0,
+      "precision": 0.0,
+      "recall": null,
+      "reviewed": 30,
+      "threshold": -0.873009
+    },
+    {
+      "found": 0,
+      "precision": 0.0,
+      "recall": null,
+      "reviewed": 31,
+      "threshold": -0.873653
+    },
+    {
+      "found": 0,
+      "precision": 0.0,
+      "recall": null,
+      "reviewed": 42,
+      "threshold": -0.891429
+    },
+    {
+      "found": 0,
+      "precision": 0.0,
+      "recall": null,
+      "reviewed": 43,
+      "threshold": -0.909418
+    },
+    {
+      "found": 0,
+      "precision": 0.0,
+      "recall": null,
+      "reviewed": 44,
+      "threshold": -0.910465
+    },
+    {
+      "found": 0,
+      "precision": 0.0,
+      "recall": null,
+      "reviewed": 46,
+      "threshold": -0.924015
+    },
+    {
+      "found": 0,
+      "precision": 0.0,
+      "recall": null,
+      "reviewed": 49,
+      "threshold": -0.92594
+    },
+    {
+      "found": 0,
+      "precision": 0.0,
+      "recall": null,
+      "reviewed": 50,
+      "threshold": -0.926756
+    },
+    {
+      "found": 0,
+      "precision": 0.0,
+      "recall": null,
+      "reviewed": 52,
+      "threshold": -0.929532
+    },
+    {
+      "found": 0,
+      "precision": 0.0,
+      "recall": null,
+      "reviewed": 55,
+      "threshold": -0.929715
+    },
+    {
+      "found": 0,
+      "precision": 0.0,
+      "recall": null,
+      "reviewed": 56,
+      "threshold": -0.930038
+    },
+    {
+      "found": 0,
+      "precision": 0.0,
+      "recall": null,
+      "reviewed": 65,
+      "threshold": -0.945714
+    },
+    {
+      "found": 0,
+      "precision": 0.0,
+      "recall": null,
+      "reviewed": 66,
+      "threshold": -0.979656
+    },
+    {
+      "found": 0,
+      "precision": 0.0,
+      "recall": null,
+      "reviewed": 90,
+      "threshold": -0.98
+    },
+    {
+      "found": 0,
+      "precision": 0.0,
+      "recall": null,
+      "reviewed": 91,
+      "threshold": -0.982547
+    },
+    {
+      "found": 0,
+      "precision": 0.0,
+      "recall": null,
+      "reviewed": 125,
+      "threshold": -1.0
+    }
+  ]
+}
