@@ -1,0 +1,28 @@
+# New publication series · prospective check of the table profile
+
+This plan concerns the supplemental **table** profile. The first verification study had already been scored, including its supplementary cohorts. Its pages, synthetic sheets, and the Aberdeen case count as development for this method. The [original results](results/README.md) and missed targets stay unchanged.
+
+## Independence boundary
+
+A separate data preparer chose and transcribed scans from two previously unused publication series. A second model reader transcribed shuffled crop sheets without seeing the first pass. The verifier developer received the catalog digest, counts and a grouping instruction, but no images, reference strings, predictions or scores from this collection before this plan. Both readers were models from the same family. Source screening can remove exactly the hard cases of interest. This is an internal holdout, without independent human review.
+
+The supplied catalog has SHA-256 `1fc5d7a41631a47439e5053d19cfac8ea663ed396c2a5f1ef6abe37f204c0a54`. Use every retained field matching the [original numeric grammar](trials.py), and report exclusions and their reasons. Treat the two USGS volumes as one family. Freeze the operational code before running either recognizer. Make no test-informed changes to the selection, claims, morphology, thresholds or scoring. If a wiring failure occurs, document the failing command and repair separately. Publish the exact hashes, denominators and all failures.
+
+## Hypotheses and targets
+
+1. Do the additional source checks improve field ranking on **new** series? The objective is controlled AP ≥0.90 and a positive difference against the original verifier in **each** of the two series. Also compare a visual score to OCR on identical boxes. Report any series in which it loses. Two series cannot support a broad statistical superiority claim.
+2. Can proposed edits be safer? Target ≥98% precision at ≥70% recall for flags, ≤0.5% incorrect proposed changes among all clean claims, and ≥99% selective accuracy with ≥50% decision coverage. Zero suggestions has undefined suggestion precision. No automatic corrections.
+3. Is punctuation recovery useful beyond the field that inspired it? On a separate all-eligible paired test remove one point from each point-bearing claim. Report at least 60% recall and at most 1% false alerts on its clean counterparts as targets. Require at least 50 point-bearing sites to assess this target. Report low and raised points separately. Test comma and sign removal separately without a success threshold. Count both point-only alerts and any alert for the field, whether or not a proposed replacement is exact.
+4. Can we detect actual wrong agreements? Retain the original target of 30 nonempty shared errors, ≥50% recall at ≥95% precision, reporting an unevaluable outcome when too few occur. Also give the high-score and grammar-valid subsets. If an OCR engine emits no glyph for a missing mark there is no confidence value for it. Include the weakest retained PP glyph and a syntax-only rule as post hoc comparators motivated by the first study.
+
+## Procedure
+
+Use the released PNGs and supplied integer boxes. Use the unchanged [controlled trials](trials.py) with their original deterministic seed, roughly one in five corruptions per page. For each natural track provide the exact submitted strings from the two original local readers, including failed reads. Give the verifier neither confidence nor votes, reference alternatives or page-specific hints. Fit glyphs separately on each page. No inter-page adaptation, edge expansion, whole-page coverage, detailed raster exports or review events. The information at inference is only the grayscale image, coordinate boxes, opaque IDs and one submitted text per field.
+
+Compare the original visual profile, the supplemental profile, the supplemental profile without replicated prototypes, and the supplemental profile without point forecasting on the controlled trial. Also measure the two signed-confidence OCR comparators and their sum. On natural inputs show each reader’s own confidence and the other system's disagreement as well as the two visual methods. Preserve calibration and aggregation from the original study only for that study. Do not label the supplemental ranking as a probability.
+
+On the paired test process a clean copy and a changed copy with the same geometry. Select the **first** period or raised point in each eligible word, otherwise the first comma, otherwise a leading sign. Change no digits. Keep all other words untouched and score paired outcomes at the same locations. For the omission trials, also evaluate the registered row and simple gap controls without the full-cell-and-column forecasts. A point-only decision concerns the tested aperture. Count wrong suggestions on the original clean copy. These are interventions on text, with no pixel modification.
+
+Report threshold-grouped AP, precision, recall, false alerts, incorrect suggestions, false supports, decision coverage and accuracy, expected inspection for 80% recall, paired differences by family, total cold wall and process CPU times per pass. Report a paired page bootstrap (4,000 draws, seed 19387) as a descriptive sensitivity analysis for differences within this sample. Within-family correlation and reuse of nearby rows rule out interpreting the page interval as uncertainty over new publication series. Use all eligible fields as the denominator for detection and show conditions where no cases exist.
+
+The developer may additionally rerun these methods on previously inspected v1 data. Such numbers must be labeled exploratory. They cannot rescue a missed target on either holdout.

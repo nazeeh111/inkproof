@@ -28,8 +28,8 @@ def test_covered_word_invariance_and_quarantine():
     all_donors = stamp["row"] + stamp["column"]
     assert len({k["patch_sha256"] for k in all_donors}) == len(all_donors)
     for m in all_donors:
-        l, t, u, d = m["field"]
-        assert l >= r or u <= x or t >= b or d <= y
+        x0, t, u, d = m["field"]
+        assert x0 >= r or u <= x or t >= b or d <= y
     hidden = raw.copy()
     rng = np.random.default_rng(666)
     for pixels in (0, 127, 255, rng.integers(0, 256, (b - y, r - x), dtype=np.uint8)):

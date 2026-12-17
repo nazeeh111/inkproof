@@ -1,0 +1,57 @@
+{
+  "schema": "inkproof.experiment-audit/1",
+  "review_packet": "da08e602e0e2f3728444aad8d6fae52301f58e47dcf8fc1dab99510996852db2",
+  "reviewed_commit": "3f89a65aebcaf40da26beb05ba4047b91f6716af",
+  "date": "2026-12-17",
+  "generated_at": "2026-12-17T09:54:38Z",
+  "auditor": "Fresh native GPT-6 reviewer, effort not reported",
+  "reviewer_family": "openai",
+  "reviewer_model": "gpt-6",
+  "reviewer_reasoning": null,
+  "executor_family": "openai",
+  "review_independence": "same-family",
+  "acceptance_status": "provisional",
+  "overall_verdict": "fail",
+  "integrity_status": "fail",
+  "checks": {
+    "gt_provenance": {
+      "status": "warn",
+      "details": "Same-family model labels on scans. Distinguish human and publisher references."
+    },
+    "score_normalization": {
+      "status": "pass",
+      "details": "No estimator normalized by its own maximum to inflate AP."
+    },
+    "result_existence": {
+      "status": "fail",
+      "details": "Missing 15-trial restraint record at 3f89a65. See the supplemental ledger and follow-up test."
+    },
+    "dead_code": {
+      "status": "pass",
+      "details": "Metric paths executed."
+    },
+    "scope": {
+      "status": "warn",
+      "details": "Localized claims, enriched errors, sparse clusters. No human-time claim."
+    },
+    "eval_type": "mixed real_gt, synthetic_proxy, simulation_only and analytical bounds"
+  },
+  "claims": [
+    {
+      "id": "C1",
+      "impact": "needs_qualifier",
+      "subject": "screened scans"
+    },
+    {
+      "id": "C2",
+      "impact": "supported",
+      "subject": "ranking values on supplied rows"
+    },
+    {
+      "id": "C3",
+      "impact": "unsupported_at_reviewed_revision",
+      "subject": "15 equivalent trials"
+    }
+  ],
+  "input_manifest": "audit-inputs.json"
+}

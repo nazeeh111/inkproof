@@ -47,6 +47,8 @@ jobs:
           python -I -S tools/check_window.py examples/relay/window.json --witness examples/relay/witness.json
           python -m unittest benchmarks.ctc.test_ctc
           python -m unittest benchmarks.reproduction.test_audit
+          python -m benchmarks.equivalence
+          python -m benchmarks.followup lock
           python -I -S tools/check_window.py examples/aberdeen/window.json --witness examples/aberdeen/witness.json
           python benchmarks/vfv/audit.py benchmarks/extractors/relay
           python -m unittest discover -s benchmarks/vfv -p test_adapter.py

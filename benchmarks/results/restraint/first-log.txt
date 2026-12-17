@@ -1,0 +1,8 @@
+Rejected altered label, box, closed ordering, confidence, duplicate and omission
+Tied boundary, clean denominator, abstention, empty and no-positive cases passed
+Validated prepared OCR and visual candidate inputs 125
+Barlow-Medium r4c5 -34186.17 −34186.17 abstained in all three orders
+Lato r1c4 -459.62 −459.62 abstained in all three orders
+Lora r1c2 -1.5 −1.5 abstained in all three orders
+CrimsonText r1c1 -3 −3 abstained in all three orders
+Inconsolata r3c1 -484.594 −484.594 abstained in all three orders

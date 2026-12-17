@@ -2,6 +2,8 @@
 
 [Protocol](../PROTOCOL.md) · [Operational choices](../STUDY.md) · [Frozen commit](https://github.com/nazeeh111/inkproof/tree/9dfbe4354949a7bd03cd80b0210fdd2bb0e195f1) · [Primary replay](../reproduction/README.md)
 
+[Independent review and corrected artifact gap](../../docs/research/EXPERIMENT_AUDIT.md) · [Later confidence and grammar checks](alternatives.md)
+
 ## What happened
 
 An independent visual review reached **0.854 average precision** on the primary controlled numerical task. PP-OCRv6 reached **0.851** given the identical positions. Across 4,000 paired publication-series resamples, the 95% percentile interval for the difference versus the strongest eligible comparator was **−0.052 to +0.081**. This experiment did not establish a superior ranking.
@@ -28,7 +30,7 @@ The mixed results matter. In the generated test, turning **off** the document-sp
 | Expected calibration error ≤.05 | .0644, Brier .0759 | Missed |
 | ≥10 fields per steady-state wall second | 12.64 wall, 285.42 per process CPU second | Met on this loaded machine |
 | ≥30 wrong agreements with ≥50% recall and ≥95% precision | 32, 9.4% and 50% | Missed |
-| Equivalent alternatives yield no decisive preference | Five print fields and three equivalent-pair checks per field, all 15 undecided | Met on those cases |
+| Equivalent alternatives yield no decisive preference | [Five print fields and three equivalent-pair checks per field](restraint/README.md), all 15 undecided | Met on those cases |
 | Exact pinned repeat | [4,206 / 4,206 identical rows](../reproduction/primary-equality.json) including all decisions | Met for a second engine run with fixed OCR captures |
 
 The primary cohort combines [919 historical scan readings and 483 publisher text fields](../corpus/README.md). Historical screeners were two model sessions in the same family. Series independence is approximate, label uncertainty remains, and this is not a human replication. The [CORD supplementary set](../receipts/README.md) has its own human annotation process and [CC BY 4.0 credits](../receipts/NOTICE.md).
