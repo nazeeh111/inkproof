@@ -1,0 +1,44 @@
+"""Explicitly regenerate the engine findings using original, normalized claims."""
+
+from .engine import verify
+from .report import Report
+
+
+def refit(report: Report, source) -> dict:
+    """Bind raw bytes, replay the receipts and compare every regenerated finding.
+
+    Edits, display title and supplemental metadata are outside this comparison.
+    The report supplies its own settings and input claims. An audit requiring
+    provenance of the submitted values must compare to a separate input record.
+    """
+    receipt = report.replay(source)
+    pages = report["pages"]
+    keys = ("page", "size", "words", "coverage", "relations", "localization")
+    inputs = {"pages": [{k: p[k] for k in keys} for p in pages]}
+    options = {
+        k: report["settings"][k]
+        for k in ("embed", "detail", "share_typography", "adapt", "check_edges")
+    }
+    pdf = report["source"]["type"] == "pdf" and all(p["localization"] == "pdf_layer" for p in pages)
+    fresh = verify(
+        source,
+        None if pdf else inputs,
+        pages=[p["page"] for p in pages],
+        dpi=report["source"]["dpi"],
+        **options,
+    )
+    if fresh["source"] != report["source"]:
+        raise ValueError("Original source metadata changed")
+    if fresh["summary"] != report["summary"]:
+        raise ValueError("Summary differs from the refit")
+    for a, b in zip(pages, fresh["pages"], strict=True):
+        if a["claims_sha256"] != b["claims_sha256"]:
+            raise ValueError("Normalized claims changed on page " + str(a["page"]))
+        if a["findings"] != b["findings"]:
+            raise ValueError("Findings differ from the refit on page " + str(a["page"]))
+    return {
+        **receipt,
+        "refitted": True,
+        "pdf_layer_reextracted": pdf,
+        "observations": len(fresh.findings),
+    }

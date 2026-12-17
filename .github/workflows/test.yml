@@ -44,6 +44,8 @@ jobs:
         if: matrix.python-version == '3.12'
         run: |
           python benchmarks/study/lock.py
+          python -I -S tools/check_window.py examples/relay/window.json --witness examples/relay/witness.json
+          python -m unittest benchmarks.ctc.test_ctc
           python benchmarks/vfv/audit.py benchmarks/extractors/relay
           python -m unittest discover -s benchmarks/vfv -p test_adapter.py
       - name: Test edits and offline reports in Chromium

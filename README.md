@@ -17,6 +17,12 @@ In a [controlled laboratory worksheet](benchmarks/extractors/relay/relay.png), P
 
 See how the flag follows the point when it moves between cells. [Inspect all four reruns and the hidden-layer PDF](examples/README.md).
 
+**How much of the page is needed?** In this example a 3 × 5 rectangle suffices for the same strict preference under every shared blend of six fixed renderings, even if all hidden source pixels are replaced. The argument is conditional on those renderings. [Inspect the bound](docs/research/window.md) or check the 15 supplied luminances with plain Python.
+
+~~~sh
+python -I -S tools/check_window.py examples/relay/window.json --witness examples/relay/witness.json
+~~~
+
 ## Try it
 
 Use Python 3.11–3.13. Run these commands from a fresh checkout.
@@ -34,7 +40,8 @@ To make a self-contained report, use the command line.
 
 ```sh
 inkproof demo -o review.html -o proof.json
-inkproof replay proof.json --source src/inkproof/demo/relay.png
+inkproof replay proof.json --source src/inkproof/demo/relay.png --refit
+inkproof window proof.json r3c2 --certificate-only -o window.json
 inkproof verify benchmarks/extractors/relay/relay.png benchmarks/extractors/relay/claims.json -o fields.html
 ```
 

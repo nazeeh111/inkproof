@@ -7,7 +7,7 @@ import json
 import sys
 from pathlib import Path
 
-from . import __version__, verify
+from . import __version__, duel, sufficient_window, transfer_test, verify
 from .report import Report, canonical
 
 
@@ -74,6 +74,56 @@ def parser():
         action="append",
         help="Repeat for both .html and .json. Default is JSON on stdout.",
     )
+    pair = commands.add_parser("duel", help="Compare exactly two readings of a numeric crop.")
+    pair.add_argument("source", type=Path)
+    pair.add_argument("a", help="First literal numeric string")
+    pair.add_argument("b", help="Second literal numeric string")
+    pair.add_argument("--box", type=int, nargs=4, required=True, metavar=("X", "Y", "R", "B"))
+    pair.add_argument(
+        "--context",
+        type=int,
+        nargs=4,
+        action="append",
+        default=[],
+        metavar=("X", "Y", "R", "B"),
+        help="Repeat for other unlabeled numbers on the page",
+    )
+    pair.add_argument("--page", type=int, default=1)
+    pair.add_argument("--dpi", type=int, default=180)
+    box = commands.add_parser(
+        "window", help="Find a sufficient rectangle in a report's fixed comparison."
+    )
+    box.add_argument("report", type=Path)
+    box.add_argument("id", help="Word ID in this report")
+    box.add_argument("--page", type=int, default=1)
+    box.add_argument(
+        "--source",
+        type=Path,
+        help="Check original bytes too. Required for a report without embedded images.",
+    )
+    box.add_argument(
+        "--tolerance",
+        type=int,
+        default=0,
+        help="Per-pixel luminance tolerance inside the crop (0 to 255)",
+    )
+    box.add_argument(
+        "--certificate-only",
+        action="store_true",
+        help="Emit only the standalone checker input, or exit 2 on abstention",
+    )
+    transfer = commands.add_parser(
+        "transfer", help="Exchange pixels in two equal-sized regions with identical claims."
+    )
+    transfer.add_argument("source", type=Path)
+    transfer.add_argument("claims", type=Path)
+    transfer.add_argument("first", help="First field ID")
+    transfer.add_argument("second", help="Second field ID")
+    transfer.add_argument("--dpi", type=int, default=180)
+    for command in (pair, box, transfer):
+        command.add_argument(
+            "-o", "--output", type=Path, help="Write JSON here. Default is stdout."
+        )
     show = commands.add_parser("demo", help="Verify the selected two-engine stress case.")
     show.add_argument(
         "-o", "--output", type=Path, action="append", help="Default is inkproof-demo.html"
@@ -83,6 +133,11 @@ def parser():
     )
     audit.add_argument("report", type=Path)
     audit.add_argument("--source", type=Path)
+    audit.add_argument(
+        "--refit",
+        action="store_true",
+        help="Regenerate and compare all findings. Requires --source.",
+    )
     render = commands.add_parser(
         "render", help="Reopen a saved report as a standalone HTML review."
     )
@@ -118,6 +173,16 @@ def _write(report, targets, inputs):
     )
 
 
+def _json_result(result, target, *inputs):
+    payload = canonical(result) + b"\n"
+    if not target:
+        sys.stdout.buffer.write(payload)
+    elif target.suffix != ".json" or any(p and p.resolve() == target.resolve() for p in inputs):
+        raise ValueError("Choose a .json output distinct from the inputs")
+    else:
+        target.write_bytes(payload)
+
+
 def main(argv=None):
     args = parser().parse_args(argv)
     try:
@@ -140,12 +205,60 @@ def main(argv=None):
                 or (args.fail_on == "review" and report["summary"]["abstain"])
             ):
                 return 2
+        elif args.command == "duel":
+            result = duel(
+                args.source,
+                args.box,
+                args.a,
+                args.b,
+                context_boxes=args.context,
+                page=args.page,
+                dpi=args.dpi,
+            )
+            _json_result(result, args.output, args.source)
+        elif args.command == "window":
+            r = Report.read(args.report)
+            r.replay(args.source)
+            target = next(
+                (
+                    f
+                    for f in r.findings
+                    if f["page"] == args.page and f["ids"] == [args.id] and "text" in f
+                ),
+                None,
+            )
+            if target is None:
+                raise ValueError("Unknown word on the selected page")
+            result = sufficient_window(
+                target["evidence"].get("comparison"), tolerance=args.tolerance, diagnostics=True
+            )
+            if args.certificate_only and result["status"] != "certified":
+                print("No certificate issued. " + result["reason"], file=sys.stderr)
+                return 2
+            _json_result(
+                result["certificate"] if args.certificate_only else result,
+                args.output,
+                args.report,
+                args.source,
+            )
+        elif args.command == "transfer":
+            result = transfer_test(args.source, args.claims, args.first, args.second, dpi=args.dpi)
+            _json_result(result, args.output, args.source, args.claims)
         elif args.command == "demo":
             from .webapp import demo
 
             _write(demo(), args.output or [Path("inkproof-demo.html")], [])
         elif args.command == "replay":
-            print(json.dumps(Report.read(args.report).replay(args.source)))
+            data = Report.read(args.report)
+            if args.refit:
+                from .refit import refit
+
+                if args.source is None:
+                    raise ValueError("Provide the original source for a refit")
+                result = refit(data, args.source)
+            else:
+                result = data.replay(args.source)
+            print(json.dumps(result))
         elif args.command == "render":
             item = Report.read(args.report)
             item.replay()

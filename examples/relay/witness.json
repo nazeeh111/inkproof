@@ -1,0 +1,48 @@
+{
+  "box": [
+    736,
+    488,
+    745,
+    497
+  ],
+  "labels": [
+    "147",
+    ".147"
+  ],
+  "metrics": {
+    "favor_a": 9,
+    "favor_b": 15,
+    "flip_patch": {
+      "capacity": 44506,
+      "intersection": [
+        4,
+        4,
+        6,
+        6
+      ],
+      "side": 2
+    },
+    "flip_pixels": 4,
+    "gap": 35710,
+    "loss_a": 48698,
+    "loss_b": 12988,
+    "pin_pixels": 12,
+    "separation": 95680,
+    "strongest": {
+      "capacity": 11396,
+      "observed": 181,
+      "replacement": 255,
+      "xy": [
+        4,
+        3
+      ]
+    }
+  },
+  "planes": [
+    "+Pj49/f3+Pj4+Pj4+Pr4+Pj4+Pf15tnk9Pj49/jjvLW74Pn39/jTtbm10ff39/ndt7e22/n3+Pjz2szY8vj4+Pj4+fb5+Pj4+Pj49/f3+Pj4",
+    "+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4",
+    "+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+PjuzsDO7/j4+Pi3q6urt/j4+Pirq6urq/j4+Pi3q6uruPj4+PjuzsDO7/j4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4"
+  ],
+  "schema": "inkproof.witness/1",
+  "source_sha256": "75d12b3de314c0efd376b9216cb6033842a0532f758af2807ef0f4498f6f1387"
+}

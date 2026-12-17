@@ -1,0 +1,53 @@
+{
+  "schema": "inkproof.window/1",
+  "box": [
+    736,
+    488,
+    745,
+    497
+  ],
+  "window": [
+    739,
+    490,
+    742,
+    495
+  ],
+  "labels": [
+    "147",
+    ".147"
+  ],
+  "templates": [
+    "+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4",
+    "+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+PjuzsDO7/j4+Pi3q6urt/j4+Pirq6urq/j4+Pi3q6uruPj4+PjuzsDO7/j4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4"
+  ],
+  "paper": 248,
+  "rounding": "half_even",
+  "pixels": "5tnkvLW7tbm1t7e22szY",
+  "crop_sha256": "79648128d592ec4778ee4c30aebc716240b71d35082de21d0f360fa64d765e2c",
+  "witness_source_sha256": "75d12b3de314c0efd376b9216cb6033842a0532f758af2807ef0f4498f6f1387",
+  "tolerance": 0,
+  "preference": 1,
+  "lower_bounds": [
+    4280,
+    11091,
+    10864,
+    8915,
+    7371,
+    11740,
+    9199,
+    19141,
+    14417,
+    12856,
+    15095,
+    8845,
+    14146,
+    12585,
+    14960,
+    5510,
+    15215,
+    13829,
+    2354,
+    12291,
+    15069
+  ]
+}
