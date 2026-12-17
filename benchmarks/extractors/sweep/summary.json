@@ -1,0 +1,34 @@
+{
+  "pages": 8,
+  "counts": {
+    "fields": 720,
+    "ppocr_errors": 52,
+    "tesseract_errors": 245,
+    "agreement": 496,
+    "high_agreement": 419,
+    "agreement_errors": 27,
+    "high_agreement_errors": 17
+  },
+  "high_agreement_errors": [
+    {
+      "source": "+810",
+      "reading": "810",
+      "fields": 2
+    },
+    {
+      "source": ".147",
+      "reading": "147",
+      "fields": 13
+    },
+    {
+      "source": "624,968",
+      "reading": "624 968",
+      "fields": 1
+    },
+    {
+      "source": "971,203",
+      "reading": "971 203",
+      "fields": 1
+    }
+  ]
+}

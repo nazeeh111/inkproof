@@ -1,0 +1,5 @@
+# Optional source audit. The packaged data audit uses only Pillow.
+Pillow==13.0.0
+pdfminer.six==20251230
+pdfplumber==0.11.9
+pypdfium2==5.13.0

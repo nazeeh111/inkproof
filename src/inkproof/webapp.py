@@ -1,0 +1,165 @@
+"""Standalone HTML reports and a loopback-only upload service."""
+
+from __future__ import annotations
+
+import base64
+import hashlib
+import json
+from http.server import BaseHTTPRequestHandler, HTTPServer
+from pathlib import Path
+
+from .claims import parse_claims
+from .engine import verify
+from .report import Report, canonical
+
+ROOT = Path(__file__).resolve().parent
+WEB = ROOT / "web"
+MAX_REQUEST = 48 * 1024 * 1024
+
+
+def demo():
+    """Re-score actual captured predictions. Extractor scores are display-only."""
+    directory = ROOT / "demo"
+    page = directory / "relay.png"
+    data = json.loads((directory / "claims.json").read_text())
+    for word in data["words"]:
+        i, j = int(word["id"][1]) - 1, int(word["id"][3]) - 1
+        word["label"] = f"{'AB'[i // 4]}{1 + i % 4} · {('Rise time', 'Delay', 'Fall time')[j]}"
+    report = verify(page, data, title="Relay calibration")
+    engines = []
+    for tag, name in (("ppocr", "PP-OCRv6"), ("tesseract", "Tesseract")):
+        raw = json.loads((directory / f"{tag}.jsonl").read_text())
+        if raw["sha256"] != report["source"]["sha256"]:
+            raise ValueError("Demo capture is stale")
+        predictions = {s["id"]: {"text": s["text"], "score": s["confidence"]} for s in raw["words"]}
+        engines.append({"name": name, "version": raw["version"], "predictions": predictions})
+    report["example"] = {
+        "kind": "Selected synthetic stress case",
+        "engines": engines,
+        "target": "r3c2",
+        "control": "r5c2",
+    }
+    return report
+
+
+def _embed(path):
+    return base64.b64encode(path.read_bytes()).decode("ascii")
+
+
+def html(report: Report, *, live=False):
+    """No external fonts or scripts. Data scope is confined to the JSON node."""
+    if any("image" not in p for p in report["pages"]):
+        raise ValueError("A visual report needs embedded page images")
+    script = (WEB / "app.js").read_text(encoding="utf8")
+    css = (WEB / "app.css").read_text(encoding="utf8")
+    for name in ("IBMPlexSans", "IBMPlexMono"):
+        css = css.replace("@" + name + "@", _embed(ROOT / "assets" / (name + ".ttf")))
+    code_hash = base64.b64encode(hashlib.sha256(script.encode()).digest()).decode()
+    payload = (
+        canonical(report)
+        .decode()
+        .replace("<", "\\u003c")
+        .replace(">", "\\u003e")
+        .replace("&", "\\u0026")
+    )
+    template = (WEB / "index.html").read_text(encoding="utf8")
+    terms = "\n".join(
+        (ROOT / "assets" / (name + ".OFL.txt")).read_text(encoding="utf8")
+        for name in ("IBMPlexSans", "IBMPlexMono")
+    )
+    template = template.replace("@FONTLICENSE@", terms.replace("<", "&lt;"))
+    connection = "'self'" if live else "'none'"
+    return (
+        template.replace("@CONNECT@", connection)
+        .replace("@DIGEST@", code_hash)
+        .replace("@LIVE@", "true" if live else "false")
+        .replace("@CSS@", css)
+        .replace("@JS@", script)
+        .replace("@REPORT@", payload)
+    )
+
+
+def _api(request):
+    if not isinstance(request, dict) or not isinstance(request.get("source"), str):
+        raise ValueError("Expected a base64 source and optional claims")
+    raw = base64.b64decode(request["source"], validate=True)
+    claims = request.get("claims")
+    if isinstance(claims, str):
+        claims = parse_claims(claims, request.get("format", "auto"))
+    return verify(
+        raw,
+        claims,
+        dpi=request.get("dpi", 180),
+        pages=request.get("pages"),
+        coverage=request.get("coverage"),
+        title=request.get("title", "Document"),
+        share_typography=request.get("share_typography") is True,
+        check_edges=request.get("check_edges") is not False,
+        adapt=request.get("adapt") is not False,
+    )
+
+
+def server(port=8765, initial=None):
+    """Construct a single-user local HTTP server. No path-to-file endpoint."""
+    initial = initial if initial is not None else demo()
+
+    class App(BaseHTTPRequestHandler):
+        def log_message(self, *_args):
+            pass
+
+        def answer(self, code, data, mime="application/json"):
+            if not isinstance(data, bytes):
+                data = canonical(data)
+            self.send_response(code)
+            self.send_header("Content-Type", mime + "; charset=utf-8")
+            self.send_header("Content-Length", str(len(data)))
+            self.send_header("Cache-Control", "no-store")
+            self.send_header("X-Content-Type-Options", "nosniff")
+            self.send_header("X-Frame-Options", "DENY")
+            self.send_header("Referrer-Policy", "no-referrer")
+            self.end_headers()
+            self.wfile.write(data)
+
+        def allowed(self):
+            host = self.headers.get("Host", "")
+            origin = self.headers.get("Origin")
+            return host in (
+                f"127.0.0.1:{self.server.server_port}",
+                f"localhost:{self.server.server_port}",
+            ) and origin in (None, f"http://{host}")
+
+        def do_GET(self):
+            if not self.allowed():
+                return self.answer(403, {"error": "Loopback clients only"})
+            if self.path == "/":
+                return self.answer(200, html(initial, live=True).encode(), "text/html")
+            if self.path == "/api/health":
+                return self.answer(200, {"version": initial["version"]})
+            return self.answer(404, {"error": "Unknown route"})
+
+        def do_POST(self):
+            if not self.allowed() or self.headers.get("X-InkProof") != "1":
+                return self.answer(
+                    403, {"error": "Expected a same-origin request with X-InkProof: 1"}
+                )
+            if self.path != "/api/verify":
+                return self.answer(404, {"error": "Unknown route"})
+            if self.headers.get_content_type() != "application/json":
+                return self.answer(415, {"error": "Send JSON"})
+            self.connection.settimeout(30)
+            try:
+                n = int(self.headers.get("Content-Length", "0"))
+                if not 0 < n <= MAX_REQUEST:
+                    return self.answer(413, {"error": "Request exceeds 48 MiB"})
+                payload = self.rfile.read(n)
+                result = _api(json.loads(payload))
+                body = canonical(result)
+            except (ValueError, TypeError, KeyError, OverflowError) as exc:
+                return self.answer(400, {"error": str(exc)[:280]})
+            except Exception:
+                return self.answer(
+                    422, {"error": "Could not read the page. Try an unlocked PDF or a PNG image."}
+                )
+            self.answer(200, body)
+
+    return HTTPServer(("127.0.0.1", port), App)

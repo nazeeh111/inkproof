@@ -1,0 +1,685 @@
+'use strict';
+(()=>{
+const pristine=document.documentElement.cloneNode(true);
+pristine.querySelector('#payload').textContent='';
+// All document strings stay in text nodes or pass through esc(). Images are
+// self-contained PNGs. A static report never sends a request.
+const $ = id => document.getElementById(id);
+const esc = s => String(s ?? '').replace(/[&<>"']/g, c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const paths = {
+  list:'M4 6h16M4 12h16M4 18h16',file:'M6 2h8l5 5v15H5V2zM14 2v6h5M9 12h6M9 16h5',
+  folder:'M3 6V4h7l2 3h9v3M3 6v13h16l3-9H6l-3 9',
+  undo:'M9 5l-6 6 6 6M3 11h11a6 6 0 016 6v2',redo:'M15 5l6 6-6 6m6-6H10a6 6 0 00-6 6v2',
+  help:'M22 12a10 10 0 11-20 0 10 10 0 0120 0M9 9a3 3 0 116 0c0 3-3 2-3 5M12 17h.01',
+  download:'M12 3v12m-5-5 5 5 5-5M4 16v5h16v-5',
+  close:'M6 6l12 12M6 18 18 6',search:'M18 10a7.5 7.5 0 11-15 0 7.5 7.5 0 0115 0M16 16l5 5',
+  up:'M6 15l6-6 6 6',down:'M6 9l6 6 6-6',left:'M15 6l-6 6 6 6',right:'M9 6l6 6-6 6',
+  type:'M4 7V4h16v3M12 4v16M8 20h8',layers:'M2 8l10-5 10 5-10 5zM2 12l10 5 10-5M2 16l10 5 10-5',
+  heat:'M4 4h6v6H4zM14 4h6v6h-6zM4 14h6v6H4zM14 14h6v6h-6zM14 17h6M17 14v6',
+  minus:'M5 12h14',plus:'M5 12h14M12 5v14',fit:'M9 3H3v6m12-6h6v6M3 15v6h6m6 0h6v-6M15 12a3 3 0 11-6 0 3 3 0 016 0',
+  expand:'M14 4h6v6m-6 0 6-6M10 20H4v-6m6 0-6 6',
+  sliders:'M3 7h3m4 0h11M3 17h11m4 0h3M10 7a2 2 0 11-4 0 2 2 0 014 0M18 17a2 2 0 11-4 0 2 2 0 014 0',
+  check:'M4 12l5 5L20 6',pen:'M15 5l4 4M4 20l5-1L21 7l-4-4L5 15z',
+  flag:'M12 3 2 21h20zM12 9v5M12 17h.01',abstain:'M12 2 2 12l10 10 10-10zM9 12h6',
+  arrow:'M4 12h16m-6-6 6 6-6 6',compare:'M3 7h17l-4-4M21 17H4l4 4',
+  eye:'M2 12s4-7 10-7 10 7 10 7-4 7-10 7S2 12 2 12M15 12a3 3 0 11-6 0 3 3 0 016 0',
+  code:'M8 6l-6 6 6 6m8-12 6 6-6 6m-3-14-2 16',copy:'M9 9h12v12H9zM5 15H3V3h12v2'
+};
+function icon(id,n=17){
+  return `<svg width="${n}" height="${n}" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="${paths[id] || paths.file}"/></svg>`;
+}
+for(const el of document.querySelectorAll('[data-ic]'))el.insertAdjacentHTML('afterbegin',icon(el.dataset.ic));
+const live = document.documentElement.dataset.live==='true' && location.protocol==='http:' && ['127.0.0.1','localhost'].includes(location.hostname);
+const nameOf = {flag:'Flagged',abstain:'Undecided',supported:'Supported',done:'Reviewed'};
+const rank = {flag:0,abstain:1,supported:2};
+let report, all, page, focus, chosen, work, zoom=1, fitMode=true;
+let view='source', lens='overlay', reading=0, imageData, selected, history, rowByKey;
+let cycle=0,paint=0, timer=0, pending=false;
+const pages=new Map();
+const reviewKey=(p,id)=>JSON.stringify([p,id]);
+const displayed=f=>history.values.get(reviewKey(f.page,f.ids[0]));
+const lookup=f=>rowByKey.get(reviewKey(f.page,f.ids[0]));
+const label=f=>(f.kind==='number'||f.kind==='text'||f.kind==='region'||f.kind==='blank'||f.kind==='omission')
+  ? (lookup(f)?.label || f.ids[0] || 'Unclaimed ink') : f.kind[0].toUpperCase()+f.kind.slice(1);
+const literal=f=>f.text===undefined?f.ids.join(' · '):f.text;
+const status=f=>(f.text!==undefined && displayed(f))?'done':f.status;
+const score=f=>f.evidence.review_score ?? (f.status==='flag'?1:0);
+const say=message=>{$('live').textContent=message;};
+function reviewState(log){
+  const undo=[],redo=[];
+  for(const event of log){
+    if(event.action==='undo' && undo.length)redo.push(undo.pop());
+    else if(event.action==='redo' && redo.length)undo.push(redo.pop());
+    else if(event.action==='edit'||event.action==='keep'){undo.push(event);redo.length=0;}
+    else throw new Error('Invalid review history.');
+  }
+  return {values:new Map(undo.map(e=>[reviewKey(e.page,e.id),e])),undo,redo};
+}
+function validate(r){
+  if(!r || r.schema!=='inkproof.report/1'||!Array.isArray(r.pages)||!r.pages.length||r.pages.length>50)throw new Error('Choose an InkProof report with embedded pages.');
+  let count=0;
+  for(const p of r.pages){
+    if(!p.image?.startsWith('data:image/png;base64,')||!Array.isArray(p.words)||!Array.isArray(p.findings))throw new Error('This viewer needs a full report with embedded page images.');
+    const [w,h]=p.size;
+    if(![w,h,p.page].every(Number.isSafeInteger)||w<1||h<1||w*h>35000000)throw new Error('Invalid page dimensions.');
+    count+=w*h;
+    for(const f of p.findings){
+      if(!Object.hasOwn(rank,f.status)||typeof f.kind!=='string'||!Array.isArray(f.ids)||typeof f.key!=='string'||f.page!==p.page||!f.evidence)throw new Error('Invalid finding.');
+      const [x,y,r,b]=f.box;
+      if(![x,y,r,b].every(Number.isSafeInteger)||x<0||y<0||x>=r||y>=b||r>w||b>h)throw new Error('Invalid source coordinates.');
+    }
+  }
+  if(count>90000000 || !r.pages.some(p=>p.findings.length))throw new Error('No displayable findings, or document too large.');
+  reviewState(r.reviews);
+}
+function activate(r){
+  validate(r);
+  report=r;pages.clear();selected=null;page=null;imageData=null;view='source';lens='overlay';
+  rowByKey=new Map();
+  for(const p of r.pages)for(const w of p.words)rowByKey.set(reviewKey(p.page,w.id),w);
+  all=r.pages.flatMap(p=>p.findings).sort((a,b)=>rank[a.status]-rank[b.status]||score(b)-score(a)||a.page-b.page);
+  $('title').textContent=r.title;
+  document.title=String(r.title)+' · InkProof';
+  $('sample').hidden=!r.example;
+  $('search').value='';
+  $('filter').innerHTML=['all','flag','abstain','supported','done'].map(k=>`<option value="${k}">${nameOf[k]||'All findings'}</option>`).join('');
+  history=reviewState(r.reviews);
+  focus=all.find(f=>!displayed(f))||all[0];
+  refresh();
+  selectItem(focus,true);
+}
+function refresh(){
+  history=reviewState(report.reviews);
+  $('undo').disabled=!history.undo.length;
+  $('redo').disabled=!history.redo.length;
+  const count=history.values.size,total=report.pages.reduce((n,p)=>n+p.words.length,0);
+  $('progress').textContent=count+' of '+total+' reviewed';
+  $('percent').textContent=(total?Math.round(100*count/total):0)+'%';
+  $('meter').max=Math.max(1,total);$('meter').value=count;
+  $('total').textContent=total+' fields';
+  for(const el of $('filter').options){
+    const n=el.value==='all'?all.length:all.filter(f=>status(f)===el.value).length;
+    el.textContent=(nameOf[el.value]||'All findings')+' ('+n+')';
+  }
+  renderQueue();
+}
+function statusIcon(s){
+  return s==='supported'?'<span class="dot"></span>':`<span class="${s}">${icon(s==='done'?'check':s,14)}</span>`;
+}
+function renderQueue(){
+  const search=$('search').value.toLowerCase().trim(), filter=$('filter').value;
+  work=all.filter(f=>(filter==='all'||status(f)===filter) && [label(f),literal(f),f.page,f.evidence.proposal,displayed(f)?.text,f.kind].join(' ').toLowerCase().includes(search));
+  let html='';
+  for(const state of ['flag','abstain','supported','done']){
+    const group=work.filter(f=>status(f)===state);
+    if(!group.length)continue;
+    html+=`<h3>${nameOf[state]} · ${group.length}</h3>`;
+    for(const f of group){
+      const w=displayed(f),value=w?.text??literal(f);
+      const show=(report.pages.length>1?'p'+f.page+' · ':'') + label(f);
+      html+=`<button class="row" title="${esc(show+' · '+value)}" data-key="${esc(f.key)}" aria-current="${focus===f}" aria-label="${esc(nameOf[state]+' '+show+' '+value)}">${statusIcon(state)}<span>${esc(show)}</span><span class="value">${esc(value||'∅')}</span></button>`;
+    }
+  }
+  $('queue').innerHTML=html||'<p class="empty">No matches in this view.</p>';
+  $('prev').disabled=$('next').disabled=!work.length;
+}
+function scrollToRow(){
+  const row=$('queue').querySelector('[aria-current=true]');
+  if(!row)return;
+  const q=$('queue'),bounds=q.getBoundingClientRect(),a=row.getBoundingClientRect();
+  if(a.top<bounds.top||a.bottom>bounds.bottom)q.scrollTop+=a.top-bounds.top-bounds.height/3;
+}
+function step(d){
+  if(!work.length)return;
+  const filtered=['flag','abstain','supported','done'].flatMap(s=>work.filter(f=>status(f)===s));
+  let i=filtered.indexOf(focus);
+  selectItem(filtered[i<0?0:(i+d+filtered.length)%filtered.length]);
+}
+function showRail(open){
+  $('rail').classList.toggle('open',open);$('veil').hidden=!open;$('menu').setAttribute('aria-expanded',open);
+  if(open)$('search').focus();
+}
+function setPage(delta){
+  const target=report.pages[report.pages.indexOf(page)+delta];
+  if(target?.findings.length)selectItem(target.findings[0],true);
+}
+function getImage(uri){
+  if(typeof uri!=='string'||!uri.startsWith('data:image/png;base64,'))return Promise.reject(new Error('Invalid embedded image.'));
+  const im=new Image();im.src=uri;
+  return im.decode().then(()=>im);
+}
+function buffer(width,height){
+  const c=document.createElement('canvas');c.width=width;c.height=height;return c;
+}
+function subimage(im,box){
+  const [x,y,r,b]=box,c=buffer(r-x,b-y);
+  c.getContext('2d').drawImage(im,x,y,r-x,b-y,0,0,r-x,b-y);return c;
+}
+function values(c){
+  const rgba=c.getContext('2d').getImageData(0,0,c.width,c.height).data;
+  const data=new Uint8Array(c.width*c.height);
+  for(let i=0;i<data.length;i++)data[i]=rgba[4*i];
+  return data;
+}
+function pngCanvas(im){
+  const c=buffer(im.width,im.height);c.getContext('2d').drawImage(im,0,0);return c;
+}
+async function selectItem(f,reset=false){
+  const nonce=++cycle;
+  focus=f;reading=0;
+  const next=report.pages.find(p=>p.page===f.page),changed=page!==next;
+  page=next;chosen=null;showRail(false);
+  selected=lookup(f);
+  if(changed||reset){fitMode=true;zoom=1;imageData=null;}
+  resetAlign();edit(false);
+  for(const el of $('queue').querySelectorAll('[data-key]'))el.setAttribute('aria-current',el.dataset.key===f.key);
+  scrollToRow();
+  const idx=report.pages.indexOf(page);
+  $('pageNo').textContent='Page '+page.page+(report.pages.length>1?' · '+(idx+1)+' of '+report.pages.length:'');
+  $('pgprev').disabled=idx===0;
+  $('pgnext').disabled=idx===report.pages.length-1;
+  $('position').textContent=f.box.join(', ')+' px';
+  $('load').hidden=!!imageData;
+  renderEvidence();
+  try{
+    const current=page;
+    if(!pages.has(current))pages.set(current,getImage(current.image));
+    const im=await pages.get(current);
+    if(nonce!==cycle)return;
+    if(im.width!==current.size[0]||im.height!==current.size[1])throw new Error('The embedded page dimensions are inconsistent.');
+    imageData=im;
+    const source=subimage(im,f.box);
+    const rasters=await Promise.all((f.evidence.rasters||[]).map(s=>s?getImage(s).then(pngCanvas):null));
+    if(nonce!==cycle)return;
+    chosen={source,rasters};
+    if(!rasters[0])lens='source';
+    else if(reset)lens='overlay';
+    $('load').hidden=true;
+    updateLens();renderLinks();
+    if(changed||reset||view!=='source')renderPage();
+    sizePage();if(!fitMode)centerSelection();
+    say(label(f)+', '+nameOf[status(f)]+'. '+f.reason);
+  }catch(err){fail(err);}
+}
+function sizePage(){
+  if(!imageData)return;
+  const stage=$('scroll'),padding=parseFloat(getComputedStyle(stage).paddingLeft)*2;
+  const [w,h]=page.size;
+  if(fitMode)zoom=Math.min((stage.clientWidth-padding)/w,(stage.clientHeight-padding)/h);
+  zoom=Math.max(0.008,Math.min(zoom,16));
+  $('paper').style.width=Math.round(w*zoom)+'px';
+  $('paper').style.height=Math.round(h*zoom)+'px';
+  $('zoom').textContent=Math.round(zoom*100)+'%';
+  $('zoom').title=fitMode?'Actual size':'Fit page';
+}
+function centerSelection(){
+  const [l,t,r,b]=focus.box,el=$('scroll');
+  el.scrollLeft=(l+r)*zoom/2-el.clientWidth/2+16;
+  el.scrollTop=(t+b)*zoom/2-el.clientHeight/2+16;
+}
+function zoomBy(mult){
+  fitMode=false;zoom=Math.max(0.02,Math.min(16,zoom*mult));sizePage();centerSelection();
+}
+function renderLinks(){
+  const [w,h]=page.size;
+  $('links').innerHTML=page.findings.filter(f=>f.text!==undefined||f===focus||!f.ids.length).map(f=>{
+    const [x,y,r,b]=f.box;
+    const title=label(f)+' · '+(displayed(f)?.text??literal(f));
+    return `<button class="hit ${status(f)}" data-key="${esc(f.key)}" tabindex="-1" aria-label="${esc(title)}" title="${esc(title)}" aria-current="${f===focus}" style="left:${x/w*100}%;top:${y/h*100}%;width:${(r-x)/w*100}%;height:${(b-y)/h*100}%"></button>`;
+  }).join('');
+}
+function rgbCanvas(w,h,at){
+  const c=buffer(w,h),ctx=c.getContext('2d'),im=ctx.createImageData(w,h);
+  for(let i=0;i<w*h;i++){
+    const rgb=at(i);
+    im.data[i*4]=rgb[0];im.data[i*4+1]=rgb[1];im.data[i*4+2]=rgb[2];im.data[i*4+3]=255;
+  }
+  ctx.putImageData(im,0,0);return c;
+}
+function overlay(src,render,mode,blend=.5,dx=0,dy=0,paper=255){
+  const {width:w,height:h}=src;
+  if(!render||render.width!==w||render.height!==h)return src;
+  const adjusted=buffer(w,h),ctx=adjusted.getContext('2d');
+  ctx.fillStyle='rgb('+[paper,paper,paper].join(',')+')';ctx.fillRect(0,0,w,h);ctx.drawImage(render,dx,dy);
+  const s=values(src),t=values(adjusted);
+  return rgbCanvas(w,h,i=>{
+    const a=Math.max(0,(paper-s[i])/255),b=Math.max(0,(paper-t[i])/255);
+    if(mode==='heat'){
+      const diff=Math.min(1,Math.abs(a-b)*3.6);
+      return [255-52*diff,255-226*diff,255-194*diff];
+    }
+    const u=a*Math.min(1,2*(1-blend)),v=b*Math.min(1,2*blend);
+    // Common ink stays black. Only the unpaired fractions are chromatic.
+    const shared=Math.min(u,v),scan=Math.min(1,Math.max(0,u-v)*1.8),print=Math.min(1,Math.max(0,v-u)*1.8);
+    return [255-234*shared-248*scan-29*print,255-231*shared-160*scan-225*print,255-225*shared-22*scan-200*print];
+  });
+}
+async function renderPage(){
+  if(!imageData)return;
+  const seq=++paint,cv=$('page'),[w,h]=page.size;
+  cv.width=w;cv.height=h;
+  const ctx=cv.getContext('2d'),im=imageData;
+  ctx.drawImage(im,0,0);
+  for(const btn of document.querySelectorAll('[data-view]'))btn.setAttribute('aria-pressed',btn.dataset.view===view);
+  if(view==='source')return;
+  if(view==='heat'){ctx.fillStyle='rgba(255,255,255,.55)';ctx.fillRect(0,0,w,h);}
+  for(const f of page.findings){
+    if(f.text===undefined||f.kind==='region')continue;
+    const [x,y,r,b]=f.box;
+    if(view==='text'){
+      const val=displayed(f)?.text??f.text;
+      const fs=(b-y)*.83;
+      ctx.fillStyle='white';ctx.fillRect(x,y,r-x,b-y);
+      ctx.font='500 '+fs+'px "IBM Plex Sans"';ctx.textBaseline='middle';ctx.textAlign='center';
+      ctx.fillStyle=status(f)==='flag'?'#a32438':status(f)==='done'?'#20673e':'#193c6d';
+      ctx.fillText(val,(x+r)/2,(y+b)/2,r-x);
+    }else if(f.evidence.rasters?.[0]){
+      const base=await getImage(f.evidence.rasters[f===focus?reading:0]||f.evidence.rasters[0]);
+      if(seq!==paint||im!==imageData)return;
+      const block=overlay(subimage(im,f.box),base,view,.5,0,0,f.evidence.comparison?.models?.paper);
+      ctx.drawImage(block,x,y);
+    }
+  }
+}
+function witnessPixels(){
+  const rec=focus.evidence.comparison?.witness;
+  if(!rec)return null;
+  const [l,t,r,b]=rec.box;
+  if(![l,t,r,b].every(Number.isSafeInteger)||l<focus.box[0]||r>focus.box[2]||t<focus.box[1]||b>focus.box[3]||r<=l||b<=t||(r-l)*(b-t)>1000000)return null;
+  const [x,a,d]=rec.planes.map(s=>Uint8Array.from(atob(s),c=>c.charCodeAt(0)));
+  const area=(r-l)*(b-t);
+  if(x.length!==area||a.length!==area||d.length!==area)return null;
+  let delta=new Int32Array(x.length),gap=0,maximum=0;
+  for(let i=0;i<x.length;i++){
+    delta[i]=(x[i]-a[i])**2-(x[i]-d[i])**2;
+    maximum=Math.max(maximum,Math.abs(delta[i]));gap+=delta[i];
+  }
+  if(gap!==rec.metrics.gap)return null;
+  return {rec,x,a,d,w:r-l,h:b-t,delta,gap,maximum};
+}
+function gainImage(){
+  const result=buffer(chosen.source.width,chosen.source.height),ctx=result.getContext('2d');
+  ctx.drawImage(chosen.source,0,0);
+  ctx.fillStyle='rgb(255 255 255/.78)';ctx.fillRect(0,0,result.width,result.height);
+  const p=witnessPixels();
+  if(!p)return result;
+  const tile=rgbCanvas(p.w,p.h,i=>{
+    const strength=Math.sqrt(Math.abs(p.delta[i])/Math.max(1,p.maximum)),bg=199+56*p.x[i]/255;
+    const hue=p.delta[i]>0?[0,79,197]:[212,27,50];
+    return hue.map(c=>bg*(1-strength)+c*strength);
+  });
+  ctx.drawImage(tile,p.rec.box[0]-focus.box[0],p.rec.box[1]-focus.box[1]);
+  return result;
+}
+function lensCanvas(target,large=false){
+  if(!chosen)return;
+  const {source,rasters}=chosen;
+  const rect=target.getBoundingClientRect();
+  const dpr=window.devicePixelRatio||1;
+  target.width=Math.max(1,Math.round(rect.width*dpr));target.height=Math.max(1,Math.round(rect.height*dpr));
+  const ctx=target.getContext('2d');ctx.scale(dpr,dpr);
+  const w=rect.width,h=rect.height;
+  const cmp=focus.evidence.comparison;
+  let image;
+  if(lens==='gain')image=gainImage();
+  else if(lens==='overlay')image=overlay(source,rasters[reading],'overlay',Number($('mix').value)/100,+$('dx').value,+$('dy').value,cmp?.models?.paper);
+  else image=source;
+  const scale=Math.max(.001,Math.min((w-36)/image.width,(h-8)/image.height));
+  const dx=(w-image.width*scale)/2,dy=(h-image.height*scale)/2;
+  ctx.fillStyle=lens==='source'?'#fafbfb':'white';ctx.fillRect(0,0,w,h);
+  ctx.imageSmoothingEnabled=scale<3;ctx.drawImage(image,dx,dy,scale*image.width,scale*image.height);
+  if(cmp?.box && focus.status==='flag' && cmp.visible_difference){
+    const [a,b,c,d]=cmp.box;
+    const left=dx+(a-focus.box[0])*scale,top=dy+(b-focus.box[1])*scale,width=(c-a)*scale,height=(d-b)*scale;
+    ctx.strokeStyle='#135cab';ctx.lineWidth=1.5;ctx.beginPath();
+    for(const [x,y,s,t] of [[left,top,1,1],[left+width,top,-1,1],[left,top+height,1,-1],[left+width,top+height,-1,-1]]){
+      ctx.moveTo(x+Math.min(width/3,8)*s,y);ctx.lineTo(x,y);ctx.lineTo(x,y+Math.min(height/3,8)*t);
+    }
+    ctx.stroke();
+  }
+}
+function updateLens(){
+  const present=Boolean(chosen?.rasters[0]);
+  if(!present)lens='source';
+  if(lens==='gain'&&!focus.evidence.comparison?.witness)lens=present?'overlay':'source';
+  for(const btn of document.querySelectorAll('[data-lens]')){
+    btn.disabled=btn.dataset.lens==='overlay'?!present:btn.dataset.lens==='gain'&&!focus.evidence.comparison?.witness;
+    btn.setAttribute('aria-pressed',btn.dataset.lens===lens);
+  }
+  $('mixrow').hidden=$('align').hidden=lens!=='overlay';
+  if(lens!=='overlay')$('adjust').hidden=true;
+  $('detailTitle').textContent=lens==='gain'?'Pixel evidence':lens==='overlay'?'Registered detail':'Source detail';
+  $('legend').innerHTML=lens==='source'?'Original pixels':lens==='gain'?'<span style="--key:var(--inkred)">Favors input</span><span style="--key:var(--scan)">Favors alternative</span>':
+     `<span style="--key:var(--scan)">Source</span><span style="--key:var(--inkred)">${reading?'Alternative':'Input'}</span>`;
+  $('mixout').textContent=$('mix').value+'%';
+  for(const k of ['dx','dy'])$(k+'out').textContent=$(k).value+' px';
+  lensCanvas($('lens'));
+}
+function resetAlign(){
+  $('dx').value=$('dy').value='0';$('mix').value='50';$('adjust').hidden=true;
+}
+function fact(name,value){
+  return `<div class="fact"><span>${esc(name)}</span><span>${esc(value)}</span></div>`;
+}
+function accordion(name,body){
+  return `<details><summary>${esc(name)}${icon('right')}</summary>${body}</details>`;
+}
+function choice(label,text,idx){
+  return `<button class="choice ${text.length>7?'long':''}" aria-pressed="${reading===idx}" data-reading="${idx}"><span>${label}</span><b>${esc(text||'∅')}</b></button>`;
+}
+function lead(f){
+  const info=f.evidence;
+  if(report.example?.target===f.ids[0])return 'A missing decimal point';
+  if(report.example?.control===f.ids[0])return 'The second 147';
+  if(info.outside)return 'Ink outside the box';
+  if(f.kind==='blank')return 'No visible text';
+  if(f.kind==='omission'||f.kind==='unclaimed')return 'Unclaimed ink';
+  if(f.kind==='field')return 'Field binding';
+  if(f.kind==='link')return 'Diagram connection';
+  if(f.kind==='cell')return 'Table position';
+  if(f.kind==='order')return 'Reading order';
+  if(f.kind==='script')return 'Script position';
+  if(f.kind==='region')return 'Layout anchor';
+  if(f.status==='flag')return 'Conflicting readings';
+  if(f.status==='supported')return 'Visual agreement';
+  return 'Insufficient evidence';
+}
+function renderEvidence(){
+  const f=focus,e=f.evidence,cmp=e.comparison,r=displayed(f),example=report.example;
+  const engines=example?.engines?.filter(o=>o.predictions[f.ids[0]])||[];
+  const s=status(f),name=escapeLabel(label(f));
+  const target=example?.target===f.ids[0],control=example?.control===f.ids[0];
+  const caption=target?'A faint mark precedes the 1. If it is a decimal, the extracted delay is 1,000 times too large.':
+    control?'This delay has the same three digits as A3, without the leading mark.':f.reason;
+  let body=`<div class="line"><span class="status ${s}">${icon(s==='done'||s==='supported'?'check':s,16)}${nameOf[s]}</span><span class="meta">${name}</span></div><h2>${esc(lead(f))}</h2><p class="intro">${esc(caption)}</p>`;
+  if(cmp?.labels?.length===2 && e.rasters?.[1]){
+    body+=`<div class="readings">${choice('Extracted',cmp.labels[0],0)}${icon('arrow',20)}${choice('Alternative',cmp.labels[1],1)}</div>
+      <p class="small">Select a reading to inspect its reconstruction.</p>`;
+  }else if(f.text!==undefined){body+=fact('Extracted',literal(f)||'∅');}
+  if(r && f.text!==undefined)body+=`<section><h3>Review decision</h3>${fact(r.action==='keep'?'Kept':'Edited',r.text||'∅')}<p class="small">Evidence refers to the original entry.</p></section>`;
+  if(engines.length){
+    body+='<section><h3>Extractor agreement</h3><div class="model head"><span>Engine</span><span>Text</span><span>Score</span></div>';
+    for(const o of engines){
+      const v=o.predictions[f.ids[0]];
+      body+=`<div class="model" title="${esc(o.version)}"><span>${esc(o.name)}</span><span>${esc(v.text)}</span><span>${Number(v.score).toFixed(3)}</span></div>`;
+    }
+    body+='<p class="small">Raw model scores. InkProof uses neither score.</p>';
+    if(target||control)body+=`<button class="comparelink" id="twins">Compare A3 and B1 ${icon('compare')}</button>`;
+    body+='</section>';
+  }
+  if(cmp?.witness){
+    const stat=cmp.witness.metrics;
+    const verdict=stat.gap>0?'Alternative':stat.gap<0?'Extracted':'Tie';
+    body+=`<section><h3>Pixel comparison</h3>${fact('Closer fit',verdict)}${fact('Stable under shifts and blur',cmp.stable?'Yes':'No')}${fact('Pixels to erase the lead',stat.flip_pixels)}
+      <button class="comparelink" id="sensitivity">Test the pixel evidence ${icon('right')}</button></section>`;
+  }
+  if(e.ranking?.length>1){
+    let rows='<p class="small">Lower cost means a better fit in this comparison set. Costs are not probabilities.</p>';
+    for(const item of e.ranking)rows+=fact(item.text||'∅',Number(item.cost).toFixed(4));
+    body+=accordion('Candidate ranking',rows);
+  }
+  if(cmp?.models){
+    const m=cmp.models,refs=Array.from(new Map([...(m.a||[]),...(m.b||[])].flatMap(a=>a.donors||[]).map(v=>[reviewKey(v.page,v.id)+'|'+v.mark,v])).values());
+    let models=fact('Face',m.face)+fact('Fit',m.fit)+fact('Ink / paper',m.dark+' / '+m.paper);
+    if(refs.length){
+      models+=`<p class="small">${refs.length} reference marks from different regions. Click to inspect.</p><div class="donors">`;
+      for(const ref of refs)models+=`<button class="outline" data-reference="${esc(reviewKey(ref.page,ref.id))}">p${esc(ref.page)} · ${esc(ref.id)} [${esc(ref.mark+1)}]</button>`;
+      models+='</div>';
+    }
+    if(cmp.probes)models+='<p class="small">Signed squared-error gaps. Positive values favor the alternative.</p>'+Object.entries(cmp.probes).map(([n,v])=>fact(n,String(v))).join('');
+    body+=accordion('Reconstruction details',models);
+  }
+  if(f.text===undefined){
+    body+=`<section><h3>Evidence</h3>${fact('Basis',String(e.basis).replaceAll('_',' '))}${fact('Fields',f.ids.join(', ')||'No field')}<pre class="raw">${esc(JSON.stringify(e,null,2))}</pre></section>`;
+  }
+  body+=accordion('Source and coordinates',fact('Page',f.page)+fact('Inspected box',f.box.join(', '))+(f.input_box?fact('Supplied box',f.input_box.join(', ')):'')+fact('Origin','Top left · pixels')+fact('Location',page.localization.replaceAll('_',' '))+
+       `<p class="small">SHA-256 of input</p><div class="raw">${esc(report.source.sha256)}</div>`+
+       (example?'<p class="small">Selected synthetic example with deliberately faded punctuation. Both recognizers ran on identical localized crops. This is a demonstration, not an estimate of natural error rates.</p>':''));
+  $('evidence').innerHTML=body;
+  $('evidence').scrollTop=0;
+  $('decisions').hidden=f.text===undefined||f.kind==='region';
+  $('reviewNote').textContent=f.text===undefined||f.kind==='region'?'Layout evidence is read-only.':
+    r?'Decision recorded · Undo available':'Edits stay in memory until you export.';
+}
+function escapeLabel(value){return esc(value);}
+function pickReading(idx){
+  reading=idx;lens='overlay';
+  for(const el of document.querySelectorAll('[data-reading]'))el.setAttribute('aria-pressed',Number(el.dataset.reading)===idx);
+  resetAlign();updateLens();
+  if(view==='heat'||view==='overlay')renderPage();
+}
+function edit(enabled){
+  $('editform').hidden=!enabled;
+  $('decisions').hidden=enabled||focus.text===undefined||focus.kind==='region';
+  if(enabled){
+    $('editText').value=displayed(focus)?.text??focus.evidence.comparison?.labels?.[reading]??literal(focus);
+    $('editText').focus();$('editText').select();
+    $('reviewNote').textContent='Only your reviewed transcription will change.';
+  }else $('reviewNote').textContent=displayed(focus)?'Decision recorded · Undo available':'Edits stay in memory until you export.';
+}
+function record(action){
+  if((action==='undo'&&!history.undo.length)||(action==='redo'&&!history.redo.length))return;
+  const event={action};
+  if(action==='keep'||action==='edit'){
+    if(focus.text===undefined||focus.kind==='region')return;
+    Object.assign(event,{page:focus.page,id:focus.ids[0],text:action==='keep'?focus.text:$('editText').value});
+  }
+  report.reviews.push(event);pending=true;
+  edit(false);refresh();renderEvidence();scrollToRow();renderLinks();
+  if(view==='text')renderPage();
+  say(action==='edit'?'Correction saved':action==='keep'?'Kept the original entry':action==='undo'?'Undone':'Redone');
+}
+function modal(title,body,wide=false){
+  $('modalTitle').textContent=title;
+  $('modalContent').innerHTML=body;
+  $('modal').classList.toggle('wide',wide);
+  if(!$('modal').open)$('modal').showModal();
+  $('modal').scrollTop=0;
+}
+function fail(error){
+  $('load').hidden=true;
+  modal('Could not open this document',`<p class="error">${esc(error.message||error)}</p><button class="outline" id="again">Choose another file</button>`);
+  $('again').onclick=openDialog;
+}
+async function twins(){
+  const a=all.find(f=>f.ids[0]===report.example.target),b=all.find(f=>f.ids[0]===report.example.control);
+  if(!a||!b)return;
+  const im=await pages.get(page);
+  const ca=subimage(im,a.box),cb=subimage(im,b.box);
+  if(ca.width!==cb.width||ca.height!==cb.height)return;
+  const left=values(ca),right=values(cb);
+  const count=left.reduce((n,v,i)=>n+Number(v!==right[i]),0);
+  modal('Both machines read 147',`<p>The same digits appear in A3 and B1. Compare the pixels before the 1. Only <strong>${count} pixels</strong> differ between the crops.</p>
+    <div class="duo"><div><h3>A3 · Delay</h3><canvas id="twinA" aria-label="A3 source, faint point before 147"></canvas></div>
+    <div><h3>B1 · Delay</h3><canvas id="twinB" aria-label="B1 source, 147"></canvas></div></div>
+    <div class="line"><button class="outline" id="blink" aria-pressed="false">Highlight differences</button><button class="dark" id="gotoTwin">Inspect ${focus===a?'B1':'A3'} ${icon('arrow')}</button></div>
+    <p class="small">A selected stress test using a fictional lab worksheet. The point in A3 was printed at 30% contrast. A similarly faint mark could be damage in a real scan.</p>`,true);
+  function draw(on){
+    const marked=rgbCanvas(ca.width,ca.height,i=>on&&left[i]!==right[i]?[12,89,199]:[left[i],left[i],left[i]]);
+    for(const [id,c] of [['twinA',marked],['twinB',cb]]){
+      const cv=$(id);cv.width=c.width*7;cv.height=c.height*7;
+      const ctx=cv.getContext('2d');ctx.imageSmoothingEnabled=false;ctx.drawImage(c,0,0,cv.width,cv.height);
+    }
+  }
+  draw(false);
+  $('blink').onclick=()=>{
+    const on=$('blink').getAttribute('aria-pressed')!=='true';draw(on);$('blink').setAttribute('aria-pressed',on);
+    $('blink').textContent=on?'Show original pixels':'Highlight differences';
+  };
+  $('gotoTwin').onclick=()=>{$('modal').close();selectItem(focus===a?b:a);};
+}
+function sensitivity(){
+  const p=witnessPixels();if(!p)return;
+  const direction=Math.sign(p.gap),stat=p.rec.metrics;
+  const list=[];
+  for(let i=0;i<p.x.length;i++){
+    const slope=2*(p.d[i]-p.a[i])*direction;
+    const value=slope>0?0:255;
+    const capacity=slope*(p.x[i]-value);
+    if(capacity>0)list.push({i,value,capacity});
+  }
+  list.sort((a,b)=>b.capacity-a.capacity);
+  let minimum=0,available=0;
+  while(available<Math.abs(p.gap)&&minimum<list.length)available+=list[minimum++].capacity;
+  modal('What would change the result?',`<p>Change the most influential pixels in a copy of the scan. Each replacement works against the closer of two fixed reconstructions.</p>
+   <div class="duo"><div><h3>Observed region</h3><canvas id="realPixels"></canvas></div><div><h3>Simulated change</h3><canvas id="fakePixels"></canvas></div></div>
+   <label for="nChanges" id="changeLabel"></label><input id="nChanges" min="0" max="${Math.min(list.length,minimum+2)}" value="0" type="range">
+   <div class="line"><output id="reGap" aria-live="polite"></output><button class="outline" id="flip">Show minimum change</button></div>
+   <div class="group">${fact('Fewest changes to tie or reverse',minimum)}${fact('Smallest square that could do it',stat.flip_patch?stat.flip_patch.side+' × '+stat.flip_patch.side+' px':'Tie')}${fact('Fewest pixels to hold fixed to preserve the lead',stat.pin_pixels)}</div>
+   <p class="small">This is a sensitivity test of one fixed pair. It keeps the crop, registration and type unchanged. It cannot certify the full algorithm or the truth of the text.</p>`,true);
+  function update(){
+    const k=+$('nChanges').value,t=p.x.slice();
+    for(const item of list.slice(0,k))t[item.i]=item.value;
+    const gap=t.reduce((s,v,i)=>s+(v-p.a[i])**2-(v-p.d[i])**2,0);
+    for(const [id,arr] of [['realPixels',p.x],['fakePixels',t]]){
+      const c=$(id),sc=Math.max(1,Math.floor(Math.min(380/p.w,228/p.h)));
+      c.width=p.w*sc;c.height=p.h*sc;
+      const ctx=c.getContext('2d');
+      ctx.imageSmoothingEnabled=false;
+      ctx.drawImage(rgbCanvas(p.w,p.h,i=>[arr[i],arr[i],arr[i]]),0,0,c.width,c.height);
+      if(arr===t){
+        ctx.strokeStyle='#d9293d';ctx.lineWidth=1.5;
+        for(const item of list.slice(0,k))ctx.strokeRect((item.i%p.w)*sc+1,Math.floor(item.i/p.w)*sc+1,Math.max(1,sc-2),Math.max(1,sc-2));
+      }
+    }
+    $('changeLabel').textContent=k+' of '+p.x.length+' pixels changed';
+    $('reGap').textContent=(gap>0?'Alternative leads':gap<0?'Extracted text leads':'Tie')+' · gap '+gap.toLocaleString();
+  }
+  $('nChanges').oninput=update;
+  $('flip').onclick=()=>{$('nChanges').value=minimum;update();};update();
+}
+function openDialog(){
+  const instructions=live?'Choose a scan and its transcription. For a PDF with embedded text, you can leave the transcription empty.':
+    'Open a saved InkProof JSON report. To check a new source, start the local workbench with the command below.';
+  modal('Open a document',`<p>${instructions}</p>
+    ${live?'<label for="inputPage">Image, PDF or saved report</label><input id="inputPage" type="file" accept=".json,.pdf,.jpg,.jpeg,.png,.tif,.tiff,.webp,.bmp"><label for="inputClaims">Transcription file</label><input type="file" id="inputClaims" accept=".json,.tsv,.txt,.xml,.alto"><label for="plain">Or paste text</label><textarea id="plain" rows="3" placeholder="One line per source line" spellcheck="false"></textarea><label><input type="checkbox" id="coverage"> Check for unclaimed ink across the page</label>':'<pre class="raw">inkproof serve</pre><label for="inputPage">Report JSON</label><input id="inputPage" type="file" accept=".json">'}
+    <div id="error" class="error" role="alert"></div>
+    <div class="line group"><span class="small">${live?'Processed on this device':'Offline report'}</span><button id="submitFile" class="dark">${live?'Open and verify':'Open report'}</button></div>`);
+  $('submitFile').onclick=async()=>{
+    const file=$('inputPage').files[0],btn=$('submitFile'),err=$('error');
+    err.textContent='';
+    if(!file){err.textContent='Choose a source file.';return;}
+    if(pending&&!window.confirm('Open another report and discard unexported decisions?'))return;
+    btn.disabled=true;btn.textContent='Opening…';
+    try{
+      let data;
+      if(file.name.toLowerCase().endsWith('.json')){
+        if(file.size>180*1024*1024)throw new Error('Report is too large for this viewer.');
+        data=JSON.parse(await file.text());
+      }else{
+        if(!live)throw new Error('Choose a saved JSON report.');
+        if(file.size>32*1024*1024)throw new Error('Use the CLI for files larger than 32 MiB.');
+        const source=await new Promise((resolve,reject)=>{
+          const reader=new FileReader();reader.onerror=reject;
+          reader.onload=()=>resolve(reader.result.split(',')[1]);reader.readAsDataURL(file);
+        });
+        const attachment=$('inputClaims').files[0];
+        if(attachment && attachment.size>8*1024*1024)throw new Error('Use a claim file of at most 8 MiB.');
+        const claims=attachment?await attachment.text():$('plain').value.trim()||null;
+        const format=attachment?attachment.name.split('.').pop().toLowerCase():'auto';
+        const result=await fetch('/api/verify',{method:'POST',headers:{'Content-Type':'application/json','X-InkProof':'1'},body:JSON.stringify({source,claims,format,title:file.name,coverage:$('coverage').checked||null})});
+        data=await result.json();
+        if(!result.ok)throw new Error(data.error);
+      }
+      if(!$('modal').open||!btn.isConnected)return;
+      activate(data);pending=false;$('modal').close();
+    }catch(error){err.textContent='Could not open the document. '+error.message;btn.disabled=false;btn.textContent='Try again';}
+  };
+}
+function download(data,mime,filename){
+  const url=URL.createObjectURL(new Blob([data],{type:mime}));
+  const link=document.createElement('a');link.href=url;link.download=filename;link.click();
+  setTimeout(()=>URL.revokeObjectURL(url),60000);
+}
+function reviewed(){
+  return {pages:report.pages.map(p=>({page:p.page,size:p.size,coverage:p.coverage,relations:p.relations,
+    words:p.words.map(w=>({...w,text:history.values.get(reviewKey(p.page,w.id))?.text??w.text}))}))};
+}
+function exportMenu(){
+  const options=[
+    ['archive','file','Interactive HTML','Take the source, evidence and review history offline.'],
+    ['json','code','Verification JSON','Replay the original comparisons and review events.'],
+    ['claims','type','Corrected claims','Use reviewed text and original coordinates for a new verification.'],
+    ['witness','eye','Selected pixel comparison','Export the small pair of fixed rasters and its arithmetic.']
+  ];
+  modal('Export review',`<p class="small">The HTML and verification JSON include source images. Keep them with the same care as the original.</p>`+options.filter(([s])=>s!=='witness'||focus.evidence.comparison?.witness).map(([s,i,t,n])=>`<button class="option" id="opt-${s}">${icon(i)}<span><strong>${t}</strong><span class="small">${n}</span></span></button>`).join(''));
+  $('opt-json').onclick=()=>{download(JSON.stringify(report),'application/json','inkproof-report.json');pending=false;};
+  $('opt-claims').onclick=()=>download(JSON.stringify(reviewed(),null,2),'application/json','inkproof-claims.json');
+  if($('opt-witness'))$('opt-witness').onclick=()=>download(JSON.stringify(focus.evidence.comparison.witness),'application/json','inkproof-witness.json');
+  $('opt-archive').onclick=()=>{
+    const clone=pristine.cloneNode(true);clone.dataset.live='false';
+    const csp=clone.querySelector('meta[http-equiv="Content-Security-Policy"]');
+    csp.content=csp.content.replace("connect-src 'self'","connect-src 'none'");
+    clone.querySelector('#payload').textContent=JSON.stringify(report).replaceAll('<','\\u003c').replaceAll('>','\\u003e').replaceAll('&','\\u0026');
+    download('<!doctype html>\n'+clone.outerHTML,'text/html','inkproof-review.html');pending=false;
+  };
+}
+function help(){
+  modal('Review against the source',`<p>Select a field in the transcription or on the page. <b>Source</b> shows the original. <b>Text</b> replaces cited regions with the transcription. <b>Overlay</b> puts the fitted type over the scan. The <b>Heatmap</b> shows absolute disagreement.</p>
+    <p>In the magnifier, black marks overlap. Blue is source ink and red is reconstructed ink. <b>Dispute</b> isolates pixels that favor a specific reading. Click a candidate to change the preview.</p>
+    <p>A flag invites review. Undecided means the evidence is weak. Support applies only to the tested comparisons. The verifier cannot establish factual correctness.</p>
+    <div class="small">${fact('Next / previous','J / K')}${fact('Find a field','/')}${fact('Focus / fit','F')}${fact('Keep / edit','A / E')}${fact('Undo / redo','⌘ or Ctrl Z / Shift Z')}</div>
+    <p class="small">Edits stay in memory until you export. A saved report contains the immutable source and review history. Use corrected claims as new input to check edits.</p>
+    <p class="small">InkProof ${esc(report.version)} · ${live?'Local workbench':'Offline report'}</p>`);
+}
+$('search').oninput=renderQueue;$('filter').onchange=renderQueue;
+$('menu').onclick=()=>showRail(true);$('closeRail').onclick=$('veil').onclick=()=>showRail(false);
+$('queue').onclick=$('links').onclick=e=>{const el=e.target.closest('[data-key]');if(el)selectItem(all.find(f=>f.key===el.dataset.key));};
+$('next').onclick=()=>step(1);$('prev').onclick=()=>step(-1);
+$('pgprev').onclick=()=>setPage(-1);$('pgnext').onclick=()=>setPage(1);
+$('less').onclick=()=>zoomBy(.8);$('more').onclick=()=>zoomBy(1.25);
+$('zoom').onclick=()=>{fitMode=!fitMode;zoom=1;sizePage();centerSelection();};
+$('fit').onclick=()=>{
+  if(!fitMode){fitMode=true;sizePage();return;}
+  const [l,t,r,b]=focus.box;fitMode=false;
+  zoom=Math.min($('scroll').clientWidth/(r-l)*.65,$('scroll').clientHeight/(b-t)*.55);
+  sizePage();centerSelection();
+};
+for(const b of document.querySelectorAll('[data-view]'))b.onclick=()=>{view=b.dataset.view;renderPage();};
+for(const b of document.querySelectorAll('[data-lens]'))b.onclick=()=>{lens=b.dataset.lens;updateLens();};
+for(const key of ['dx','dy','mix'])$(key).oninput=updateLens;
+$('align').onclick=()=>{$('adjust').hidden=!$('adjust').hidden;sizePage();};
+$('resetAlign').onclick=()=>{resetAlign();updateLens();sizePage();};
+$('enlarge').onclick=()=>{
+  modal('Magnified evidence','<canvas id="huge" style="width:100%;height:min(50dvh,380px)"></canvas><p class="small">Blue brackets mark the region where the candidate images differ, with a small margin.</p>',true);
+  lensCanvas($('huge'),true);
+};
+$('evidence').onclick=e=>{
+  const choice=e.target.closest('[data-reading]'),ref=e.target.closest('[data-reference]');
+  if(choice)pickReading(+choice.dataset.reading);
+  if(ref){
+    const link=all.find(f=>reviewKey(f.page,f.ids[0])===ref.dataset.reference);
+    if(link)selectItem(link);
+  }
+  if(e.target.closest('#twins'))twins();
+  if(e.target.closest('#sensitivity'))sensitivity();
+};
+$('edit').onclick=()=>edit(true);$('cancelEdit').onclick=()=>edit(false);$('saveEdit').onclick=()=>record('edit');
+$('keep').onclick=()=>record('keep');$('undo').onclick=()=>record('undo');$('redo').onclick=()=>record('redo');
+$('open').onclick=openDialog;$('export').onclick=exportMenu;$('help').onclick=help;
+$('closeModal').onclick=()=>$('modal').close();
+document.addEventListener('keydown',e=>{
+  if($('modal').open)return;
+  if(e.target===$('editText')&&e.key==='Enter'){e.preventDefault();record('edit');return;}
+  if(e.key==='Escape'){edit(false);showRail(false);$('search').blur();return;}
+  if(/^(INPUT|TEXTAREA|SELECT)$/.test(e.target.tagName))return;
+  const key=e.key.toLowerCase();
+  if(e.ctrlKey||e.metaKey){
+    if(key==='z'){e.preventDefault();record(e.shiftKey?'redo':'undo');}
+    return;
+  }
+  if(e.altKey)return;
+  if(key==='/'){e.preventDefault();if(innerWidth<=1070)showRail(true);$('search').focus();}
+  if(key==='j'||key==='k'){e.preventDefault();step(key==='j'?1:-1);}
+  if(key==='a')$('keep').click();
+  if(key==='e'&&!$('decisions').hidden)edit(true);
+  if(key==='f')$('fit').click();
+  if(key==='?')help();
+});
+window.addEventListener('resize',()=>{
+  clearTimeout(timer);
+  timer=setTimeout(()=>{if(innerWidth>1070)showRail(false);sizePage();updateLens();},100);
+});
+try{activate(JSON.parse($('payload').textContent));}catch(error){fail(error);}
+
+})();

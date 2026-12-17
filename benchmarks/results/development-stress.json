@@ -1,0 +1,30 @@
+{
+  "0.0": {
+    "flag": 144,
+    "proposed": 144
+  },
+  "0.2": {
+    "abstain": 144,
+    "proposed": 0
+  },
+  "0.3": {
+    "abstain": 144,
+    "proposed": 0
+  },
+  "0.45": {
+    "abstain": 117,
+    "flag": 1,
+    "proposed": 0,
+    "supported": 26
+  },
+  "0.65": {
+    "abstain": 8,
+    "proposed": 0,
+    "supported": 136
+  },
+  "1.0": {
+    "abstain": 3,
+    "proposed": 0,
+    "supported": 141
+  }
+}

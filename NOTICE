@@ -1,0 +1,8 @@
+InkProof
+Copyright 2026 InkProof contributors
+
+Code is licensed under Apache-2.0. The original fonts are distributed with
+their adjacent SIL Open Font License notices. See docs/fonts.md.
+Benchmark source pages retain their original terms and credits. See
+benchmarks/corpus/README.md. Model weights for the independent recognition
+experiments are not included.

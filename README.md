@@ -1,0 +1,81 @@
+# InkProof
+
+**Check a transcription against the page that produced it.** InkProof is a local review tool for printed numbers, short text and document layout. It compares competing readings against the same image and lets you inspect the pixels that change the result.
+
+## Two recognizers. One missing point.
+
+In a [controlled laboratory worksheet](benchmarks/extractors/relay/relay.png), PP-OCRv6 and Tesseract both read **147** at A3 and B1. The two crops differ by just 46 pixels. The heading says milliseconds. A point before the 1 makes A3 a thousand times smaller than B1.
+
+| Delay | PP-OCRv6 | Tesseract | Printed |
+| --- | ---: | ---: | ---: |
+| A3 | 147 | 147 | .147 |
+| B1 | 147 | 147 | 147 |
+
+[Inspect the captured reads and reproduce the example](benchmarks/extractors/README.md). This synthetic case was selected after varying punctuation contrast. It illustrates a real failure of two local recognizers. It cannot estimate how often they agree incorrectly on naturally occurring documents.
+
+## Try it
+
+Use Python 3.11–3.13. Run these commands from a fresh checkout.
+
+```sh
+python -m venv .venv
+source .venv/bin/activate
+python -m pip install .
+inkproof serve
+```
+
+Open [the local workbench](http://127.0.0.1:8765/). Select **Compare A3 and B1**, then **Test the pixel evidence**. Choose a different reading to change the registered overlay. Review decisions stay in memory until exported.
+
+To make a self-contained report, use the command line.
+
+```sh
+inkproof demo -o review.html -o proof.json
+inkproof replay proof.json --source src/inkproof/demo/relay.png
+inkproof verify benchmarks/extractors/relay/relay.png benchmarks/extractors/relay/claims.json -o fields.html
+```
+
+### Python
+
+```python
+from inkproof import verify
+
+report = verify("benchmarks/extractors/relay/relay.png", [
+    {"id": "a3", "text": "147", "box": [730, 465, 806, 501]},
+    {"id": "b1", "text": "147", "box": [730, 593, 806, 629]},
+])
+for finding in report.findings:
+    print(finding["ids"], finding["status"], finding["reason"])
+report.save("comparison.html")
+```
+
+Boxes use top-left pixel coordinates with exclusive right and bottom edges. Use UTF-8 text for simple upright lines or supply Tesseract TSV, ALTO XML or boxed JSON. With a PDF and no claims, InkProof treats the embedded text as untrusted input and renders the visible page separately.
+
+## Interpreting the result
+
+- **Flagged** means contradictory evidence deserves review. A faint spot might also be dust.
+- **Undecided** means the evidence cannot reliably distinguish the hypotheses.
+- **Supported** applies to the tested visual alternatives. It does not establish factual truth, document authenticity or an unambiguous source encoding.
+
+InkProof never trains glyphs on the submitted values. A bank of rendered digits proposes labels for other marks, then uses disjoint source regions for adaptation. A disagreement can survive two identical OCR outputs. The same shape model can still make a systematic mistake. The exact sensitivity numbers refer to one fixed pair of rasters. Recomputing the model on a changed image is a different test.
+
+## Inspect the research
+
+| Resource | What you can check |
+| --- | --- |
+| [Prior work](docs/research/prior-art.md) | Related systems, 13 patent publications, and limits on novelty claims |
+| [Registration experiment](docs/research/translation.md) | Five approaches to small positioning errors |
+| [Benchmark protocol](benchmarks/PROTOCOL.md) | Scope, held-out rules and decision thresholds |
+| [Document corpus](benchmarks/corpus/README.md) | 1,402 held-out fields from six publication series, annotation procedure and exclusions |
+| [Layout checks](docs/layout.md) | Explicit claims about order, exponents, cells, connectors and structured data |
+
+Research preview. This version focuses on dark, upright printed numerals. Handwriting, general diagram interpretation, mathematical equivalence and open-ended fact checking are outside the validated task. The source and every crop are sensitive if your input is sensitive. Keep exported evidence under the same access controls.
+
+## Development
+
+```sh
+python -m pip install -e '.[dev]'
+python -m pytest
+python benchmarks/corpus/audit.py
+```
+
+Code is [Apache-2.0](LICENSE). [Packaged typefaces](docs/fonts.md) and [source pages](benchmarks/corpus/README.md#reuse) retain their own licenses and credits.

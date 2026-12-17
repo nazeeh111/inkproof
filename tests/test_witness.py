@@ -26,26 +26,36 @@ def test_exact_against_exhaustive_subsets_and_pixels():
                         sets.append(set(indices))
                         break
         assert min(map(len, sets)) == result["flip_pixels"]
-        assert min(
-            count for count in range(7)
-            if any(all(set(pin) & s for s in sets) for pin in combinations(range(6), count))
-        ) == result["pin_pixels"]
-        assert min(
-            1 + max(max(i // 3 for i in s) - min(i // 3 for i in s),
-                    max(i % 3 for i in s) - min(i % 3 for i in s))
-            for s in sets
-        ) == result["flip_patch"]["side"]
+        assert (
+            min(
+                count
+                for count in range(7)
+                if any(all(set(pin) & s for s in sets) for pin in combinations(range(6), count))
+            )
+            == result["pin_pixels"]
+        )
+        assert (
+            min(
+                1
+                + max(
+                    max(i // 3 for i in s) - min(i // 3 for i in s),
+                    max(i % 3 for i in s) - min(i % 3 for i in s),
+                )
+                for s in sets
+            )
+            == result["flip_patch"]["side"]
+        )
 
 
 def test_roundtrip_and_source_replay():
     source = np.array([[0, 255], [255, 0]], dtype=np.uint8)
-    w = make_witness(source, source, 255-source, box=[1, 0, 3, 2], labels=["A","B"])
+    w = make_witness(source, source, 255 - source, box=[1, 0, 3, 2], labels=["A", "B"])
     page = np.pad(source, ((0, 2), (1, 0)), constant_values=255)
     assert replay(w, page)["gap"] == -4 * 255**2
     assert replay(w)["flip_pixels"] == 2
     assert replay(w)["pin_pixels"] == 3
     with pytest.raises(ValueError, match="source differs"):
-        replay(w, 255-page)
+        replay(w, 255 - page)
     w["metrics"]["gap"] += 1
     with pytest.raises(ValueError, match="metrics"):
         replay(w, page)
@@ -58,6 +68,6 @@ def test_ties_and_rejections():
     with pytest.raises(ValueError):
         measure(x, x, x.T)
     with pytest.raises(ValueError):
-        measure(x, x, 1.0*x)
+        measure(x, x, 1.0 * x)
     with pytest.raises(ValueError):
         replay({})

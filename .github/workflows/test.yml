@@ -1,0 +1,42 @@
+name: Verify InkProof
+on:
+  push:
+    branches: [main]
+  pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+concurrency:
+  group: inkproof-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    strategy:
+      fail-fast: false
+      matrix:
+        python-version: ['3.11', '3.12', '3.13']
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@fbc6f3992d24b796d5a048ff273f7fcc4a7b6c09 # v5
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@ece7cb06caefa5fff74198d8649806c4678c61a1 # v6
+        with:
+          python-version: ${{ matrix.python-version }}
+      - name: Build and install
+        run: |
+          python -m pip wheel --no-deps . -w dist
+          python -m pip install dist/*.whl pytest reportlab jsonschema
+      - name: Test source and local HTTP service
+        run: |
+          python -m pytest -q
+          python benchmarks/corpus/audit.py
+          (cd benchmarks/extractors && python -m unittest test_recognize && python check_case.py relay)
+      - name: Exercise installed wheel outside the checkout
+        run: |
+          cd "$RUNNER_TEMP"
+          inkproof demo -o proof.html -o proof.json
+          inkproof replay proof.json --source "$GITHUB_WORKSPACE/src/inkproof/demo/relay.png"

@@ -1,0 +1,8 @@
+* text=auto eol=lf
+*.ttf binary
+*.png binary
+*.jpg binary
+*.npz binary
+*.pdf binary
+*.OFL.txt -text
+docs/index.html -diff

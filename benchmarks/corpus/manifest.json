@@ -1,0 +1,564 @@
+{
+  "version": 1,
+  "sources": {
+    "background-checks.pdf": {
+      "url": "https://raw.githubusercontent.com/jsvine/pdfplumber/af4c1b149d736e876197c345a6b0378d17b3d189/examples/pdfs/background-checks.pdf",
+      "sha256": "4f0ae6e017b0e97de211da8fd97316e55bd927af5740d6ce95e1b7b1539f9407",
+      "bytes": 90468,
+      "rights": "u.s.-government"
+    },
+    "1940-02-first-ten.pdf": {
+      "url": "https://raw.githubusercontent.com/cmoscardi/stat-abstract-explore/6db13067711de87c4f9dfe1579a41dda7107a440/stat_abstracts_explore_doctr/1940-02-first-ten.pdf",
+      "sha256": "ae5e4f3e4bb51535eb022c2457b236353042ba03494de8be4edadf33944e732f",
+      "bytes": 824111,
+      "rights": "u.s.-government"
+    },
+    "input_y1922-p028.png": {
+      "url": "https://raw.githubusercontent.com/floriancochard/extract-data-from-paper/e7d866a9be8002a814dfe1586601a2a3d2873634/src/data/input/1922/input_y1922-p028.png",
+      "sha256": "2b55ad9afc2fdf2614d9738b3df3f8fdb33408be3a6958743ff35504ababa1b0",
+      "bytes": 232630,
+      "rights": "expired-publication"
+    },
+    "input_y1922-p040.png": {
+      "url": "https://raw.githubusercontent.com/floriancochard/extract-data-from-paper/e7d866a9be8002a814dfe1586601a2a3d2873634/src/data/input/1922/input_y1922-p040.png",
+      "sha256": "a416ffb574f922a705d8e771ca236e66043a2e304f7d47e0f2ff509cf167eb74",
+      "bytes": 208093,
+      "rights": "expired-publication"
+    },
+    "1873-001.png": {
+      "url": "https://raw.githubusercontent.com/floriancochard/extract-data-from-paper/e7d866a9be8002a814dfe1586601a2a3d2873634/src/data/input/1873/1873-001.png",
+      "sha256": "95e75bf3dd4ac6dfbd587b37df22c9abef63ff0528cdd5f4cd59ae8403779128",
+      "bytes": 8497575,
+      "rights": "expired-publication"
+    },
+    "i1040gi.pdf": {
+      "url": "https://raw.githubusercontent.com/OdysseusMiX/tax_psuedocode/c5b7fe7fe4f6a6ce4ebcbee489dd4336b814d481/i1040gi.pdf",
+      "sha256": "8377a1517e13f72525d04ec5921a43639c94072c69e80d288009cdea808f7578",
+      "bytes": 3189596,
+      "rights": "u.s.-government"
+    },
+    "ag-energy-round-up-2017-02-24.pdf": {
+      "url": "https://raw.githubusercontent.com/jsvine/pdfplumber/af4c1b149d736e876197c345a6b0378d17b3d189/examples/pdfs/ag-energy-round-up-2017-02-24.pdf",
+      "sha256": "4b9774416291f79421a85fac7ecbb8bf2bc625df9a7207d9dcd3ba845f3146fb",
+      "bytes": 50918,
+      "rights": "u.s.-government"
+    },
+    "10.21105.joss.03455.pdf": {
+      "url": "https://raw.githubusercontent.com/openjournals/joss-papers/71b7e40c0f155ba8c76013f323a6120537c21913/joss.03455/10.21105.joss.03455.pdf",
+      "sha256": "e28d5149834bef4275fbdab1f2e81a0516339e308d93e8220288db7f378d5429",
+      "bytes": 139950,
+      "rights": "CC-BY-4.0"
+    },
+    "10.21105.joss.08621.pdf": {
+      "url": "https://raw.githubusercontent.com/openjournals/joss-papers/71b7e40c0f155ba8c76013f323a6120537c21913/joss.08621/10.21105.joss.08621.pdf",
+      "sha256": "3811e1d719bc0a4ecb79165bba029620c89f27d4702dae6e07fc4b11e32acc65",
+      "bytes": 276793,
+      "rights": "CC-BY-4.0"
+    }
+  },
+  "pages": [
+    {
+      "id": "nics-01",
+      "family": "nics",
+      "split": "dev",
+      "image": "images/nics-01.png",
+      "sha256": "5659dad43dc26b980c487de419825cc611fb126ecf093515bc5af734e9a3e73b",
+      "source": "https://raw.githubusercontent.com/jsvine/pdfplumber/af4c1b149d736e876197c345a6b0378d17b3d189/examples/pdfs/background-checks.pdf",
+      "source_sha256": "4f0ae6e017b0e97de211da8fd97316e55bd927af5740d6ce95e1b7b1539f9407",
+      "title": "FBI NICS Firearm Background Checks, November 2015",
+      "size": [
+        4032,
+        2448
+      ],
+      "reference": "published-pdf-text",
+      "kind": "born-digital",
+      "page": 1,
+      "scale": 4,
+      "region_points": [
+        103,
+        115,
+        264,
+        300
+      ],
+      "pixel_sha256": "8ad91cec7ffff6a9f980c50e2bed06201076cf9a5e96250bae8f123495a7282f",
+      "typefaces": "ArialMT",
+      "method": "pdf-raster"
+    },
+    {
+      "id": "census-02",
+      "family": "census",
+      "split": "test",
+      "image": "images/census-02.png",
+      "sha256": "2d5f0dcae3a6cacf68dc921fc9b572f6f21fb014b3e00e902865c0970cfa6e63",
+      "source": "https://raw.githubusercontent.com/cmoscardi/stat-abstract-explore/6db13067711de87c4f9dfe1579a41dda7107a440/stat_abstracts_explore_doctr/1940-02-first-ten.pdf",
+      "source_sha256": "ae5e4f3e4bb51535eb022c2457b236353042ba03494de8be4edadf33944e732f",
+      "title": "U.S. Bureau of the Census, Statistical Abstract of the United States 1940, table 3",
+      "size": [
+        2568,
+        3315
+      ],
+      "reference": "blind-pair",
+      "kind": "historical-scan",
+      "page": 2,
+      "pixel_sha256": "13fc0d93823a6cbf2c8453f0260a37ee1c63fd635ce51918c99dfcafac93f832",
+      "method": "embedded-image"
+    },
+    {
+      "id": "census-06",
+      "family": "census",
+      "split": "test",
+      "image": "images/census-06.png",
+      "sha256": "602cabe9fdfcf8e929e8169e8a60477eaf64e7267232ccc2c648ee18d3c432ea",
+      "source": "https://raw.githubusercontent.com/cmoscardi/stat-abstract-explore/6db13067711de87c4f9dfe1579a41dda7107a440/stat_abstracts_explore_doctr/1940-02-first-ten.pdf",
+      "source_sha256": "ae5e4f3e4bb51535eb022c2457b236353042ba03494de8be4edadf33944e732f",
+      "title": "U.S. Bureau of the Census, Statistical Abstract of the United States 1940, table 8",
+      "size": [
+        2565,
+        3313
+      ],
+      "reference": "blind-pair",
+      "kind": "historical-scan",
+      "page": 6,
+      "pixel_sha256": "c94acccf01df12a6c612dedecb6455dd23ec71f368f0fac3f095355204ab26ee",
+      "method": "embedded-image"
+    },
+    {
+      "id": "census-10",
+      "family": "census",
+      "split": "test",
+      "image": "images/census-10.png",
+      "sha256": "7d6b795f36f8d61c28124b94058baba64925523fcc76197802b9d37d538f2325",
+      "source": "https://raw.githubusercontent.com/cmoscardi/stat-abstract-explore/6db13067711de87c4f9dfe1579a41dda7107a440/stat_abstracts_explore_doctr/1940-02-first-ten.pdf",
+      "source_sha256": "ae5e4f3e4bb51535eb022c2457b236353042ba03494de8be4edadf33944e732f",
+      "title": "U.S. Bureau of the Census, Statistical Abstract of the United States 1940, table 13",
+      "size": [
+        2602,
+        3340
+      ],
+      "reference": "blind-pair",
+      "kind": "historical-scan",
+      "page": 10,
+      "pixel_sha256": "bd8a5f776312830edd6626522ce7290090461f802569ae38811f3ebd8dd32e57",
+      "method": "embedded-image"
+    },
+    {
+      "id": "observatory-25",
+      "family": "observatory",
+      "split": "test",
+      "image": "images/observatory-25.png",
+      "sha256": "b23b6c6df3b9c3443974ac6f05c6a00d016cb8306df171e7560e085ee8b5735d",
+      "source": "https://raw.githubusercontent.com/floriancochard/extract-data-from-paper/e7d866a9be8002a814dfe1586601a2a3d2873634/src/data/input/1922/input_y1922-p028.png",
+      "source_sha256": "2b55ad9afc2fdf2614d9738b3df3f8fdb33408be3a6958743ff35504ababa1b0",
+      "title": "Air Ministry, The Observatories’ Year Book 1922, Aberdeen, table 15",
+      "size": [
+        2856,
+        3606
+      ],
+      "reference": "blind-pair",
+      "kind": "historical-scan",
+      "page": 25,
+      "pixel_sha256": "fa99e470442142d8d82644148333c4b74924ab87ec8b9c3588264b02f5723e07",
+      "method": "image"
+    },
+    {
+      "id": "observatory-37",
+      "family": "observatory",
+      "split": "test",
+      "image": "images/observatory-37.png",
+      "sha256": "43f388c9620eab998fd57d52b989d94567140486f2c41bf3d13e09085d9401eb",
+      "source": "https://raw.githubusercontent.com/floriancochard/extract-data-from-paper/e7d866a9be8002a814dfe1586601a2a3d2873634/src/data/input/1922/input_y1922-p040.png",
+      "source_sha256": "a416ffb574f922a705d8e771ca236e66043a2e304f7d47e0f2ff509cf167eb74",
+      "title": "Air Ministry, The Observatories’ Year Book 1922, Aberdeen, table 39",
+      "size": [
+        2880,
+        3612
+      ],
+      "reference": "blind-pair",
+      "kind": "historical-scan",
+      "page": 37,
+      "pixel_sha256": "82ce784184955bd662367cf3a512da1204f1bbb74425764efce5ccb03325e736",
+      "method": "image"
+    },
+    {
+      "id": "quarter-18",
+      "family": "quarter",
+      "split": "test",
+      "image": "images/quarter-18.png",
+      "sha256": "517e4ccda5531f0ef43f3cad55248a0ab146841fb06e73bd0497f25f64d4ba0c",
+      "source": "https://raw.githubusercontent.com/floriancochard/extract-data-from-paper/e7d866a9be8002a814dfe1586601a2a3d2873634/src/data/input/1873/1873-001.png",
+      "source_sha256": "95e75bf3dd4ac6dfbd587b37df22c9abef63ff0528cdd5f4cd59ae8403779128",
+      "title": "Quarterly Weather Report, Birr Castle, Parsonstown, 1873, January",
+      "size": [
+        2864,
+        3702
+      ],
+      "reference": "blind-pair",
+      "kind": "historical-scan",
+      "page": 18,
+      "source_rect": [
+        0,
+        0,
+        2864,
+        3702
+      ],
+      "pixel_sha256": "7d443f83594ff302a399909f14b8344b6bd48554379d6599ef19c52a022df305",
+      "method": "image"
+    },
+    {
+      "id": "quarter-19",
+      "family": "quarter",
+      "split": "test",
+      "image": "images/quarter-19.png",
+      "sha256": "683807e4b249e3717b624d751902c62b27eedf7fcdc71a5f31cdc3a4bb2fb434",
+      "source": "https://raw.githubusercontent.com/floriancochard/extract-data-from-paper/e7d866a9be8002a814dfe1586601a2a3d2873634/src/data/input/1873/1873-001.png",
+      "source_sha256": "95e75bf3dd4ac6dfbd587b37df22c9abef63ff0528cdd5f4cd59ae8403779128",
+      "title": "Quarterly Weather Report, Birr Castle, Parsonstown, 1873, March",
+      "size": [
+        2864,
+        3702
+      ],
+      "reference": "blind-pair",
+      "kind": "historical-scan",
+      "page": 19,
+      "source_rect": [
+        2864,
+        0,
+        5728,
+        3702
+      ],
+      "pixel_sha256": "dae458af6ab81a3ebff96f2a21086eb080286a402c6533b56872aff5888b617f",
+      "method": "image"
+    },
+    {
+      "id": "irs-69",
+      "family": "irs",
+      "split": "test",
+      "image": "images/irs-69.png",
+      "sha256": "007363228cb30e46331cf030bd242bd08788c820a5cf6dda6cd157d0fae32607",
+      "source": "https://raw.githubusercontent.com/OdysseusMiX/tax_psuedocode/c5b7fe7fe4f6a6ce4ebcbee489dd4336b814d481/i1040gi.pdf",
+      "source_sha256": "8377a1517e13f72525d04ec5921a43639c94072c69e80d288009cdea808f7578",
+      "title": "IRS, 2018 Instructions for Form 1040, Tax Table",
+      "size": [
+        2448,
+        3168
+      ],
+      "reference": "published-pdf-text",
+      "kind": "born-digital",
+      "page": 69,
+      "scale": 4,
+      "regions": [
+        {
+          "label": "first income bracket group",
+          "first_row": 1,
+          "shape": [
+            20,
+            6
+          ],
+          "region_points": [
+            42,
+            151,
+            214,
+            320
+          ]
+        }
+      ],
+      "pixel_sha256": "c0e89498e559b8bace026a0a82af5f057b31fcb020b947d4e98a99a754e23833",
+      "typefaces": "HelveticaWorld-Regular and HelveticaWorld-Bold",
+      "method": "pdf-raster"
+    },
+    {
+      "id": "irs-75",
+      "family": "irs",
+      "split": "test",
+      "image": "images/irs-75.png",
+      "sha256": "391e46cbb5e4cca82d49dae1c9e6233c376b147cb694e0cf68108299b980a648",
+      "source": "https://raw.githubusercontent.com/OdysseusMiX/tax_psuedocode/c5b7fe7fe4f6a6ce4ebcbee489dd4336b814d481/i1040gi.pdf",
+      "source_sha256": "8377a1517e13f72525d04ec5921a43639c94072c69e80d288009cdea808f7578",
+      "title": "IRS, 2018 Instructions for Form 1040, Tax Table",
+      "size": [
+        2448,
+        3168
+      ],
+      "reference": "published-pdf-text",
+      "kind": "born-digital",
+      "page": 75,
+      "scale": 4,
+      "regions": [
+        {
+          "label": "first income bracket group",
+          "first_row": 1,
+          "shape": [
+            20,
+            6
+          ],
+          "region_points": [
+            42,
+            151,
+            214,
+            320
+          ]
+        }
+      ],
+      "pixel_sha256": "1c81cff5e9a3f0ec01e3459f992979cd4994e0f499aa130f3ad70e70826d2172",
+      "typefaces": "HelveticaWorld-Regular and HelveticaWorld-Bold",
+      "method": "pdf-raster"
+    },
+    {
+      "id": "usda-01",
+      "family": "usda",
+      "split": "test",
+      "image": "images/usda-01.png",
+      "sha256": "86eca7511ba00bf6c1af44b4569ecf437bb43b655d718582313ee1eb9f33d696",
+      "source": "https://raw.githubusercontent.com/jsvine/pdfplumber/af4c1b149d736e876197c345a6b0378d17b3d189/examples/pdfs/ag-energy-round-up-2017-02-24.pdf",
+      "source_sha256": "4b9774416291f79421a85fac7ecbb8bf2bc625df9a7207d9dcd3ba845f3146fb",
+      "title": "USDA, National Weekly Ag Energy Round-Up, February 24, 2017",
+      "size": [
+        3168,
+        2448
+      ],
+      "reference": "published-pdf-text",
+      "kind": "born-digital",
+      "page": 1,
+      "scale": 4,
+      "regions": [
+        {
+          "label": "Ethanol, Iowa through Eastern Cornbelt",
+          "first_row": 1,
+          "shape": [
+            5,
+            6
+          ],
+          "region_points": [
+            175,
+            58,
+            372,
+            121
+          ]
+        },
+        {
+          "label": "Bio Mass",
+          "first_row": 6,
+          "shape": [
+            3,
+            3
+          ],
+          "region_points": [
+            175,
+            180,
+            372,
+            220
+          ]
+        },
+        {
+          "label": "Crude Soybean Oil",
+          "first_row": 9,
+          "shape": [
+            4,
+            6
+          ],
+          "region_points": [
+            175,
+            231,
+            372,
+            281
+          ]
+        },
+        {
+          "label": "Choice White Grease",
+          "first_row": 13,
+          "shape": [
+            2,
+            6
+          ],
+          "region_points": [
+            175,
+            367,
+            372,
+            393
+          ]
+        },
+        {
+          "label": "Yellow Grease, Minneapolis through Los Angeles",
+          "first_row": 15,
+          "shape": [
+            4,
+            6
+          ],
+          "region_points": [
+            175,
+            418,
+            372,
+            467
+          ]
+        },
+        {
+          "label": "Nearby Futures",
+          "first_row": 19,
+          "shape": [
+            6,
+            3
+          ],
+          "region_points": [
+            175,
+            478,
+            383,
+            553
+          ]
+        }
+      ],
+      "pixel_sha256": "a4e1917fb47eb1570fed91a13c679748a13b7c889886cca1df4c52e59e7cddb9",
+      "typefaces": "TimesNewRomanPSMT",
+      "method": "pdf-raster"
+    },
+    {
+      "id": "joss-03",
+      "family": "joss",
+      "split": "test",
+      "image": "images/joss-03.png",
+      "sha256": "91097016436544fd3e42b3d08ca69f9b1d1e46d8b6ba57cfbf8b62a6dfc3ae01",
+      "source": "https://raw.githubusercontent.com/openjournals/joss-papers/71b7e40c0f155ba8c76013f323a6120537c21913/joss.03455/10.21105.joss.03455.pdf",
+      "source_sha256": "e28d5149834bef4275fbdab1f2e81a0516339e308d93e8220288db7f378d5429",
+      "title": "Biosensor Framework: A C# Library for Affective Computing",
+      "size": [
+        1786,
+        2526
+      ],
+      "reference": "published-pdf-text",
+      "kind": "born-digital",
+      "page": 3,
+      "scale": 3,
+      "regions": [
+        {
+          "label": "Regression metrics",
+          "first_row": 1,
+          "shape": [
+            4,
+            4
+          ],
+          "region_points": [
+            288,
+            117,
+            530,
+            170
+          ]
+        },
+        {
+          "label": "Multi-class classification metrics",
+          "first_row": 5,
+          "shape": [
+            13,
+            4
+          ],
+          "region_points": [
+            249,
+            230,
+            490,
+            390
+          ]
+        },
+        {
+          "label": "Binary classification metrics",
+          "first_row": 18,
+          "shape": [
+            8,
+            2
+          ],
+          "region_points": [
+            346,
+            450,
+            448,
+            550
+          ]
+        }
+      ],
+      "attribution": "Walker Arce and James Gehringer (2021)",
+      "source_doi": "https://doi.org/10.21105/joss.03455",
+      "license": "CC-BY-4.0",
+      "pixel_sha256": "287f51b96e9eb186f0952a011a4d3193d0ea42db2354f24e989f6059b69e3cd5",
+      "typefaces": "LMSans10-Regular and LMSans10-Bold",
+      "method": "pdf-raster"
+    },
+    {
+      "id": "joss-04",
+      "family": "joss",
+      "split": "test",
+      "image": "images/joss-04.png",
+      "sha256": "59a6c93549b2719729e0a272ae1774003d0e6c878694930225abb9745bf02fde",
+      "source": "https://raw.githubusercontent.com/openjournals/joss-papers/71b7e40c0f155ba8c76013f323a6120537c21913/joss.08621/10.21105.joss.08621.pdf",
+      "source_sha256": "3811e1d719bc0a4ecb79165bba029620c89f27d4702dae6e07fc4b11e32acc65",
+      "title": "HiGP: A high-performance Python package for Gaussian Processes",
+      "size": [
+        1786,
+        2526
+      ],
+      "reference": "published-pdf-text",
+      "kind": "born-digital",
+      "page": 4,
+      "scale": 3,
+      "regions": [
+        {
+          "label": "Table 1, sample count and final RMSEs",
+          "first_row": 1,
+          "shape": [
+            2,
+            3
+          ],
+          "region_points": [
+            211,
+            185,
+            500,
+            215
+          ]
+        },
+        {
+          "label": "Table 2, sample count and recorded durations",
+          "first_row": 3,
+          "shape": [
+            8,
+            3
+          ],
+          "region_points": [
+            215,
+            300,
+            515,
+            450
+          ],
+          "missing_numeric_cells": [
+            [
+              4,
+              3
+            ],
+            [
+              5,
+              3
+            ],
+            [
+              6,
+              3
+            ]
+          ]
+        },
+        {
+          "label": "Table 3, core counts and durations",
+          "first_row": 11,
+          "shape": [
+            5,
+            3
+          ],
+          "region_points": [
+            160,
+            610,
+            420,
+            678
+          ]
+        }
+      ],
+      "attribution": "Hua Huang, Tianshi Xu, Yuanzhe Xi and Edmond Chow (2026)",
+      "source_doi": "https://doi.org/10.21105/joss.08621",
+      "license": "CC-BY-4.0",
+      "pixel_sha256": "cf8c9d8865faac1b53210df9ef6db6aa48afa5fd5ee6284e93ce0923079a39ac",
+      "typefaces": "NewCMSans10-Book",
+      "method": "pdf-raster"
+    }
+  ]
+}

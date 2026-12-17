@@ -1,0 +1,117 @@
+<!doctype html>
+<html lang="en" data-live="@LIVE@">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="light">
+<meta name="referrer" content="no-referrer">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'sha256-@DIGEST@'; img-src data:; style-src 'unsafe-inline'; font-src data:; connect-src @CONNECT@; base-uri 'none'; form-action 'none'; object-src 'none'">
+<title>InkProof · Visual review</title>
+<style>@CSS@</style>
+<template id="type-license"><pre>@FONTLICENSE@</pre></template>
+</head>
+<body>
+<noscript>This report needs JavaScript for interactive review. The JSON export and InkProof CLI support offline inspection.</noscript>
+<header id="bar">
+  <div class="brand">
+    <button id="menu" class="icon mobile" aria-label="Open transcription" aria-expanded="false" data-ic="list"></button>
+    <svg viewBox="0 0 34 32" width="32" height="32" fill="none" aria-hidden="true">
+      <path d="M3 5h11a9 9 0 010 18H9v5H3z" fill="#E63A3A"/>
+      <path d="M10 2h11a9 9 0 010 18h-5v5h-6z" fill="#1166D3"/>
+      <path d="M10 5h4a9 9 0 016.7 15H16v3h-6Z" fill="#181A21"/>
+      <circle cx="15.5" cy="12.5" r="3.5" fill="white"/>
+    </svg>
+    <span>InkProof</span>
+  </div>
+  <div id="docinfo"><i data-ic="file"></i><h1 id="title"></h1><span id="sample" hidden>Controlled example</span></div>
+  <nav aria-label="Document actions">
+    <button id="undo" class="icon history" data-ic="undo" title="Undo (Ctrl or Command Z)" aria-label="Undo" disabled></button>
+    <button id="redo" class="icon history" data-ic="redo" title="Redo (Ctrl or Command Shift Z)" aria-label="Redo" disabled></button>
+    <span class="sep history"></span>
+    <button id="help" data-ic="help" class="icon" title="How to review" aria-label="How to review"></button>
+    <button id="open" data-ic="folder" aria-label="Open file"><span>Open</span></button>
+    <button id="export" data-ic="download" class="dark" aria-label="Export review"><span>Export</span></button>
+  </nav>
+</header>
+<div id="body">
+  <aside id="rail" aria-label="Transcription">
+    <div class="railtop">
+      <div class="line"><h2>Transcription</h2><button id="closeRail" class="icon mobile" aria-label="Close transcription" data-ic="close"></button><span id="total"></span></div>
+      <div class="search"><i data-ic="search"></i><input id="search" type="search" placeholder="Find a value or field" aria-label="Find a value or field" autocomplete="off"><kbd>/</kbd></div>
+      <div class="line"><select id="filter" aria-label="Filter findings"></select><div class="pair"><button id="prev" class="icon" data-ic="up" aria-label="Previous finding" title="Previous (K)"></button><button id="next" class="icon" data-ic="down" aria-label="Next finding" title="Next (J)"></button></div></div>
+    </div>
+    <div id="queue" aria-label="Ranked findings"></div>
+    <div class="railfoot"><div class="line"><span id="progress"></span><span id="percent"></span></div><progress id="meter" value="0" max="1" aria-label="Review progress"></progress></div>
+  </aside>
+  <button id="veil" hidden aria-label="Close list"></button>
+  <main>
+    <div id="reader">
+      <div class="toolbar">
+        <div class="views" aria-label="View of the source">
+          <button data-view="source" data-ic="file" aria-pressed="true">Source</button>
+          <button data-view="text" data-ic="type" aria-pressed="false">Text</button>
+          <button data-view="overlay" data-ic="layers" aria-pressed="false">Overlay</button>
+          <button data-view="heat" data-ic="heat" aria-pressed="false">Heatmap</button>
+        </div>
+        <div class="pair zoom">
+          <button id="less" class="icon" data-ic="minus" aria-label="Zoom out"></button>
+          <button id="zoom" title="Fit page" aria-label="Fit page">Fit</button>
+          <button id="more" class="icon" data-ic="plus" aria-label="Zoom in"></button>
+        </div>
+      </div>
+      <div class="viewport">
+        <div id="scroll" tabindex="0" aria-label="Page. Choose a word or use the transcription list.">
+          <div id="paper"><canvas id="page" aria-label="Document page"></canvas><div id="links"></div></div>
+        </div>
+        <div id="load" hidden role="status">Reading the page…</div>
+      </div>
+      <div id="pager">
+        <div class="pair"><button id="pgprev" class="icon" data-ic="left" aria-label="Previous page"></button><span id="pageNo"></span><button id="pgnext" class="icon" data-ic="right" aria-label="Next page"></button></div>
+        <span id="position" class="mono"></span>
+        <button class="icon" id="fit" data-ic="fit" title="Focus on selected field (F)" aria-label="Focus on selection"></button>
+      </div>
+      <section id="detail" aria-label="Registration detail">
+        <div class="line">
+          <h2 id="detailTitle">Registered detail</h2>
+          <div class="switch" aria-label="Detail view">
+            <button data-lens="source">Scan</button>
+            <button data-lens="overlay" aria-pressed="true">Overlay</button>
+            <button data-lens="gain">Dispute</button>
+          </div>
+        </div>
+        <div id="lenswrap"><canvas id="lens" aria-label="Magnified selection"></canvas><button id="enlarge" class="icon" data-ic="expand" aria-label="Enlarge detail" title="Enlarge detail"></button></div>
+        <div class="tools">
+          <div id="legend" class="pair"></div>
+          <div id="mixrow"><label for="mix">Blend</label><input type="range" id="mix" min="0" max="100" value="50"><output id="mixout">50%</output></div>
+          <button id="align" data-ic="sliders" title="Try small registration offsets">Align</button>
+        </div>
+        <div id="adjust" hidden>
+          <label>Horizontal <input id="dx" type="range" min="-2" max="2" step="0.25" value="0"><output id="dxout">0 px</output></label>
+          <label>Vertical <input id="dy" type="range" min="-2" max="2" step="0.25" value="0"><output id="dyout">0 px</output></label>
+          <button id="resetAlign">Reset</button>
+          <span>Preview only. Recorded scores stay fixed.</span>
+        </div>
+      </section>
+    </div>
+    <section id="inspector" aria-label="Evidence and correction">
+      <div id="evidence"></div>
+      <div id="decide">
+        <div id="editform" hidden>
+          <label for="editText">Your transcription</label><input type="text" maxlength="256" id="editText" autocomplete="off" spellcheck="false">
+          <div class="line"><button id="cancelEdit">Cancel</button><button id="saveEdit" data-ic="check" class="dark">Save correction</button></div>
+        </div>
+        <div id="decisions" class="line"><button class="outline" id="keep" data-ic="check">Keep text</button><button class="dark" id="edit" data-ic="pen">Edit text</button></div>
+        <div id="reviewNote"></div>
+      </div>
+    </section>
+  </main>
+</div>
+<div role="status" aria-live="polite" class="sr" id="live"></div>
+<dialog id="modal" aria-labelledby="modalTitle">
+  <div class="modalhead line"><h2 id="modalTitle"></h2><button id="closeModal" class="icon" data-ic="close" aria-label="Close"></button></div>
+  <div id="modalContent"></div>
+</dialog>
+<script type="application/json" id="payload">@REPORT@</script>
+<script>@JS@</script>
+</body>
+</html>
