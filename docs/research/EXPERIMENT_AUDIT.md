@@ -1,6 +1,6 @@
 # Review of the initial results
 
-> **Revision boundary.** The audit below applies to [3f89a65](https://github.com/nazeeh111/inkproof/tree/3f89a65aebcaf40da26beb05ba4047b91f6716af). Section C found a missing artifact. The original [identifiers and log](../../benchmarks/results/restraint/first-log.txt), [15-case rerun](../../benchmarks/results/restraint/fields.jsonl), [command](../../benchmarks/results/restraint/README.md) and [independent test](../../benchmarks/reproduction/test_audit.py) now accompany the results. This addition resolves the missing artifact. It changes no score. The historical verdict below is preserved.
+> **Revision boundary.** The audit below applies to [3f89a65](https://github.com/nazeeh111/inkproof/tree/3f89a65aebcaf40da26beb05ba4047b91f6716af). Section C found a missing artifact. The original [identifiers and log](../../benchmarks/results/restraint/first-log.txt), [15-case rerun](../../benchmarks/results/restraint/fields.jsonl), [command](../../benchmarks/results/restraint/README.md) and [independent test](../../benchmarks/reproduction/test_audit.py) now accompany the results. The [focused follow-up review](RESTRAINT_REVIEW.md) confirms the resolution. It changes no score. The historical verdict below is preserved.
 >
 > The original reviewer used the same model family as the builder. The [reproduction notes](../../benchmarks/reproduction/FINDINGS.md) give a separate accounting of the inference rerun. See the [input digests](audit-inputs.json) for the historical scope.
 

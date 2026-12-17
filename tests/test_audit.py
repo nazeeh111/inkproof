@@ -67,3 +67,12 @@ def test_pdf_refit_rereads_hidden_layer():
     p = Path(__file__).resolve().parents[1] / "examples/text-layer/worksheet.pdf"
     report = verify(p, detail=False, embed=False)
     assert refit(report, p)["pdf_layer_reextracted"]
+
+
+def test_refit_embedded_pdf_retains_coverage():
+    source = Path(__file__).resolve().parents[1] / "examples/text-layer/worksheet.pdf"
+    report = verify(source, coverage=True, detail=False, embed=False)
+    assert report["summary"]["observations"] > report["summary"]["fields"]
+    receipt = refit(report, source)
+    assert receipt["pdf_layer_reextracted"]
+    assert receipt["observations"] == report["summary"]["observations"]

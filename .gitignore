@@ -20,3 +20,5 @@ node_modules/
 
 *.part
 :memory:.ses
+
+benchmarks/results/**/.pages/

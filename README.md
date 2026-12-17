@@ -43,7 +43,8 @@ Open [the local workbench](http://127.0.0.1:8765/). Select **Compare A3 and B1**
 To make a self-contained report, use the command line.
 
 ```sh
-inkproof demo --case aberdeen -o weather.html\ninkproof demo -o review.html -o proof.json
+inkproof demo --case aberdeen -o weather.html
+inkproof demo -o review.html -o proof.json
 inkproof replay proof.json --source src/inkproof/demo/relay.png --refit
 inkproof window proof.json r3c2 --certificate-only -o window.json
 inkproof verify benchmarks/extractors/relay/relay.png benchmarks/extractors/relay/claims.json -o fields.html

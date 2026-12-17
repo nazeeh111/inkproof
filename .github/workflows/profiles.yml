@@ -1,0 +1,67 @@
+name: Reproduce the table study
+on:
+  workflow_dispatch:
+permissions:
+  contents: read
+
+jobs:
+  rerun:
+    runs-on: ubuntu-latest
+    timeout-minutes: 35
+    env:
+      OMP_NUM_THREADS: 1
+      MKL_NUM_THREADS: 1
+      OPENBLAS_NUM_THREADS: 1
+    steps:
+      - uses: actions/checkout@fbc6f3992d24b796d5a048ff273f7fcc4a7b6c09 # v5
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@ece7cb06caefa5fff74198d8649806c4678c61a1 # v6
+        with:
+          python-version: '3.12'
+      - name: Check frozen code, input pixels and blind readings
+        run: |
+          python -m pip install -e . -r benchmarks/engineering/requirements.txt scipy==1.18.1 opencv-python-headless==5.1.0.95
+          python -m benchmarks.followup lock
+          python benchmarks/study/lock.py
+          python benchmarks/engineering/audit.py
+      - name: Run the prospective cohort with stored recognizer outputs
+        run: |
+          python -u -m benchmarks.followup run benchmarks/engineering/pages.jsonl benchmarks/results/captures/engineering runs/profiles/engineering
+      - name: Check reported targets with the independent evaluator
+        run: python -B -S -m benchmarks.reproduction.table runs/profiles/engineering
+      - name: Measure the older cohorts separately as exploratory analyses
+        run: |
+          python -u -m benchmarks.followup run benchmarks/corpus/pages.jsonl benchmarks/results/captures/primary runs/profiles/profile-primary --exploratory
+          python -u -m benchmarks.followup run benchmarks/receipts/pages.jsonl benchmarks/results/captures/receipts runs/profiles/profile-receipts --exploratory
+          python -u -m benchmarks.followup run benchmarks/sheets/test/pages.jsonl benchmarks/results/captures/sheets runs/profiles/profile-sheets --exploratory
+      - name: Collect new ledgers and environment metadata
+        uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
+        with:
+          name: profiles
+          path: runs/profiles/*/*.json*
+          if-no-files-found: error
+          retention-days: 7
+
+  previews:
+    runs-on: ubuntu-latest
+    timeout-minutes: 12
+    steps:
+      - uses: actions/checkout@fbc6f3992d24b796d5a048ff273f7fcc4a7b6c09 # v5
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@ece7cb06caefa5fff74198d8649806c4678c61a1 # v6
+        with:
+          python-version: '3.12'
+      - name: Exercise the app and record the public examples
+        run: |
+          python -m pip install . playwright
+          python -m playwright install chromium
+          python tools/check_ui.py --screenshots runs/previews
+      - name: Save visual regression artifacts
+        uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
+        with:
+          name: previews
+          path: runs/previews/*.jpg
+          if-no-files-found: error
+          retention-days: 7

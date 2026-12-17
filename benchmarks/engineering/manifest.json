@@ -1,0 +1,237 @@
+{
+  "version": 1,
+  "sources": {
+    "Wenzel-1936.pdf": {
+      "title": "The Thiem method for determining permeability of water-bearing materials and its application to the determination of specific yield, results of investigations in the Platte River Valley, Nebraska",
+      "authors": "Leland K. Wenzel",
+      "year": 1936,
+      "series": "USGS Water-Supply Paper 679-A",
+      "record": "https://pubs.usgs.gov/publication/wsp679A",
+      "rights_url": "https://www.usgs.gov/faqs/are-usgs-reportspublications-copyrighted",
+      "url": "https://raw.githubusercontent.com/klkuhlm/unconfined/1e5904d7ed57b0bc6d4801f62de516c1cb4c5e62/grand-island/Wenzel-1936.pdf",
+      "sha256": "ce545711c5a7e430cb3fdd4beedc75b4c56e8086416401dd93ddefa300d04297",
+      "bytes": 6282604,
+      "git_blob": "6303117117c175dfbd91d73b15ec6b0fdaa03ecf",
+      "rights": "u.s.-government"
+    },
+    "Wenzel-1942.pdf": {
+      "title": "Methods for determining permeability of water-bearing materials, with special reference to discharging-well methods",
+      "authors": "Leland K. Wenzel and Vinton C. Fishel",
+      "year": 1942,
+      "series": "USGS Water-Supply Paper 887",
+      "record": "https://pubs.usgs.gov/publication/wsp887",
+      "rights_url": "https://www.usgs.gov/faqs/are-usgs-reportspublications-copyrighted",
+      "url": "https://raw.githubusercontent.com/klkuhlm/unconfined/1e5904d7ed57b0bc6d4801f62de516c1cb4c5e62/grand-island/Wenzel-1942.pdf",
+      "sha256": "685f2d43440de67a42f20e426abb7cdba8b85df27d2f5ba0e705b2e2a1c13191",
+      "bytes": 13417735,
+      "git_blob": "c3e1b6c425f271c72cdad8d7276e760d8ab65bb6",
+      "rights": "u.s.-government"
+    },
+    "naca-tn-2474_alt-scan.pdf": {
+      "title": "Empirical relation between induced velocity, thrust, and rate of descent of a helicopter rotor as determined by wind-tunnel tests on four model rotors",
+      "authors": "Walter Castles Jr. and Robin B. Gray",
+      "year": 1951,
+      "series": "NACA Technical Note 2474",
+      "record": "https://ntrs.nasa.gov/citations/19920074916",
+      "rights_url": "https://ntrs.nasa.gov/citations/19920074916",
+      "url": "https://raw.githubusercontent.com/PuddingTower/rotor-propeller-benchmarks/014d823244b31fd717983c0cadfae35dca366ac9/09_%E8%BD%B4%E5%90%91%E5%9E%82%E7%9B%B4%E6%B5%81%E5%9C%BA%E5%9F%BA%E5%87%86_TN2474_CastlesGray/raw_tn2474/naca-tn-2474_alt-scan.pdf",
+      "sha256": "7f0e436a9d880e6f2613bafff059ebdf3a603e272538f911c2520475fd20e3ed",
+      "bytes": 2520587,
+      "git_blob": "c1b35504b936858dcec40d390430f744e78b46a0",
+      "rights": "u.s.-government"
+    }
+  },
+  "pages": [
+    {
+      "id": "wsp679a-44",
+      "family": "usgs-wsp",
+      "image": "images/wsp679a-44.png",
+      "sha256": "3bf91b1cf941a2f3bfe4a3951e61038d52be8aa1fc5070e9983ff181b70bb565",
+      "pixel_sha256": "c9d59b08e76b9681174efaf0301d8fcb969dfb0a8fee1533b486160e8db44346",
+      "source": "https://raw.githubusercontent.com/klkuhlm/unconfined/1e5904d7ed57b0bc6d4801f62de516c1cb4c5e62/grand-island/Wenzel-1936.pdf",
+      "source_sha256": "ce545711c5a7e430cb3fdd4beedc75b4c56e8086416401dd93ddefa300d04297",
+      "original": "Wenzel-1936.pdf",
+      "size": [
+        2100,
+        3525
+      ],
+      "page": 56,
+      "printed_page": 44,
+      "kind": "scan",
+      "reference": "two-visual-readings",
+      "method": "pdf-single-page-image"
+    },
+    {
+      "id": "wsp679a-47",
+      "family": "usgs-wsp",
+      "image": "images/wsp679a-47.png",
+      "sha256": "6cead108b7863b4ef601f6f4961964165af76e70bf7b1b5f1ebb2f1ca42b9a78",
+      "pixel_sha256": "20f0c8374bd7680c28e312bb80d62e5962df84d1aa5ab48b21ae4f48bb6fa3f9",
+      "source": "https://raw.githubusercontent.com/klkuhlm/unconfined/1e5904d7ed57b0bc6d4801f62de516c1cb4c5e62/grand-island/Wenzel-1936.pdf",
+      "source_sha256": "ce545711c5a7e430cb3fdd4beedc75b4c56e8086416401dd93ddefa300d04297",
+      "original": "Wenzel-1936.pdf",
+      "size": [
+        2100,
+        3525
+      ],
+      "page": 59,
+      "printed_page": 47,
+      "kind": "scan",
+      "reference": "two-visual-readings",
+      "method": "pdf-single-page-image"
+    },
+    {
+      "id": "wsp679a-48",
+      "family": "usgs-wsp",
+      "image": "images/wsp679a-48.png",
+      "sha256": "005c59415f87caa30ea0a9eb60fb12ac3fd78444d0758de7e3365c94bd59bf2f",
+      "pixel_sha256": "4b0ffd4d85096e2db4589786a703ecc4bdbd7b462452f88ce29c2cf6bc809f72",
+      "source": "https://raw.githubusercontent.com/klkuhlm/unconfined/1e5904d7ed57b0bc6d4801f62de516c1cb4c5e62/grand-island/Wenzel-1936.pdf",
+      "source_sha256": "ce545711c5a7e430cb3fdd4beedc75b4c56e8086416401dd93ddefa300d04297",
+      "original": "Wenzel-1936.pdf",
+      "size": [
+        2100,
+        3525
+      ],
+      "page": 60,
+      "printed_page": 48,
+      "kind": "scan",
+      "reference": "two-visual-readings",
+      "method": "pdf-single-page-image"
+    },
+    {
+      "id": "wsp679a-55",
+      "family": "usgs-wsp",
+      "image": "images/wsp679a-55.png",
+      "sha256": "ea22f8734847ec5699c6c5e0a7d1f40e47ea43723cdab9fbfc8468a4b33860b7",
+      "pixel_sha256": "1f9ccad771bea78d6bfb46efc75f6ccb8ba29575b4c56942dc0725d5bdd922d5",
+      "source": "https://raw.githubusercontent.com/klkuhlm/unconfined/1e5904d7ed57b0bc6d4801f62de516c1cb4c5e62/grand-island/Wenzel-1936.pdf",
+      "source_sha256": "ce545711c5a7e430cb3fdd4beedc75b4c56e8086416401dd93ddefa300d04297",
+      "original": "Wenzel-1936.pdf",
+      "size": [
+        2100,
+        3525
+      ],
+      "page": 67,
+      "printed_page": 55,
+      "kind": "scan",
+      "reference": "two-visual-readings",
+      "method": "pdf-single-page-image"
+    },
+    {
+      "id": "wsp887-120",
+      "family": "usgs-wsp",
+      "image": "images/wsp887-120.png",
+      "sha256": "bd96a784a0782f407702a02c2c61ddd316282c0df6bc483843a51a3d74ef8dc7",
+      "pixel_sha256": "66f01b2f051486590ffa1a9bea03bcc807d26d8504b9f5604ca0486ee9605f9a",
+      "source": "https://raw.githubusercontent.com/klkuhlm/unconfined/1e5904d7ed57b0bc6d4801f62de516c1cb4c5e62/grand-island/Wenzel-1942.pdf",
+      "source_sha256": "685f2d43440de67a42f20e426abb7cdba8b85df27d2f5ba0e705b2e2a1c13191",
+      "original": "Wenzel-1942.pdf",
+      "size": [
+        2112,
+        3550
+      ],
+      "page": 128,
+      "printed_page": 120,
+      "kind": "scan",
+      "reference": "two-visual-readings",
+      "method": "pdf-single-page-image"
+    },
+    {
+      "id": "wsp887-144",
+      "family": "usgs-wsp",
+      "image": "images/wsp887-144.png",
+      "sha256": "0b1a8d2bcbdeaefe4c22b940e66deb303f79db961ef5479b88e8b7096b8c5165",
+      "pixel_sha256": "5ff13eb715ad1e07e2c0b5d6875c21bb66c915a28e74ee91a79b6d2e86c93d44",
+      "source": "https://raw.githubusercontent.com/klkuhlm/unconfined/1e5904d7ed57b0bc6d4801f62de516c1cb4c5e62/grand-island/Wenzel-1942.pdf",
+      "source_sha256": "685f2d43440de67a42f20e426abb7cdba8b85df27d2f5ba0e705b2e2a1c13191",
+      "original": "Wenzel-1942.pdf",
+      "size": [
+        2112,
+        3550
+      ],
+      "page": 152,
+      "printed_page": 144,
+      "kind": "scan",
+      "reference": "two-visual-readings",
+      "method": "pdf-single-page-image"
+    },
+    {
+      "id": "tn2474-32",
+      "family": "naca-tn",
+      "image": "images/tn2474-32.png",
+      "sha256": "5a522c2b90cf129b9f8c01d0ce61072dd1306713af201ef87e3b9b5ebb6bf6cc",
+      "pixel_sha256": "7fffd4683d4c6ee2850ca0e6b29695489efdfe4bd1a5370bb68a91117e96126a",
+      "source": "https://raw.githubusercontent.com/PuddingTower/rotor-propeller-benchmarks/014d823244b31fd717983c0cadfae35dca366ac9/09_%E8%BD%B4%E5%90%91%E5%9E%82%E7%9B%B4%E6%B5%81%E5%9C%BA%E5%9F%BA%E5%87%86_TN2474_CastlesGray/raw_tn2474/naca-tn-2474_alt-scan.pdf",
+      "source_sha256": "7f0e436a9d880e6f2613bafff059ebdf3a603e272538f911c2520475fd20e3ed",
+      "original": "naca-tn-2474_alt-scan.pdf",
+      "size": [
+        2544,
+        3300
+      ],
+      "page": 34,
+      "printed_page": 32,
+      "kind": "scan",
+      "reference": "two-visual-readings",
+      "method": "pdf-single-page-image"
+    },
+    {
+      "id": "tn2474-33",
+      "family": "naca-tn",
+      "image": "images/tn2474-33.png",
+      "sha256": "43e40a1d8d20db63d558a66a5849ad48f6f817d419fb33245e6315e107cd079b",
+      "pixel_sha256": "a438a4500606937b0fa4a196ccca378b712fa34209283012e837fa089af2aac9",
+      "source": "https://raw.githubusercontent.com/PuddingTower/rotor-propeller-benchmarks/014d823244b31fd717983c0cadfae35dca366ac9/09_%E8%BD%B4%E5%90%91%E5%9E%82%E7%9B%B4%E6%B5%81%E5%9C%BA%E5%9F%BA%E5%87%86_TN2474_CastlesGray/raw_tn2474/naca-tn-2474_alt-scan.pdf",
+      "source_sha256": "7f0e436a9d880e6f2613bafff059ebdf3a603e272538f911c2520475fd20e3ed",
+      "original": "naca-tn-2474_alt-scan.pdf",
+      "size": [
+        2544,
+        3300
+      ],
+      "page": 35,
+      "printed_page": 33,
+      "kind": "scan",
+      "reference": "two-visual-readings",
+      "method": "pdf-single-page-image"
+    },
+    {
+      "id": "tn2474-36",
+      "family": "naca-tn",
+      "image": "images/tn2474-36.png",
+      "sha256": "dd17bd7a7c56a6d86ebdcd614cea602b6027a41ee7e2806b6ce806b46318d769",
+      "pixel_sha256": "5a34310973c2e5e7937953dada5902a9e8997de626e9597d2d345507e85b8f61",
+      "source": "https://raw.githubusercontent.com/PuddingTower/rotor-propeller-benchmarks/014d823244b31fd717983c0cadfae35dca366ac9/09_%E8%BD%B4%E5%90%91%E5%9E%82%E7%9B%B4%E6%B5%81%E5%9C%BA%E5%9F%BA%E5%87%86_TN2474_CastlesGray/raw_tn2474/naca-tn-2474_alt-scan.pdf",
+      "source_sha256": "7f0e436a9d880e6f2613bafff059ebdf3a603e272538f911c2520475fd20e3ed",
+      "original": "naca-tn-2474_alt-scan.pdf",
+      "size": [
+        2544,
+        3300
+      ],
+      "page": 38,
+      "printed_page": 36,
+      "kind": "scan",
+      "reference": "two-visual-readings",
+      "method": "pdf-single-page-image"
+    }
+  ],
+  "blind_sheets": {
+    "blind01.png": "8beea5ef36a33ca921624653ecc59c53340a0220263c2bf6a37963ea71a03ce1",
+    "blind02.png": "95c73480766b28ffe7c09210f94aa8411ded8b2b447acc205c3169c08d065b95",
+    "blind03.png": "6d4bf47f25a1a6117d8ff2ddeff1113151476ed1fc38f57f5b665ab69ee9ed31",
+    "blind04.png": "64a8a20e05d91a2b27ca9a2c8adedb60d7abed6811b6c6789e5916f62e4f8595",
+    "blind05.png": "a1a1985ff25dd8a7ee199bba0a5958769b1199a3090fba372b7342f29096b99d",
+    "blind06.png": "34135596f72aa9c7551b507583a19c9102f962286ec3d5db29787a9e48b986d6",
+    "blind07.png": "8cceb9ee9529c4015b7b13bcbc63c044ef61f87b5864b30599fd65bfe4168beb",
+    "blind08.png": "d4d1a49461bae9780628f508b4930afabe3b3c580f77af47654788cce9453387",
+    "blind09.png": "31635fe480a6b4d6223bfd0339c470bd48fedc10310f20bf14dff8dbc989c681",
+    "blind10.png": "fc266605c61d9a4cb3de38ab15ca536358d9809e4546df5bae6390e68e5c4731",
+    "blind11.png": "c5a59755a5b680a3bee5d767949467d42644cfa13ba69052ed1a9fc25102c221",
+    "blind12.png": "b72e136ed872869b7b2cdc55991940032cd6bad6004973f3eece1d997afd1609",
+    "blind13.png": "6406678bde441fb7dd5cbda43a0780581a514010404010072df1fb50e8564cf1",
+    "blind14.png": "8fcfd60463af4b04aef019d719c24d57d56d440b13564f1f2832921211fec127"
+  },
+  "checksums": {
+    "annotations.tsv": "41acbb86bec452b0a32e1b23cd0b9f27c965aaec2621f951c2d3edb2cbdf1797",
+    "pages.jsonl": "1fc5d7a41631a47439e5053d19cfac8ea663ed396c2a5f1ef6abe37f204c0a54"
+  }
+}

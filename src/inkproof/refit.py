@@ -21,6 +21,12 @@ def refit(report: Report, source) -> dict:
         for k in ("embed", "detail", "share_typography", "adapt", "check_edges")
     }
     pdf = report["source"]["type"] == "pdf" and all(p["localization"] == "pdf_layer" for p in pages)
+    if pdf:
+        # The implicit PDF branch reconstructs words directly, so it cannot
+        # recover this option from the normalized claims passed to other inputs.
+        if any(p["coverage"] != pages[0]["coverage"] for p in pages):
+            raise ValueError("Embedded text extraction needs the same coverage option on all pages")
+        options["coverage"] = pages[0]["coverage"]
     process = verify
     if "profile" in report["settings"]:
         if report["settings"]["profile"] != PROFILE:

@@ -6,6 +6,7 @@ Uses only a loopback URL. Test artifacts live in a temporary directory.
 
 from __future__ import annotations
 
+import argparse
 import json
 import threading
 from contextlib import contextmanager
@@ -33,7 +34,7 @@ def start():
             task.join(timeout=2)
 
 
-def exercise(browser, url, directory):
+def exercise(browser, url, directory, screenshots=None):
     page = browser.new_page(viewport={"width": 1440, "height": 930}, accept_downloads=True)
     page.set_default_timeout(12000)
     errors = []
@@ -46,6 +47,17 @@ def exercise(browser, url, directory):
 
     def click(name):
         el(name).click()
+
+    def record_view(name):
+        if not screenshots:
+            return
+        page.evaluate("document.fonts.ready")
+        page.screenshot(
+            path=screenshots / (name + ".jpg"),
+            type="jpeg",
+            quality=94,
+            animations="disabled",
+        )
 
     def download(name):
         with page.expect_download() as result:
@@ -69,9 +81,11 @@ def exercise(browser, url, directory):
         page.locator(f"[data-trial='{i}']").click()
         expect(el("aOutcome")).to_contain_text(a)
         expect(el("bOutcome")).to_contain_text(b)
+    record_view("relay-transfer")
     click("blink")
     click("proofA3")
     expect(el("kept")).to_have_text("15 of 81 pixels visible")
+    record_view("relay-proof")
     crop0 = json.loads(download("saveProof").read_text())
     click("trim")
     expect(el("proofHeading")).to_have_text("One way to break the preference")
@@ -80,6 +94,7 @@ def exercise(browser, url, directory):
     crop4 = json.loads(download("saveProof").read_text())
     click("closeModal")
     expect(el("progress")).to_have_text("0 of 24 reviewed")
+    record_view("workbench")
     for mode in ("overlay", "heat", "text", "source"):
         button = page.locator(f"[data-view='{mode}']")
         button.click()
@@ -131,6 +146,7 @@ def exercise(browser, url, directory):
     expect(el("modal")).not_to_be_visible(timeout=30000)
     expect(el("filter")).to_contain_text("Flagged (7)")
     expect(el("progress")).to_have_text("0 of 10 reviewed")
+    record_view("science")
     for width in (1440, 768, 390, 320):
         page.set_viewport_size({"width": width, "height": 880})
         expect(el("page")).to_be_visible()
@@ -178,21 +194,28 @@ def exercise(browser, url, directory):
     page.goto(archive_page + "#challenge")
     expect(el("fHeading")).to_have_text("Two readers, one dash")
     expect(el("fNote")).to_contain_text("0.584")
+    record_view("before")
     click("fAdvance")
     expect(el("fHeading")).to_have_text("A point in the gap")
+    record_view("forecast")
     prediction = json.loads(download("saveForecast").read_text())
     reference = json.loads((ROOT / "examples/aberdeen/forecast.json").read_text())
     reference.pop("masked_page_sha256")
     assert prediction == reference
     click("fAdvance")
     expect(el("fNote")).to_contain_text("028·0")
+    record_view("unmasked")
     page.set_viewport_size({"width": 390, "height": 844})
     expect(el("fRight")).to_be_visible()
     assert el("modal").evaluate("dialog=>dialog.scrollWidth<=dialog.clientWidth+1")
+    record_view("unmasked-mobile")
     click("fAdvance")
     expect(el("kept")).to_have_text("27 of 156 pixels visible")
     click("closeModal")
     expect(el("evidence")).to_contain_text("A point read as a dash")
+    record_view("historical-mobile")
+    page.set_viewport_size({"width": 1440, "height": 940})
+    record_view("historical")
     assert not errors, errors
     print(
         "UI passed. Transfer, page views, edit, undo, redo, recheck, eight downloads, PDF, "
@@ -201,6 +224,11 @@ def exercise(browser, url, directory):
 
 
 if __name__ == "__main__":
+    parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument("--screenshots", type=Path, help="Write example views to a new directory")
+    args = parser.parse_args()
+    if args.screenshots:
+        args.screenshots.mkdir(parents=True)
     with start() as app_url, TemporaryDirectory() as output, sync_playwright() as p:
         with p.chromium.launch() as chromium:
-            exercise(chromium, app_url, Path(output))
+            exercise(chromium, app_url, Path(output), args.screenshots)
