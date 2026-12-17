@@ -1,0 +1,249 @@
+{
+  "cases": {
+    "eu-004/1/1": {
+      "padded": {
+        "boxes": 13,
+        "candidates_touching_multiple_sources": 0,
+        "candidates_touching_source": 0,
+        "pixels": 883,
+        "rule_candidates": 0,
+        "rule_claims_kept_by_exclusive": 0,
+        "supported_claims": 21,
+        "supported_claims_with_rule": 0
+      }
+    },
+    "eu-004/2/1": {
+      "padded": {
+        "boxes": 18,
+        "candidates_touching_multiple_sources": 0,
+        "candidates_touching_source": 0,
+        "pixels": 704,
+        "rule_candidates": 0,
+        "rule_claims_kept_by_exclusive": 0,
+        "supported_claims": 29,
+        "supported_claims_with_rule": 0
+      }
+    },
+    "eu-004/3/1": {
+      "padded": {
+        "boxes": 2,
+        "candidates_touching_multiple_sources": 0,
+        "candidates_touching_source": 0,
+        "pixels": 42,
+        "rule_candidates": 0,
+        "rule_claims_kept_by_exclusive": 0,
+        "supported_claims": 3,
+        "supported_claims_with_rule": 0
+      }
+    },
+    "eu-004/7/1": {
+      "padded": {
+        "boxes": 11,
+        "candidates_touching_multiple_sources": 0,
+        "candidates_touching_source": 0,
+        "pixels": 481,
+        "rule_candidates": 0,
+        "rule_claims_kept_by_exclusive": 0,
+        "supported_claims": 15,
+        "supported_claims_with_rule": 0
+      }
+    },
+    "eu-004/8/1": {
+      "padded": {
+        "boxes": 9,
+        "candidates_touching_multiple_sources": 0,
+        "candidates_touching_source": 0,
+        "pixels": 642,
+        "rule_candidates": 0,
+        "rule_claims_kept_by_exclusive": 0,
+        "supported_claims": 13,
+        "supported_claims_with_rule": 0
+      }
+    },
+    "eu-006/2/1": {
+      "padded": {
+        "boxes": 2,
+        "candidates_touching_multiple_sources": 0,
+        "candidates_touching_source": 0,
+        "pixels": 90,
+        "rule_candidates": 0,
+        "rule_claims_kept_by_exclusive": 0,
+        "supported_claims": 3,
+        "supported_claims_with_rule": 0
+      }
+    },
+    "eu-012/2/1": {
+      "padded": {
+        "boxes": 12,
+        "candidates_touching_multiple_sources": 0,
+        "candidates_touching_source": 0,
+        "pixels": 612,
+        "rule_candidates": 0,
+        "rule_claims_kept_by_exclusive": 0,
+        "supported_claims": 18,
+        "supported_claims_with_rule": 0
+      }
+    },
+    "eu-012/3/1": {
+      "padded": {
+        "boxes": 2,
+        "candidates_touching_multiple_sources": 0,
+        "candidates_touching_source": 0,
+        "pixels": 60,
+        "rule_candidates": 0,
+        "rule_claims_kept_by_exclusive": 0,
+        "supported_claims": 3,
+        "supported_claims_with_rule": 0
+      }
+    },
+    "eu-016/1/1": {
+      "padded": {
+        "boxes": 6,
+        "candidates_touching_multiple_sources": 0,
+        "candidates_touching_source": 0,
+        "pixels": 102,
+        "rule_candidates": 2,
+        "rule_claims_kept_by_exclusive": 3,
+        "supported_claims": 7,
+        "supported_claims_with_rule": 3
+      }
+    },
+    "eu-017/1/1": {
+      "padded": {
+        "boxes": 8,
+        "candidates_touching_multiple_sources": 0,
+        "candidates_touching_source": 0,
+        "pixels": 204,
+        "rule_candidates": 4,
+        "rule_claims_kept_by_exclusive": 2,
+        "supported_claims": 10,
+        "supported_claims_with_rule": 2
+      }
+    },
+    "eu-018/1/1": {
+      "padded": {
+        "boxes": 2,
+        "candidates_touching_multiple_sources": 0,
+        "candidates_touching_source": 0,
+        "pixels": 39,
+        "rule_candidates": 0,
+        "rule_claims_kept_by_exclusive": 0,
+        "supported_claims": 4,
+        "supported_claims_with_rule": 0
+      }
+    },
+    "eu-018/2/1": {
+      "padded": {
+        "boxes": 2,
+        "candidates_touching_multiple_sources": 0,
+        "candidates_touching_source": 0,
+        "pixels": 48,
+        "rule_candidates": 2,
+        "rule_claims_kept_by_exclusive": 4,
+        "supported_claims": 4,
+        "supported_claims_with_rule": 4
+      }
+    },
+    "eu-019/1/1": {
+      "padded": {
+        "boxes": 2,
+        "candidates_touching_multiple_sources": 0,
+        "candidates_touching_source": 0,
+        "pixels": 72,
+        "rule_candidates": 2,
+        "rule_claims_kept_by_exclusive": 5,
+        "supported_claims": 5,
+        "supported_claims_with_rule": 5
+      }
+    },
+    "eu-021/2/1": {
+      "padded": {
+        "boxes": 4,
+        "candidates_touching_multiple_sources": 0,
+        "candidates_touching_source": 0,
+        "pixels": 288,
+        "rule_candidates": 2,
+        "rule_claims_kept_by_exclusive": 3,
+        "supported_claims": 5,
+        "supported_claims_with_rule": 3
+      }
+    },
+    "eu-023/1/1": {
+      "padded": {
+        "boxes": 4,
+        "candidates_touching_multiple_sources": 0,
+        "candidates_touching_source": 0,
+        "pixels": 303,
+        "rule_candidates": 0,
+        "rule_claims_kept_by_exclusive": 0,
+        "supported_claims": 4,
+        "supported_claims_with_rule": 0
+      }
+    },
+    "eu-025/2/1": {
+      "padded": {
+        "boxes": 2,
+        "candidates_touching_multiple_sources": 0,
+        "candidates_touching_source": 0,
+        "pixels": 135,
+        "rule_candidates": 0,
+        "rule_claims_kept_by_exclusive": 0,
+        "supported_claims": 4,
+        "supported_claims_with_rule": 0
+      }
+    },
+    "eu-025/5/1": {
+      "padded": {
+        "boxes": 2,
+        "candidates_touching_multiple_sources": 0,
+        "candidates_touching_source": 0,
+        "pixels": 45,
+        "rule_candidates": 1,
+        "rule_claims_kept_by_exclusive": 0,
+        "supported_claims": 3,
+        "supported_claims_with_rule": 1
+      }
+    },
+    "eu-026/1/1": {
+      "padded": {
+        "boxes": 2,
+        "candidates_touching_multiple_sources": 0,
+        "candidates_touching_source": 0,
+        "pixels": 23,
+        "rule_candidates": 0,
+        "rule_claims_kept_by_exclusive": 0,
+        "supported_claims": 3,
+        "supported_claims_with_rule": 0
+      }
+    },
+    "eu-027/1/1": {
+      "padded": {
+        "boxes": 9,
+        "candidates_touching_multiple_sources": 0,
+        "candidates_touching_source": 0,
+        "pixels": 203,
+        "rule_candidates": 0,
+        "rule_claims_kept_by_exclusive": 0,
+        "supported_claims": 14,
+        "supported_claims_with_rule": 0
+      }
+    }
+  },
+  "cohort": "eu",
+  "totals": {
+    "padded": {
+      "all_supports": 468,
+      "boxes": 112,
+      "candidates_touching_multiple_sources": 0,
+      "candidates_touching_source": 0,
+      "pixels": 4976,
+      "rule_candidates": 13,
+      "rule_claims_kept_by_exclusive": 17,
+      "supported_claims": 168,
+      "supported_claims_with_rule": 18
+    },
+    "source": {
+      "all_supports": 710
+    }
+  }
+}

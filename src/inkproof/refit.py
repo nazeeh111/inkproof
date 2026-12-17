@@ -29,9 +29,13 @@ def refit(report: Report, source) -> dict:
         options["coverage"] = pages[0]["coverage"]
     process = verify
     if "profile" in report["settings"]:
-        if report["settings"]["profile"] != PROFILE:
+        from .guard import PROFILE as GUARDED
+        from .guard import verify_guarded
+
+        family = report["settings"]["profile"]
+        if family not in (PROFILE, GUARDED):
             raise ValueError("Unknown report profile")
-        process = audit
+        process = verify_guarded if family == GUARDED else audit
         options.update({k: report["settings"][k] for k in ("points", "replicated")})
     fresh = process(
         source,

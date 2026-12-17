@@ -1,0 +1,141 @@
+{
+  "cases": {
+    "us-001/1/1": {
+      "padded": {
+        "boxes": 33,
+        "candidates_touching_multiple_sources": 0,
+        "candidates_touching_source": 0,
+        "pixels": 282,
+        "rule_candidates": 6,
+        "rule_claims_kept_by_exclusive": 13,
+        "supported_claims": 52,
+        "supported_claims_with_rule": 13
+      }
+    },
+    "us-001/2/1": {
+      "padded": {
+        "boxes": 10,
+        "candidates_touching_multiple_sources": 0,
+        "candidates_touching_source": 0,
+        "pixels": 104,
+        "rule_candidates": 4,
+        "rule_claims_kept_by_exclusive": 3,
+        "supported_claims": 11,
+        "supported_claims_with_rule": 4
+      }
+    },
+    "us-002/1/1": {
+      "padded": {
+        "boxes": 4,
+        "candidates_touching_multiple_sources": 0,
+        "candidates_touching_source": 0,
+        "pixels": 98,
+        "rule_candidates": 0,
+        "rule_claims_kept_by_exclusive": 0,
+        "supported_claims": 6,
+        "supported_claims_with_rule": 0
+      }
+    },
+    "us-002/2/1": {
+      "padded": {
+        "boxes": 2,
+        "candidates_touching_multiple_sources": 0,
+        "candidates_touching_source": 0,
+        "pixels": 17,
+        "rule_candidates": 0,
+        "rule_claims_kept_by_exclusive": 0,
+        "supported_claims": 3,
+        "supported_claims_with_rule": 0
+      }
+    },
+    "us-004/1/1": {
+      "padded": {
+        "boxes": 19,
+        "candidates_touching_multiple_sources": 0,
+        "candidates_touching_source": 0,
+        "pixels": 1278,
+        "rule_candidates": 1,
+        "rule_claims_kept_by_exclusive": 4,
+        "supported_claims": 28,
+        "supported_claims_with_rule": 4
+      }
+    },
+    "us-009/1/1": {
+      "padded": {
+        "boxes": 2,
+        "candidates_touching_multiple_sources": 0,
+        "candidates_touching_source": 0,
+        "pixels": 150,
+        "rule_candidates": 0,
+        "rule_claims_kept_by_exclusive": 0,
+        "supported_claims": 3,
+        "supported_claims_with_rule": 0
+      }
+    },
+    "us-020/3/1": {
+      "padded": {
+        "boxes": 10,
+        "candidates_touching_multiple_sources": 0,
+        "candidates_touching_source": 0,
+        "pixels": 20,
+        "rule_candidates": 0,
+        "rule_claims_kept_by_exclusive": 0,
+        "supported_claims": 14,
+        "supported_claims_with_rule": 0
+      }
+    },
+    "us-027/2/1": {
+      "padded": {
+        "boxes": 8,
+        "candidates_touching_multiple_sources": 0,
+        "candidates_touching_source": 0,
+        "pixels": 344,
+        "rule_candidates": 0,
+        "rule_claims_kept_by_exclusive": 0,
+        "supported_claims": 14,
+        "supported_claims_with_rule": 0
+      }
+    },
+    "us-030/1/1": {
+      "padded": {
+        "boxes": 2,
+        "candidates_touching_multiple_sources": 0,
+        "candidates_touching_source": 0,
+        "pixels": 132,
+        "rule_candidates": 0,
+        "rule_claims_kept_by_exclusive": 0,
+        "supported_claims": 5,
+        "supported_claims_with_rule": 0
+      }
+    },
+    "us-033/1/1": {
+      "padded": {
+        "boxes": 41,
+        "candidates_touching_multiple_sources": 0,
+        "candidates_touching_source": 0,
+        "pixels": 811,
+        "rule_candidates": 0,
+        "rule_claims_kept_by_exclusive": 0,
+        "supported_claims": 119,
+        "supported_claims_with_rule": 0
+      }
+    }
+  },
+  "cohort": "us",
+  "totals": {
+    "padded": {
+      "all_supports": 2239,
+      "boxes": 131,
+      "candidates_touching_multiple_sources": 0,
+      "candidates_touching_source": 0,
+      "pixels": 3236,
+      "rule_candidates": 11,
+      "rule_claims_kept_by_exclusive": 20,
+      "supported_claims": 255,
+      "supported_claims_with_rule": 21
+    },
+    "source": {
+      "all_supports": 3592
+    }
+  }
+}

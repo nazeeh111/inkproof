@@ -1,0 +1,193 @@
+{
+  "centers": 1198,
+  "cohort": "us",
+  "lock_sha256": "6efc0b4f90f2c5ed70053e03e617c715e6581e58b694a728130d97d94eafc2e7",
+  "opencv": "5.1.0",
+  "padded": {
+    "boxes": {
+      "correct": 2180,
+      "incorrect": 129,
+      "supported_by_claim": [
+        495,
+        0,
+        129,
+        1197,
+        0,
+        488,
+        0
+      ]
+    },
+    "connected": {
+      "correct": 2239,
+      "incorrect": 0,
+      "supported_by_claim": [
+        594,
+        0,
+        0,
+        921,
+        0,
+        724,
+        0
+      ]
+    },
+    "exclusive": {
+      "correct": 2193,
+      "incorrect": 0,
+      "supported_by_claim": [
+        579,
+        0,
+        0,
+        891,
+        0,
+        723,
+        0
+      ]
+    },
+    "foreground": {
+      "correct": 575,
+      "incorrect": 0,
+      "supported_by_claim": [
+        182,
+        0,
+        0,
+        175,
+        0,
+        218,
+        0
+      ]
+    },
+    "geometry": {
+      "correct": 273,
+      "incorrect": 0,
+      "supported_by_claim": [
+        78,
+        0,
+        0,
+        98,
+        0,
+        97,
+        0
+      ]
+    },
+    "original": {
+      "correct": 2243,
+      "incorrect": 151,
+      "supported_by_claim": [
+        595,
+        0,
+        151,
+        921,
+        0,
+        727,
+        0
+      ]
+    },
+    "simple": {
+      "correct": 3594,
+      "incorrect": 761,
+      "supported_by_claim": [
+        1198,
+        3,
+        758,
+        1198,
+        0,
+        1198,
+        0
+      ]
+    }
+  },
+  "pdfium": "153.0.7999.0",
+  "source": {
+    "boxes": {
+      "correct": 3594,
+      "incorrect": 0,
+      "supported_by_claim": [
+        1198,
+        0,
+        0,
+        1198,
+        0,
+        1198,
+        0
+      ]
+    },
+    "connected": {
+      "correct": 3592,
+      "incorrect": 0,
+      "supported_by_claim": [
+        1198,
+        0,
+        0,
+        1196,
+        0,
+        1198,
+        0
+      ]
+    },
+    "exclusive": {
+      "correct": 3592,
+      "incorrect": 0,
+      "supported_by_claim": [
+        1198,
+        0,
+        0,
+        1196,
+        0,
+        1198,
+        0
+      ]
+    },
+    "foreground": {
+      "correct": 3592,
+      "incorrect": 0,
+      "supported_by_claim": [
+        1198,
+        0,
+        0,
+        1196,
+        0,
+        1198,
+        0
+      ]
+    },
+    "geometry": {
+      "correct": 3592,
+      "incorrect": 0,
+      "supported_by_claim": [
+        1198,
+        0,
+        0,
+        1196,
+        0,
+        1198,
+        0
+      ]
+    },
+    "original": {
+      "correct": 3592,
+      "incorrect": 0,
+      "supported_by_claim": [
+        1198,
+        0,
+        0,
+        1196,
+        0,
+        1198,
+        0
+      ]
+    },
+    "simple": {
+      "correct": 3594,
+      "incorrect": 0,
+      "supported_by_claim": [
+        1198,
+        0,
+        0,
+        1198,
+        0,
+        1198,
+        0
+      ]
+    }
+  }
+}

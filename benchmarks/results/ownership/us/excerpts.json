@@ -1,0 +1,1199 @@
+{
+  "us-001": {
+    "centers": 83,
+    "padded": {
+      "boxes": {
+        "correct": 136,
+        "incorrect": 0
+      },
+      "connected": {
+        "correct": 135,
+        "incorrect": 0
+      },
+      "exclusive": {
+        "correct": 133,
+        "incorrect": 0
+      },
+      "foreground": {
+        "correct": 4,
+        "incorrect": 0
+      },
+      "geometry": {
+        "correct": 3,
+        "incorrect": 0
+      },
+      "original": {
+        "correct": 135,
+        "incorrect": 9
+      },
+      "simple": {
+        "correct": 249,
+        "incorrect": 52
+      }
+    },
+    "source": {
+      "boxes": {
+        "correct": 249,
+        "incorrect": 0
+      },
+      "connected": {
+        "correct": 249,
+        "incorrect": 0
+      },
+      "exclusive": {
+        "correct": 249,
+        "incorrect": 0
+      },
+      "foreground": {
+        "correct": 249,
+        "incorrect": 0
+      },
+      "geometry": {
+        "correct": 249,
+        "incorrect": 0
+      },
+      "original": {
+        "correct": 249,
+        "incorrect": 0
+      },
+      "simple": {
+        "correct": 249,
+        "incorrect": 0
+      }
+    }
+  },
+  "us-002": {
+    "centers": 86,
+    "padded": {
+      "boxes": {
+        "correct": 129,
+        "incorrect": 8
+      },
+      "connected": {
+        "correct": 109,
+        "incorrect": 0
+      },
+      "exclusive": {
+        "correct": 101,
+        "incorrect": 0
+      },
+      "foreground": {
+        "correct": 3,
+        "incorrect": 0
+      },
+      "geometry": {
+        "correct": 0,
+        "incorrect": 0
+      },
+      "original": {
+        "correct": 109,
+        "incorrect": 13
+      },
+      "simple": {
+        "correct": 258,
+        "incorrect": 67
+      }
+    },
+    "source": {
+      "boxes": {
+        "correct": 258,
+        "incorrect": 0
+      },
+      "connected": {
+        "correct": 258,
+        "incorrect": 0
+      },
+      "exclusive": {
+        "correct": 258,
+        "incorrect": 0
+      },
+      "foreground": {
+        "correct": 258,
+        "incorrect": 0
+      },
+      "geometry": {
+        "correct": 258,
+        "incorrect": 0
+      },
+      "original": {
+        "correct": 258,
+        "incorrect": 0
+      },
+      "simple": {
+        "correct": 258,
+        "incorrect": 0
+      }
+    }
+  },
+  "us-004": {
+    "centers": 16,
+    "padded": {
+      "boxes": {
+        "correct": 30,
+        "incorrect": 0
+      },
+      "connected": {
+        "correct": 36,
+        "incorrect": 0
+      },
+      "exclusive": {
+        "correct": 34,
+        "incorrect": 0
+      },
+      "foreground": {
+        "correct": 0,
+        "incorrect": 0
+      },
+      "geometry": {
+        "correct": 0,
+        "incorrect": 0
+      },
+      "original": {
+        "correct": 36,
+        "incorrect": 0
+      },
+      "simple": {
+        "correct": 48,
+        "incorrect": 13
+      }
+    },
+    "source": {
+      "boxes": {
+        "correct": 48,
+        "incorrect": 0
+      },
+      "connected": {
+        "correct": 48,
+        "incorrect": 0
+      },
+      "exclusive": {
+        "correct": 48,
+        "incorrect": 0
+      },
+      "foreground": {
+        "correct": 48,
+        "incorrect": 0
+      },
+      "geometry": {
+        "correct": 48,
+        "incorrect": 0
+      },
+      "original": {
+        "correct": 48,
+        "incorrect": 0
+      },
+      "simple": {
+        "correct": 48,
+        "incorrect": 0
+      }
+    }
+  },
+  "us-008": {
+    "centers": 1,
+    "padded": {
+      "boxes": {
+        "correct": 1,
+        "incorrect": 0
+      },
+      "connected": {
+        "correct": 1,
+        "incorrect": 0
+      },
+      "exclusive": {
+        "correct": 1,
+        "incorrect": 0
+      },
+      "foreground": {
+        "correct": 0,
+        "incorrect": 0
+      },
+      "geometry": {
+        "correct": 0,
+        "incorrect": 0
+      },
+      "original": {
+        "correct": 1,
+        "incorrect": 0
+      },
+      "simple": {
+        "correct": 3,
+        "incorrect": 1
+      }
+    },
+    "source": {
+      "boxes": {
+        "correct": 3,
+        "incorrect": 0
+      },
+      "connected": {
+        "correct": 3,
+        "incorrect": 0
+      },
+      "exclusive": {
+        "correct": 3,
+        "incorrect": 0
+      },
+      "foreground": {
+        "correct": 3,
+        "incorrect": 0
+      },
+      "geometry": {
+        "correct": 3,
+        "incorrect": 0
+      },
+      "original": {
+        "correct": 3,
+        "incorrect": 0
+      },
+      "simple": {
+        "correct": 3,
+        "incorrect": 0
+      }
+    }
+  },
+  "us-009": {
+    "centers": 5,
+    "padded": {
+      "boxes": {
+        "correct": 13,
+        "incorrect": 0
+      },
+      "connected": {
+        "correct": 15,
+        "incorrect": 0
+      },
+      "exclusive": {
+        "correct": 15,
+        "incorrect": 0
+      },
+      "foreground": {
+        "correct": 7,
+        "incorrect": 0
+      },
+      "geometry": {
+        "correct": 4,
+        "incorrect": 0
+      },
+      "original": {
+        "correct": 15,
+        "incorrect": 0
+      },
+      "simple": {
+        "correct": 15,
+        "incorrect": 3
+      }
+    },
+    "source": {
+      "boxes": {
+        "correct": 15,
+        "incorrect": 0
+      },
+      "connected": {
+        "correct": 15,
+        "incorrect": 0
+      },
+      "exclusive": {
+        "correct": 15,
+        "incorrect": 0
+      },
+      "foreground": {
+        "correct": 15,
+        "incorrect": 0
+      },
+      "geometry": {
+        "correct": 15,
+        "incorrect": 0
+      },
+      "original": {
+        "correct": 15,
+        "incorrect": 0
+      },
+      "simple": {
+        "correct": 15,
+        "incorrect": 0
+      }
+    }
+  },
+  "us-010": {
+    "centers": 2,
+    "padded": {
+      "boxes": {
+        "correct": 6,
+        "incorrect": 0
+      },
+      "connected": {
+        "correct": 4,
+        "incorrect": 0
+      },
+      "exclusive": {
+        "correct": 4,
+        "incorrect": 0
+      },
+      "foreground": {
+        "correct": 4,
+        "incorrect": 0
+      },
+      "geometry": {
+        "correct": 3,
+        "incorrect": 0
+      },
+      "original": {
+        "correct": 4,
+        "incorrect": 0
+      },
+      "simple": {
+        "correct": 6,
+        "incorrect": 0
+      }
+    },
+    "source": {
+      "boxes": {
+        "correct": 6,
+        "incorrect": 0
+      },
+      "connected": {
+        "correct": 4,
+        "incorrect": 0
+      },
+      "exclusive": {
+        "correct": 4,
+        "incorrect": 0
+      },
+      "foreground": {
+        "correct": 4,
+        "incorrect": 0
+      },
+      "geometry": {
+        "correct": 4,
+        "incorrect": 0
+      },
+      "original": {
+        "correct": 4,
+        "incorrect": 0
+      },
+      "simple": {
+        "correct": 6,
+        "incorrect": 0
+      }
+    }
+  },
+  "us-017": {
+    "centers": 316,
+    "padded": {
+      "boxes": {
+        "correct": 468,
+        "incorrect": 72
+      },
+      "connected": {
+        "correct": 383,
+        "incorrect": 0
+      },
+      "exclusive": {
+        "correct": 368,
+        "incorrect": 0
+      },
+      "foreground": {
+        "correct": 0,
+        "incorrect": 0
+      },
+      "geometry": {
+        "correct": 0,
+        "incorrect": 0
+      },
+      "original": {
+        "correct": 383,
+        "incorrect": 72
+      },
+      "simple": {
+        "correct": 948,
+        "incorrect": 223
+      }
+    },
+    "source": {
+      "boxes": {
+        "correct": 948,
+        "incorrect": 0
+      },
+      "connected": {
+        "correct": 948,
+        "incorrect": 0
+      },
+      "exclusive": {
+        "correct": 948,
+        "incorrect": 0
+      },
+      "foreground": {
+        "correct": 948,
+        "incorrect": 0
+      },
+      "geometry": {
+        "correct": 948,
+        "incorrect": 0
+      },
+      "original": {
+        "correct": 948,
+        "incorrect": 0
+      },
+      "simple": {
+        "correct": 948,
+        "incorrect": 0
+      }
+    }
+  },
+  "us-018": {
+    "centers": 109,
+    "padded": {
+      "boxes": {
+        "correct": 158,
+        "incorrect": 32
+      },
+      "connected": {
+        "correct": 127,
+        "incorrect": 0
+      },
+      "exclusive": {
+        "correct": 120,
+        "incorrect": 0
+      },
+      "foreground": {
+        "correct": 0,
+        "incorrect": 0
+      },
+      "geometry": {
+        "correct": 0,
+        "incorrect": 0
+      },
+      "original": {
+        "correct": 127,
+        "incorrect": 32
+      },
+      "simple": {
+        "correct": 327,
+        "incorrect": 82
+      }
+    },
+    "source": {
+      "boxes": {
+        "correct": 327,
+        "incorrect": 0
+      },
+      "connected": {
+        "correct": 327,
+        "incorrect": 0
+      },
+      "exclusive": {
+        "correct": 327,
+        "incorrect": 0
+      },
+      "foreground": {
+        "correct": 327,
+        "incorrect": 0
+      },
+      "geometry": {
+        "correct": 327,
+        "incorrect": 0
+      },
+      "original": {
+        "correct": 327,
+        "incorrect": 0
+      },
+      "simple": {
+        "correct": 327,
+        "incorrect": 0
+      }
+    }
+  },
+  "us-019": {
+    "centers": 13,
+    "padded": {
+      "boxes": {
+        "correct": 19,
+        "incorrect": 5
+      },
+      "connected": {
+        "correct": 20,
+        "incorrect": 0
+      },
+      "exclusive": {
+        "correct": 20,
+        "incorrect": 0
+      },
+      "foreground": {
+        "correct": 0,
+        "incorrect": 0
+      },
+      "geometry": {
+        "correct": 0,
+        "incorrect": 0
+      },
+      "original": {
+        "correct": 20,
+        "incorrect": 5
+      },
+      "simple": {
+        "correct": 39,
+        "incorrect": 11
+      }
+    },
+    "source": {
+      "boxes": {
+        "correct": 39,
+        "incorrect": 0
+      },
+      "connected": {
+        "correct": 39,
+        "incorrect": 0
+      },
+      "exclusive": {
+        "correct": 39,
+        "incorrect": 0
+      },
+      "foreground": {
+        "correct": 39,
+        "incorrect": 0
+      },
+      "geometry": {
+        "correct": 39,
+        "incorrect": 0
+      },
+      "original": {
+        "correct": 39,
+        "incorrect": 0
+      },
+      "simple": {
+        "correct": 39,
+        "incorrect": 0
+      }
+    }
+  },
+  "us-020": {
+    "centers": 188,
+    "padded": {
+      "boxes": {
+        "correct": 395,
+        "incorrect": 0
+      },
+      "connected": {
+        "correct": 486,
+        "incorrect": 0
+      },
+      "exclusive": {
+        "correct": 482,
+        "incorrect": 0
+      },
+      "foreground": {
+        "correct": 30,
+        "incorrect": 0
+      },
+      "geometry": {
+        "correct": 0,
+        "incorrect": 0
+      },
+      "original": {
+        "correct": 486,
+        "incorrect": 0
+      },
+      "simple": {
+        "correct": 564,
+        "incorrect": 137
+      }
+    },
+    "source": {
+      "boxes": {
+        "correct": 564,
+        "incorrect": 0
+      },
+      "connected": {
+        "correct": 564,
+        "incorrect": 0
+      },
+      "exclusive": {
+        "correct": 564,
+        "incorrect": 0
+      },
+      "foreground": {
+        "correct": 564,
+        "incorrect": 0
+      },
+      "geometry": {
+        "correct": 564,
+        "incorrect": 0
+      },
+      "original": {
+        "correct": 564,
+        "incorrect": 0
+      },
+      "simple": {
+        "correct": 564,
+        "incorrect": 0
+      }
+    }
+  },
+  "us-022": {
+    "centers": 12,
+    "padded": {
+      "boxes": {
+        "correct": 36,
+        "incorrect": 0
+      },
+      "connected": {
+        "correct": 36,
+        "incorrect": 0
+      },
+      "exclusive": {
+        "correct": 36,
+        "incorrect": 0
+      },
+      "foreground": {
+        "correct": 36,
+        "incorrect": 0
+      },
+      "geometry": {
+        "correct": 36,
+        "incorrect": 0
+      },
+      "original": {
+        "correct": 36,
+        "incorrect": 0
+      },
+      "simple": {
+        "correct": 36,
+        "incorrect": 0
+      }
+    },
+    "source": {
+      "boxes": {
+        "correct": 36,
+        "incorrect": 0
+      },
+      "connected": {
+        "correct": 36,
+        "incorrect": 0
+      },
+      "exclusive": {
+        "correct": 36,
+        "incorrect": 0
+      },
+      "foreground": {
+        "correct": 36,
+        "incorrect": 0
+      },
+      "geometry": {
+        "correct": 36,
+        "incorrect": 0
+      },
+      "original": {
+        "correct": 36,
+        "incorrect": 0
+      },
+      "simple": {
+        "correct": 36,
+        "incorrect": 0
+      }
+    }
+  },
+  "us-023": {
+    "centers": 54,
+    "padded": {
+      "boxes": {
+        "correct": 162,
+        "incorrect": 0
+      },
+      "connected": {
+        "correct": 162,
+        "incorrect": 0
+      },
+      "exclusive": {
+        "correct": 162,
+        "incorrect": 0
+      },
+      "foreground": {
+        "correct": 162,
+        "incorrect": 0
+      },
+      "geometry": {
+        "correct": 162,
+        "incorrect": 0
+      },
+      "original": {
+        "correct": 162,
+        "incorrect": 0
+      },
+      "simple": {
+        "correct": 162,
+        "incorrect": 0
+      }
+    },
+    "source": {
+      "boxes": {
+        "correct": 162,
+        "incorrect": 0
+      },
+      "connected": {
+        "correct": 162,
+        "incorrect": 0
+      },
+      "exclusive": {
+        "correct": 162,
+        "incorrect": 0
+      },
+      "foreground": {
+        "correct": 162,
+        "incorrect": 0
+      },
+      "geometry": {
+        "correct": 162,
+        "incorrect": 0
+      },
+      "original": {
+        "correct": 162,
+        "incorrect": 0
+      },
+      "simple": {
+        "correct": 162,
+        "incorrect": 0
+      }
+    }
+  },
+  "us-024": {
+    "centers": 121,
+    "padded": {
+      "boxes": {
+        "correct": 298,
+        "incorrect": 0
+      },
+      "connected": {
+        "correct": 363,
+        "incorrect": 0
+      },
+      "exclusive": {
+        "correct": 363,
+        "incorrect": 0
+      },
+      "foreground": {
+        "correct": 308,
+        "incorrect": 0
+      },
+      "geometry": {
+        "correct": 59,
+        "incorrect": 0
+      },
+      "original": {
+        "correct": 363,
+        "incorrect": 0
+      },
+      "simple": {
+        "correct": 363,
+        "incorrect": 37
+      }
+    },
+    "source": {
+      "boxes": {
+        "correct": 363,
+        "incorrect": 0
+      },
+      "connected": {
+        "correct": 363,
+        "incorrect": 0
+      },
+      "exclusive": {
+        "correct": 363,
+        "incorrect": 0
+      },
+      "foreground": {
+        "correct": 363,
+        "incorrect": 0
+      },
+      "geometry": {
+        "correct": 363,
+        "incorrect": 0
+      },
+      "original": {
+        "correct": 363,
+        "incorrect": 0
+      },
+      "simple": {
+        "correct": 363,
+        "incorrect": 0
+      }
+    }
+  },
+  "us-027": {
+    "centers": 15,
+    "padded": {
+      "boxes": {
+        "correct": 22,
+        "incorrect": 0
+      },
+      "connected": {
+        "correct": 28,
+        "incorrect": 0
+      },
+      "exclusive": {
+        "correct": 27,
+        "incorrect": 0
+      },
+      "foreground": {
+        "correct": 0,
+        "incorrect": 0
+      },
+      "geometry": {
+        "correct": 0,
+        "incorrect": 0
+      },
+      "original": {
+        "correct": 28,
+        "incorrect": 0
+      },
+      "simple": {
+        "correct": 45,
+        "incorrect": 10
+      }
+    },
+    "source": {
+      "boxes": {
+        "correct": 45,
+        "incorrect": 0
+      },
+      "connected": {
+        "correct": 45,
+        "incorrect": 0
+      },
+      "exclusive": {
+        "correct": 45,
+        "incorrect": 0
+      },
+      "foreground": {
+        "correct": 45,
+        "incorrect": 0
+      },
+      "geometry": {
+        "correct": 45,
+        "incorrect": 0
+      },
+      "original": {
+        "correct": 45,
+        "incorrect": 0
+      },
+      "simple": {
+        "correct": 45,
+        "incorrect": 0
+      }
+    }
+  },
+  "us-030": {
+    "centers": 4,
+    "padded": {
+      "boxes": {
+        "correct": 11,
+        "incorrect": 0
+      },
+      "connected": {
+        "correct": 12,
+        "incorrect": 0
+      },
+      "exclusive": {
+        "correct": 12,
+        "incorrect": 0
+      },
+      "foreground": {
+        "correct": 5,
+        "incorrect": 0
+      },
+      "geometry": {
+        "correct": 5,
+        "incorrect": 0
+      },
+      "original": {
+        "correct": 12,
+        "incorrect": 0
+      },
+      "simple": {
+        "correct": 12,
+        "incorrect": 1
+      }
+    },
+    "source": {
+      "boxes": {
+        "correct": 12,
+        "incorrect": 0
+      },
+      "connected": {
+        "correct": 12,
+        "incorrect": 0
+      },
+      "exclusive": {
+        "correct": 12,
+        "incorrect": 0
+      },
+      "foreground": {
+        "correct": 12,
+        "incorrect": 0
+      },
+      "geometry": {
+        "correct": 12,
+        "incorrect": 0
+      },
+      "original": {
+        "correct": 12,
+        "incorrect": 0
+      },
+      "simple": {
+        "correct": 12,
+        "incorrect": 0
+      }
+    }
+  },
+  "us-033": {
+    "centers": 77,
+    "padded": {
+      "boxes": {
+        "correct": 145,
+        "incorrect": 0
+      },
+      "connected": {
+        "correct": 180,
+        "incorrect": 0
+      },
+      "exclusive": {
+        "correct": 181,
+        "incorrect": 0
+      },
+      "foreground": {
+        "correct": 9,
+        "incorrect": 0
+      },
+      "geometry": {
+        "correct": 0,
+        "incorrect": 0
+      },
+      "original": {
+        "correct": 182,
+        "incorrect": 0
+      },
+      "simple": {
+        "correct": 231,
+        "incorrect": 57
+      }
+    },
+    "source": {
+      "boxes": {
+        "correct": 231,
+        "incorrect": 0
+      },
+      "connected": {
+        "correct": 231,
+        "incorrect": 0
+      },
+      "exclusive": {
+        "correct": 231,
+        "incorrect": 0
+      },
+      "foreground": {
+        "correct": 231,
+        "incorrect": 0
+      },
+      "geometry": {
+        "correct": 231,
+        "incorrect": 0
+      },
+      "original": {
+        "correct": 231,
+        "incorrect": 0
+      },
+      "simple": {
+        "correct": 231,
+        "incorrect": 0
+      }
+    }
+  },
+  "us-034": {
+    "centers": 66,
+    "padded": {
+      "boxes": {
+        "correct": 108,
+        "incorrect": 12
+      },
+      "connected": {
+        "correct": 93,
+        "incorrect": 0
+      },
+      "exclusive": {
+        "correct": 84,
+        "incorrect": 0
+      },
+      "foreground": {
+        "correct": 1,
+        "incorrect": 0
+      },
+      "geometry": {
+        "correct": 1,
+        "incorrect": 0
+      },
+      "original": {
+        "correct": 93,
+        "incorrect": 16
+      },
+      "simple": {
+        "correct": 198,
+        "incorrect": 49
+      }
+    },
+    "source": {
+      "boxes": {
+        "correct": 198,
+        "incorrect": 0
+      },
+      "connected": {
+        "correct": 198,
+        "incorrect": 0
+      },
+      "exclusive": {
+        "correct": 198,
+        "incorrect": 0
+      },
+      "foreground": {
+        "correct": 198,
+        "incorrect": 0
+      },
+      "geometry": {
+        "correct": 198,
+        "incorrect": 0
+      },
+      "original": {
+        "correct": 198,
+        "incorrect": 0
+      },
+      "simple": {
+        "correct": 198,
+        "incorrect": 0
+      }
+    }
+  },
+  "us-035a": {
+    "centers": 7,
+    "padded": {
+      "boxes": {
+        "correct": 9,
+        "incorrect": 0
+      },
+      "connected": {
+        "correct": 18,
+        "incorrect": 0
+      },
+      "exclusive": {
+        "correct": 18,
+        "incorrect": 0
+      },
+      "foreground": {
+        "correct": 6,
+        "incorrect": 0
+      },
+      "geometry": {
+        "correct": 0,
+        "incorrect": 0
+      },
+      "original": {
+        "correct": 19,
+        "incorrect": 0
+      },
+      "simple": {
+        "correct": 21,
+        "incorrect": 4
+      }
+    },
+    "source": {
+      "boxes": {
+        "correct": 21,
+        "incorrect": 0
+      },
+      "connected": {
+        "correct": 21,
+        "incorrect": 0
+      },
+      "exclusive": {
+        "correct": 21,
+        "incorrect": 0
+      },
+      "foreground": {
+        "correct": 21,
+        "incorrect": 0
+      },
+      "geometry": {
+        "correct": 21,
+        "incorrect": 0
+      },
+      "original": {
+        "correct": 21,
+        "incorrect": 0
+      },
+      "simple": {
+        "correct": 21,
+        "incorrect": 0
+      }
+    }
+  },
+  "us-037": {
+    "centers": 23,
+    "padded": {
+      "boxes": {
+        "correct": 34,
+        "incorrect": 0
+      },
+      "connected": {
+        "correct": 31,
+        "incorrect": 0
+      },
+      "exclusive": {
+        "correct": 32,
+        "incorrect": 0
+      },
+      "foreground": {
+        "correct": 0,
+        "incorrect": 0
+      },
+      "geometry": {
+        "correct": 0,
+        "incorrect": 0
+      },
+      "original": {
+        "correct": 32,
+        "incorrect": 4
+      },
+      "simple": {
+        "correct": 69,
+        "incorrect": 14
+      }
+    },
+    "source": {
+      "boxes": {
+        "correct": 69,
+        "incorrect": 0
+      },
+      "connected": {
+        "correct": 69,
+        "incorrect": 0
+      },
+      "exclusive": {
+        "correct": 69,
+        "incorrect": 0
+      },
+      "foreground": {
+        "correct": 69,
+        "incorrect": 0
+      },
+      "geometry": {
+        "correct": 69,
+        "incorrect": 0
+      },
+      "original": {
+        "correct": 69,
+        "incorrect": 0
+      },
+      "simple": {
+        "correct": 69,
+        "incorrect": 0
+      }
+    }
+  }
+}
