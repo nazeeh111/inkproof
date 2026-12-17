@@ -3,7 +3,9 @@
 from __future__ import annotations
 
 import argparse
+import gc
 import hashlib
+import io
 import json
 import sys
 from pathlib import Path
@@ -25,12 +27,29 @@ def adjustment(crop):
     return np.uint8(np.rint(255 * (1 - ink)))
 
 
+class MemoryFaces(dict):
+    """A fresh seekable handle over the same font bytes for each FreeType call."""
+
+    def __getitem__(self, key):
+        return io.BytesIO(super().__getitem__(key))
+
+
+def initialize(source):
+    publisher = run.publisher(source, run.DEFAULT_FONTS)
+    publisher.TYPEFACE_PATHS = MemoryFaces(
+        {name: Path(path).read_bytes() for name, path in publisher.TYPEFACE_PATHS.items()}
+    )
+    return run.accelerate(publisher)
+
+
 def process(record, processor, images, mode):
     run.validate(record)
     image = run.read(record, images)
     words = []
     start = perf_counter(), process_time()
-    for word in record["words"]:
+    for index, word in enumerate(record["words"]):
+        if index % 25 == 0:
+            print(record["id"], index, len(record["words"]), flush=True)
         raw = np.asarray(image.crop(word["box"]))
         target = adjustment(raw) if mode == "contrast" else raw
         data = np.repeat(target[:, :, None], 3, axis=2)
@@ -55,7 +74,6 @@ def process(record, processor, images, mode):
 
 def execute(source, manifest, directory, mode):
     cv2.setNumThreads(1)
-    processor = run.accelerate(run.publisher(source, run.DEFAULT_FONTS))
     directory.mkdir(exist_ok=True, parents=True)
     lines = []
     for row in map(json.loads, manifest.read_text().splitlines()):
@@ -73,7 +91,11 @@ def execute(source, manifest, directory, mode):
             ):
                 raise ValueError("Incompatible partial run")
         else:
+            # Reset cached font handles per page, as in the primary run.
+            processor = initialize(source)
             page = process(row, processor, manifest.parent, mode)
+            del processor
+            gc.collect()
             line = json.dumps(page, ensure_ascii=False, allow_nan=False, sort_keys=True) + "\n"
             tmp = output.with_suffix(".part")
             tmp.write_text(line)

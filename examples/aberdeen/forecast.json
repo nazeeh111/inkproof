@@ -1,0 +1,474 @@
+{
+  "schema": "inkproof.forecast/1",
+  "status": "predicted",
+  "page": 1,
+  "id": "observatory-25-r13c06",
+  "field": [
+    755,
+    2499,
+    836,
+    2525
+  ],
+  "box": [
+    810,
+    2499,
+    820,
+    2525
+  ],
+  "paper": 255,
+  "dark": 0,
+  "height": 20,
+  "digit_count": 4,
+  "after_digits": 3,
+  "glyph": "·",
+  "x": [
+    814.7144993407545,
+    814.5
+  ],
+  "y": [
+    2513.4133855832088,
+    2512.9276539648918
+  ],
+  "row": [
+    {
+      "page": 1,
+      "id": "observatory-25-r13c01",
+      "box": [
+        253,
+        2507,
+        258,
+        2513
+      ],
+      "field": [
+        196,
+        2502,
+        278,
+        2522
+      ],
+      "split": 0,
+      "patch_sha256": "0d40a142d1df68da17db10cbc198e1b285995ddac0bcb947d37599eba676cf9e"
+    },
+    {
+      "page": 1,
+      "id": "observatory-25-r13c02",
+      "box": [
+        364,
+        2508,
+        370,
+        2513
+      ],
+      "field": [
+        308,
+        2503,
+        388,
+        2529
+      ],
+      "split": 1,
+      "patch_sha256": "bee76af5e8354d45e2ce7851e85a1d131f23b12f110b7169b9b7c992c554f4c6"
+    },
+    {
+      "page": 1,
+      "id": "observatory-25-r13c03",
+      "box": [
+        476,
+        2510,
+        481,
+        2515
+      ],
+      "field": [
+        418,
+        2499,
+        501,
+        2531
+      ],
+      "split": 0,
+      "patch_sha256": "a5942249946de4117aeba5f18a69c7dd3ecb0b5eff08ded95d4b399c47c41eb8"
+    },
+    {
+      "page": 1,
+      "id": "observatory-25-r13c04",
+      "box": [
+        589,
+        2509,
+        594,
+        2515
+      ],
+      "field": [
+        531,
+        2505,
+        613,
+        2532
+      ],
+      "split": 1,
+      "patch_sha256": "9b7ae2fce365440812c37da3d2c88a7a59c9e82ae09002e8351fac3a9ed5bb76"
+    },
+    {
+      "page": 1,
+      "id": "observatory-25-r13c05",
+      "box": [
+        701,
+        2510,
+        706,
+        2516
+      ],
+      "field": [
+        643,
+        2505,
+        725,
+        2531
+      ],
+      "split": 0,
+      "patch_sha256": "c970059b549c2c5de163a26c7c6ee27f3f56e8d08b6e1e125cc9cff5b232fb2f"
+    },
+    {
+      "page": 1,
+      "id": "observatory-25-r13c07",
+      "box": [
+        922,
+        2511,
+        927,
+        2516
+      ],
+      "field": [
+        866,
+        2499,
+        945,
+        2532
+      ],
+      "split": 1,
+      "patch_sha256": "cddc6e162c64f15bb8954ea618b18fbb15368af2090343785f435cb9e0735f3e"
+    },
+    {
+      "page": 1,
+      "id": "observatory-25-r13c08",
+      "box": [
+        1031,
+        2512,
+        1036,
+        2517
+      ],
+      "field": [
+        975,
+        2499,
+        1056,
+        2528
+      ],
+      "split": 0,
+      "patch_sha256": "3edc4057ba4ceb7e8417b7519e91d88a308ba3869f9ecf9b905a6a4d1c96419a"
+    },
+    {
+      "page": 1,
+      "id": "observatory-25-r13c09",
+      "box": [
+        1140,
+        2512,
+        1145,
+        2518
+      ],
+      "field": [
+        1083,
+        2507,
+        1164,
+        2534
+      ],
+      "split": 1,
+      "patch_sha256": "ee641d38e261d50916f6d89d743330d03868883596a6d16376d7c244f72f13b0"
+    },
+    {
+      "page": 1,
+      "id": "observatory-25-r13c10",
+      "box": [
+        1249,
+        2512,
+        1254,
+        2518
+      ],
+      "field": [
+        1192,
+        2507,
+        1274,
+        2527
+      ],
+      "split": 0,
+      "patch_sha256": "696324922b926b25bc6153f388cbfe4d7158f1265a464e6fa0c955c059749c94"
+    },
+    {
+      "page": 1,
+      "id": "observatory-25-r13c11",
+      "box": [
+        1360,
+        2513,
+        1364,
+        2518
+      ],
+      "field": [
+        1304,
+        2501,
+        1385,
+        2530
+      ],
+      "split": 1,
+      "patch_sha256": "7f8db0e8577f08670f515a4dbdd0972c42b7688bbafbf1bbd051d17e3f97dd55"
+    },
+    {
+      "page": 1,
+      "id": "observatory-25-r13c12",
+      "box": [
+        1470,
+        2512,
+        1474,
+        2518
+      ],
+      "field": [
+        1413,
+        2507,
+        1495,
+        2526
+      ],
+      "split": 0,
+      "patch_sha256": "e4310605dfb38e03a8213725d6d6f8f8e48e1bd9d93f39f0faa8ef181ac74640"
+    }
+  ],
+  "column": [
+    {
+      "page": 1,
+      "id": "observatory-25-r01c06",
+      "box": [
+        811,
+        2045,
+        817,
+        2050
+      ],
+      "field": [
+        755,
+        2034,
+        836,
+        2066
+      ],
+      "split": 0,
+      "patch_sha256": "8317fa1c728ad40fc0edd1e2c760f97dcae38abf61e4d6b63e5d1873d231c8eb"
+    },
+    {
+      "page": 1,
+      "id": "observatory-25-r02c06",
+      "box": [
+        811,
+        2078,
+        817,
+        2084
+      ],
+      "field": [
+        756,
+        2073,
+        836,
+        2100
+      ],
+      "split": 1,
+      "patch_sha256": "11f361ab69a569864cf44665b36f6df2e239ac2f25434dd7c9d7417d9b259198"
+    },
+    {
+      "page": 1,
+      "id": "observatory-25-r03c06",
+      "box": [
+        812,
+        2112,
+        817,
+        2117
+      ],
+      "field": [
+        756,
+        2107,
+        836,
+        2132
+      ],
+      "split": 0,
+      "patch_sha256": "4ad451d44c901a38d7c48667ce8e16061e8b83e1bed9cb815651fb137b1bc6ce"
+    },
+    {
+      "page": 1,
+      "id": "observatory-25-r04c06",
+      "box": [
+        812,
+        2145,
+        817,
+        2150
+      ],
+      "field": [
+        756,
+        2140,
+        836,
+        2167
+      ],
+      "split": 1,
+      "patch_sha256": "46056f1913f8b89533fed1b5991d2c4c9b66045d45e6bd1701c31aa6ee8ca7fe"
+    },
+    {
+      "page": 1,
+      "id": "observatory-25-r05c06",
+      "box": [
+        812,
+        2179,
+        817,
+        2184
+      ],
+      "field": [
+        756,
+        2167,
+        836,
+        2200
+      ],
+      "split": 0,
+      "patch_sha256": "16cc1c29e804bc84702298b6e23a4cd90d73162edd851406ede3eb6beeb611b5"
+    },
+    {
+      "page": 1,
+      "id": "observatory-25-r06c06",
+      "box": [
+        812,
+        2245,
+        817,
+        2250
+      ],
+      "field": [
+        756,
+        2234,
+        833,
+        2266
+      ],
+      "split": 1,
+      "patch_sha256": "ef21629dd55d6558460f0b05fd4cb3f6efa539d173d4e2433492f8290add737a"
+    },
+    {
+      "page": 1,
+      "id": "observatory-25-r08c06",
+      "box": [
+        812,
+        2311,
+        817,
+        2316
+      ],
+      "field": [
+        756,
+        2299,
+        837,
+        2327
+      ],
+      "split": 0,
+      "patch_sha256": "fbb5864011fcf2e856b0500aca7ad8e72c6520b6c7abf3b60fc65bdb4e0db9d3"
+    },
+    {
+      "page": 1,
+      "id": "observatory-25-r09c06",
+      "box": [
+        812,
+        2344,
+        817,
+        2349
+      ],
+      "field": [
+        756,
+        2333,
+        836,
+        2363
+      ],
+      "split": 1,
+      "patch_sha256": "05f6bdfd32126d82580132e1e27d12810791e18d140820c1f1f9a78b424fd8e0"
+    },
+    {
+      "page": 1,
+      "id": "observatory-25-r10c06",
+      "box": [
+        812,
+        2377,
+        817,
+        2383
+      ],
+      "field": [
+        755,
+        2373,
+        836,
+        2399
+      ],
+      "split": 0,
+      "patch_sha256": "e2c0a7001e84feeb3d0f50325de859471704c96232985ac7f2581c2418027e10"
+    },
+    {
+      "page": 1,
+      "id": "observatory-25-r11c06",
+      "box": [
+        811,
+        2443,
+        817,
+        2449
+      ],
+      "field": [
+        755,
+        2432,
+        836,
+        2458
+      ],
+      "split": 1,
+      "patch_sha256": "44a3d8368184063def8e334a1a68bebeea690c30567a25c63a44d7d46a339394"
+    },
+    {
+      "page": 1,
+      "id": "observatory-25-r12c06",
+      "box": [
+        812,
+        2476,
+        817,
+        2482
+      ],
+      "field": [
+        755,
+        2472,
+        836,
+        2492
+      ],
+      "split": 0,
+      "patch_sha256": "876d37478ec5f83927e26890afa933a2ffeae48983ecb7db51406e93d79cea47"
+    },
+    {
+      "page": 1,
+      "id": "observatory-25-r14c06",
+      "box": [
+        812,
+        2544,
+        817,
+        2549
+      ],
+      "field": [
+        755,
+        2539,
+        834,
+        2565
+      ],
+      "split": 1,
+      "patch_sha256": "6f7c4aae657d63dd8139a0362f25ad3fb18c2f799ab8224268f269530586eb02"
+    },
+    {
+      "page": 1,
+      "id": "observatory-25-r15c06",
+      "box": [
+        813,
+        2578,
+        817,
+        2583
+      ],
+      "field": [
+        756,
+        2572,
+        836,
+        2599
+      ],
+      "split": 0,
+      "patch_sha256": "347ac97bc65a51c4eff6da35e4d440020bcb07103cbd1d146d4b39c33620185b"
+    }
+  ],
+  "half_ink": [
+    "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"
+  ],
+  "sha256": "d6070ee87a05775cd3bcb66ea57894af1a7555f11423e2f7a58cefc07e6a00db",
+  "masked_page_sha256": "f2ec37dd52aaf32fe87b7c65fca4d4cb120f8818300a65f627a146d819dd1835"
+}

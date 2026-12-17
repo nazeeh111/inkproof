@@ -1,0 +1,2329 @@
+{
+  "pages": [
+    {
+      "page": 1,
+      "size": [
+        2856,
+        3606
+      ],
+      "relations": [],
+      "coverage": false,
+      "words": [
+        {
+          "id": "observatory-25-r01c01",
+          "box": [
+            195,
+            2038,
+            278,
+            2065
+          ],
+          "text": "003.7",
+          "mode": "auto",
+          "alternatives": [],
+          "label": "1 Jan · Max"
+        },
+        {
+          "id": "observatory-25-r01c02",
+          "box": [
+            308,
+            2032,
+            386,
+            2063
+          ],
+          "text": "989·1",
+          "mode": "auto",
+          "alternatives": [],
+          "label": "1 Jan · Min"
+        },
+        {
+          "id": "observatory-25-r01c03",
+          "box": [
+            419,
+            2039,
+            500,
+            2065
+          ],
+          "text": "001·5",
+          "mode": "auto",
+          "alternatives": [],
+          "label": "1 Feb · Max"
+        },
+        {
+          "id": "observatory-25-r01c04",
+          "box": [
+            531,
+            2033,
+            612,
+            2065
+          ],
+          "text": "993·8",
+          "mode": "auto",
+          "alternatives": [],
+          "label": "1 Feb · Min"
+        },
+        {
+          "id": "observatory-25-r01c05",
+          "box": [
+            643,
+            2040,
+            725,
+            2066
+          ],
+          "text": "994.7",
+          "mode": "auto",
+          "alternatives": [],
+          "label": "1 Mar · Max"
+        },
+        {
+          "id": "observatory-25-r01c06",
+          "box": [
+            755,
+            2034,
+            836,
+            2066
+          ],
+          "text": "985·6",
+          "mode": "auto",
+          "alternatives": [],
+          "label": "1 Mar · Min"
+        },
+        {
+          "id": "observatory-25-r01c07",
+          "box": [
+            864,
+            2034,
+            944,
+            2066
+          ],
+          "text": "008.3",
+          "mode": "auto",
+          "alternatives": [],
+          "label": "1 Apr · Max"
+        },
+        {
+          "id": "observatory-25-r01c08",
+          "box": [
+            974,
+            2035,
+            1053,
+            2060
+          ],
+          "text": "006.2",
+          "mode": "auto",
+          "alternatives": [],
+          "label": "1 Apr · Min"
+        },
+        {
+          "id": "observatory-25-r01c09",
+          "box": [
+            1083,
+            2034,
+            1163,
+            2067
+          ],
+          "text": "008.7",
+          "mode": "auto",
+          "alternatives": [],
+          "label": "1 May · Max"
+        },
+        {
+          "id": "observatory-25-r01c10",
+          "box": [
+            1191,
+            2040,
+            1272,
+            2067
+          ],
+          "text": "004·3",
+          "mode": "auto",
+          "alternatives": [],
+          "label": "1 May · Min"
+        },
+        {
+          "id": "observatory-25-r01c11",
+          "box": [
+            1302,
+            2035,
+            1383,
+            2066
+          ],
+          "text": "016·3",
+          "mode": "auto",
+          "alternatives": [],
+          "label": "1 Jun · Max"
+        },
+        {
+          "id": "observatory-25-r01c12",
+          "box": [
+            1412,
+            2040,
+            1493,
+            2067
+          ],
+          "text": "014.2",
+          "mode": "auto",
+          "alternatives": [],
+          "label": "1 Jun · Min"
+        },
+        {
+          "id": "observatory-25-r02c01",
+          "box": [
+            195,
+            2066,
+            278,
+            2091
+          ],
+          "text": "002·6",
+          "mode": "auto",
+          "alternatives": [],
+          "label": "2 Jan · Max"
+        },
+        {
+          "id": "observatory-25-r02c02",
+          "box": [
+            308,
+            2065,
+            389,
+            2099
+          ],
+          "text": "987.9",
+          "mode": "auto",
+          "alternatives": [],
+          "label": "2 Jan · Min"
+        },
+        {
+          "id": "observatory-25-r02c03",
+          "box": [
+            418,
+            2072,
+            500,
+            2098
+          ],
+          "text": "001·3",
+          "mode": "auto",
+          "alternatives": [],
+          "label": "2 Feb · Max"
+        },
+        {
+          "id": "observatory-25-r02c04",
+          "box": [
+            531,
+            2067,
+            612,
+            2099
+          ],
+          "text": "984.4",
+          "mode": "auto",
+          "alternatives": [],
+          "label": "2 Feb · Min"
+        },
+        {
+          "id": "observatory-25-r02c05",
+          "box": [
+            642,
+            2073,
+            724,
+            2099
+          ],
+          "text": "010·5",
+          "mode": "auto",
+          "alternatives": [],
+          "label": "2 Mar · Max"
+        },
+        {
+          "id": "observatory-25-r02c06",
+          "box": [
+            756,
+            2073,
+            836,
+            2100
+          ],
+          "text": "994.7",
+          "mode": "auto",
+          "alternatives": [],
+          "label": "2 Mar · Min"
+        },
+        {
+          "id": "observatory-25-r02c07",
+          "box": [
+            864,
+            2068,
+            945,
+            2101
+          ],
+          "text": "006.7",
+          "mode": "auto",
+          "alternatives": [],
+          "label": "2 Apr · Max"
+        },
+        {
+          "id": "observatory-25-r02c08",
+          "box": [
+            974,
+            2074,
+            1054,
+            2101
+          ],
+          "text": "999·7",
+          "mode": "auto",
+          "alternatives": [],
+          "label": "2 Apr · Min"
+        },
+        {
+          "id": "observatory-25-r02c09",
+          "box": [
+            1083,
+            2074,
+            1162,
+            2100
+          ],
+          "text": "004·3",
+          "mode": "auto",
+          "alternatives": [],
+          "label": "2 May · Max"
+        },
+        {
+          "id": "observatory-25-r02c10",
+          "box": [
+            1192,
+            2067,
+            1272,
+            2093
+          ],
+          "text": "001·8",
+          "mode": "auto",
+          "alternatives": [],
+          "label": "2 May · Min"
+        },
+        {
+          "id": "observatory-25-r02c11",
+          "box": [
+            1302,
+            2074,
+            1383,
+            2100
+          ],
+          "text": "014·4",
+          "mode": "auto",
+          "alternatives": [],
+          "label": "2 Jun · Max"
+        },
+        {
+          "id": "observatory-25-r02c12",
+          "box": [
+            1412,
+            2068,
+            1493,
+            2093
+          ],
+          "text": "006.2",
+          "mode": "auto",
+          "alternatives": [],
+          "label": "2 Jun · Min"
+        },
+        {
+          "id": "observatory-25-r03c01",
+          "box": [
+            195,
+            2099,
+            276,
+            2131
+          ],
+          "text": "008.3",
+          "mode": "auto",
+          "alternatives": [],
+          "label": "3 Jan · Max"
+        },
+        {
+          "id": "observatory-25-r03c02",
+          "box": [
+            307,
+            2100,
+            389,
+            2124
+          ],
+          "text": "001.6",
+          "mode": "auto",
+          "alternatives": [],
+          "label": "3 Jan · Min"
+        },
+        {
+          "id": "observatory-25-r03c03",
+          "box": [
+            419,
+            2106,
+            500,
+            2132
+          ],
+          "text": "997·0",
+          "mode": "auto",
+          "alternatives": [],
+          "label": "3 Feb · Max"
+        },
+        {
+          "id": "observatory-25-r03c04",
+          "box": [
+            531,
+            2100,
+            613,
+            2132
+          ],
+          "text": "983·6",
+          "mode": "auto",
+          "alternatives": [],
+          "label": "3 Feb · Min"
+        },
+        {
+          "id": "observatory-25-r03c05",
+          "box": [
+            642,
+            2106,
+            725,
+            2132
+          ],
+          "text": "009·0",
+          "mode": "auto",
+          "alternatives": [],
+          "label": "3 Mar · Max"
+        },
+        {
+          "id": "observatory-25-r03c06",
+          "box": [
+            756,
+            2107,
+            836,
+            2132
+          ],
+          "text": "999.9",
+          "mode": "auto",
+          "alternatives": [],
+          "label": "3 Mar · Min"
+        },
+        {
+          "id": "observatory-25-r03c07",
+          "box": [
+            865,
+            2108,
+            944,
+            2134
+          ],
+          "text": "999·7",
+          "mode": "auto",
+          "alternatives": [],
+          "label": "3 Apr · Max"
+        },
+        {
+          "id": "observatory-25-r03c08",
+          "box": [
+            975,
+            2107,
+            1054,
+            2133
+          ],
+          "text": "992·3",
+          "mode": "auto",
+          "alternatives": [],
+          "label": "3 Apr · Min"
+        },
+        {
+          "id": "observatory-25-r03c09",
+          "box": [
+            1083,
+            2100,
+            1163,
+            2132
+          ],
+          "text": "003·8",
+          "mode": "auto",
+          "alternatives": [],
+          "label": "3 May · Max"
+        },
+        {
+          "id": "observatory-25-r03c10",
+          "box": [
+            1192,
+            2107,
+            1273,
+            2133
+          ],
+          "text": "994·9",
+          "mode": "auto",
+          "alternatives": [],
+          "label": "3 May · Min"
+        },
+        {
+          "id": "observatory-25-r03c11",
+          "box": [
+            1302,
+            2102,
+            1383,
+            2134
+          ],
+          "text": "016·4",
+          "mode": "auto",
+          "alternatives": [],
+          "label": "3 Jun · Max"
+        },
+        {
+          "id": "observatory-25-r03c12",
+          "box": [
+            1412,
+            2107,
+            1491,
+            2132
+          ],
+          "text": "009·1",
+          "mode": "auto",
+          "alternatives": [],
+          "label": "3 Jun · Min"
+        },
+        {
+          "id": "observatory-25-r04c01",
+          "box": [
+            195,
+            2138,
+            277,
+            2165
+          ],
+          "text": "013.7",
+          "mode": "auto",
+          "alternatives": [],
+          "label": "4 Jan · Max"
+        },
+        {
+          "id": "observatory-25-r04c02",
+          "box": [
+            307,
+            2132,
+            388,
+            2158
+          ],
+          "text": "008.2",
+          "mode": "auto",
+          "alternatives": [],
+          "label": "4 Jan · Min"
+        },
+        {
+          "id": "observatory-25-r04c03",
+          "box": [
+            418,
+            2139,
+            500,
+            2165
+          ],
+          "text": "011·3",
+          "mode": "auto",
+          "alternatives": [],
+          "label": "4 Feb · Max"
+        },
+        {
+          "id": "observatory-25-r04c04",
+          "box": [
+            531,
+            2139,
+            613,
+            2166
+          ],
+          "text": "997.0",
+          "mode": "auto",
+          "alternatives": [],
+          "label": "4 Feb · Min"
+        },
+        {
+          "id": "observatory-25-r04c05",
+          "box": [
+            642,
+            2140,
+            725,
+            2166
+          ],
+          "text": "002·4",
+          "mode": "auto",
+          "alternatives": [],
+          "label": "4 Mar · Max"
+        },
+        {
+          "id": "observatory-25-r04c06",
+          "box": [
+            756,
+            2140,
+            836,
+            2167
+          ],
+          "text": "997.7",
+          "mode": "auto",
+          "alternatives": [],
+          "label": "4 Mar · Min"
+        },
+        {
+          "id": "observatory-25-r04c07",
+          "box": [
+            864,
+            2141,
+            945,
+            2160
+          ],
+          "text": "000·2",
+          "mode": "auto",
+          "alternatives": [],
+          "label": "4 Apr · Max"
+        },
+        {
+          "id": "observatory-25-r04c08",
+          "box": [
+            975,
+            2141,
+            1054,
+            2168
+          ],
+          "text": "992·7",
+          "mode": "auto",
+          "alternatives": [],
+          "label": "4 Apr · Min"
+        },
+        {
+          "id": "observatory-25-r04c09",
+          "box": [
+            1083,
+            2135,
+            1163,
+            2165
+          ],
+          "text": "996.6",
+          "mode": "auto",
+          "alternatives": [],
+          "label": "4 May · Max"
+        },
+        {
+          "id": "observatory-25-r04c10",
+          "box": [
+            1192,
+            2133,
+            1274,
+            2162
+          ],
+          "text": "988.4",
+          "mode": "auto",
+          "alternatives": [],
+          "label": "4 May · Min"
+        },
+        {
+          "id": "observatory-25-r04c11",
+          "box": [
+            1302,
+            2135,
+            1383,
+            2167
+          ],
+          "text": "016.3",
+          "mode": "auto",
+          "alternatives": [],
+          "label": "4 Jun · Max"
+        },
+        {
+          "id": "observatory-25-r04c12",
+          "box": [
+            1413,
+            2140,
+            1493,
+            2166
+          ],
+          "text": "012·5",
+          "mode": "auto",
+          "alternatives": [],
+          "label": "4 Jun · Min"
+        },
+        {
+          "id": "observatory-25-r05c01",
+          "box": [
+            195,
+            2172,
+            275,
+            2197
+          ],
+          "text": "015·1",
+          "mode": "auto",
+          "alternatives": [],
+          "label": "5 Jan · Max"
+        },
+        {
+          "id": "observatory-25-r05c02",
+          "box": [
+            307,
+            2166,
+            388,
+            2196
+          ],
+          "text": "009·8",
+          "mode": "auto",
+          "alternatives": [],
+          "label": "5 Jan · Min"
+        },
+        {
+          "id": "observatory-25-r05c03",
+          "box": [
+            418,
+            2172,
+            501,
+            2197
+          ],
+          "text": "019·0",
+          "mode": "auto",
+          "alternatives": [],
+          "label": "5 Feb · Max"
+        },
+        {
+          "id": "observatory-25-r05c04",
+          "box": [
+            530,
+            2173,
+            612,
+            2198
+          ],
+          "text": "011·3",
+          "mode": "auto",
+          "alternatives": [],
+          "label": "5 Feb · Min"
+        },
+        {
+          "id": "observatory-25-r05c05",
+          "box": [
+            642,
+            2168,
+            726,
+            2193
+          ],
+          "text": "002·6",
+          "mode": "auto",
+          "alternatives": [],
+          "label": "5 Mar · Max"
+        },
+        {
+          "id": "observatory-25-r05c06",
+          "box": [
+            756,
+            2167,
+            836,
+            2200
+          ],
+          "text": "984.4",
+          "mode": "auto",
+          "alternatives": [],
+          "label": "5 Mar · Min"
+        },
+        {
+          "id": "observatory-25-r05c07",
+          "box": [
+            865,
+            2169,
+            945,
+            2201
+          ],
+          "text": "006.7",
+          "mode": "auto",
+          "alternatives": [],
+          "label": "5 Apr · Max"
+        },
+        {
+          "id": "observatory-25-r05c08",
+          "box": [
+            974,
+            2174,
+            1054,
+            2194
+          ],
+          "text": "000·2",
+          "mode": "auto",
+          "alternatives": [],
+          "label": "5 Apr · Min"
+        },
+        {
+          "id": "observatory-25-r05c09",
+          "box": [
+            1083,
+            2174,
+            1163,
+            2201
+          ],
+          "text": "011'4",
+          "mode": "auto",
+          "alternatives": [],
+          "label": "5 May · Max"
+        },
+        {
+          "id": "observatory-25-r05c10",
+          "box": [
+            1192,
+            2167,
+            1272,
+            2200
+          ],
+          "text": "988.5",
+          "mode": "auto",
+          "alternatives": [],
+          "label": "5 May · Min"
+        },
+        {
+          "id": "observatory-25-r05c11",
+          "box": [
+            1302,
+            2174,
+            1382,
+            2200
+          ],
+          "text": "015.1",
+          "mode": "auto",
+          "alternatives": [],
+          "label": "5 Jun · Max"
+        },
+        {
+          "id": "observatory-25-r05c12",
+          "box": [
+            1413,
+            2173,
+            1492,
+            2199
+          ],
+          "text": "013·1",
+          "mode": "auto",
+          "alternatives": [],
+          "label": "5 Jun · Min"
+        },
+        {
+          "id": "observatory-25-r06c01",
+          "box": [
+            195,
+            2232,
+            277,
+            2262
+          ],
+          "text": "009·8",
+          "mode": "auto",
+          "alternatives": [],
+          "label": "6 Jan · Max"
+        },
+        {
+          "id": "observatory-25-r06c02",
+          "box": [
+            307,
+            2238,
+            387,
+            2264
+          ],
+          "text": "001·5",
+          "mode": "auto",
+          "alternatives": [],
+          "label": "6 Jan · Min"
+        },
+        {
+          "id": "observatory-25-r06c03",
+          "box": [
+            418,
+            2239,
+            500,
+            2264
+          ],
+          "text": "019·2",
+          "mode": "auto",
+          "alternatives": [],
+          "label": "6 Feb · Max"
+        },
+        {
+          "id": "observatory-25-r06c04",
+          "box": [
+            530,
+            2239,
+            611,
+            2265
+          ],
+          "text": "017·1",
+          "mode": "auto",
+          "alternatives": [],
+          "label": "6 Feb · Min"
+        },
+        {
+          "id": "observatory-25-r06c05",
+          "box": [
+            643,
+            2233,
+            725,
+            2266
+          ],
+          "text": "987.7",
+          "mode": "auto",
+          "alternatives": [],
+          "label": "6 Mar · Max"
+        },
+        {
+          "id": "observatory-25-r06c06",
+          "box": [
+            756,
+            2234,
+            833,
+            2266
+          ],
+          "text": "984·1",
+          "mode": "auto",
+          "alternatives": [],
+          "label": "6 Mar · Min"
+        },
+        {
+          "id": "observatory-25-r06c07",
+          "box": [
+            864,
+            2235,
+            945,
+            2267
+          ],
+          "text": "008·4",
+          "mode": "auto",
+          "alternatives": [],
+          "label": "6 Apr · Max"
+        },
+        {
+          "id": "observatory-25-r06c08",
+          "box": [
+            974,
+            2235,
+            1053,
+            2261
+          ],
+          "text": "006.2",
+          "mode": "auto",
+          "alternatives": [],
+          "label": "6 Apr · Min"
+        },
+        {
+          "id": "observatory-25-r06c09",
+          "box": [
+            1083,
+            2241,
+            1163,
+            2267
+          ],
+          "text": "017.9",
+          "mode": "auto",
+          "alternatives": [],
+          "label": "6 May · Max"
+        },
+        {
+          "id": "observatory-25-r06c10",
+          "box": [
+            1192,
+            2241,
+            1273,
+            2267
+          ],
+          "text": "011·4",
+          "mode": "auto",
+          "alternatives": [],
+          "label": "6 May · Min"
+        },
+        {
+          "id": "observatory-25-r06c12",
+          "box": [
+            1413,
+            2234,
+            1494,
+            2267
+          ],
+          "text": "014·8",
+          "mode": "auto",
+          "alternatives": [],
+          "label": "6 Jun · Min"
+        },
+        {
+          "id": "observatory-25-r07c01",
+          "box": [
+            195,
+            2271,
+            276,
+            2297
+          ],
+          "text": "002·5",
+          "mode": "auto",
+          "alternatives": [],
+          "label": "7 Jan · Max"
+        },
+        {
+          "id": "observatory-25-r07c02",
+          "box": [
+            308,
+            2266,
+            389,
+            2297
+          ],
+          "text": "996·4",
+          "mode": "auto",
+          "alternatives": [],
+          "label": "7 Jan · Min"
+        },
+        {
+          "id": "observatory-25-r07c03",
+          "box": [
+            418,
+            2272,
+            498,
+            2299
+          ],
+          "text": "017·1",
+          "mode": "auto",
+          "alternatives": [],
+          "label": "7 Feb · Max"
+        },
+        {
+          "id": "observatory-25-r07c04",
+          "box": [
+            531,
+            2266,
+            613,
+            2299
+          ],
+          "text": "008.4",
+          "mode": "auto",
+          "alternatives": [],
+          "label": "7 Feb · Min"
+        },
+        {
+          "id": "observatory-25-r07c05",
+          "box": [
+            643,
+            2266,
+            725,
+            2299
+          ],
+          "text": "984·4",
+          "mode": "auto",
+          "alternatives": [],
+          "label": "7 Mar · Max"
+        },
+        {
+          "id": "observatory-25-r07c06",
+          "box": [
+            756,
+            2267,
+            835,
+            2299
+          ],
+          "text": "978·2",
+          "mode": "auto",
+          "alternatives": [],
+          "label": "7 Mar · Min"
+        },
+        {
+          "id": "observatory-25-r07c07",
+          "box": [
+            865,
+            2268,
+            944,
+            2300
+          ],
+          "text": "006·3",
+          "mode": "auto",
+          "alternatives": [],
+          "label": "7 Apr · Max"
+        },
+        {
+          "id": "observatory-25-r07c08",
+          "box": [
+            975,
+            2274,
+            1053,
+            2300
+          ],
+          "text": "002·3",
+          "mode": "auto",
+          "alternatives": [],
+          "label": "7 Apr · Min"
+        },
+        {
+          "id": "observatory-25-r07c09",
+          "box": [
+            1083,
+            2268,
+            1163,
+            2294
+          ],
+          "text": "018.8",
+          "mode": "auto",
+          "alternatives": [],
+          "label": "7 May · Max"
+        },
+        {
+          "id": "observatory-25-r07c10",
+          "box": [
+            1192,
+            2274,
+            1274,
+            2300
+          ],
+          "text": "017.0",
+          "mode": "auto",
+          "alternatives": [],
+          "label": "7 May · Min"
+        },
+        {
+          "id": "observatory-25-r07c11",
+          "box": [
+            1302,
+            2274,
+            1383,
+            2300
+          ],
+          "text": "015·2",
+          "mode": "auto",
+          "alternatives": [],
+          "label": "7 Jun · Max"
+        },
+        {
+          "id": "observatory-25-r07c12",
+          "box": [
+            1413,
+            2274,
+            1494,
+            2300
+          ],
+          "text": "012.7",
+          "mode": "auto",
+          "alternatives": [],
+          "label": "7 Jun · Min"
+        },
+        {
+          "id": "observatory-25-r08c01",
+          "box": [
+            196,
+            2298,
+            278,
+            2329
+          ],
+          "text": "999·6",
+          "mode": "auto",
+          "alternatives": [],
+          "label": "8 Jan · Max"
+        },
+        {
+          "id": "observatory-25-r08c02",
+          "box": [
+            308,
+            2298,
+            389,
+            2330
+          ],
+          "text": "986.7",
+          "mode": "auto",
+          "alternatives": [],
+          "label": "8 Jan · Min"
+        },
+        {
+          "id": "observatory-25-r08c03",
+          "box": [
+            418,
+            2305,
+            500,
+            2332
+          ],
+          "text": "020·7",
+          "mode": "auto",
+          "alternatives": [],
+          "label": "8 Feb · Max"
+        },
+        {
+          "id": "observatory-25-r08c04",
+          "box": [
+            531,
+            2300,
+            613,
+            2330
+          ],
+          "text": "006·9",
+          "mode": "auto",
+          "alternatives": [],
+          "label": "8 Feb · Min"
+        },
+        {
+          "id": "observatory-25-r08c05",
+          "box": [
+            643,
+            2300,
+            725,
+            2330
+          ],
+          "text": "982·8",
+          "mode": "auto",
+          "alternatives": [],
+          "label": "8 Mar · Max"
+        },
+        {
+          "id": "observatory-25-r08c06",
+          "box": [
+            756,
+            2299,
+            837,
+            2327
+          ],
+          "text": "975.9",
+          "mode": "auto",
+          "alternatives": [],
+          "label": "8 Mar · Min"
+        },
+        {
+          "id": "observatory-25-r08c07",
+          "box": [
+            865,
+            2307,
+            944,
+            2333
+          ],
+          "text": "012·3",
+          "mode": "auto",
+          "alternatives": [],
+          "label": "8 Apr · Max"
+        },
+        {
+          "id": "observatory-25-r08c08",
+          "box": [
+            974,
+            2307,
+            1054,
+            2333
+          ],
+          "text": "003·3",
+          "mode": "auto",
+          "alternatives": [],
+          "label": "8 Apr · Min"
+        },
+        {
+          "id": "observatory-25-r08c09",
+          "box": [
+            1083,
+            2307,
+            1161,
+            2333
+          ],
+          "text": "025·1",
+          "mode": "auto",
+          "alternatives": [],
+          "label": "8 May · Max"
+        },
+        {
+          "id": "observatory-25-r08c10",
+          "box": [
+            1192,
+            2301,
+            1273,
+            2334
+          ],
+          "text": "018.7",
+          "mode": "auto",
+          "alternatives": [],
+          "label": "8 May · Min"
+        },
+        {
+          "id": "observatory-25-r08c11",
+          "box": [
+            1302,
+            2307,
+            1382,
+            2334
+          ],
+          "text": "013·1",
+          "mode": "auto",
+          "alternatives": [],
+          "label": "8 Jun · Max"
+        },
+        {
+          "id": "observatory-25-r08c12",
+          "box": [
+            1413,
+            2307,
+            1495,
+            2327
+          ],
+          "text": "011·0",
+          "mode": "auto",
+          "alternatives": [],
+          "label": "8 Jun · Min"
+        },
+        {
+          "id": "observatory-25-r09c01",
+          "box": [
+            196,
+            2337,
+            278,
+            2362
+          ],
+          "text": "999.9",
+          "mode": "auto",
+          "alternatives": [],
+          "label": "9 Jan · Max"
+        },
+        {
+          "id": "observatory-25-r09c02",
+          "box": [
+            308,
+            2331,
+            389,
+            2365
+          ],
+          "text": "988·9",
+          "mode": "auto",
+          "alternatives": [],
+          "label": "9 Jan · Min"
+        },
+        {
+          "id": "observatory-25-r09c03",
+          "box": [
+            418,
+            2338,
+            501,
+            2364
+          ],
+          "text": "024.7",
+          "mode": "auto",
+          "alternatives": [],
+          "label": "9 Feb · Max"
+        },
+        {
+          "id": "observatory-25-r09c04",
+          "box": [
+            531,
+            2339,
+            613,
+            2365
+          ],
+          "text": "020·7",
+          "mode": "auto",
+          "alternatives": [],
+          "label": "9 Feb · Min"
+        },
+        {
+          "id": "observatory-25-r09c05",
+          "box": [
+            642,
+            2339,
+            725,
+            2366
+          ],
+          "text": "007·3",
+          "mode": "auto",
+          "alternatives": [],
+          "label": "9 Mar · Max"
+        },
+        {
+          "id": "observatory-25-r09c06",
+          "box": [
+            756,
+            2333,
+            836,
+            2363
+          ],
+          "text": "982·8",
+          "mode": "auto",
+          "alternatives": [],
+          "label": "9 Mar · Min"
+        },
+        {
+          "id": "observatory-25-r09c07",
+          "box": [
+            864,
+            2340,
+            946,
+            2366
+          ],
+          "text": "014·2",
+          "mode": "auto",
+          "alternatives": [],
+          "label": "9 Apr · Max"
+        },
+        {
+          "id": "observatory-25-r09c08",
+          "box": [
+            974,
+            2341,
+            1055,
+            2360
+          ],
+          "text": "010·0",
+          "mode": "auto",
+          "alternatives": [],
+          "label": "9 Apr · Min"
+        },
+        {
+          "id": "observatory-25-r09c09",
+          "box": [
+            1084,
+            2334,
+            1165,
+            2363
+          ],
+          "text": "027.5",
+          "mode": "auto",
+          "alternatives": [],
+          "label": "9 May · Max"
+        },
+        {
+          "id": "observatory-25-r09c10",
+          "box": [
+            1192,
+            2340,
+            1274,
+            2366
+          ],
+          "text": "022·9",
+          "mode": "auto",
+          "alternatives": [],
+          "label": "9 May · Min"
+        },
+        {
+          "id": "observatory-25-r09c11",
+          "box": [
+            1302,
+            2341,
+            1383,
+            2367
+          ],
+          "text": "013·3",
+          "mode": "auto",
+          "alternatives": [],
+          "label": "9 Jun · Max"
+        },
+        {
+          "id": "observatory-25-r09c12",
+          "box": [
+            1413,
+            2340,
+            1494,
+            2367
+          ],
+          "text": "007·3",
+          "mode": "auto",
+          "alternatives": [],
+          "label": "9 Jun · Min"
+        },
+        {
+          "id": "observatory-25-r10c01",
+          "box": [
+            196,
+            2370,
+            278,
+            2397
+          ],
+          "text": "011·4",
+          "mode": "auto",
+          "alternatives": [],
+          "label": "10 Jan · Max"
+        },
+        {
+          "id": "observatory-25-r10c02",
+          "box": [
+            308,
+            2371,
+            389,
+            2395
+          ],
+          "text": "999.9",
+          "mode": "auto",
+          "alternatives": [],
+          "label": "10 Jan · Min"
+        },
+        {
+          "id": "observatory-25-r10c03",
+          "box": [
+            419,
+            2364,
+            502,
+            2393
+          ],
+          "text": "026.1",
+          "mode": "auto",
+          "alternatives": [],
+          "label": "10 Feb · Max"
+        },
+        {
+          "id": "observatory-25-r10c05",
+          "box": [
+            642,
+            2367,
+            725,
+            2391
+          ],
+          "text": "016.0",
+          "mode": "auto",
+          "alternatives": [],
+          "label": "10 Mar · Max"
+        },
+        {
+          "id": "observatory-25-r10c06",
+          "box": [
+            755,
+            2373,
+            836,
+            2399
+          ],
+          "text": "007.3",
+          "mode": "auto",
+          "alternatives": [],
+          "label": "10 Mar · Min"
+        },
+        {
+          "id": "observatory-25-r10c07",
+          "box": [
+            864,
+            2373,
+            946,
+            2393
+          ],
+          "text": "010·0",
+          "mode": "auto",
+          "alternatives": [],
+          "label": "10 Apr · Max"
+        },
+        {
+          "id": "observatory-25-r10c08",
+          "box": [
+            974,
+            2368,
+            1054,
+            2393
+          ],
+          "text": "000-8",
+          "mode": "auto",
+          "alternatives": [],
+          "label": "10 Apr · Min"
+        },
+        {
+          "id": "observatory-25-r10c09",
+          "box": [
+            1083,
+            2374,
+            1163,
+            2399
+          ],
+          "text": "022·9",
+          "mode": "auto",
+          "alternatives": [],
+          "label": "10 May · Max"
+        },
+        {
+          "id": "observatory-25-r10c10",
+          "box": [
+            1192,
+            2367,
+            1273,
+            2399
+          ],
+          "text": "018·3",
+          "mode": "auto",
+          "alternatives": [],
+          "label": "10 May · Min"
+        },
+        {
+          "id": "observatory-25-r10c11",
+          "box": [
+            1303,
+            2374,
+            1384,
+            2394
+          ],
+          "text": "011.2",
+          "mode": "auto",
+          "alternatives": [],
+          "label": "10 Jun · Max"
+        },
+        {
+          "id": "observatory-25-r10c12",
+          "box": [
+            1413,
+            2368,
+            1495,
+            2400
+          ],
+          "text": "004·6",
+          "mode": "auto",
+          "alternatives": [],
+          "label": "10 Jun · Min"
+        },
+        {
+          "id": "observatory-25-r11c01",
+          "box": [
+            196,
+            2436,
+            275,
+            2462
+          ],
+          "text": "023·1",
+          "mode": "auto",
+          "alternatives": [],
+          "label": "11 Jan · Max"
+        },
+        {
+          "id": "observatory-25-r11c02",
+          "box": [
+            308,
+            2436,
+            389,
+            2463
+          ],
+          "text": "009.7",
+          "mode": "auto",
+          "alternatives": [],
+          "label": "11 Jan · Min"
+        },
+        {
+          "id": "observatory-25-r11c03",
+          "box": [
+            418,
+            2437,
+            500,
+            2465
+          ],
+          "text": "024·2",
+          "mode": "auto",
+          "alternatives": [],
+          "label": "11 Feb · Max"
+        },
+        {
+          "id": "observatory-25-r11c04",
+          "box": [
+            531,
+            2438,
+            613,
+            2458
+          ],
+          "text": "020:0",
+          "mode": "auto",
+          "alternatives": [],
+          "label": "11 Feb · Min"
+        },
+        {
+          "id": "observatory-25-r11c05",
+          "box": [
+            643,
+            2439,
+            725,
+            2465
+          ],
+          "text": "020·4",
+          "mode": "auto",
+          "alternatives": [],
+          "label": "11 Mar · Max"
+        },
+        {
+          "id": "observatory-25-r11c06",
+          "box": [
+            755,
+            2432,
+            836,
+            2458
+          ],
+          "text": "016.0",
+          "mode": "auto",
+          "alternatives": [],
+          "label": "11 Mar · Min"
+        },
+        {
+          "id": "observatory-25-r11c07",
+          "box": [
+            865,
+            2439,
+            946,
+            2464
+          ],
+          "text": "000·9",
+          "mode": "auto",
+          "alternatives": [],
+          "label": "11 Apr · Max"
+        },
+        {
+          "id": "observatory-25-r11c08",
+          "box": [
+            975,
+            2435,
+            1055,
+            2465
+          ],
+          "text": "996·9",
+          "mode": "auto",
+          "alternatives": [],
+          "label": "11 Apr · Min"
+        },
+        {
+          "id": "observatory-25-r11c09",
+          "box": [
+            1084,
+            2434,
+            1163,
+            2467
+          ],
+          "text": "018.3",
+          "mode": "auto",
+          "alternatives": [],
+          "label": "11 May · Max"
+        },
+        {
+          "id": "observatory-25-r11c10",
+          "box": [
+            1192,
+            2435,
+            1274,
+            2459
+          ],
+          "text": "011.6",
+          "mode": "auto",
+          "alternatives": [],
+          "label": "11 May · Min"
+        },
+        {
+          "id": "observatory-25-r11c11",
+          "box": [
+            1303,
+            2441,
+            1385,
+            2468
+          ],
+          "text": "017·0",
+          "mode": "auto",
+          "alternatives": [],
+          "label": "11 Jun · Max"
+        },
+        {
+          "id": "observatory-25-r11c12",
+          "box": [
+            1413,
+            2440,
+            1495,
+            2460
+          ],
+          "text": "011.2",
+          "mode": "auto",
+          "alternatives": [],
+          "label": "11 Jun · Min"
+        },
+        {
+          "id": "observatory-25-r12c01",
+          "box": [
+            195,
+            2464,
+            278,
+            2494
+          ],
+          "text": "026·9",
+          "mode": "auto",
+          "alternatives": [],
+          "label": "12 Jan · Max"
+        },
+        {
+          "id": "observatory-25-r12c02",
+          "box": [
+            307,
+            2470,
+            389,
+            2489
+          ],
+          "text": "020·0",
+          "mode": "auto",
+          "alternatives": [],
+          "label": "12 Jan · Min"
+        },
+        {
+          "id": "observatory-25-r12c03",
+          "box": [
+            418,
+            2470,
+            501,
+            2490
+          ],
+          "text": "020·0",
+          "mode": "auto",
+          "alternatives": [],
+          "label": "12 Feb · Max"
+        },
+        {
+          "id": "observatory-25-r12c04",
+          "box": [
+            531,
+            2466,
+            614,
+            2491
+          ],
+          "text": "006:0",
+          "mode": "auto",
+          "alternatives": [],
+          "label": "12 Feb · Min"
+        },
+        {
+          "id": "observatory-25-r12c05",
+          "box": [
+            644,
+            2465,
+            727,
+            2494
+          ],
+          "text": "032·4",
+          "mode": "auto",
+          "alternatives": [],
+          "label": "12 Mar · Max"
+        },
+        {
+          "id": "observatory-25-r12c06",
+          "box": [
+            755,
+            2472,
+            836,
+            2492
+          ],
+          "text": "020.2",
+          "mode": "auto",
+          "alternatives": [],
+          "label": "12 Mar · Min"
+        },
+        {
+          "id": "observatory-25-r12c07",
+          "box": [
+            866,
+            2467,
+            946,
+            2497
+          ],
+          "text": "996·9",
+          "mode": "auto",
+          "alternatives": [],
+          "label": "12 Apr · Max"
+        },
+        {
+          "id": "observatory-25-r12c08",
+          "box": [
+            975,
+            2467,
+            1055,
+            2499
+          ],
+          "text": "984·6",
+          "mode": "auto",
+          "alternatives": [],
+          "label": "12 Apr · Min"
+        },
+        {
+          "id": "observatory-25-r12c09",
+          "box": [
+            1083,
+            2474,
+            1163,
+            2500
+          ],
+          "text": "013.5",
+          "mode": "auto",
+          "alternatives": [],
+          "label": "12 May · Max"
+        },
+        {
+          "id": "observatory-25-r12c10",
+          "box": [
+            1192,
+            2474,
+            1274,
+            2500
+          ],
+          "text": "010·4",
+          "mode": "auto",
+          "alternatives": [],
+          "label": "12 May · Min"
+        },
+        {
+          "id": "observatory-25-r12c11",
+          "box": [
+            1303,
+            2469,
+            1383,
+            2501
+          ],
+          "text": "016·4",
+          "mode": "auto",
+          "alternatives": [],
+          "label": "12 Jun · Max"
+        },
+        {
+          "id": "observatory-25-r12c12",
+          "box": [
+            1413,
+            2474,
+            1494,
+            2500
+          ],
+          "text": "010·5",
+          "mode": "auto",
+          "alternatives": [],
+          "label": "12 Jun · Min"
+        },
+        {
+          "id": "observatory-25-r13c01",
+          "box": [
+            196,
+            2502,
+            278,
+            2522
+          ],
+          "text": "020·0",
+          "mode": "auto",
+          "alternatives": [],
+          "label": "13 Jan · Max"
+        },
+        {
+          "id": "observatory-25-r13c02",
+          "box": [
+            308,
+            2503,
+            388,
+            2529
+          ],
+          "text": "011·5",
+          "mode": "auto",
+          "alternatives": [],
+          "label": "13 Jan · Min"
+        },
+        {
+          "id": "observatory-25-r13c03",
+          "box": [
+            418,
+            2499,
+            501,
+            2531
+          ],
+          "text": "007·8",
+          "mode": "auto",
+          "alternatives": [],
+          "label": "13 Feb · Max"
+        },
+        {
+          "id": "observatory-25-r13c04",
+          "box": [
+            531,
+            2505,
+            613,
+            2532
+          ],
+          "text": "002·7",
+          "mode": "auto",
+          "alternatives": [],
+          "label": "13 Feb · Min"
+        },
+        {
+          "id": "observatory-25-r13c05",
+          "box": [
+            643,
+            2505,
+            725,
+            2531
+          ],
+          "text": "032·2",
+          "mode": "auto",
+          "alternatives": [],
+          "label": "13 Mar · Max"
+        },
+        {
+          "id": "observatory-25-r13c06",
+          "box": [
+            755,
+            2499,
+            836,
+            2525
+          ],
+          "text": "028-0",
+          "mode": "auto",
+          "alternatives": [],
+          "label": "13 Mar · Min"
+        },
+        {
+          "id": "observatory-25-r13c07",
+          "box": [
+            866,
+            2499,
+            945,
+            2532
+          ],
+          "text": "998·5",
+          "mode": "auto",
+          "alternatives": [],
+          "label": "13 Apr · Max"
+        },
+        {
+          "id": "observatory-25-r13c08",
+          "box": [
+            975,
+            2499,
+            1056,
+            2528
+          ],
+          "text": "981·8",
+          "mode": "auto",
+          "alternatives": [],
+          "label": "13 Apr · Min"
+        },
+        {
+          "id": "observatory-25-r13c09",
+          "box": [
+            1083,
+            2507,
+            1164,
+            2534
+          ],
+          "text": "014'0",
+          "mode": "auto",
+          "alternatives": [],
+          "label": "13 May · Max"
+        },
+        {
+          "id": "observatory-25-r13c10",
+          "box": [
+            1192,
+            2507,
+            1274,
+            2527
+          ],
+          "text": "OII·O",
+          "mode": "auto",
+          "alternatives": [],
+          "label": "13 May · Min"
+        },
+        {
+          "id": "observatory-25-r13c11",
+          "box": [
+            1304,
+            2501,
+            1385,
+            2530
+          ],
+          "text": "020·3",
+          "mode": "auto",
+          "alternatives": [],
+          "label": "13 Jun · Max"
+        },
+        {
+          "id": "observatory-25-r13c12",
+          "box": [
+            1413,
+            2507,
+            1495,
+            2526
+          ],
+          "text": "OIO·O",
+          "mode": "auto",
+          "alternatives": [],
+          "label": "13 Jun · Min"
+        },
+        {
+          "id": "observatory-25-r14c01",
+          "box": [
+            196,
+            2529,
+            277,
+            2562
+          ],
+          "text": "017·8",
+          "mode": "auto",
+          "alternatives": [],
+          "label": "14 Jan · Max"
+        },
+        {
+          "id": "observatory-25-r14c02",
+          "box": [
+            307,
+            2530,
+            389,
+            2556
+          ],
+          "text": "011·8",
+          "mode": "auto",
+          "alternatives": [],
+          "label": "14 Jan · Min"
+        },
+        {
+          "id": "observatory-25-r14c03",
+          "box": [
+            418,
+            2537,
+            500,
+            2564
+          ],
+          "text": "012·3",
+          "mode": "auto",
+          "alternatives": [],
+          "label": "14 Feb · Max"
+        },
+        {
+          "id": "observatory-25-r14c04",
+          "box": [
+            531,
+            2539,
+            613,
+            2566
+          ],
+          "text": "007.7",
+          "mode": "auto",
+          "alternatives": [],
+          "label": "14 Feb · Min"
+        },
+        {
+          "id": "observatory-25-r14c05",
+          "box": [
+            642,
+            2533,
+            725,
+            2564
+          ],
+          "text": "028·3",
+          "mode": "auto",
+          "alternatives": [],
+          "label": "14 Mar · Max"
+        },
+        {
+          "id": "observatory-25-r14c06",
+          "box": [
+            755,
+            2539,
+            834,
+            2565
+          ],
+          "text": "025·1",
+          "mode": "auto",
+          "alternatives": [],
+          "label": "14 Mar · Min"
+        },
+        {
+          "id": "observatory-25-r14c07",
+          "box": [
+            865,
+            2540,
+            946,
+            2566
+          ],
+          "text": "000·4",
+          "mode": "auto",
+          "alternatives": [],
+          "label": "14 Apr · Max"
+        },
+        {
+          "id": "observatory-25-r14c08",
+          "box": [
+            975,
+            2533,
+            1055,
+            2567
+          ],
+          "text": "985.4",
+          "mode": "auto",
+          "alternatives": [],
+          "label": "14 Apr · Min"
+        },
+        {
+          "id": "observatory-25-r14c09",
+          "box": [
+            1083,
+            2540,
+            1164,
+            2560
+          ],
+          "text": "OII·0",
+          "mode": "auto",
+          "alternatives": [],
+          "label": "14 May · Max"
+        },
+        {
+          "id": "observatory-25-r14c10",
+          "box": [
+            1192,
+            2541,
+            1274,
+            2567
+          ],
+          "text": "002·4",
+          "mode": "auto",
+          "alternatives": [],
+          "label": "14 May · Min"
+        },
+        {
+          "id": "observatory-25-r14c11",
+          "box": [
+            1302,
+            2541,
+            1383,
+            2561
+          ],
+          "text": "020·2",
+          "mode": "auto",
+          "alternatives": [],
+          "label": "14 Jun · Max"
+        },
+        {
+          "id": "observatory-25-r14c12",
+          "box": [
+            1413,
+            2541,
+            1494,
+            2567
+          ],
+          "text": "012.4",
+          "mode": "auto",
+          "alternatives": [],
+          "label": "14 Jun · Min"
+        },
+        {
+          "id": "observatory-25-r15c01",
+          "box": [
+            195,
+            2569,
+            278,
+            2596
+          ],
+          "text": "014·2",
+          "mode": "auto",
+          "alternatives": [],
+          "label": "15 Jan · Max"
+        },
+        {
+          "id": "observatory-25-r15c02",
+          "box": [
+            308,
+            2563,
+            389,
+            2597
+          ],
+          "text": "980·7",
+          "mode": "auto",
+          "alternatives": [],
+          "label": "15 Jan · Min"
+        },
+        {
+          "id": "observatory-25-r15c03",
+          "box": [
+            418,
+            2571,
+            501,
+            2599
+          ],
+          "text": "009·7",
+          "mode": "auto",
+          "alternatives": [],
+          "label": "15 Feb · Max"
+        },
+        {
+          "id": "observatory-25-r15c04",
+          "box": [
+            531,
+            2566,
+            613,
+            2592
+          ],
+          "text": "001·8",
+          "mode": "auto",
+          "alternatives": [],
+          "label": "15 Feb · Min"
+        },
+        {
+          "id": "observatory-25-r15c05",
+          "box": [
+            643,
+            2573,
+            725,
+            2599
+          ],
+          "text": "025:4",
+          "mode": "auto",
+          "alternatives": [],
+          "label": "15 Mar · Max"
+        },
+        {
+          "id": "observatory-25-r15c06",
+          "box": [
+            756,
+            2572,
+            836,
+            2599
+          ],
+          "text": "024·3",
+          "mode": "auto",
+          "alternatives": [],
+          "label": "15 Mar · Min"
+        },
+        {
+          "id": "observatory-25-r15c07",
+          "box": [
+            866,
+            2573,
+            945,
+            2600
+          ],
+          "text": "993·3",
+          "mode": "auto",
+          "alternatives": [],
+          "label": "15 Apr · Max"
+        },
+        {
+          "id": "observatory-25-r15c08",
+          "box": [
+            975,
+            2567,
+            1055,
+            2600
+          ],
+          "text": "981·4",
+          "mode": "auto",
+          "alternatives": [],
+          "label": "15 Apr · Min"
+        },
+        {
+          "id": "observatory-25-r15c09",
+          "box": [
+            1083,
+            2573,
+            1163,
+            2600
+          ],
+          "text": "007:5",
+          "mode": "auto",
+          "alternatives": [],
+          "label": "15 May · Max"
+        },
+        {
+          "id": "observatory-25-r15c10",
+          "box": [
+            1192,
+            2574,
+            1272,
+            2600
+          ],
+          "text": "003·5",
+          "mode": "auto",
+          "alternatives": [],
+          "label": "15 May · Min"
+        },
+        {
+          "id": "observatory-25-r15c11",
+          "box": [
+            1302,
+            2570,
+            1385,
+            2600
+          ],
+          "text": "015·6",
+          "mode": "auto",
+          "alternatives": [],
+          "label": "15 Jun · Max"
+        },
+        {
+          "id": "observatory-25-r15c12",
+          "box": [
+            1413,
+            2574,
+            1494,
+            2600
+          ],
+          "text": "012.3",
+          "mode": "auto",
+          "alternatives": [],
+          "label": "15 Jun · Min"
+        }
+      ]
+    }
+  ]
+}

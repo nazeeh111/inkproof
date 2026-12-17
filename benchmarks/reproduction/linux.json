@@ -1,0 +1,118 @@
+{
+  "run": "https://github.com/nazeeh111/inkproof/actions/runs/50014320610/job/154171665854",
+  "commit": "3f89a65aebcaf40da26beb05ba4047b91f6716af",
+  "os": "Linux",
+  "arch": "x86_64",
+  "python": "3.12.16",
+  "fixed_captures": true,
+  "cohorts": {
+    "primary": {
+      "ap": 0.8535447841718526,
+      "inference": {
+        "byte_identical": false,
+        "changed_columns": {
+          "closed_gap": 10,
+          "gap": 20,
+          "score": 1541,
+          "scores": 1977
+        },
+        "checked": {
+          "closed_decision": 1402,
+          "closed_strict": 1402,
+          "closed_tie": 1402,
+          "shifted_status": 1402,
+          "shifted_suggestion": 1402,
+          "status": 4206,
+          "suggestion": 4206,
+          "unadapted_status": 1402,
+          "unadapted_suggestion": 1402
+        },
+        "decision_keys": [],
+        "discrete_differences": 0,
+        "n": 4206,
+        "ref_sha256": "acb2fee0359c2717b3e500218b48ecd102515c6ef41e488ef8c4fd676a48ecbd",
+        "sha256": "73c7e2d98085dca576f2cfaefd9b4de45ccaca37f0e4bfc11d9ff33fec56c3c7"
+      },
+      "rate": {
+        "all_seconds": 1.720033167000011,
+        "first_page": "census-02",
+        "first_seconds": 0.12206944200000436,
+        "peak_process_mib": 313.41,
+        "steady_cpu_fields_s": 851.1193096638857,
+        "steady_wall_fields_s": 851.0831495877632
+      }
+    },
+    "receipts": {
+      "ap": 0.7627238834451395,
+      "inference": {
+        "byte_identical": false,
+        "changed_columns": {
+          "closed_gap": 1,
+          "gap": 13,
+          "score": 1034,
+          "scores": 1279
+        },
+        "checked": {
+          "closed_decision": 924,
+          "closed_strict": 924,
+          "closed_tie": 924,
+          "shifted_status": 924,
+          "shifted_suggestion": 924,
+          "status": 2772,
+          "suggestion": 2772,
+          "unadapted_status": 924,
+          "unadapted_suggestion": 924
+        },
+        "decision_keys": [],
+        "discrete_differences": 0,
+        "n": 2772,
+        "ref_sha256": "a625ccec088ee32cf3e30a512f7eee4c874c538053b50d3a0471bfaec1671e15",
+        "sha256": "65e76150e3890dbb0c8ad9e885cd97a06f66b1c93df96108679db94df98c4edd"
+      },
+      "rate": {
+        "all_seconds": 1.510327812999904,
+        "first_page": "cord-test-000",
+        "first_seconds": 0.01376349000000232,
+        "peak_process_mib": 318.02,
+        "steady_cpu_fields_s": 611.4329714319716,
+        "steady_wall_fields_s": 611.4003828220754
+      }
+    },
+    "sheets": {
+      "ap": 0.8487816323416791,
+      "inference": {
+        "byte_identical": false,
+        "changed_columns": {
+          "closed_gap": 8,
+          "gap": 19,
+          "score": 1557,
+          "scores": 2407
+        },
+        "checked": {
+          "closed_decision": 2160,
+          "closed_strict": 2160,
+          "closed_tie": 2160,
+          "shifted_status": 2160,
+          "shifted_suggestion": 2160,
+          "status": 6480,
+          "suggestion": 6480,
+          "unadapted_status": 2160,
+          "unadapted_suggestion": 2160
+        },
+        "decision_keys": [],
+        "discrete_differences": 0,
+        "n": 6480,
+        "ref_sha256": "deffa045db73bb928865399345f6245ddce86f62f83f46d15dd1ff36ddcb970f",
+        "sha256": "7c6da366ee40cff4e5c5ffb76935ac367048b2e8134250c968d1b307b1714528"
+      },
+      "rate": {
+        "all_seconds": 2.9582221949999763,
+        "first_page": "synthetic-Bitter-print",
+        "first_seconds": 0.12022848699999145,
+        "peak_process_mib": 318.02,
+        "steady_cpu_fields_s": 729.4206778741881,
+        "steady_wall_fields_s": 729.388509271498
+      }
+    }
+  }
+}

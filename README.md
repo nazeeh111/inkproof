@@ -2,7 +2,11 @@
 
 **Check a transcription against the page that produced it.** InkProof is a local review tool for printed numbers, short text and document layout. It compares competing readings against the same image and lets you inspect the pixels that change the result.
 
-[**Try the blind challenge**](https://nazeeh111.github.io/inkproof/#challenge) · [Check the scientific worksheet](https://nazeeh111.github.io/inkproof/science.html) · [Review the study design](benchmarks/STUDY.md) · [Explore the source evidence](benchmarks/extractors/README.md)
+[**Predict a hidden cell in a 1922 scan**](https://nazeeh111.github.io/inkproof/aberdeen.html#challenge) · [Try the blind challenge](https://nazeeh111.github.io/inkproof/#challenge) · [Check the scientific worksheet](https://nazeeh111.github.io/inkproof/science.html) · [Review the study design](benchmarks/STUDY.md) · [Explore the source evidence](benchmarks/extractors/README.md)
+
+## Before you uncover the paper
+
+On a [real Aberdeen pressure sheet](examples/aberdeen/README.md), two OCR engines read **028-0**. InkProof can fit a point from neighboring rows and columns with the entire target field covered. Uncover it, inspect the registered shape, and test how much evidence is needed to prefer **028·0**. The experimental table profile was developed with this example. The original verifier abstained.
 
 ## Two recognizers. One missing point.
 
@@ -39,7 +43,7 @@ Open [the local workbench](http://127.0.0.1:8765/). Select **Compare A3 and B1**
 To make a self-contained report, use the command line.
 
 ```sh
-inkproof demo -o review.html -o proof.json
+inkproof demo --case aberdeen -o weather.html\ninkproof demo -o review.html -o proof.json
 inkproof replay proof.json --source src/inkproof/demo/relay.png --refit
 inkproof window proof.json r3c2 --certificate-only -o window.json
 inkproof verify benchmarks/extractors/relay/relay.png benchmarks/extractors/relay/claims.json -o fields.html

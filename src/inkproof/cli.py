@@ -7,7 +7,7 @@ import json
 import sys
 from pathlib import Path
 
-from . import __version__, duel, sufficient_window, transfer_test, verify
+from . import __version__, audit, duel, predict_mark, sufficient_window, transfer_test, verify
 from .report import Report, canonical
 
 
@@ -38,6 +38,11 @@ def parser():
         "verify", help="Check a PDF text layer or a transcription against an image."
     )
     scan.add_argument("source", type=Path)
+    scan.add_argument(
+        "--table",
+        action="store_true",
+        help="Add held-out mark checks and extra typography safeguards for tables.",
+    )
     scan.add_argument(
         "claims", type=Path, nargs="?", help="Boxed JSON, Tesseract TSV, ALTO XML or UTF-8 text."
     )
@@ -120,11 +125,22 @@ def parser():
     transfer.add_argument("first", help="First field ID")
     transfer.add_argument("second", help="Second field ID")
     transfer.add_argument("--dpi", type=int, default=180)
-    for command in (pair, box, transfer):
+    forecast = commands.add_parser(
+        "forecast", help="Predict a mark with the entire target region hidden."
+    )
+    forecast.add_argument("source", type=Path)
+    forecast.add_argument(
+        "boxes", type=Path, help="JSON mapping field IDs to pixel boxes. Omit all readings."
+    )
+    forecast.add_argument("id", help="ID of the field to withhold")
+    forecast.add_argument("--page", type=int, default=1)
+    forecast.add_argument("--dpi", type=int, default=180)
+    for command in (pair, box, transfer, forecast):
         command.add_argument(
             "-o", "--output", type=Path, help="Write JSON here. Default is stdout."
         )
-    show = commands.add_parser("demo", help="Verify the selected two-engine stress case.")
+    show = commands.add_parser("demo", help="Rerun one of the captured two-engine examples.")
+    show.add_argument("--case", choices=("relay", "aberdeen"), default="relay")
     show.add_argument(
         "-o", "--output", type=Path, action="append", help="Default is inkproof-demo.html"
     )
@@ -187,7 +203,8 @@ def main(argv=None):
     args = parser().parse_args(argv)
     try:
         if args.command == "verify":
-            report = verify(
+            process = audit if args.table else verify
+            report = process(
                 args.source,
                 args.claims,
                 dpi=args.dpi,
@@ -205,6 +222,17 @@ def main(argv=None):
                 or (args.fail_on == "review" and report["summary"]["abstain"])
             ):
                 return 2
+        elif args.command == "forecast":
+            if args.boxes.stat().st_size > 8 * 1024**2:
+                raise ValueError("Use a box file up to 8 MiB")
+            record = predict_mark(
+                args.source,
+                json.loads(args.boxes.read_bytes()),
+                args.id,
+                page=args.page,
+                dpi=args.dpi,
+            )
+            _json_result(record, args.output, args.source, args.boxes)
         elif args.command == "duel":
             result = duel(
                 args.source,
@@ -245,9 +273,11 @@ def main(argv=None):
             result = transfer_test(args.source, args.claims, args.first, args.second, dpi=args.dpi)
             _json_result(result, args.output, args.source, args.claims)
         elif args.command == "demo":
+            from .archive import archive_demo
             from .webapp import demo
 
-            _write(demo(), args.output or [Path("inkproof-demo.html")], [])
+            sample = archive_demo(validate=True) if args.case == "aberdeen" else demo()
+            _write(sample, args.output or [Path("inkproof-demo.html")], [])
         elif args.command == "replay":
             data = Report.read(args.report)
             if args.refit:

@@ -8,6 +8,7 @@ import json
 from http.server import BaseHTTPRequestHandler, HTTPServer
 from pathlib import Path
 
+from .audit import audit
 from .claims import parse_claims
 from .engine import verify
 from .report import Report, canonical
@@ -58,7 +59,9 @@ def html(report: Report, *, live=False):
     """No external fonts or scripts. Data scope is confined to the JSON node."""
     if any("image" not in p for p in report["pages"]):
         raise ValueError("A visual report needs embedded page images")
-    script = "\n".join((WEB / file).read_text(encoding="utf8") for file in ("window.js", "app.js"))
+    script = "\n".join(
+        (WEB / file).read_text(encoding="utf8") for file in ("window.js", "forecast.js", "app.js")
+    )
     css = (WEB / "app.css").read_text(encoding="utf8")
     for name in ("IBMPlexSans", "IBMPlexMono"):
         css = css.replace("@" + name + "@", _embed(ROOT / "assets" / (name + ".ttf")))
@@ -94,7 +97,13 @@ def _api(request):
     claims = request.get("claims")
     if isinstance(claims, str):
         claims = parse_claims(claims, request.get("format", "auto"))
-    return verify(
+    if request.get("profile", "visual") not in ("visual", "table"):
+        raise ValueError("Use the visual or table profile")
+    for key in ("share_typography", "check_edges", "adapt", "coverage"):
+        if request.get(key) is not None and type(request[key]) is not bool:
+            raise ValueError(key + " must be true or false")
+    check = audit if request.get("profile") == "table" else verify
+    return check(
         raw,
         claims,
         dpi=request.get("dpi", 180),

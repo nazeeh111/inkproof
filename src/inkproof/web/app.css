@@ -334,3 +334,51 @@ body:has(#modal.challenge[open])>:is(header,#body){visibility:hidden}
  .proofchoices button{white-space:normal;font-size:13px;min-height:42px;padding:0 4px}
  #saveProof{width:100%;margin-top:4px}
 }
+/* A withheld field keeps its neighboring table structure visible. */
+#modal .modalhead{position:sticky;top:0;z-index:2;background:white}
+#modal.forecast{width:min(1096px,96vw)}
+#modal.forecast .modalhead{padding-inline:26px}
+#modal.forecast #modalContent{padding:0}
+.forecastRail{display:flex;padding:0 26px;gap:28px;border-bottom:1px solid var(--edge)}
+.forecastRail button{padding:0 4px;min-height:46px;font-size:14px;border-radius:0;border-bottom:2px solid transparent;color:var(--muted)}
+.forecastRail button[aria-pressed=true]{border-color:var(--accent);color:var(--accent);font-weight:600}
+.forecastGrid{display:grid;grid-template-columns:minmax(0,1.94fr) minmax(286px,1fr);gap:32px;padding:24px 26px}
+#forecast #fContext{display:block;margin:0;width:100%;border-radius:4px}
+.fLegend{margin:8px 0;font-size:12px;color:var(--muted)}
+#fPatches{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px;margin-top:12px}
+#fPatches h4{font-weight:500;font-size:13px;margin:0}
+#forecast #fPatches canvas{margin:6px 0 0;border-radius:6px;width:100%}
+.fStory{display:flex;flex-direction:column;align-items:stretch;justify-content:center;padding:4px 0;min-width:0}
+#forecast .fStory h3{font-size:25px;letter-spacing:-.45px;line-height:1.23;margin:0 0 16px}
+#forecast .fStory p{line-height:1.6;font-size:15px}
+#forecast .fStory p.small{font-size:13px;margin:12px 0 0}
+#forecast .model{border-bottom:1px solid var(--edge)}
+#forecast .raw{max-height:none;line-height:1.75;margin:8px auto;font-size:14px;font-variant-numeric:tabular-nums}
+.fFinding{display:flex;align-items:center;gap:12px;font:23px/1.4 var(--mono);padding:4px 0 16px}
+.fFinding del{color:var(--issue);text-decoration-thickness:1px}
+.fFinding strong{color:var(--accent);font-weight:500}
+#fAction{display:flex;gap:8px;flex-wrap:wrap;margin-top:22px}
+#fAction button{min-height:42px}
+#fInspect{color:var(--accent);padding:0 4px}
+#modalContent #forecast .fFooter{padding:12px 26px;margin:0;border-top:1px solid var(--edge);color:var(--muted);font-size:12px}
+.fFooter button{font-size:13px;color:var(--ink)}
+@media(max-width:800px){
+  #modal.forecast{max-height:94dvh}
+  .forecastGrid{display:block;padding:16px}
+  #fPatches{gap:8px}
+  #modal.forecast .modalhead{padding:8px 12px}
+  .forecastRail{padding:0 14px;gap:12px}
+  .forecastRail button{min-height:42px;font-size:13px}
+  .fStory{margin-top:16px}
+  #forecast .fStory h3{font-size:21px;margin-bottom:8px}
+  #forecast .fStory p{font-size:14px;margin-bottom:8px}
+  #fAction{margin-top:14px}
+  #fAction button{min-height:44px}
+  #modalContent #forecast .fFooter{padding:10px 16px}
+}
+@media(max-width:410px){
+  #forecast .fLegend{font-size:11px}
+  #forecast .fLegend .mono{font-size:10px}
+  #fPatches h4{font-size:12px}
+  #forecast .forecastRail{justify-content:space-around;gap:4px}
+}

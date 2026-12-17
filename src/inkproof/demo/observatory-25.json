@@ -1,0 +1,4471 @@
+{
+  "sha256": "b23b6c6df3b9c3443974ac6f05c6a00d016cb8306df171e7560e085ee8b5735d",
+  "fields": [
+    {
+      "id": "observatory-25-r01c01",
+      "box": [
+        195,
+        2038,
+        278,
+        2065
+      ],
+      "label": "1 Jan · Max"
+    },
+    {
+      "id": "observatory-25-r01c02",
+      "box": [
+        308,
+        2032,
+        386,
+        2063
+      ],
+      "label": "1 Jan · Min"
+    },
+    {
+      "id": "observatory-25-r01c03",
+      "box": [
+        419,
+        2039,
+        500,
+        2065
+      ],
+      "label": "1 Feb · Max"
+    },
+    {
+      "id": "observatory-25-r01c04",
+      "box": [
+        531,
+        2033,
+        612,
+        2065
+      ],
+      "label": "1 Feb · Min"
+    },
+    {
+      "id": "observatory-25-r01c05",
+      "box": [
+        643,
+        2040,
+        725,
+        2066
+      ],
+      "label": "1 Mar · Max"
+    },
+    {
+      "id": "observatory-25-r01c06",
+      "box": [
+        755,
+        2034,
+        836,
+        2066
+      ],
+      "label": "1 Mar · Min"
+    },
+    {
+      "id": "observatory-25-r01c07",
+      "box": [
+        864,
+        2034,
+        944,
+        2066
+      ],
+      "label": "1 Apr · Max"
+    },
+    {
+      "id": "observatory-25-r01c08",
+      "box": [
+        974,
+        2035,
+        1053,
+        2060
+      ],
+      "label": "1 Apr · Min"
+    },
+    {
+      "id": "observatory-25-r01c09",
+      "box": [
+        1083,
+        2034,
+        1163,
+        2067
+      ],
+      "label": "1 May · Max"
+    },
+    {
+      "id": "observatory-25-r01c10",
+      "box": [
+        1191,
+        2040,
+        1272,
+        2067
+      ],
+      "label": "1 May · Min"
+    },
+    {
+      "id": "observatory-25-r01c11",
+      "box": [
+        1302,
+        2035,
+        1383,
+        2066
+      ],
+      "label": "1 Jun · Max"
+    },
+    {
+      "id": "observatory-25-r01c12",
+      "box": [
+        1412,
+        2040,
+        1493,
+        2067
+      ],
+      "label": "1 Jun · Min"
+    },
+    {
+      "id": "observatory-25-r02c01",
+      "box": [
+        195,
+        2066,
+        278,
+        2091
+      ],
+      "label": "2 Jan · Max"
+    },
+    {
+      "id": "observatory-25-r02c02",
+      "box": [
+        308,
+        2065,
+        389,
+        2099
+      ],
+      "label": "2 Jan · Min"
+    },
+    {
+      "id": "observatory-25-r02c03",
+      "box": [
+        418,
+        2072,
+        500,
+        2098
+      ],
+      "label": "2 Feb · Max"
+    },
+    {
+      "id": "observatory-25-r02c04",
+      "box": [
+        531,
+        2067,
+        612,
+        2099
+      ],
+      "label": "2 Feb · Min"
+    },
+    {
+      "id": "observatory-25-r02c05",
+      "box": [
+        642,
+        2073,
+        724,
+        2099
+      ],
+      "label": "2 Mar · Max"
+    },
+    {
+      "id": "observatory-25-r02c06",
+      "box": [
+        756,
+        2073,
+        836,
+        2100
+      ],
+      "label": "2 Mar · Min"
+    },
+    {
+      "id": "observatory-25-r02c07",
+      "box": [
+        864,
+        2068,
+        945,
+        2101
+      ],
+      "label": "2 Apr · Max"
+    },
+    {
+      "id": "observatory-25-r02c08",
+      "box": [
+        974,
+        2074,
+        1054,
+        2101
+      ],
+      "label": "2 Apr · Min"
+    },
+    {
+      "id": "observatory-25-r02c09",
+      "box": [
+        1083,
+        2074,
+        1162,
+        2100
+      ],
+      "label": "2 May · Max"
+    },
+    {
+      "id": "observatory-25-r02c10",
+      "box": [
+        1192,
+        2067,
+        1272,
+        2093
+      ],
+      "label": "2 May · Min"
+    },
+    {
+      "id": "observatory-25-r02c11",
+      "box": [
+        1302,
+        2074,
+        1383,
+        2100
+      ],
+      "label": "2 Jun · Max"
+    },
+    {
+      "id": "observatory-25-r02c12",
+      "box": [
+        1412,
+        2068,
+        1493,
+        2093
+      ],
+      "label": "2 Jun · Min"
+    },
+    {
+      "id": "observatory-25-r03c01",
+      "box": [
+        195,
+        2099,
+        276,
+        2131
+      ],
+      "label": "3 Jan · Max"
+    },
+    {
+      "id": "observatory-25-r03c02",
+      "box": [
+        307,
+        2100,
+        389,
+        2124
+      ],
+      "label": "3 Jan · Min"
+    },
+    {
+      "id": "observatory-25-r03c03",
+      "box": [
+        419,
+        2106,
+        500,
+        2132
+      ],
+      "label": "3 Feb · Max"
+    },
+    {
+      "id": "observatory-25-r03c04",
+      "box": [
+        531,
+        2100,
+        613,
+        2132
+      ],
+      "label": "3 Feb · Min"
+    },
+    {
+      "id": "observatory-25-r03c05",
+      "box": [
+        642,
+        2106,
+        725,
+        2132
+      ],
+      "label": "3 Mar · Max"
+    },
+    {
+      "id": "observatory-25-r03c06",
+      "box": [
+        756,
+        2107,
+        836,
+        2132
+      ],
+      "label": "3 Mar · Min"
+    },
+    {
+      "id": "observatory-25-r03c07",
+      "box": [
+        865,
+        2108,
+        944,
+        2134
+      ],
+      "label": "3 Apr · Max"
+    },
+    {
+      "id": "observatory-25-r03c08",
+      "box": [
+        975,
+        2107,
+        1054,
+        2133
+      ],
+      "label": "3 Apr · Min"
+    },
+    {
+      "id": "observatory-25-r03c09",
+      "box": [
+        1083,
+        2100,
+        1163,
+        2132
+      ],
+      "label": "3 May · Max"
+    },
+    {
+      "id": "observatory-25-r03c10",
+      "box": [
+        1192,
+        2107,
+        1273,
+        2133
+      ],
+      "label": "3 May · Min"
+    },
+    {
+      "id": "observatory-25-r03c11",
+      "box": [
+        1302,
+        2102,
+        1383,
+        2134
+      ],
+      "label": "3 Jun · Max"
+    },
+    {
+      "id": "observatory-25-r03c12",
+      "box": [
+        1412,
+        2107,
+        1491,
+        2132
+      ],
+      "label": "3 Jun · Min"
+    },
+    {
+      "id": "observatory-25-r04c01",
+      "box": [
+        195,
+        2138,
+        277,
+        2165
+      ],
+      "label": "4 Jan · Max"
+    },
+    {
+      "id": "observatory-25-r04c02",
+      "box": [
+        307,
+        2132,
+        388,
+        2158
+      ],
+      "label": "4 Jan · Min"
+    },
+    {
+      "id": "observatory-25-r04c03",
+      "box": [
+        418,
+        2139,
+        500,
+        2165
+      ],
+      "label": "4 Feb · Max"
+    },
+    {
+      "id": "observatory-25-r04c04",
+      "box": [
+        531,
+        2139,
+        613,
+        2166
+      ],
+      "label": "4 Feb · Min"
+    },
+    {
+      "id": "observatory-25-r04c05",
+      "box": [
+        642,
+        2140,
+        725,
+        2166
+      ],
+      "label": "4 Mar · Max"
+    },
+    {
+      "id": "observatory-25-r04c06",
+      "box": [
+        756,
+        2140,
+        836,
+        2167
+      ],
+      "label": "4 Mar · Min"
+    },
+    {
+      "id": "observatory-25-r04c07",
+      "box": [
+        864,
+        2141,
+        945,
+        2160
+      ],
+      "label": "4 Apr · Max"
+    },
+    {
+      "id": "observatory-25-r04c08",
+      "box": [
+        975,
+        2141,
+        1054,
+        2168
+      ],
+      "label": "4 Apr · Min"
+    },
+    {
+      "id": "observatory-25-r04c09",
+      "box": [
+        1083,
+        2135,
+        1163,
+        2165
+      ],
+      "label": "4 May · Max"
+    },
+    {
+      "id": "observatory-25-r04c10",
+      "box": [
+        1192,
+        2133,
+        1274,
+        2162
+      ],
+      "label": "4 May · Min"
+    },
+    {
+      "id": "observatory-25-r04c11",
+      "box": [
+        1302,
+        2135,
+        1383,
+        2167
+      ],
+      "label": "4 Jun · Max"
+    },
+    {
+      "id": "observatory-25-r04c12",
+      "box": [
+        1413,
+        2140,
+        1493,
+        2166
+      ],
+      "label": "4 Jun · Min"
+    },
+    {
+      "id": "observatory-25-r05c01",
+      "box": [
+        195,
+        2172,
+        275,
+        2197
+      ],
+      "label": "5 Jan · Max"
+    },
+    {
+      "id": "observatory-25-r05c02",
+      "box": [
+        307,
+        2166,
+        388,
+        2196
+      ],
+      "label": "5 Jan · Min"
+    },
+    {
+      "id": "observatory-25-r05c03",
+      "box": [
+        418,
+        2172,
+        501,
+        2197
+      ],
+      "label": "5 Feb · Max"
+    },
+    {
+      "id": "observatory-25-r05c04",
+      "box": [
+        530,
+        2173,
+        612,
+        2198
+      ],
+      "label": "5 Feb · Min"
+    },
+    {
+      "id": "observatory-25-r05c05",
+      "box": [
+        642,
+        2168,
+        726,
+        2193
+      ],
+      "label": "5 Mar · Max"
+    },
+    {
+      "id": "observatory-25-r05c06",
+      "box": [
+        756,
+        2167,
+        836,
+        2200
+      ],
+      "label": "5 Mar · Min"
+    },
+    {
+      "id": "observatory-25-r05c07",
+      "box": [
+        865,
+        2169,
+        945,
+        2201
+      ],
+      "label": "5 Apr · Max"
+    },
+    {
+      "id": "observatory-25-r05c08",
+      "box": [
+        974,
+        2174,
+        1054,
+        2194
+      ],
+      "label": "5 Apr · Min"
+    },
+    {
+      "id": "observatory-25-r05c09",
+      "box": [
+        1083,
+        2174,
+        1163,
+        2201
+      ],
+      "label": "5 May · Max"
+    },
+    {
+      "id": "observatory-25-r05c10",
+      "box": [
+        1192,
+        2167,
+        1272,
+        2200
+      ],
+      "label": "5 May · Min"
+    },
+    {
+      "id": "observatory-25-r05c11",
+      "box": [
+        1302,
+        2174,
+        1382,
+        2200
+      ],
+      "label": "5 Jun · Max"
+    },
+    {
+      "id": "observatory-25-r05c12",
+      "box": [
+        1413,
+        2173,
+        1492,
+        2199
+      ],
+      "label": "5 Jun · Min"
+    },
+    {
+      "id": "observatory-25-r06c01",
+      "box": [
+        195,
+        2232,
+        277,
+        2262
+      ],
+      "label": "6 Jan · Max"
+    },
+    {
+      "id": "observatory-25-r06c02",
+      "box": [
+        307,
+        2238,
+        387,
+        2264
+      ],
+      "label": "6 Jan · Min"
+    },
+    {
+      "id": "observatory-25-r06c03",
+      "box": [
+        418,
+        2239,
+        500,
+        2264
+      ],
+      "label": "6 Feb · Max"
+    },
+    {
+      "id": "observatory-25-r06c04",
+      "box": [
+        530,
+        2239,
+        611,
+        2265
+      ],
+      "label": "6 Feb · Min"
+    },
+    {
+      "id": "observatory-25-r06c05",
+      "box": [
+        643,
+        2233,
+        725,
+        2266
+      ],
+      "label": "6 Mar · Max"
+    },
+    {
+      "id": "observatory-25-r06c06",
+      "box": [
+        756,
+        2234,
+        833,
+        2266
+      ],
+      "label": "6 Mar · Min"
+    },
+    {
+      "id": "observatory-25-r06c07",
+      "box": [
+        864,
+        2235,
+        945,
+        2267
+      ],
+      "label": "6 Apr · Max"
+    },
+    {
+      "id": "observatory-25-r06c08",
+      "box": [
+        974,
+        2235,
+        1053,
+        2261
+      ],
+      "label": "6 Apr · Min"
+    },
+    {
+      "id": "observatory-25-r06c09",
+      "box": [
+        1083,
+        2241,
+        1163,
+        2267
+      ],
+      "label": "6 May · Max"
+    },
+    {
+      "id": "observatory-25-r06c10",
+      "box": [
+        1192,
+        2241,
+        1273,
+        2267
+      ],
+      "label": "6 May · Min"
+    },
+    {
+      "id": "observatory-25-r06c12",
+      "box": [
+        1413,
+        2234,
+        1494,
+        2267
+      ],
+      "label": "6 Jun · Min"
+    },
+    {
+      "id": "observatory-25-r07c01",
+      "box": [
+        195,
+        2271,
+        276,
+        2297
+      ],
+      "label": "7 Jan · Max"
+    },
+    {
+      "id": "observatory-25-r07c02",
+      "box": [
+        308,
+        2266,
+        389,
+        2297
+      ],
+      "label": "7 Jan · Min"
+    },
+    {
+      "id": "observatory-25-r07c03",
+      "box": [
+        418,
+        2272,
+        498,
+        2299
+      ],
+      "label": "7 Feb · Max"
+    },
+    {
+      "id": "observatory-25-r07c04",
+      "box": [
+        531,
+        2266,
+        613,
+        2299
+      ],
+      "label": "7 Feb · Min"
+    },
+    {
+      "id": "observatory-25-r07c05",
+      "box": [
+        643,
+        2266,
+        725,
+        2299
+      ],
+      "label": "7 Mar · Max"
+    },
+    {
+      "id": "observatory-25-r07c06",
+      "box": [
+        756,
+        2267,
+        835,
+        2299
+      ],
+      "label": "7 Mar · Min"
+    },
+    {
+      "id": "observatory-25-r07c07",
+      "box": [
+        865,
+        2268,
+        944,
+        2300
+      ],
+      "label": "7 Apr · Max"
+    },
+    {
+      "id": "observatory-25-r07c08",
+      "box": [
+        975,
+        2274,
+        1053,
+        2300
+      ],
+      "label": "7 Apr · Min"
+    },
+    {
+      "id": "observatory-25-r07c09",
+      "box": [
+        1083,
+        2268,
+        1163,
+        2294
+      ],
+      "label": "7 May · Max"
+    },
+    {
+      "id": "observatory-25-r07c10",
+      "box": [
+        1192,
+        2274,
+        1274,
+        2300
+      ],
+      "label": "7 May · Min"
+    },
+    {
+      "id": "observatory-25-r07c11",
+      "box": [
+        1302,
+        2274,
+        1383,
+        2300
+      ],
+      "label": "7 Jun · Max"
+    },
+    {
+      "id": "observatory-25-r07c12",
+      "box": [
+        1413,
+        2274,
+        1494,
+        2300
+      ],
+      "label": "7 Jun · Min"
+    },
+    {
+      "id": "observatory-25-r08c01",
+      "box": [
+        196,
+        2298,
+        278,
+        2329
+      ],
+      "label": "8 Jan · Max"
+    },
+    {
+      "id": "observatory-25-r08c02",
+      "box": [
+        308,
+        2298,
+        389,
+        2330
+      ],
+      "label": "8 Jan · Min"
+    },
+    {
+      "id": "observatory-25-r08c03",
+      "box": [
+        418,
+        2305,
+        500,
+        2332
+      ],
+      "label": "8 Feb · Max"
+    },
+    {
+      "id": "observatory-25-r08c04",
+      "box": [
+        531,
+        2300,
+        613,
+        2330
+      ],
+      "label": "8 Feb · Min"
+    },
+    {
+      "id": "observatory-25-r08c05",
+      "box": [
+        643,
+        2300,
+        725,
+        2330
+      ],
+      "label": "8 Mar · Max"
+    },
+    {
+      "id": "observatory-25-r08c06",
+      "box": [
+        756,
+        2299,
+        837,
+        2327
+      ],
+      "label": "8 Mar · Min"
+    },
+    {
+      "id": "observatory-25-r08c07",
+      "box": [
+        865,
+        2307,
+        944,
+        2333
+      ],
+      "label": "8 Apr · Max"
+    },
+    {
+      "id": "observatory-25-r08c08",
+      "box": [
+        974,
+        2307,
+        1054,
+        2333
+      ],
+      "label": "8 Apr · Min"
+    },
+    {
+      "id": "observatory-25-r08c09",
+      "box": [
+        1083,
+        2307,
+        1161,
+        2333
+      ],
+      "label": "8 May · Max"
+    },
+    {
+      "id": "observatory-25-r08c10",
+      "box": [
+        1192,
+        2301,
+        1273,
+        2334
+      ],
+      "label": "8 May · Min"
+    },
+    {
+      "id": "observatory-25-r08c11",
+      "box": [
+        1302,
+        2307,
+        1382,
+        2334
+      ],
+      "label": "8 Jun · Max"
+    },
+    {
+      "id": "observatory-25-r08c12",
+      "box": [
+        1413,
+        2307,
+        1495,
+        2327
+      ],
+      "label": "8 Jun · Min"
+    },
+    {
+      "id": "observatory-25-r09c01",
+      "box": [
+        196,
+        2337,
+        278,
+        2362
+      ],
+      "label": "9 Jan · Max"
+    },
+    {
+      "id": "observatory-25-r09c02",
+      "box": [
+        308,
+        2331,
+        389,
+        2365
+      ],
+      "label": "9 Jan · Min"
+    },
+    {
+      "id": "observatory-25-r09c03",
+      "box": [
+        418,
+        2338,
+        501,
+        2364
+      ],
+      "label": "9 Feb · Max"
+    },
+    {
+      "id": "observatory-25-r09c04",
+      "box": [
+        531,
+        2339,
+        613,
+        2365
+      ],
+      "label": "9 Feb · Min"
+    },
+    {
+      "id": "observatory-25-r09c05",
+      "box": [
+        642,
+        2339,
+        725,
+        2366
+      ],
+      "label": "9 Mar · Max"
+    },
+    {
+      "id": "observatory-25-r09c06",
+      "box": [
+        756,
+        2333,
+        836,
+        2363
+      ],
+      "label": "9 Mar · Min"
+    },
+    {
+      "id": "observatory-25-r09c07",
+      "box": [
+        864,
+        2340,
+        946,
+        2366
+      ],
+      "label": "9 Apr · Max"
+    },
+    {
+      "id": "observatory-25-r09c08",
+      "box": [
+        974,
+        2341,
+        1055,
+        2360
+      ],
+      "label": "9 Apr · Min"
+    },
+    {
+      "id": "observatory-25-r09c09",
+      "box": [
+        1084,
+        2334,
+        1165,
+        2363
+      ],
+      "label": "9 May · Max"
+    },
+    {
+      "id": "observatory-25-r09c10",
+      "box": [
+        1192,
+        2340,
+        1274,
+        2366
+      ],
+      "label": "9 May · Min"
+    },
+    {
+      "id": "observatory-25-r09c11",
+      "box": [
+        1302,
+        2341,
+        1383,
+        2367
+      ],
+      "label": "9 Jun · Max"
+    },
+    {
+      "id": "observatory-25-r09c12",
+      "box": [
+        1413,
+        2340,
+        1494,
+        2367
+      ],
+      "label": "9 Jun · Min"
+    },
+    {
+      "id": "observatory-25-r10c01",
+      "box": [
+        196,
+        2370,
+        278,
+        2397
+      ],
+      "label": "10 Jan · Max"
+    },
+    {
+      "id": "observatory-25-r10c02",
+      "box": [
+        308,
+        2371,
+        389,
+        2395
+      ],
+      "label": "10 Jan · Min"
+    },
+    {
+      "id": "observatory-25-r10c03",
+      "box": [
+        419,
+        2364,
+        502,
+        2393
+      ],
+      "label": "10 Feb · Max"
+    },
+    {
+      "id": "observatory-25-r10c05",
+      "box": [
+        642,
+        2367,
+        725,
+        2391
+      ],
+      "label": "10 Mar · Max"
+    },
+    {
+      "id": "observatory-25-r10c06",
+      "box": [
+        755,
+        2373,
+        836,
+        2399
+      ],
+      "label": "10 Mar · Min"
+    },
+    {
+      "id": "observatory-25-r10c07",
+      "box": [
+        864,
+        2373,
+        946,
+        2393
+      ],
+      "label": "10 Apr · Max"
+    },
+    {
+      "id": "observatory-25-r10c08",
+      "box": [
+        974,
+        2368,
+        1054,
+        2393
+      ],
+      "label": "10 Apr · Min"
+    },
+    {
+      "id": "observatory-25-r10c09",
+      "box": [
+        1083,
+        2374,
+        1163,
+        2399
+      ],
+      "label": "10 May · Max"
+    },
+    {
+      "id": "observatory-25-r10c10",
+      "box": [
+        1192,
+        2367,
+        1273,
+        2399
+      ],
+      "label": "10 May · Min"
+    },
+    {
+      "id": "observatory-25-r10c11",
+      "box": [
+        1303,
+        2374,
+        1384,
+        2394
+      ],
+      "label": "10 Jun · Max"
+    },
+    {
+      "id": "observatory-25-r10c12",
+      "box": [
+        1413,
+        2368,
+        1495,
+        2400
+      ],
+      "label": "10 Jun · Min"
+    },
+    {
+      "id": "observatory-25-r11c01",
+      "box": [
+        196,
+        2436,
+        275,
+        2462
+      ],
+      "label": "11 Jan · Max"
+    },
+    {
+      "id": "observatory-25-r11c02",
+      "box": [
+        308,
+        2436,
+        389,
+        2463
+      ],
+      "label": "11 Jan · Min"
+    },
+    {
+      "id": "observatory-25-r11c03",
+      "box": [
+        418,
+        2437,
+        500,
+        2465
+      ],
+      "label": "11 Feb · Max"
+    },
+    {
+      "id": "observatory-25-r11c04",
+      "box": [
+        531,
+        2438,
+        613,
+        2458
+      ],
+      "label": "11 Feb · Min"
+    },
+    {
+      "id": "observatory-25-r11c05",
+      "box": [
+        643,
+        2439,
+        725,
+        2465
+      ],
+      "label": "11 Mar · Max"
+    },
+    {
+      "id": "observatory-25-r11c06",
+      "box": [
+        755,
+        2432,
+        836,
+        2458
+      ],
+      "label": "11 Mar · Min"
+    },
+    {
+      "id": "observatory-25-r11c07",
+      "box": [
+        865,
+        2439,
+        946,
+        2464
+      ],
+      "label": "11 Apr · Max"
+    },
+    {
+      "id": "observatory-25-r11c08",
+      "box": [
+        975,
+        2435,
+        1055,
+        2465
+      ],
+      "label": "11 Apr · Min"
+    },
+    {
+      "id": "observatory-25-r11c09",
+      "box": [
+        1084,
+        2434,
+        1163,
+        2467
+      ],
+      "label": "11 May · Max"
+    },
+    {
+      "id": "observatory-25-r11c10",
+      "box": [
+        1192,
+        2435,
+        1274,
+        2459
+      ],
+      "label": "11 May · Min"
+    },
+    {
+      "id": "observatory-25-r11c11",
+      "box": [
+        1303,
+        2441,
+        1385,
+        2468
+      ],
+      "label": "11 Jun · Max"
+    },
+    {
+      "id": "observatory-25-r11c12",
+      "box": [
+        1413,
+        2440,
+        1495,
+        2460
+      ],
+      "label": "11 Jun · Min"
+    },
+    {
+      "id": "observatory-25-r12c01",
+      "box": [
+        195,
+        2464,
+        278,
+        2494
+      ],
+      "label": "12 Jan · Max"
+    },
+    {
+      "id": "observatory-25-r12c02",
+      "box": [
+        307,
+        2470,
+        389,
+        2489
+      ],
+      "label": "12 Jan · Min"
+    },
+    {
+      "id": "observatory-25-r12c03",
+      "box": [
+        418,
+        2470,
+        501,
+        2490
+      ],
+      "label": "12 Feb · Max"
+    },
+    {
+      "id": "observatory-25-r12c04",
+      "box": [
+        531,
+        2466,
+        614,
+        2491
+      ],
+      "label": "12 Feb · Min"
+    },
+    {
+      "id": "observatory-25-r12c05",
+      "box": [
+        644,
+        2465,
+        727,
+        2494
+      ],
+      "label": "12 Mar · Max"
+    },
+    {
+      "id": "observatory-25-r12c06",
+      "box": [
+        755,
+        2472,
+        836,
+        2492
+      ],
+      "label": "12 Mar · Min"
+    },
+    {
+      "id": "observatory-25-r12c07",
+      "box": [
+        866,
+        2467,
+        946,
+        2497
+      ],
+      "label": "12 Apr · Max"
+    },
+    {
+      "id": "observatory-25-r12c08",
+      "box": [
+        975,
+        2467,
+        1055,
+        2499
+      ],
+      "label": "12 Apr · Min"
+    },
+    {
+      "id": "observatory-25-r12c09",
+      "box": [
+        1083,
+        2474,
+        1163,
+        2500
+      ],
+      "label": "12 May · Max"
+    },
+    {
+      "id": "observatory-25-r12c10",
+      "box": [
+        1192,
+        2474,
+        1274,
+        2500
+      ],
+      "label": "12 May · Min"
+    },
+    {
+      "id": "observatory-25-r12c11",
+      "box": [
+        1303,
+        2469,
+        1383,
+        2501
+      ],
+      "label": "12 Jun · Max"
+    },
+    {
+      "id": "observatory-25-r12c12",
+      "box": [
+        1413,
+        2474,
+        1494,
+        2500
+      ],
+      "label": "12 Jun · Min"
+    },
+    {
+      "id": "observatory-25-r13c01",
+      "box": [
+        196,
+        2502,
+        278,
+        2522
+      ],
+      "label": "13 Jan · Max"
+    },
+    {
+      "id": "observatory-25-r13c02",
+      "box": [
+        308,
+        2503,
+        388,
+        2529
+      ],
+      "label": "13 Jan · Min"
+    },
+    {
+      "id": "observatory-25-r13c03",
+      "box": [
+        418,
+        2499,
+        501,
+        2531
+      ],
+      "label": "13 Feb · Max"
+    },
+    {
+      "id": "observatory-25-r13c04",
+      "box": [
+        531,
+        2505,
+        613,
+        2532
+      ],
+      "label": "13 Feb · Min"
+    },
+    {
+      "id": "observatory-25-r13c05",
+      "box": [
+        643,
+        2505,
+        725,
+        2531
+      ],
+      "label": "13 Mar · Max"
+    },
+    {
+      "id": "observatory-25-r13c06",
+      "box": [
+        755,
+        2499,
+        836,
+        2525
+      ],
+      "label": "13 Mar · Min"
+    },
+    {
+      "id": "observatory-25-r13c07",
+      "box": [
+        866,
+        2499,
+        945,
+        2532
+      ],
+      "label": "13 Apr · Max"
+    },
+    {
+      "id": "observatory-25-r13c08",
+      "box": [
+        975,
+        2499,
+        1056,
+        2528
+      ],
+      "label": "13 Apr · Min"
+    },
+    {
+      "id": "observatory-25-r13c09",
+      "box": [
+        1083,
+        2507,
+        1164,
+        2534
+      ],
+      "label": "13 May · Max"
+    },
+    {
+      "id": "observatory-25-r13c10",
+      "box": [
+        1192,
+        2507,
+        1274,
+        2527
+      ],
+      "label": "13 May · Min"
+    },
+    {
+      "id": "observatory-25-r13c11",
+      "box": [
+        1304,
+        2501,
+        1385,
+        2530
+      ],
+      "label": "13 Jun · Max"
+    },
+    {
+      "id": "observatory-25-r13c12",
+      "box": [
+        1413,
+        2507,
+        1495,
+        2526
+      ],
+      "label": "13 Jun · Min"
+    },
+    {
+      "id": "observatory-25-r14c01",
+      "box": [
+        196,
+        2529,
+        277,
+        2562
+      ],
+      "label": "14 Jan · Max"
+    },
+    {
+      "id": "observatory-25-r14c02",
+      "box": [
+        307,
+        2530,
+        389,
+        2556
+      ],
+      "label": "14 Jan · Min"
+    },
+    {
+      "id": "observatory-25-r14c03",
+      "box": [
+        418,
+        2537,
+        500,
+        2564
+      ],
+      "label": "14 Feb · Max"
+    },
+    {
+      "id": "observatory-25-r14c04",
+      "box": [
+        531,
+        2539,
+        613,
+        2566
+      ],
+      "label": "14 Feb · Min"
+    },
+    {
+      "id": "observatory-25-r14c05",
+      "box": [
+        642,
+        2533,
+        725,
+        2564
+      ],
+      "label": "14 Mar · Max"
+    },
+    {
+      "id": "observatory-25-r14c06",
+      "box": [
+        755,
+        2539,
+        834,
+        2565
+      ],
+      "label": "14 Mar · Min"
+    },
+    {
+      "id": "observatory-25-r14c07",
+      "box": [
+        865,
+        2540,
+        946,
+        2566
+      ],
+      "label": "14 Apr · Max"
+    },
+    {
+      "id": "observatory-25-r14c08",
+      "box": [
+        975,
+        2533,
+        1055,
+        2567
+      ],
+      "label": "14 Apr · Min"
+    },
+    {
+      "id": "observatory-25-r14c09",
+      "box": [
+        1083,
+        2540,
+        1164,
+        2560
+      ],
+      "label": "14 May · Max"
+    },
+    {
+      "id": "observatory-25-r14c10",
+      "box": [
+        1192,
+        2541,
+        1274,
+        2567
+      ],
+      "label": "14 May · Min"
+    },
+    {
+      "id": "observatory-25-r14c11",
+      "box": [
+        1302,
+        2541,
+        1383,
+        2561
+      ],
+      "label": "14 Jun · Max"
+    },
+    {
+      "id": "observatory-25-r14c12",
+      "box": [
+        1413,
+        2541,
+        1494,
+        2567
+      ],
+      "label": "14 Jun · Min"
+    },
+    {
+      "id": "observatory-25-r15c01",
+      "box": [
+        195,
+        2569,
+        278,
+        2596
+      ],
+      "label": "15 Jan · Max"
+    },
+    {
+      "id": "observatory-25-r15c02",
+      "box": [
+        308,
+        2563,
+        389,
+        2597
+      ],
+      "label": "15 Jan · Min"
+    },
+    {
+      "id": "observatory-25-r15c03",
+      "box": [
+        418,
+        2571,
+        501,
+        2599
+      ],
+      "label": "15 Feb · Max"
+    },
+    {
+      "id": "observatory-25-r15c04",
+      "box": [
+        531,
+        2566,
+        613,
+        2592
+      ],
+      "label": "15 Feb · Min"
+    },
+    {
+      "id": "observatory-25-r15c05",
+      "box": [
+        643,
+        2573,
+        725,
+        2599
+      ],
+      "label": "15 Mar · Max"
+    },
+    {
+      "id": "observatory-25-r15c06",
+      "box": [
+        756,
+        2572,
+        836,
+        2599
+      ],
+      "label": "15 Mar · Min"
+    },
+    {
+      "id": "observatory-25-r15c07",
+      "box": [
+        866,
+        2573,
+        945,
+        2600
+      ],
+      "label": "15 Apr · Max"
+    },
+    {
+      "id": "observatory-25-r15c08",
+      "box": [
+        975,
+        2567,
+        1055,
+        2600
+      ],
+      "label": "15 Apr · Min"
+    },
+    {
+      "id": "observatory-25-r15c09",
+      "box": [
+        1083,
+        2573,
+        1163,
+        2600
+      ],
+      "label": "15 May · Max"
+    },
+    {
+      "id": "observatory-25-r15c10",
+      "box": [
+        1192,
+        2574,
+        1272,
+        2600
+      ],
+      "label": "15 May · Min"
+    },
+    {
+      "id": "observatory-25-r15c11",
+      "box": [
+        1302,
+        2570,
+        1385,
+        2600
+      ],
+      "label": "15 Jun · Max"
+    },
+    {
+      "id": "observatory-25-r15c12",
+      "box": [
+        1413,
+        2574,
+        1494,
+        2600
+      ],
+      "label": "15 Jun · Min"
+    }
+  ],
+  "engines": [
+    {
+      "name": "PP-OCRv6",
+      "version": "PP-OCRv6 small (RapidAI v3.10.0), ONNX Runtime 1.29.0",
+      "predictions": {
+        "observatory-25-r01c01": {
+          "text": "003.7",
+          "score": 0.90006,
+          "glyph_scores": [
+            0.97915,
+            0.98688,
+            0.99984,
+            0.5345,
+            0.99995
+          ]
+        },
+        "observatory-25-r01c02": {
+          "text": "989·1",
+          "score": 0.95893,
+          "glyph_scores": [
+            0.99984,
+            0.99998,
+            0.99931,
+            0.83483,
+            0.9607
+          ]
+        },
+        "observatory-25-r01c03": {
+          "text": "001·5",
+          "score": 0.93433,
+          "glyph_scores": [
+            0.97469,
+            0.98436,
+            0.96431,
+            0.74837,
+            0.99994
+          ]
+        },
+        "observatory-25-r01c04": {
+          "text": "993·8",
+          "score": 0.9824,
+          "glyph_scores": [
+            0.99999,
+            0.99999,
+            0.99999,
+            0.91203,
+            0.99999
+          ]
+        },
+        "observatory-25-r01c05": {
+          "text": "994.7",
+          "score": 0.91223,
+          "glyph_scores": [
+            0.99988,
+            0.99994,
+            0.99998,
+            0.56138,
+            0.99999
+          ]
+        },
+        "observatory-25-r01c06": {
+          "text": "985·6",
+          "score": 0.96495,
+          "glyph_scores": [
+            0.99998,
+            0.99988,
+            0.99998,
+            0.82511,
+            0.9998
+          ]
+        },
+        "observatory-25-r01c07": {
+          "text": "008.3",
+          "score": 0.90712,
+          "glyph_scores": [
+            0.99839,
+            0.99194,
+            0.99996,
+            0.54531,
+            0.99999
+          ]
+        },
+        "observatory-25-r01c08": {
+          "text": "006.2",
+          "score": 0.93269,
+          "glyph_scores": [
+            0.9946,
+            0.97511,
+            0.99644,
+            0.69734,
+            0.99994
+          ]
+        },
+        "observatory-25-r01c09": {
+          "text": "008.7",
+          "score": 0.94913,
+          "glyph_scores": [
+            0.99791,
+            0.99437,
+            0.99995,
+            0.75345,
+            0.99997
+          ]
+        },
+        "observatory-25-r01c10": {
+          "text": "004·3",
+          "score": 0.9492,
+          "glyph_scores": [
+            0.99478,
+            0.99473,
+            0.99995,
+            0.7566,
+            0.99996
+          ]
+        },
+        "observatory-25-r01c11": {
+          "text": "016·3",
+          "score": 0.94212,
+          "glyph_scores": [
+            0.99438,
+            0.99719,
+            0.99928,
+            0.71976,
+            0.99998
+          ]
+        },
+        "observatory-25-r01c12": {
+          "text": "014.2",
+          "score": 0.85257,
+          "glyph_scores": [
+            0.99472,
+            0.89728,
+            0.99996,
+            0.37098,
+            0.9999
+          ]
+        },
+        "observatory-25-r02c01": {
+          "text": "002·6",
+          "score": 0.94755,
+          "glyph_scores": [
+            0.99617,
+            0.99796,
+            0.99987,
+            0.74617,
+            0.99757
+          ]
+        },
+        "observatory-25-r02c02": {
+          "text": "987.9",
+          "score": 0.94809,
+          "glyph_scores": [
+            0.99998,
+            0.99998,
+            1.0,
+            0.7405,
+            0.99999
+          ]
+        },
+        "observatory-25-r02c03": {
+          "text": "001·3",
+          "score": 0.94946,
+          "glyph_scores": [
+            0.93731,
+            0.95394,
+            0.89954,
+            0.95659,
+            0.99994
+          ]
+        },
+        "observatory-25-r02c04": {
+          "text": "984.4",
+          "score": 0.94778,
+          "glyph_scores": [
+            0.99991,
+            0.99992,
+            0.99998,
+            0.7391,
+            0.99999
+          ]
+        },
+        "observatory-25-r02c05": {
+          "text": "010·5",
+          "score": 0.93747,
+          "glyph_scores": [
+            0.99077,
+            0.9554,
+            0.99178,
+            0.74945,
+            0.99997
+          ]
+        },
+        "observatory-25-r02c06": {
+          "text": "994.7",
+          "score": 0.87334,
+          "glyph_scores": [
+            0.99999,
+            0.99999,
+            0.99999,
+            0.36674,
+            0.99998
+          ]
+        },
+        "observatory-25-r02c07": {
+          "text": "006.7",
+          "score": 0.89547,
+          "glyph_scores": [
+            0.9873,
+            0.95597,
+            0.99071,
+            0.5435,
+            0.99987
+          ]
+        },
+        "observatory-25-r02c08": {
+          "text": "999·7",
+          "score": 0.89216,
+          "glyph_scores": [
+            0.99989,
+            0.99994,
+            0.99993,
+            0.46108,
+            0.99998
+          ]
+        },
+        "observatory-25-r02c09": {
+          "text": "004·3",
+          "score": 0.95845,
+          "glyph_scores": [
+            0.99821,
+            0.99593,
+            0.99997,
+            0.79816,
+            0.99998
+          ]
+        },
+        "observatory-25-r02c10": {
+          "text": "001·8",
+          "score": 0.83116,
+          "glyph_scores": [
+            0.89951,
+            0.85934,
+            0.50304,
+            0.89394,
+            0.99997
+          ]
+        },
+        "observatory-25-r02c11": {
+          "text": "014·4",
+          "score": 0.91411,
+          "glyph_scores": [
+            0.99652,
+            0.99899,
+            0.99998,
+            0.57507,
+            0.99998
+          ]
+        },
+        "observatory-25-r02c12": {
+          "text": "006.2",
+          "score": 0.93054,
+          "glyph_scores": [
+            0.99628,
+            0.99526,
+            0.98891,
+            0.67239,
+            0.99985
+          ]
+        },
+        "observatory-25-r03c01": {
+          "text": "008.3",
+          "score": 0.90516,
+          "glyph_scores": [
+            0.98315,
+            0.97069,
+            0.99993,
+            0.57205,
+            0.99999
+          ]
+        },
+        "observatory-25-r03c02": {
+          "text": "001.6",
+          "score": 0.89681,
+          "glyph_scores": [
+            0.98254,
+            0.99151,
+            0.92227,
+            0.58882,
+            0.99893
+          ]
+        },
+        "observatory-25-r03c03": {
+          "text": "997·0",
+          "score": 0.93452,
+          "glyph_scores": [
+            0.99998,
+            0.99998,
+            0.99999,
+            0.67576,
+            0.99691
+          ]
+        },
+        "observatory-25-r03c04": {
+          "text": "983·6",
+          "score": 0.97979,
+          "glyph_scores": [
+            0.99993,
+            0.9998,
+            0.99998,
+            0.8994,
+            0.99983
+          ]
+        },
+        "observatory-25-r03c05": {
+          "text": "009·0",
+          "score": 0.9708,
+          "glyph_scores": [
+            0.98046,
+            0.99214,
+            0.99504,
+            0.90118,
+            0.98519
+          ]
+        },
+        "observatory-25-r03c06": {
+          "text": "999.9",
+          "score": 0.90242,
+          "glyph_scores": [
+            0.99999,
+            0.99999,
+            0.99999,
+            0.51216,
+            0.99998
+          ]
+        },
+        "observatory-25-r03c07": {
+          "text": "999·7",
+          "score": 0.96621,
+          "glyph_scores": [
+            0.99999,
+            0.99999,
+            0.99998,
+            0.83112,
+            0.99999
+          ]
+        },
+        "observatory-25-r03c08": {
+          "text": "992·3",
+          "score": 0.96412,
+          "glyph_scores": [
+            0.99999,
+            0.99997,
+            0.99974,
+            0.82092,
+            0.99999
+          ]
+        },
+        "observatory-25-r03c09": {
+          "text": "003·8",
+          "score": 0.95944,
+          "glyph_scores": [
+            0.99942,
+            0.99948,
+            0.99989,
+            0.79841,
+            0.99999
+          ]
+        },
+        "observatory-25-r03c10": {
+          "text": "994·9",
+          "score": 0.90733,
+          "glyph_scores": [
+            0.99998,
+            0.99998,
+            0.99998,
+            0.53671,
+            0.99999
+          ]
+        },
+        "observatory-25-r03c11": {
+          "text": "016·4",
+          "score": 0.92589,
+          "glyph_scores": [
+            0.99881,
+            0.99932,
+            0.99679,
+            0.63455,
+            0.99998
+          ]
+        },
+        "observatory-25-r03c12": {
+          "text": "009·1",
+          "score": 0.91686,
+          "glyph_scores": [
+            0.9699,
+            0.97973,
+            0.99936,
+            0.81497,
+            0.82033
+          ]
+        },
+        "observatory-25-r04c01": {
+          "text": "013.7",
+          "score": 0.92711,
+          "glyph_scores": [
+            0.99016,
+            0.99754,
+            0.99997,
+            0.64788,
+            0.99998
+          ]
+        },
+        "observatory-25-r04c02": {
+          "text": "008.2",
+          "score": 0.91388,
+          "glyph_scores": [
+            0.98866,
+            0.9783,
+            0.99998,
+            0.60272,
+            0.99973
+          ]
+        },
+        "observatory-25-r04c03": {
+          "text": "011·3",
+          "score": 0.94419,
+          "glyph_scores": [
+            0.94005,
+            0.96203,
+            0.91692,
+            0.90196,
+            0.99997
+          ]
+        },
+        "observatory-25-r04c04": {
+          "text": "997.0",
+          "score": 0.8925,
+          "glyph_scores": [
+            0.99998,
+            0.99999,
+            0.99999,
+            0.46331,
+            0.99922
+          ]
+        },
+        "observatory-25-r04c05": {
+          "text": "002·4",
+          "score": 0.9746,
+          "glyph_scores": [
+            0.99645,
+            0.9971,
+            0.99992,
+            0.87963,
+            0.99991
+          ]
+        },
+        "observatory-25-r04c06": {
+          "text": "997.7",
+          "score": 0.95139,
+          "glyph_scores": [
+            0.99998,
+            0.99998,
+            1.0,
+            0.75699,
+            0.99999
+          ]
+        },
+        "observatory-25-r04c07": {
+          "text": "000·2",
+          "score": 0.90567,
+          "glyph_scores": [
+            0.99183,
+            0.99405,
+            0.99397,
+            0.55061,
+            0.99789
+          ]
+        },
+        "observatory-25-r04c08": {
+          "text": "992·7",
+          "score": 0.93799,
+          "glyph_scores": [
+            0.99999,
+            0.99998,
+            0.99981,
+            0.69016,
+            1.0
+          ]
+        },
+        "observatory-25-r04c09": {
+          "text": "996.6",
+          "score": 0.92033,
+          "glyph_scores": [
+            0.99997,
+            0.99989,
+            0.99951,
+            0.60264,
+            0.99965
+          ]
+        },
+        "observatory-25-r04c10": {
+          "text": "988.4",
+          "score": 0.95859,
+          "glyph_scores": [
+            0.99891,
+            0.99999,
+            0.99999,
+            0.79408,
+            0.99999
+          ]
+        },
+        "observatory-25-r04c11": {
+          "text": "016.3",
+          "score": 0.89939,
+          "glyph_scores": [
+            0.99739,
+            0.9985,
+            0.99853,
+            0.50254,
+            0.99999
+          ]
+        },
+        "observatory-25-r04c12": {
+          "text": "012·5",
+          "score": 0.89992,
+          "glyph_scores": [
+            0.99762,
+            0.99065,
+            0.99996,
+            0.51137,
+            0.99998
+          ]
+        },
+        "observatory-25-r05c01": {
+          "text": "015·1",
+          "score": 0.93852,
+          "glyph_scores": [
+            0.97599,
+            0.99634,
+            0.99995,
+            0.85053,
+            0.86978
+          ]
+        },
+        "observatory-25-r05c02": {
+          "text": "009·8",
+          "score": 0.96721,
+          "glyph_scores": [
+            0.99665,
+            0.99688,
+            0.99928,
+            0.84327,
+            0.99999
+          ]
+        },
+        "observatory-25-r05c03": {
+          "text": "019·0",
+          "score": 0.87781,
+          "glyph_scores": [
+            0.99241,
+            0.99071,
+            0.99982,
+            0.41353,
+            0.99256
+          ]
+        },
+        "observatory-25-r05c04": {
+          "text": "011·3",
+          "score": 0.93719,
+          "glyph_scores": [
+            0.9477,
+            0.95916,
+            0.90369,
+            0.87545,
+            0.99996
+          ]
+        },
+        "observatory-25-r05c05": {
+          "text": "002·6",
+          "score": 0.94939,
+          "glyph_scores": [
+            0.99467,
+            0.99825,
+            0.99988,
+            0.75463,
+            0.99952
+          ]
+        },
+        "observatory-25-r05c06": {
+          "text": "984.4",
+          "score": 0.89635,
+          "glyph_scores": [
+            0.99994,
+            0.99998,
+            0.99999,
+            0.48186,
+            0.99999
+          ]
+        },
+        "observatory-25-r05c07": {
+          "text": "006.7",
+          "score": 0.88847,
+          "glyph_scores": [
+            0.97451,
+            0.95352,
+            0.9922,
+            0.52231,
+            0.99981
+          ]
+        },
+        "observatory-25-r05c08": {
+          "text": "000·2",
+          "score": 0.91645,
+          "glyph_scores": [
+            0.97326,
+            0.99641,
+            0.98932,
+            0.62355,
+            0.9997
+          ]
+        },
+        "observatory-25-r05c09": {
+          "text": "011'4",
+          "score": 0.88093,
+          "glyph_scores": [
+            0.98926,
+            0.98857,
+            0.95814,
+            0.46878,
+            0.99988
+          ]
+        },
+        "observatory-25-r05c10": {
+          "text": "988.5",
+          "score": 0.96038,
+          "glyph_scores": [
+            0.99993,
+            0.99997,
+            0.99998,
+            0.80204,
+            0.99999
+          ]
+        },
+        "observatory-25-r05c11": {
+          "text": "015.1",
+          "score": 0.92504,
+          "glyph_scores": [
+            0.99824,
+            0.9955,
+            0.99987,
+            0.65262,
+            0.97896
+          ]
+        },
+        "observatory-25-r05c12": {
+          "text": "013·1",
+          "score": 0.95058,
+          "glyph_scores": [
+            0.98595,
+            0.96908,
+            0.99991,
+            0.83881,
+            0.95913
+          ]
+        },
+        "observatory-25-r06c01": {
+          "text": "009·8",
+          "score": 0.91102,
+          "glyph_scores": [
+            0.98696,
+            0.99278,
+            0.99849,
+            0.5769,
+            0.99997
+          ]
+        },
+        "observatory-25-r06c02": {
+          "text": "001·5",
+          "score": 0.91513,
+          "glyph_scores": [
+            0.98429,
+            0.97904,
+            0.67585,
+            0.93653,
+            0.99995
+          ]
+        },
+        "observatory-25-r06c03": {
+          "text": "019·2",
+          "score": 0.92692,
+          "glyph_scores": [
+            0.99201,
+            0.99581,
+            0.99993,
+            0.64699,
+            0.99987
+          ]
+        },
+        "observatory-25-r06c04": {
+          "text": "017·1",
+          "score": 0.89952,
+          "glyph_scores": [
+            0.99794,
+            0.99383,
+            0.99993,
+            0.52002,
+            0.98588
+          ]
+        },
+        "observatory-25-r06c05": {
+          "text": "987.7",
+          "score": 0.97165,
+          "glyph_scores": [
+            0.99999,
+            0.9995,
+            1.0,
+            0.85877,
+            1.0
+          ]
+        },
+        "observatory-25-r06c06": {
+          "text": "984·1",
+          "score": 0.97907,
+          "glyph_scores": [
+            0.99993,
+            0.99996,
+            0.99998,
+            0.95522,
+            0.94025
+          ]
+        },
+        "observatory-25-r06c07": {
+          "text": "008·4",
+          "score": 0.90362,
+          "glyph_scores": [
+            0.98545,
+            0.96414,
+            0.99973,
+            0.5688,
+            0.99998
+          ]
+        },
+        "observatory-25-r06c08": {
+          "text": "006.2",
+          "score": 0.90174,
+          "glyph_scores": [
+            0.99595,
+            0.99114,
+            0.99882,
+            0.52302,
+            0.99978
+          ]
+        },
+        "observatory-25-r06c09": {
+          "text": "017.9",
+          "score": 0.93821,
+          "glyph_scores": [
+            0.99819,
+            0.99815,
+            0.99998,
+            0.69478,
+            0.99996
+          ]
+        },
+        "observatory-25-r06c10": {
+          "text": "011·4",
+          "score": 0.90525,
+          "glyph_scores": [
+            0.97091,
+            0.9716,
+            0.82206,
+            0.76173,
+            0.99996
+          ]
+        },
+        "observatory-25-r06c12": {
+          "text": "014·8",
+          "score": 0.92648,
+          "glyph_scores": [
+            0.99889,
+            0.97301,
+            0.99998,
+            0.66051,
+            0.99999
+          ]
+        },
+        "observatory-25-r07c01": {
+          "text": "002·5",
+          "score": 0.96972,
+          "glyph_scores": [
+            0.99258,
+            0.99793,
+            0.99983,
+            0.85831,
+            0.99995
+          ]
+        },
+        "observatory-25-r07c02": {
+          "text": "996·4",
+          "score": 0.93877,
+          "glyph_scores": [
+            0.99998,
+            0.99994,
+            0.9999,
+            0.69405,
+            0.99997
+          ]
+        },
+        "observatory-25-r07c03": {
+          "text": "017·1",
+          "score": 0.9169,
+          "glyph_scores": [
+            0.99413,
+            0.9941,
+            0.99991,
+            0.61733,
+            0.97905
+          ]
+        },
+        "observatory-25-r07c04": {
+          "text": "008.4",
+          "score": 0.92126,
+          "glyph_scores": [
+            0.99284,
+            0.98006,
+            0.9999,
+            0.63351,
+            0.99999
+          ]
+        },
+        "observatory-25-r07c05": {
+          "text": "984·4",
+          "score": 0.92726,
+          "glyph_scores": [
+            0.99997,
+            0.99985,
+            0.99999,
+            0.63651,
+            1.0
+          ]
+        },
+        "observatory-25-r07c06": {
+          "text": "978·2",
+          "score": 0.95474,
+          "glyph_scores": [
+            1.0,
+            0.99999,
+            0.99999,
+            0.77378,
+            0.99996
+          ]
+        },
+        "observatory-25-r07c07": {
+          "text": "006·3",
+          "score": 0.91901,
+          "glyph_scores": [
+            0.99231,
+            0.98818,
+            0.99406,
+            0.62059,
+            0.99991
+          ]
+        },
+        "observatory-25-r07c08": {
+          "text": "002·3",
+          "score": 0.95954,
+          "glyph_scores": [
+            0.97661,
+            0.99155,
+            0.9995,
+            0.83011,
+            0.99995
+          ]
+        },
+        "observatory-25-r07c09": {
+          "text": "018.8",
+          "score": 0.95767,
+          "glyph_scores": [
+            0.97965,
+            0.98665,
+            0.99999,
+            0.82207,
+            0.99999
+          ]
+        },
+        "observatory-25-r07c10": {
+          "text": "017.0",
+          "score": 0.9253,
+          "glyph_scores": [
+            0.99692,
+            0.99112,
+            0.99984,
+            0.64009,
+            0.99854
+          ]
+        },
+        "observatory-25-r07c11": {
+          "text": "015·2",
+          "score": 0.8778,
+          "glyph_scores": [
+            0.99426,
+            0.9956,
+            0.99998,
+            0.39923,
+            0.99995
+          ]
+        },
+        "observatory-25-r07c12": {
+          "text": "012.7",
+          "score": 0.94768,
+          "glyph_scores": [
+            0.99643,
+            0.97088,
+            0.99997,
+            0.77115,
+            0.99998
+          ]
+        },
+        "observatory-25-r08c01": {
+          "text": "999·6",
+          "score": 0.91083,
+          "glyph_scores": [
+            0.99987,
+            0.99994,
+            0.9999,
+            0.55476,
+            0.99968
+          ]
+        },
+        "observatory-25-r08c02": {
+          "text": "986.7",
+          "score": 0.97754,
+          "glyph_scores": [
+            0.99994,
+            0.99999,
+            0.99997,
+            0.88783,
+            0.99998
+          ]
+        },
+        "observatory-25-r08c03": {
+          "text": "020·7",
+          "score": 0.92288,
+          "glyph_scores": [
+            0.99462,
+            0.99962,
+            0.99795,
+            0.62221,
+            0.99999
+          ]
+        },
+        "observatory-25-r08c04": {
+          "text": "006·9",
+          "score": 0.89959,
+          "glyph_scores": [
+            0.96889,
+            0.97207,
+            0.99853,
+            0.55896,
+            0.99951
+          ]
+        },
+        "observatory-25-r08c05": {
+          "text": "982·8",
+          "score": 0.93493,
+          "glyph_scores": [
+            0.99996,
+            1.0,
+            0.99989,
+            0.67482,
+            1.0
+          ]
+        },
+        "observatory-25-r08c06": {
+          "text": "975.9",
+          "score": 0.95942,
+          "glyph_scores": [
+            0.99976,
+            0.99994,
+            0.99999,
+            0.79751,
+            0.99988
+          ]
+        },
+        "observatory-25-r08c07": {
+          "text": "012·3",
+          "score": 0.92351,
+          "glyph_scores": [
+            0.98363,
+            0.98687,
+            0.99994,
+            0.64712,
+            0.99999
+          ]
+        },
+        "observatory-25-r08c08": {
+          "text": "003·3",
+          "score": 0.91833,
+          "glyph_scores": [
+            0.97769,
+            0.99274,
+            0.99994,
+            0.6213,
+            0.99998
+          ]
+        },
+        "observatory-25-r08c09": {
+          "text": "025·1",
+          "score": 0.93562,
+          "glyph_scores": [
+            0.99393,
+            0.99997,
+            0.99996,
+            0.72325,
+            0.96099
+          ]
+        },
+        "observatory-25-r08c10": {
+          "text": "018.7",
+          "score": 0.96525,
+          "glyph_scores": [
+            0.99887,
+            0.99863,
+            0.99998,
+            0.8288,
+            0.99999
+          ]
+        },
+        "observatory-25-r08c11": {
+          "text": "013·1",
+          "score": 0.91371,
+          "glyph_scores": [
+            0.98913,
+            0.99477,
+            0.99986,
+            0.60382,
+            0.98098
+          ]
+        },
+        "observatory-25-r08c12": {
+          "text": "011·0",
+          "score": 0.6926,
+          "glyph_scores": [
+            0.84725,
+            0.55976,
+            0.5596,
+            0.70083,
+            0.79556
+          ]
+        },
+        "observatory-25-r09c01": {
+          "text": "999.9",
+          "score": 0.96671,
+          "glyph_scores": [
+            0.99997,
+            0.99996,
+            0.99997,
+            0.83366,
+            0.99997
+          ]
+        },
+        "observatory-25-r09c02": {
+          "text": "988·9",
+          "score": 0.94922,
+          "glyph_scores": [
+            0.99963,
+            0.99999,
+            0.99999,
+            0.74653,
+            0.99998
+          ]
+        },
+        "observatory-25-r09c03": {
+          "text": "024.7",
+          "score": 0.94613,
+          "glyph_scores": [
+            0.98011,
+            0.99995,
+            0.99999,
+            0.75064,
+            0.99997
+          ]
+        },
+        "observatory-25-r09c04": {
+          "text": "020·7",
+          "score": 0.94043,
+          "glyph_scores": [
+            0.99112,
+            0.99995,
+            0.99621,
+            0.71489,
+            0.99998
+          ]
+        },
+        "observatory-25-r09c05": {
+          "text": "007·3",
+          "score": 0.89399,
+          "glyph_scores": [
+            0.99187,
+            0.99819,
+            0.99997,
+            0.47992,
+            0.99999
+          ]
+        },
+        "observatory-25-r09c06": {
+          "text": "982·8",
+          "score": 0.94018,
+          "glyph_scores": [
+            0.99999,
+            0.99999,
+            0.99977,
+            0.70115,
+            0.99999
+          ]
+        },
+        "observatory-25-r09c07": {
+          "text": "014·2",
+          "score": 0.87083,
+          "glyph_scores": [
+            0.98249,
+            0.92841,
+            0.99997,
+            0.44334,
+            0.99995
+          ]
+        },
+        "observatory-25-r09c08": {
+          "text": "010·0",
+          "score": 0.81452,
+          "glyph_scores": [
+            0.90342,
+            0.86444,
+            0.93897,
+            0.40781,
+            0.95796
+          ]
+        },
+        "observatory-25-r09c09": {
+          "text": "027.5",
+          "score": 0.90718,
+          "glyph_scores": [
+            0.99999,
+            0.99998,
+            0.99999,
+            0.53594,
+            1.0
+          ]
+        },
+        "observatory-25-r09c10": {
+          "text": "022·9",
+          "score": 0.91939,
+          "glyph_scores": [
+            0.9957,
+            0.99999,
+            0.99996,
+            0.6013,
+            0.99998
+          ]
+        },
+        "observatory-25-r09c11": {
+          "text": "013·3",
+          "score": 0.92411,
+          "glyph_scores": [
+            0.98411,
+            0.98588,
+            0.99998,
+            0.65059,
+            0.99999
+          ]
+        },
+        "observatory-25-r09c12": {
+          "text": "007·3",
+          "score": 0.87956,
+          "glyph_scores": [
+            0.99835,
+            0.9988,
+            0.99999,
+            0.40067,
+            0.99999
+          ]
+        },
+        "observatory-25-r10c01": {
+          "text": "011·4",
+          "score": 0.8691,
+          "glyph_scores": [
+            0.89267,
+            0.84066,
+            0.90766,
+            0.70471,
+            0.99979
+          ]
+        },
+        "observatory-25-r10c02": {
+          "text": "999.9",
+          "score": 0.89693,
+          "glyph_scores": [
+            0.99997,
+            0.99999,
+            0.99999,
+            0.4847,
+            0.99999
+          ]
+        },
+        "observatory-25-r10c03": {
+          "text": "026.1",
+          "score": 0.84088,
+          "glyph_scores": [
+            0.99989,
+            0.99994,
+            0.64893,
+            0.55565,
+            0.99999
+          ]
+        },
+        "observatory-25-r10c05": {
+          "text": "016.0",
+          "score": 0.93708,
+          "glyph_scores": [
+            0.99305,
+            0.99552,
+            0.98911,
+            0.71145,
+            0.99627
+          ]
+        },
+        "observatory-25-r10c06": {
+          "text": "007.3",
+          "score": 0.87397,
+          "glyph_scores": [
+            0.99402,
+            0.99826,
+            0.99999,
+            0.37756,
+            1.0
+          ]
+        },
+        "observatory-25-r10c07": {
+          "text": "010·0",
+          "score": 0.76394,
+          "glyph_scores": [
+            0.86689,
+            0.54782,
+            0.88254,
+            0.65872,
+            0.86375
+          ]
+        },
+        "observatory-25-r10c08": {
+          "text": "000-8",
+          "score": 0.9669,
+          "glyph_scores": [
+            0.99123,
+            0.9944,
+            0.98628,
+            0.86264,
+            0.99995
+          ]
+        },
+        "observatory-25-r10c09": {
+          "text": "022·9",
+          "score": 0.98578,
+          "glyph_scores": [
+            0.99709,
+            0.99997,
+            0.99999,
+            0.93189,
+            0.99998
+          ]
+        },
+        "observatory-25-r10c10": {
+          "text": "018·3",
+          "score": 0.90466,
+          "glyph_scores": [
+            0.99287,
+            0.99581,
+            0.99998,
+            0.53466,
+            0.99999
+          ]
+        },
+        "observatory-25-r10c11": {
+          "text": "011.2",
+          "score": 0.89375,
+          "glyph_scores": [
+            0.99379,
+            0.99484,
+            0.97968,
+            0.50051,
+            0.99995
+          ]
+        },
+        "observatory-25-r10c12": {
+          "text": "004·6",
+          "score": 0.96836,
+          "glyph_scores": [
+            0.99834,
+            0.99854,
+            0.99988,
+            0.84552,
+            0.99952
+          ]
+        },
+        "observatory-25-r11c01": {
+          "text": "023·1",
+          "score": 0.94567,
+          "glyph_scores": [
+            0.89504,
+            0.99996,
+            0.99999,
+            0.89164,
+            0.9417
+          ]
+        },
+        "observatory-25-r11c02": {
+          "text": "009.7",
+          "score": 0.93015,
+          "glyph_scores": [
+            0.99193,
+            0.98864,
+            0.99906,
+            0.67117,
+            0.99995
+          ]
+        },
+        "observatory-25-r11c03": {
+          "text": "024·2",
+          "score": 0.9267,
+          "glyph_scores": [
+            0.99611,
+            0.99999,
+            0.99999,
+            0.63756,
+            0.99985
+          ]
+        },
+        "observatory-25-r11c04": {
+          "text": "020:0",
+          "score": 0.93376,
+          "glyph_scores": [
+            0.9854,
+            0.99989,
+            0.99557,
+            0.71065,
+            0.97729
+          ]
+        },
+        "observatory-25-r11c05": {
+          "text": "020·4",
+          "score": 0.95961,
+          "glyph_scores": [
+            0.97576,
+            0.99998,
+            0.99872,
+            0.82362,
+            0.99998
+          ]
+        },
+        "observatory-25-r11c06": {
+          "text": "016.0",
+          "score": 0.91065,
+          "glyph_scores": [
+            0.99563,
+            0.99546,
+            0.99883,
+            0.5667,
+            0.99663
+          ]
+        },
+        "observatory-25-r11c07": {
+          "text": "000·9",
+          "score": 0.88047,
+          "glyph_scores": [
+            0.98343,
+            0.99442,
+            0.9904,
+            0.43465,
+            0.99945
+          ]
+        },
+        "observatory-25-r11c08": {
+          "text": "996·9",
+          "score": 0.9285,
+          "glyph_scores": [
+            0.99997,
+            0.9999,
+            0.99687,
+            0.64582,
+            0.99993
+          ]
+        },
+        "observatory-25-r11c09": {
+          "text": "018.3",
+          "score": 0.90491,
+          "glyph_scores": [
+            0.95338,
+            0.98868,
+            0.99994,
+            0.5826,
+            0.99997
+          ]
+        },
+        "observatory-25-r11c10": {
+          "text": "011.6",
+          "score": 0.9018,
+          "glyph_scores": [
+            0.99571,
+            0.99554,
+            0.99827,
+            0.52019,
+            0.99928
+          ]
+        },
+        "observatory-25-r11c11": {
+          "text": "017·0",
+          "score": 0.86626,
+          "glyph_scores": [
+            0.99659,
+            0.97771,
+            0.99983,
+            0.3596,
+            0.99755
+          ]
+        },
+        "observatory-25-r11c12": {
+          "text": "011.2",
+          "score": 0.87814,
+          "glyph_scores": [
+            0.99828,
+            0.92615,
+            0.95922,
+            0.50713,
+            0.99991
+          ]
+        },
+        "observatory-25-r12c01": {
+          "text": "026·9",
+          "score": 0.94194,
+          "glyph_scores": [
+            0.99759,
+            0.99994,
+            0.99989,
+            0.71232,
+            0.99997
+          ]
+        },
+        "observatory-25-r12c02": {
+          "text": "020·0",
+          "score": 0.90848,
+          "glyph_scores": [
+            0.98877,
+            0.99983,
+            0.99294,
+            0.58772,
+            0.97313
+          ]
+        },
+        "observatory-25-r12c03": {
+          "text": "020·0",
+          "score": 0.87957,
+          "glyph_scores": [
+            0.94437,
+            0.99981,
+            0.99667,
+            0.47582,
+            0.98116
+          ]
+        },
+        "observatory-25-r12c04": {
+          "text": "006:0",
+          "score": 0.88364,
+          "glyph_scores": [
+            0.98758,
+            0.9844,
+            0.96689,
+            0.49187,
+            0.98746
+          ]
+        },
+        "observatory-25-r12c05": {
+          "text": "032·4",
+          "score": 0.95391,
+          "glyph_scores": [
+            0.99997,
+            0.99986,
+            0.99998,
+            0.76977,
+            0.99999
+          ]
+        },
+        "observatory-25-r12c06": {
+          "text": "020.2",
+          "score": 0.86211,
+          "glyph_scores": [
+            0.99411,
+            0.99997,
+            0.99931,
+            0.31718,
+            0.99997
+          ]
+        },
+        "observatory-25-r12c07": {
+          "text": "996·9",
+          "score": 0.93766,
+          "glyph_scores": [
+            0.99998,
+            0.99992,
+            0.99969,
+            0.68878,
+            0.99991
+          ]
+        },
+        "observatory-25-r12c08": {
+          "text": "984·6",
+          "score": 0.97094,
+          "glyph_scores": [
+            0.99998,
+            0.99991,
+            0.99997,
+            0.85501,
+            0.99982
+          ]
+        },
+        "observatory-25-r12c09": {
+          "text": "013.5",
+          "score": 0.91113,
+          "glyph_scores": [
+            0.99702,
+            0.99815,
+            0.99998,
+            0.5605,
+            1.0
+          ]
+        },
+        "observatory-25-r12c10": {
+          "text": "010·4",
+          "score": 0.88383,
+          "glyph_scores": [
+            0.99209,
+            0.95663,
+            0.98898,
+            0.48156,
+            0.99988
+          ]
+        },
+        "observatory-25-r12c11": {
+          "text": "016·4",
+          "score": 0.94088,
+          "glyph_scores": [
+            0.99783,
+            0.99882,
+            0.99926,
+            0.70852,
+            0.99998
+          ]
+        },
+        "observatory-25-r12c12": {
+          "text": "010·5",
+          "score": 0.89771,
+          "glyph_scores": [
+            0.99211,
+            0.96942,
+            0.99312,
+            0.53393,
+            0.99997
+          ]
+        },
+        "observatory-25-r13c01": {
+          "text": "020·0",
+          "score": 0.87306,
+          "glyph_scores": [
+            0.90073,
+            0.99983,
+            0.98386,
+            0.51309,
+            0.9678
+          ]
+        },
+        "observatory-25-r13c02": {
+          "text": "011·5",
+          "score": 0.86193,
+          "glyph_scores": [
+            0.98025,
+            0.96766,
+            0.73347,
+            0.62831,
+            0.99995
+          ]
+        },
+        "observatory-25-r13c03": {
+          "text": "007·8",
+          "score": 0.95947,
+          "glyph_scores": [
+            0.99838,
+            0.99987,
+            0.99998,
+            0.79912,
+            0.99999
+          ]
+        },
+        "observatory-25-r13c04": {
+          "text": "002·7",
+          "score": 0.881,
+          "glyph_scores": [
+            0.99776,
+            0.99905,
+            0.99984,
+            0.4084,
+            0.99995
+          ]
+        },
+        "observatory-25-r13c05": {
+          "text": "032·2",
+          "score": 0.9218,
+          "glyph_scores": [
+            0.99642,
+            0.99998,
+            0.99997,
+            0.61266,
+            0.99995
+          ]
+        },
+        "observatory-25-r13c06": {
+          "text": "028-0",
+          "score": 0.90375,
+          "glyph_scores": [
+            0.97759,
+            0.99964,
+            0.99998,
+            0.58436,
+            0.95718
+          ]
+        },
+        "observatory-25-r13c07": {
+          "text": "998·5",
+          "score": 0.92014,
+          "glyph_scores": [
+            0.99999,
+            0.99996,
+            0.99997,
+            0.6008,
+            1.0
+          ]
+        },
+        "observatory-25-r13c08": {
+          "text": "981·8",
+          "score": 0.81781,
+          "glyph_scores": [
+            0.99999,
+            0.99999,
+            0.99999,
+            0.54206,
+            0.54704
+          ]
+        },
+        "observatory-25-r13c09": {
+          "text": "014'0",
+          "score": 0.84402,
+          "glyph_scores": [
+            0.9479,
+            0.94777,
+            0.99984,
+            0.33397,
+            0.99061
+          ]
+        },
+        "observatory-25-r13c10": {
+          "text": "OII·O",
+          "score": 0.77564,
+          "glyph_scores": [
+            0.6142,
+            0.83498,
+            0.89616,
+            0.87415,
+            0.65873
+          ]
+        },
+        "observatory-25-r13c11": {
+          "text": "020·3",
+          "score": 0.92819,
+          "glyph_scores": [
+            0.99998,
+            0.99999,
+            1.0,
+            0.64143,
+            0.99955
+          ]
+        },
+        "observatory-25-r13c12": {
+          "text": "OIO·O",
+          "score": 0.55901,
+          "glyph_scores": [
+            0.49602,
+            0.73961,
+            0.49785,
+            0.40235,
+            0.6592
+          ]
+        },
+        "observatory-25-r14c01": {
+          "text": "017·8",
+          "score": 0.93801,
+          "glyph_scores": [
+            0.99904,
+            0.99873,
+            0.99999,
+            0.69231,
+            0.99999
+          ]
+        },
+        "observatory-25-r14c02": {
+          "text": "011·8",
+          "score": 0.87787,
+          "glyph_scores": [
+            0.94946,
+            0.9723,
+            0.93355,
+            0.53408,
+            0.99995
+          ]
+        },
+        "observatory-25-r14c03": {
+          "text": "012·3",
+          "score": 0.9037,
+          "glyph_scores": [
+            0.9937,
+            0.92931,
+            0.99999,
+            0.59549,
+            0.99999
+          ]
+        },
+        "observatory-25-r14c04": {
+          "text": "007.7",
+          "score": 0.88092,
+          "glyph_scores": [
+            0.99408,
+            0.99855,
+            0.99998,
+            0.41202,
+            0.99998
+          ]
+        },
+        "observatory-25-r14c05": {
+          "text": "028·3",
+          "score": 0.96306,
+          "glyph_scores": [
+            0.98953,
+            0.99997,
+            0.99999,
+            0.82579,
+            1.0
+          ]
+        },
+        "observatory-25-r14c06": {
+          "text": "025·1",
+          "score": 0.9148,
+          "glyph_scores": [
+            0.99254,
+            0.99998,
+            0.99997,
+            0.71438,
+            0.86714
+          ]
+        },
+        "observatory-25-r14c07": {
+          "text": "000·4",
+          "score": 0.94127,
+          "glyph_scores": [
+            0.98553,
+            0.99222,
+            0.98815,
+            0.74049,
+            0.99995
+          ]
+        },
+        "observatory-25-r14c08": {
+          "text": "985.4",
+          "score": 0.91283,
+          "glyph_scores": [
+            0.99998,
+            0.99996,
+            0.99999,
+            0.56423,
+            0.99999
+          ]
+        },
+        "observatory-25-r14c09": {
+          "text": "OII·0",
+          "score": 0.65546,
+          "glyph_scores": [
+            0.57149,
+            0.78217,
+            0.80341,
+            0.57379,
+            0.54644
+          ]
+        },
+        "observatory-25-r14c10": {
+          "text": "002·4",
+          "score": 0.9473,
+          "glyph_scores": [
+            0.99722,
+            0.99837,
+            0.99995,
+            0.74106,
+            0.99992
+          ]
+        },
+        "observatory-25-r14c11": {
+          "text": "020·2",
+          "score": 0.8966,
+          "glyph_scores": [
+            0.98346,
+            0.99995,
+            0.99314,
+            0.50658,
+            0.99988
+          ]
+        },
+        "observatory-25-r14c12": {
+          "text": "012.4",
+          "score": 0.91717,
+          "glyph_scores": [
+            0.99387,
+            0.989,
+            0.99997,
+            0.60301,
+            0.99999
+          ]
+        },
+        "observatory-25-r15c01": {
+          "text": "014·2",
+          "score": 0.9203,
+          "glyph_scores": [
+            0.98405,
+            0.98995,
+            0.99993,
+            0.62771,
+            0.99986
+          ]
+        },
+        "observatory-25-r15c02": {
+          "text": "980·7",
+          "score": 0.90048,
+          "glyph_scores": [
+            0.99984,
+            0.99999,
+            0.98602,
+            0.51656,
+            0.99999
+          ]
+        },
+        "observatory-25-r15c03": {
+          "text": "009·7",
+          "score": 0.86506,
+          "glyph_scores": [
+            0.95436,
+            0.975,
+            0.99938,
+            0.39657,
+            0.99997
+          ]
+        },
+        "observatory-25-r15c04": {
+          "text": "001·8",
+          "score": 0.83929,
+          "glyph_scores": [
+            0.79531,
+            0.82582,
+            0.79583,
+            0.77954,
+            0.99996
+          ]
+        },
+        "observatory-25-r15c05": {
+          "text": "025:4",
+          "score": 0.85875,
+          "glyph_scores": [
+            0.95803,
+            0.99988,
+            0.99998,
+            0.33591,
+            0.99993
+          ]
+        },
+        "observatory-25-r15c06": {
+          "text": "024·3",
+          "score": 0.91401,
+          "glyph_scores": [
+            0.98608,
+            0.99999,
+            0.99999,
+            0.58401,
+            0.99999
+          ]
+        },
+        "observatory-25-r15c07": {
+          "text": "993·3",
+          "score": 0.92979,
+          "glyph_scores": [
+            0.99999,
+            1.0,
+            1.0,
+            0.64899,
+            0.99999
+          ]
+        },
+        "observatory-25-r15c08": {
+          "text": "981·4",
+          "score": 0.96466,
+          "glyph_scores": [
+            0.99997,
+            0.99998,
+            0.98837,
+            0.83504,
+            0.99995
+          ]
+        },
+        "observatory-25-r15c09": {
+          "text": "007:5",
+          "score": 0.94172,
+          "glyph_scores": [
+            0.99355,
+            0.99933,
+            0.99999,
+            0.71575,
+            0.99999
+          ]
+        },
+        "observatory-25-r15c10": {
+          "text": "003·5",
+          "score": 0.90111,
+          "glyph_scores": [
+            0.98644,
+            0.99544,
+            0.99998,
+            0.52369,
+            0.99999
+          ]
+        },
+        "observatory-25-r15c11": {
+          "text": "015·6",
+          "score": 0.97974,
+          "glyph_scores": [
+            0.99781,
+            0.99643,
+            0.99981,
+            0.90489,
+            0.99974
+          ]
+        },
+        "observatory-25-r15c12": {
+          "text": "012.3",
+          "score": 0.88465,
+          "glyph_scores": [
+            0.98826,
+            0.902,
+            0.99998,
+            0.53303,
+            0.99999
+          ]
+        }
+      },
+      "capture_sha256": "47e3c31ef6e8151933aca6b47e7849fa4202ebb3303c1e9cb54d2fc056c09a40"
+    },
+    {
+      "name": "Tesseract",
+      "version": "Tesseract 5.1.0-288-g2a9c1 (tesseract.js-core v7.0.0)",
+      "predictions": {
+        "observatory-25-r01c01": {
+          "text": "003-7",
+          "score": 0.46
+        },
+        "observatory-25-r01c02": {
+          "text": "989-1",
+          "score": 0.85
+        },
+        "observatory-25-r01c03": {
+          "text": "00I\"5",
+          "score": 0.35
+        },
+        "observatory-25-r01c04": {
+          "text": "9938",
+          "score": 0
+        },
+        "observatory-25-r01c05": {
+          "text": "9947",
+          "score": 0.42
+        },
+        "observatory-25-r01c06": {
+          "text": "9856",
+          "score": 0.64
+        },
+        "observatory-25-r01c07": {
+          "text": "008-3",
+          "score": 0.87
+        },
+        "observatory-25-r01c08": {
+          "text": "006-2",
+          "score": 0.54
+        },
+        "observatory-25-r01c09": {
+          "text": "008-7",
+          "score": 0.82
+        },
+        "observatory-25-r01c10": {
+          "text": "004°3",
+          "score": 0.87
+        },
+        "observatory-25-r01c11": {
+          "text": "016-3",
+          "score": 0.52
+        },
+        "observatory-25-r01c12": {
+          "text": "0142",
+          "score": 0.48
+        },
+        "observatory-25-r02c01": {
+          "text": "002-6",
+          "score": 0.66
+        },
+        "observatory-25-r02c02": {
+          "text": "987-9",
+          "score": 0.85
+        },
+        "observatory-25-r02c03": {
+          "text": "00I'3",
+          "score": 0
+        },
+        "observatory-25-r02c04": {
+          "text": "984-4",
+          "score": 0.45
+        },
+        "observatory-25-r02c05": {
+          "text": "010-5",
+          "score": 0
+        },
+        "observatory-25-r02c06": {
+          "text": "994-7",
+          "score": 0.46
+        },
+        "observatory-25-r02c07": {
+          "text": "006-7",
+          "score": 0.47
+        },
+        "observatory-25-r02c08": {
+          "text": "9997",
+          "score": 0.63
+        },
+        "observatory-25-r02c09": {
+          "text": "004°3",
+          "score": 0.35
+        },
+        "observatory-25-r02c10": {
+          "text": "001-8",
+          "score": 0.3
+        },
+        "observatory-25-r02c11": {
+          "text": "014-4",
+          "score": 0.02
+        },
+        "observatory-25-r02c12": {
+          "text": "006-2",
+          "score": 0.6
+        },
+        "observatory-25-r03c01": {
+          "text": "008-3",
+          "score": 0.73
+        },
+        "observatory-25-r03c02": {
+          "text": "0010",
+          "score": 0.16
+        },
+        "observatory-25-r03c03": {
+          "text": "997°0",
+          "score": 0.72
+        },
+        "observatory-25-r03c04": {
+          "text": "9836",
+          "score": 0.63
+        },
+        "observatory-25-r03c05": {
+          "text": "009-0",
+          "score": 0.75
+        },
+        "observatory-25-r03c06": {
+          "text": "999-9",
+          "score": 0.78
+        },
+        "observatory-25-r03c07": {
+          "text": "999-7",
+          "score": 0.54
+        },
+        "observatory-25-r03c08": {
+          "text": "992-3",
+          "score": 0.57
+        },
+        "observatory-25-r03c09": {
+          "text": "003-8",
+          "score": 0.56
+        },
+        "observatory-25-r03c10": {
+          "text": "994-9",
+          "score": 0.46
+        },
+        "observatory-25-r03c11": {
+          "text": "0164",
+          "score": 0.55
+        },
+        "observatory-25-r03c12": {
+          "text": "009-1",
+          "score": 0.26
+        },
+        "observatory-25-r04c01": {
+          "text": "0137",
+          "score": 0
+        },
+        "observatory-25-r04c02": {
+          "text": "0082",
+          "score": 0.05
+        },
+        "observatory-25-r04c03": {
+          "text": "OII-3",
+          "score": 0.37
+        },
+        "observatory-25-r04c04": {
+          "text": "9970",
+          "score": 0.68
+        },
+        "observatory-25-r04c05": {
+          "text": "002°4",
+          "score": 0.73
+        },
+        "observatory-25-r04c06": {
+          "text": "9977",
+          "score": 0.79
+        },
+        "observatory-25-r04c07": {
+          "text": "0002",
+          "score": 0.37
+        },
+        "observatory-25-r04c08": {
+          "text": "992-7",
+          "score": 0.18
+        },
+        "observatory-25-r04c09": {
+          "text": "996°6",
+          "score": 0.48
+        },
+        "observatory-25-r04c10": {
+          "text": "988-4",
+          "score": 0.79
+        },
+        "observatory-25-r04c11": {
+          "text": "016-3",
+          "score": 0.72
+        },
+        "observatory-25-r04c12": {
+          "text": "012°5",
+          "score": 0.72
+        },
+        "observatory-25-r05c01": {
+          "text": "0151",
+          "score": 0.26
+        },
+        "observatory-25-r05c02": {
+          "text": "009-8",
+          "score": 0.88
+        },
+        "observatory-25-r05c03": {
+          "text": "019-0",
+          "score": 0.72
+        },
+        "observatory-25-r05c04": {
+          "text": "OII-3",
+          "score": 0.71
+        },
+        "observatory-25-r05c05": {
+          "text": "002-6",
+          "score": 0.9
+        },
+        "observatory-25-r05c06": {
+          "text": "984-4",
+          "score": 0.58
+        },
+        "observatory-25-r05c07": {
+          "text": "006-7",
+          "score": 0.1
+        },
+        "observatory-25-r05c08": {
+          "text": "000-2",
+          "score": 0.37
+        },
+        "observatory-25-r05c09": {
+          "text": "OII 4",
+          "score": 0.06
+        },
+        "observatory-25-r05c10": {
+          "text": "9885",
+          "score": 0.62
+        },
+        "observatory-25-r05c11": {
+          "text": "oI15'I",
+          "score": 0.22
+        },
+        "observatory-25-r05c12": {
+          "text": "0131",
+          "score": 0.23
+        },
+        "observatory-25-r06c01": {
+          "text": "009-8",
+          "score": 0.71
+        },
+        "observatory-25-r06c02": {
+          "text": "00I‘5",
+          "score": 0.3
+        },
+        "observatory-25-r06c03": {
+          "text": "019-2",
+          "score": 0.69
+        },
+        "observatory-25-r06c04": {
+          "text": "oI17'I",
+          "score": 0.31
+        },
+        "observatory-25-r06c05": {
+          "text": "987-7",
+          "score": 0.77
+        },
+        "observatory-25-r06c06": {
+          "text": "984-1",
+          "score": 0.46
+        },
+        "observatory-25-r06c07": {
+          "text": "0084",
+          "score": 0.27
+        },
+        "observatory-25-r06c08": {
+          "text": "006-2",
+          "score": 0.83
+        },
+        "observatory-25-r06c09": {
+          "text": "0I7'9",
+          "score": 0.46
+        },
+        "observatory-25-r06c10": {
+          "text": "OII‘*4",
+          "score": 0.1
+        },
+        "observatory-25-r06c12": {
+          "text": "014°8",
+          "score": 0.83
+        },
+        "observatory-25-r07c01": {
+          "text": "002+5",
+          "score": 0.72
+        },
+        "observatory-25-r07c02": {
+          "text": "996-4",
+          "score": 0.79
+        },
+        "observatory-25-r07c03": {
+          "text": "OI17°1",
+          "score": 0.16
+        },
+        "observatory-25-r07c04": {
+          "text": "0084",
+          "score": 0.17
+        },
+        "observatory-25-r07c05": {
+          "text": "984-4",
+          "score": 0.55
+        },
+        "observatory-25-r07c06": {
+          "text": "978-2",
+          "score": 0.89
+        },
+        "observatory-25-r07c07": {
+          "text": "006-3",
+          "score": 0.31
+        },
+        "observatory-25-r07c08": {
+          "text": "002-3",
+          "score": 0.44
+        },
+        "observatory-25-r07c09": {
+          "text": "018-8",
+          "score": 0.73
+        },
+        "observatory-25-r07c10": {
+          "text": "0170",
+          "score": 0.3
+        },
+        "observatory-25-r07c11": {
+          "text": "0152",
+          "score": 0.57
+        },
+        "observatory-25-r07c12": {
+          "text": "012°7",
+          "score": 0.76
+        },
+        "observatory-25-r08c01": {
+          "text": "999°6",
+          "score": 0.6
+        },
+        "observatory-25-r08c02": {
+          "text": "986-7",
+          "score": 0.79
+        },
+        "observatory-25-r08c03": {
+          "text": "020-7",
+          "score": 0.69
+        },
+        "observatory-25-r08c04": {
+          "text": "0069",
+          "score": 0.58
+        },
+        "observatory-25-r08c05": {
+          "text": "082-8",
+          "score": 0.89
+        },
+        "observatory-25-r08c06": {
+          "text": "975-9",
+          "score": 0.92
+        },
+        "observatory-25-r08c07": {
+          "text": "0123",
+          "score": 0
+        },
+        "observatory-25-r08c08": {
+          "text": "003-3",
+          "score": 0.9
+        },
+        "observatory-25-r08c09": {
+          "text": "0251",
+          "score": 0.23
+        },
+        "observatory-25-r08c10": {
+          "text": "018-7",
+          "score": 0.84
+        },
+        "observatory-25-r08c11": {
+          "text": "o13‘I",
+          "score": 0.18
+        },
+        "observatory-25-r08c12": {
+          "text": "OII‘O",
+          "score": 0
+        },
+        "observatory-25-r09c01": {
+          "text": "9999",
+          "score": 0.76
+        },
+        "observatory-25-r09c02": {
+          "text": "988-9",
+          "score": 0.94
+        },
+        "observatory-25-r09c03": {
+          "text": "024-7",
+          "score": 0.64
+        },
+        "observatory-25-r09c04": {
+          "text": "0207",
+          "score": 0
+        },
+        "observatory-25-r09c05": {
+          "text": "007-3",
+          "score": 0.76
+        },
+        "observatory-25-r09c06": {
+          "text": "082-8",
+          "score": 0.89
+        },
+        "observatory-25-r09c07": {
+          "text": "0142",
+          "score": 0.17
+        },
+        "observatory-25-r09c08": {
+          "text": "010-0",
+          "score": 0.05
+        },
+        "observatory-25-r09c09": {
+          "text": "027-5",
+          "score": 0.95
+        },
+        "observatory-25-r09c10": {
+          "text": "0229",
+          "score": 0.54
+        },
+        "observatory-25-r09c11": {
+          "text": "013-3",
+          "score": 0.58
+        },
+        "observatory-25-r09c12": {
+          "text": "0073",
+          "score": 0.23
+        },
+        "observatory-25-r10c01": {
+          "text": "OII*4",
+          "score": 0.45
+        },
+        "observatory-25-r10c02": {
+          "text": "9999",
+          "score": 0.48
+        },
+        "observatory-25-r10c03": {
+          "text": "026-1",
+          "score": 0.87
+        },
+        "observatory-25-r10c05": {
+          "text": "0160",
+          "score": 0.54
+        },
+        "observatory-25-r10c06": {
+          "text": "007°3",
+          "score": 0.65
+        },
+        "observatory-25-r10c07": {
+          "text": "0100",
+          "score": 0.02
+        },
+        "observatory-25-r10c08": {
+          "text": "000-8",
+          "score": 0.89
+        },
+        "observatory-25-r10c09": {
+          "text": "0229",
+          "score": 0
+        },
+        "observatory-25-r10c10": {
+          "text": "018-3",
+          "score": 0.83
+        },
+        "observatory-25-r10c11": {
+          "text": "011-2",
+          "score": 0.64
+        },
+        "observatory-25-r10c12": {
+          "text": "0046",
+          "score": 0.62
+        },
+        "observatory-25-r11c01": {
+          "text": "023-1",
+          "score": 0.44
+        },
+        "observatory-25-r11c02": {
+          "text": "009-7",
+          "score": 0.44
+        },
+        "observatory-25-r11c03": {
+          "text": "0242",
+          "score": 0.55
+        },
+        "observatory-25-r11c04": {
+          "text": "020+0",
+          "score": 0.78
+        },
+        "observatory-25-r11c05": {
+          "text": "02044",
+          "score": 0.38
+        },
+        "observatory-25-r11c06": {
+          "text": "0160",
+          "score": 0.55
+        },
+        "observatory-25-r11c07": {
+          "text": "000°9",
+          "score": 0.44
+        },
+        "observatory-25-r11c08": {
+          "text": "996-9",
+          "score": 0.86
+        },
+        "observatory-25-r11c09": {
+          "text": "0183",
+          "score": 0.12
+        },
+        "observatory-25-r11c10": {
+          "text": "011-6",
+          "score": 0
+        },
+        "observatory-25-r11c11": {
+          "text": "017'0",
+          "score": 0.84
+        },
+        "observatory-25-r11c12": {
+          "text": "OII2",
+          "score": 0.02
+        },
+        "observatory-25-r12c01": {
+          "text": "026-9",
+          "score": 0.7
+        },
+        "observatory-25-r12c02": {
+          "text": "0200",
+          "score": 0.61
+        },
+        "observatory-25-r12c03": {
+          "text": "020°0",
+          "score": 0.37
+        },
+        "observatory-25-r12c04": {
+          "text": "006+0",
+          "score": 0.59
+        },
+        "observatory-25-r12c05": {
+          "text": "032-4",
+          "score": 0.95
+        },
+        "observatory-25-r12c06": {
+          "text": "0202",
+          "score": 0
+        },
+        "observatory-25-r12c07": {
+          "text": "996-9",
+          "score": 0.76
+        },
+        "observatory-25-r12c08": {
+          "text": "984-6",
+          "score": 0.94
+        },
+        "observatory-25-r12c09": {
+          "text": "013-5",
+          "score": 0.44
+        },
+        "observatory-25-r12c10": {
+          "text": "010°4",
+          "score": 0.86
+        },
+        "observatory-25-r12c11": {
+          "text": "016°4",
+          "score": 0.31
+        },
+        "observatory-25-r12c12": {
+          "text": "010-5",
+          "score": 0
+        },
+        "observatory-25-r13c01": {
+          "text": "020+0",
+          "score": 0.55
+        },
+        "observatory-25-r13c02": {
+          "text": "OII-5",
+          "score": 0.35
+        },
+        "observatory-25-r13c03": {
+          "text": "007-8",
+          "score": 0.93
+        },
+        "observatory-25-r13c04": {
+          "text": "0027",
+          "score": 0.25
+        },
+        "observatory-25-r13c05": {
+          "text": "0322",
+          "score": 0.1
+        },
+        "observatory-25-r13c06": {
+          "text": "028-0",
+          "score": 0.94
+        },
+        "observatory-25-r13c07": {
+          "text": "998-5",
+          "score": 0.63
+        },
+        "observatory-25-r13c08": {
+          "text": "981-3",
+          "score": 0.91
+        },
+        "observatory-25-r13c09": {
+          "text": "014°0",
+          "score": 0.57
+        },
+        "observatory-25-r13c10": {
+          "text": "0110",
+          "score": 0.16
+        },
+        "observatory-25-r13c11": {
+          "text": "020-3",
+          "score": 0.95
+        },
+        "observatory-25-r13c12": {
+          "text": "0100",
+          "score": 0.52
+        },
+        "observatory-25-r14c01": {
+          "text": "017-8",
+          "score": 0.86
+        },
+        "observatory-25-r14c02": {
+          "text": "011-8",
+          "score": 0.31
+        },
+        "observatory-25-r14c03": {
+          "text": "012-3",
+          "score": 0.5
+        },
+        "observatory-25-r14c04": {
+          "text": "0077",
+          "score": 0
+        },
+        "observatory-25-r14c05": {
+          "text": "0283",
+          "score": 0.57
+        },
+        "observatory-25-r14c06": {
+          "text": "0251",
+          "score": 0
+        },
+        "observatory-25-r14c07": {
+          "text": "0004",
+          "score": 0
+        },
+        "observatory-25-r14c08": {
+          "text": "985-4",
+          "score": 0.74
+        },
+        "observatory-25-r14c09": {
+          "text": "OIIO",
+          "score": 0.21
+        },
+        "observatory-25-r14c10": {
+          "text": "0024",
+          "score": 0.17
+        },
+        "observatory-25-r14c11": {
+          "text": "020+2",
+          "score": 0.37
+        },
+        "observatory-25-r14c12": {
+          "text": "0I12°4",
+          "score": 0.41
+        },
+        "observatory-25-r15c01": {
+          "text": "0142",
+          "score": 0
+        },
+        "observatory-25-r15c02": {
+          "text": "980-7",
+          "score": 0.53
+        },
+        "observatory-25-r15c03": {
+          "text": "009-7",
+          "score": 0.74
+        },
+        "observatory-25-r15c04": {
+          "text": "001-8",
+          "score": 0.92
+        },
+        "observatory-25-r15c05": {
+          "text": "025°4",
+          "score": 0.83
+        },
+        "observatory-25-r15c06": {
+          "text": "0243",
+          "score": 0
+        },
+        "observatory-25-r15c07": {
+          "text": "9933",
+          "score": 0.08
+        },
+        "observatory-25-r15c08": {
+          "text": "981-4",
+          "score": 0.65
+        },
+        "observatory-25-r15c09": {
+          "text": "0075",
+          "score": 0.27
+        },
+        "observatory-25-r15c10": {
+          "text": "003-5",
+          "score": 0.86
+        },
+        "observatory-25-r15c11": {
+          "text": "015-6",
+          "score": 0.62
+        },
+        "observatory-25-r15c12": {
+          "text": "0I2:3",
+          "score": 0.13
+        }
+      },
+      "capture_sha256": "854af3c6bd91e71896adab2d79f3efd949bbb6062b7fefddf7b07c00f97fbfab"
+    }
+  ]
+}

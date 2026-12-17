@@ -166,10 +166,37 @@ def exercise(browser, url, directory):
     expect(el("modalContent")).to_contain_text("Open a saved InkProof JSON report")
     click("closeModal")
     assert [r for r in requests if not r.startswith(("blob:", "data:"))] == [preview], requests
+    # Check the published historical source, including the masked prediction.
+    archive_page = url + "aberdeen.html"
+    page.route(
+        archive_page,
+        lambda route: route.fulfill(
+            content_type="text/html", body=(ROOT / "docs/aberdeen.html").read_bytes()
+        ),
+    )
+    page.set_viewport_size({"width": 1400, "height": 900})
+    page.goto(archive_page + "#challenge")
+    expect(el("fHeading")).to_have_text("Two readers, one dash")
+    expect(el("fNote")).to_contain_text("0.584")
+    click("fAdvance")
+    expect(el("fHeading")).to_have_text("A point in the gap")
+    prediction = json.loads(download("saveForecast").read_text())
+    reference = json.loads((ROOT / "examples/aberdeen/forecast.json").read_text())
+    reference.pop("masked_page_sha256")
+    assert prediction == reference
+    click("fAdvance")
+    expect(el("fNote")).to_contain_text("028·0")
+    page.set_viewport_size({"width": 390, "height": 844})
+    expect(el("fRight")).to_be_visible()
+    assert el("modal").evaluate("dialog=>dialog.scrollWidth<=dialog.clientWidth+1")
+    click("fAdvance")
+    expect(el("kept")).to_have_text("27 of 156 pixels visible")
+    click("closeModal")
+    expect(el("evidence")).to_contain_text("A point read as a dash")
     assert not errors, errors
     print(
-        "UI passed. Transfer, page views, edit, undo, redo, recheck, seven downloads, PDF, "
-        "JSON, layout, four widths, offline HTML and source replay."
+        "UI passed. Transfer, page views, edit, undo, redo, recheck, eight downloads, PDF, "
+        "JSON, layout, four widths, offline HTML, masked archive and source replay."
     )
 
 

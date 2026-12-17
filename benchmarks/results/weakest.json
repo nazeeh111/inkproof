@@ -1,0 +1,1082 @@
+{
+  "primary": {
+    "all": {
+      "errors": 32,
+      "methods": {
+        "inkproof": {
+          "ap": 0.3790919469944838,
+          "effort_at_80": 0.10117340286831812,
+          "prevalence": 0.041720990873533245,
+          "recall_at_10": 0.78125
+        },
+        "invalid_literal": {
+          "ap": 0.6106991525423728,
+          "effort_at_80": 0.5198876742553405,
+          "prevalence": 0.041720990873533245,
+          "recall_at_10": 0.6250877339572193
+        },
+        "pp_min_glyph": {
+          "ap": 0.6298490906013647,
+          "effort_at_80": 0.09204693611473272,
+          "prevalence": 0.041720990873533245,
+          "recall_at_10": 0.8125
+        },
+        "pp_word": {
+          "ap": 0.4882021097807008,
+          "effort_at_80": 0.0998696219035202,
+          "prevalence": 0.041720990873533245,
+          "recall_at_10": 0.8031250000000001
+        },
+        "rare_format": {
+          "ap": 0.22925897849145088,
+          "effort_at_80": 0.6578878748370274,
+          "prevalence": 0.041720990873533245,
+          "recall_at_10": 0.5578125
+        },
+        "tesseract": {
+          "ap": 0.35652990492327175,
+          "effort_at_80": 0.17809647979139506,
+          "prevalence": 0.041720990873533245,
+          "recall_at_10": 0.5700892857142857
+        }
+      },
+      "n": 767,
+      "trials": [
+        {
+          "alerts": 39,
+          "name": "min_glyph_below_.9",
+          "true": 22
+        },
+        {
+          "alerts": 19,
+          "name": "outside_grammar",
+          "true": 19
+        },
+        {
+          "alerts": 6,
+          "name": "inkproof",
+          "true": 3
+        }
+      ]
+    },
+    "high": {
+      "errors": 12,
+      "methods": {
+        "inkproof": {
+          "ap": 0.2557913030525791,
+          "effort_at_80": 0.07537993920972645,
+          "prevalence": 0.0182370820668693,
+          "recall_at_10": 0.9166666666666666
+        },
+        "invalid_literal": {
+          "ap": 0.9181864235055724,
+          "effort_at_80": 0.014589665653495443,
+          "prevalence": 0.0182370820668693,
+          "recall_at_10": 0.923724884080371
+        },
+        "pp_min_glyph": {
+          "ap": 0.8386029411764705,
+          "effort_at_80": 0.025227963525835867,
+          "prevalence": 0.0182370820668693,
+          "recall_at_10": 1.0
+        },
+        "pp_word": {
+          "ap": 0.6433745062463597,
+          "effort_at_80": 0.028267477203647418,
+          "prevalence": 0.0182370820668693,
+          "recall_at_10": 1.0
+        },
+        "rare_format": {
+          "ap": 0.19334365620997493,
+          "effort_at_80": 0.09009118541033435,
+          "prevalence": 0.0182370820668693,
+          "recall_at_10": 0.8333333333333334
+        },
+        "tesseract": {
+          "ap": 0.1522074689072275,
+          "effort_at_80": 0.09979736575481259,
+          "prevalence": 0.0182370820668693,
+          "recall_at_10": 0.8009523809523809
+        }
+      },
+      "n": 658,
+      "trials": [
+        {
+          "alerts": 17,
+          "name": "min_glyph_below_.9",
+          "true": 10
+        },
+        {
+          "alerts": 11,
+          "name": "outside_grammar",
+          "true": 11
+        },
+        {
+          "alerts": 3,
+          "name": "inkproof",
+          "true": 0
+        }
+      ]
+    },
+    "high_and_glyph": [
+      {
+        "cut": 0.8,
+        "errors": 3,
+        "methods": {
+          "inkproof": {
+            "ap": 0.12481194928003438,
+            "effort_at_80": 0.07204968944099378,
+            "prevalence": 0.004658385093167702,
+            "recall_at_10": 1.0
+          },
+          "invalid_literal": {
+            "ap": 0.6682194616977225,
+            "effort_at_80": 0.4018633540372675,
+            "prevalence": 0.004658385093167702,
+            "recall_at_10": 0.6990654205607476
+          },
+          "pp_min_glyph": {
+            "ap": 0.3253968253968254,
+            "effort_at_80": 0.03167701863354037,
+            "prevalence": 0.004658385093167702,
+            "recall_at_10": 1.0
+          },
+          "pp_word": {
+            "ap": 0.18074074074074073,
+            "effort_at_80": 0.037888198757763975,
+            "prevalence": 0.004658385093167702,
+            "recall_at_10": 1.0
+          },
+          "rare_format": {
+            "ap": 0.08441328786156373,
+            "effort_at_80": 0.2984472049689441,
+            "prevalence": 0.004658385093167702,
+            "recall_at_10": 0.6666666666666666
+          },
+          "tesseract": {
+            "ap": 0.04167843801990143,
+            "effort_at_80": 0.08416149068322983,
+            "prevalence": 0.004658385093167702,
+            "recall_at_10": 0.9030303030303032
+          }
+        },
+        "n": 644,
+        "trials": [
+          {
+            "alerts": 3,
+            "name": "min_glyph_below_.9",
+            "true": 1
+          },
+          {
+            "alerts": 2,
+            "name": "outside_grammar",
+            "true": 2
+          },
+          {
+            "alerts": 3,
+            "name": "inkproof",
+            "true": 0
+          }
+        ]
+      },
+      {
+        "cut": 0.9,
+        "errors": 2,
+        "methods": {
+          "inkproof": {
+            "ap": 0.1467391304347826,
+            "effort_at_80": 0.07113884555382216,
+            "prevalence": 0.0031201248049922,
+            "recall_at_10": 1.0
+          },
+          "invalid_literal": {
+            "ap": 0.5015600624024961,
+            "effort_at_80": 0.6006240249609985,
+            "prevalence": 0.0031201248049922,
+            "recall_at_10": 0.549296875
+          },
+          "pp_min_glyph": {
+            "ap": 0.5555555555555556,
+            "effort_at_80": 0.02745709828393136,
+            "prevalence": 0.0031201248049922,
+            "recall_at_10": 1.0
+          },
+          "pp_word": {
+            "ap": 0.12878787878787878,
+            "effort_at_80": 0.033697347893915756,
+            "prevalence": 0.0031201248049922,
+            "recall_at_10": 1.0
+          },
+          "rare_format": {
+            "ap": 0.10495049504950496,
+            "effort_at_80": 0.30390015600624026,
+            "prevalence": 0.0031201248049922,
+            "recall_at_10": 0.5
+          },
+          "tesseract": {
+            "ap": 0.02638888888888889,
+            "effort_at_80": 0.09235569422776911,
+            "prevalence": 0.0031201248049922,
+            "recall_at_10": 0.8765625000000001
+          }
+        },
+        "n": 641,
+        "trials": [
+          {
+            "alerts": 0,
+            "name": "min_glyph_below_.9",
+            "true": 0
+          },
+          {
+            "alerts": 1,
+            "name": "outside_grammar",
+            "true": 1
+          },
+          {
+            "alerts": 3,
+            "name": "inkproof",
+            "true": 0
+          }
+        ]
+      }
+    ],
+    "high_valid": {
+      "errors": 1,
+      "methods": {
+        "inkproof": {
+          "ap": 0.022222222222222223,
+          "effort_at_80": 0.06924265842349304,
+          "prevalence": 0.0015455950540958269,
+          "recall_at_10": 1.0
+        },
+        "invalid_literal": {
+          "ap": 0.0015455950540958269,
+          "effort_at_80": 0.8,
+          "prevalence": 0.0015455950540958269,
+          "recall_at_10": 0.1
+        },
+        "pp_min_glyph": {
+          "ap": 0.041666666666666664,
+          "effort_at_80": 0.03678516228748068,
+          "prevalence": 0.0015455950540958269,
+          "recall_at_10": 1.0
+        },
+        "pp_word": {
+          "ap": 0.03571428571428571,
+          "effort_at_80": 0.04296754250386399,
+          "prevalence": 0.0015455950540958269,
+          "recall_at_10": 1.0
+        },
+        "rare_format": {
+          "ap": 0.0049504950495049506,
+          "effort_at_80": 0.3066460587326121,
+          "prevalence": 0.0015455950540958269,
+          "recall_at_10": 0.0
+        },
+        "tesseract": {
+          "ap": 0.013888888888888888,
+          "effort_at_80": 0.10108191653786709,
+          "prevalence": 0.0015455950540958269,
+          "recall_at_10": 0.7787878787878789
+        }
+      },
+      "n": 647,
+      "trials": [
+        {
+          "alerts": 7,
+          "name": "min_glyph_below_.9",
+          "true": 0
+        },
+        {
+          "alerts": 0,
+          "name": "outside_grammar",
+          "true": 0
+        },
+        {
+          "alerts": 3,
+          "name": "inkproof",
+          "true": 0
+        }
+      ]
+    },
+    "valid": {
+      "errors": 13,
+      "methods": {
+        "inkproof": {
+          "ap": 0.27191991785423514,
+          "effort_at_80": 0.06363636363636364,
+          "prevalence": 0.017379679144385027,
+          "recall_at_10": 0.9230769230769231
+        },
+        "invalid_literal": {
+          "ap": 0.017379679144385027,
+          "effort_at_80": 0.7999999999999999,
+          "prevalence": 0.017379679144385027,
+          "recall_at_10": 0.1
+        },
+        "pp_min_glyph": {
+          "ap": 0.21243552992363204,
+          "effort_at_80": 0.13288770053475937,
+          "prevalence": 0.017379679144385027,
+          "recall_at_10": 0.6153846153846154
+        },
+        "pp_word": {
+          "ap": 0.16864317207223692,
+          "effort_at_80": 0.13288770053475937,
+          "prevalence": 0.017379679144385027,
+          "recall_at_10": 0.6923076923076923
+        },
+        "rare_format": {
+          "ap": 0.03905184104157146,
+          "effort_at_80": 0.6542780748663102,
+          "prevalence": 0.017379679144385027,
+          "recall_at_10": 0.07692307692307693
+        },
+        "tesseract": {
+          "ap": 0.47050367610339866,
+          "effort_at_80": 0.03181818181818182,
+          "prevalence": 0.017379679144385027,
+          "recall_at_10": 0.9230769230769231
+        }
+      },
+      "n": 748,
+      "trials": [
+        {
+          "alerts": 21,
+          "name": "min_glyph_below_.9",
+          "true": 4
+        },
+        {
+          "alerts": 0,
+          "name": "outside_grammar",
+          "true": 0
+        },
+        {
+          "alerts": 5,
+          "name": "inkproof",
+          "true": 2
+        }
+      ]
+    }
+  },
+  "receipts": {
+    "all": {
+      "errors": 7,
+      "methods": {
+        "inkproof": {
+          "ap": 0.09476699880961496,
+          "effort_at_80": 0.28618784530386737,
+          "prevalence": 0.019337016574585635,
+          "recall_at_10": 0.7142857142857143
+        },
+        "invalid_literal": {
+          "ap": 0.019337016574585635,
+          "effort_at_80": 0.8,
+          "prevalence": 0.019337016574585635,
+          "recall_at_10": 0.1
+        },
+        "pp_min_glyph": {
+          "ap": 0.21825392274911262,
+          "effort_at_80": 0.754696132596685,
+          "prevalence": 0.019337016574585635,
+          "recall_at_10": 0.42857142857142855
+        },
+        "pp_word": {
+          "ap": 0.25650732256758585,
+          "effort_at_80": 0.7740331491712706,
+          "prevalence": 0.019337016574585635,
+          "recall_at_10": 0.42857142857142855
+        },
+        "rare_format": {
+          "ap": 0.04942771734626387,
+          "effort_at_80": 0.32265193370165746,
+          "prevalence": 0.019337016574585635,
+          "recall_at_10": 0.18805194805194805
+        },
+        "tesseract": {
+          "ap": 0.03872841592475136,
+          "effort_at_80": 0.39060773480662986,
+          "prevalence": 0.019337016574585635,
+          "recall_at_10": 0.14285714285714285
+        }
+      },
+      "n": 362,
+      "trials": [
+        {
+          "alerts": 15,
+          "name": "min_glyph_below_.9",
+          "true": 2
+        },
+        {
+          "alerts": 0,
+          "name": "outside_grammar",
+          "true": 0
+        },
+        {
+          "alerts": 5,
+          "name": "inkproof",
+          "true": 0
+        }
+      ]
+    },
+    "high": {
+      "errors": 1,
+      "methods": {
+        "inkproof": {
+          "ap": 0.058823529411764705,
+          "effort_at_80": 0.07557603686635944,
+          "prevalence": 0.004608294930875576,
+          "recall_at_10": 1.0
+        },
+        "invalid_literal": {
+          "ap": 0.004608294930875576,
+          "effort_at_80": 0.8000000000000002,
+          "prevalence": 0.004608294930875576,
+          "recall_at_10": 0.10000000000000002
+        },
+        "pp_min_glyph": {
+          "ap": 1.0,
+          "effort_at_80": 0.003686635944700461,
+          "prevalence": 0.004608294930875576,
+          "recall_at_10": 1.0
+        },
+        "pp_word": {
+          "ap": 0.5,
+          "effort_at_80": 0.008294930875576038,
+          "prevalence": 0.004608294930875576,
+          "recall_at_10": 1.0
+        },
+        "rare_format": {
+          "ap": 0.011627906976744186,
+          "effort_at_80": 0.38894009216589864,
+          "prevalence": 0.004608294930875576,
+          "recall_at_10": 0.0
+        },
+        "tesseract": {
+          "ap": 0.1,
+          "effort_at_80": 0.03686635944700461,
+          "prevalence": 0.004608294930875576,
+          "recall_at_10": 1.0
+        }
+      },
+      "n": 217,
+      "trials": [
+        {
+          "alerts": 3,
+          "name": "min_glyph_below_.9",
+          "true": 1
+        },
+        {
+          "alerts": 0,
+          "name": "outside_grammar",
+          "true": 0
+        },
+        {
+          "alerts": 4,
+          "name": "inkproof",
+          "true": 0
+        }
+      ]
+    },
+    "high_and_glyph": [
+      {
+        "cut": 0.8,
+        "errors": 0,
+        "methods": {
+          "inkproof": {
+            "ap": null,
+            "effort_at_80": null,
+            "prevalence": 0.0,
+            "recall_at_10": null
+          },
+          "invalid_literal": {
+            "ap": null,
+            "effort_at_80": null,
+            "prevalence": 0.0,
+            "recall_at_10": null
+          },
+          "pp_min_glyph": {
+            "ap": null,
+            "effort_at_80": null,
+            "prevalence": 0.0,
+            "recall_at_10": null
+          },
+          "pp_word": {
+            "ap": null,
+            "effort_at_80": null,
+            "prevalence": 0.0,
+            "recall_at_10": null
+          },
+          "rare_format": {
+            "ap": null,
+            "effort_at_80": null,
+            "prevalence": 0.0,
+            "recall_at_10": null
+          },
+          "tesseract": {
+            "ap": null,
+            "effort_at_80": null,
+            "prevalence": 0.0,
+            "recall_at_10": null
+          }
+        },
+        "n": 215,
+        "trials": [
+          {
+            "alerts": 1,
+            "name": "min_glyph_below_.9",
+            "true": 0
+          },
+          {
+            "alerts": 0,
+            "name": "outside_grammar",
+            "true": 0
+          },
+          {
+            "alerts": 4,
+            "name": "inkproof",
+            "true": 0
+          }
+        ]
+      },
+      {
+        "cut": 0.9,
+        "errors": 0,
+        "methods": {
+          "inkproof": {
+            "ap": null,
+            "effort_at_80": null,
+            "prevalence": 0.0,
+            "recall_at_10": null
+          },
+          "invalid_literal": {
+            "ap": null,
+            "effort_at_80": null,
+            "prevalence": 0.0,
+            "recall_at_10": null
+          },
+          "pp_min_glyph": {
+            "ap": null,
+            "effort_at_80": null,
+            "prevalence": 0.0,
+            "recall_at_10": null
+          },
+          "pp_word": {
+            "ap": null,
+            "effort_at_80": null,
+            "prevalence": 0.0,
+            "recall_at_10": null
+          },
+          "rare_format": {
+            "ap": null,
+            "effort_at_80": null,
+            "prevalence": 0.0,
+            "recall_at_10": null
+          },
+          "tesseract": {
+            "ap": null,
+            "effort_at_80": null,
+            "prevalence": 0.0,
+            "recall_at_10": null
+          }
+        },
+        "n": 214,
+        "trials": [
+          {
+            "alerts": 0,
+            "name": "min_glyph_below_.9",
+            "true": 0
+          },
+          {
+            "alerts": 0,
+            "name": "outside_grammar",
+            "true": 0
+          },
+          {
+            "alerts": 4,
+            "name": "inkproof",
+            "true": 0
+          }
+        ]
+      }
+    ],
+    "high_valid": {
+      "errors": 1,
+      "methods": {
+        "inkproof": {
+          "ap": 0.058823529411764705,
+          "effort_at_80": 0.07557603686635944,
+          "prevalence": 0.004608294930875576,
+          "recall_at_10": 1.0
+        },
+        "invalid_literal": {
+          "ap": 0.004608294930875576,
+          "effort_at_80": 0.8000000000000002,
+          "prevalence": 0.004608294930875576,
+          "recall_at_10": 0.10000000000000002
+        },
+        "pp_min_glyph": {
+          "ap": 1.0,
+          "effort_at_80": 0.003686635944700461,
+          "prevalence": 0.004608294930875576,
+          "recall_at_10": 1.0
+        },
+        "pp_word": {
+          "ap": 0.5,
+          "effort_at_80": 0.008294930875576038,
+          "prevalence": 0.004608294930875576,
+          "recall_at_10": 1.0
+        },
+        "rare_format": {
+          "ap": 0.011627906976744186,
+          "effort_at_80": 0.38894009216589864,
+          "prevalence": 0.004608294930875576,
+          "recall_at_10": 0.0
+        },
+        "tesseract": {
+          "ap": 0.1,
+          "effort_at_80": 0.03686635944700461,
+          "prevalence": 0.004608294930875576,
+          "recall_at_10": 1.0
+        }
+      },
+      "n": 217,
+      "trials": [
+        {
+          "alerts": 3,
+          "name": "min_glyph_below_.9",
+          "true": 1
+        },
+        {
+          "alerts": 0,
+          "name": "outside_grammar",
+          "true": 0
+        },
+        {
+          "alerts": 4,
+          "name": "inkproof",
+          "true": 0
+        }
+      ]
+    },
+    "valid": {
+      "errors": 7,
+      "methods": {
+        "inkproof": {
+          "ap": 0.09476699880961496,
+          "effort_at_80": 0.28618784530386737,
+          "prevalence": 0.019337016574585635,
+          "recall_at_10": 0.7142857142857143
+        },
+        "invalid_literal": {
+          "ap": 0.019337016574585635,
+          "effort_at_80": 0.8,
+          "prevalence": 0.019337016574585635,
+          "recall_at_10": 0.1
+        },
+        "pp_min_glyph": {
+          "ap": 0.21825392274911262,
+          "effort_at_80": 0.754696132596685,
+          "prevalence": 0.019337016574585635,
+          "recall_at_10": 0.42857142857142855
+        },
+        "pp_word": {
+          "ap": 0.25650732256758585,
+          "effort_at_80": 0.7740331491712706,
+          "prevalence": 0.019337016574585635,
+          "recall_at_10": 0.42857142857142855
+        },
+        "rare_format": {
+          "ap": 0.04942771734626387,
+          "effort_at_80": 0.32265193370165746,
+          "prevalence": 0.019337016574585635,
+          "recall_at_10": 0.18805194805194805
+        },
+        "tesseract": {
+          "ap": 0.03872841592475136,
+          "effort_at_80": 0.39060773480662986,
+          "prevalence": 0.019337016574585635,
+          "recall_at_10": 0.14285714285714285
+        }
+      },
+      "n": 362,
+      "trials": [
+        {
+          "alerts": 15,
+          "name": "min_glyph_below_.9",
+          "true": 2
+        },
+        {
+          "alerts": 0,
+          "name": "outside_grammar",
+          "true": 0
+        },
+        {
+          "alerts": 5,
+          "name": "inkproof",
+          "true": 0
+        }
+      ]
+    }
+  },
+  "sheets": {
+    "all": {
+      "errors": 4,
+      "methods": {
+        "inkproof": {
+          "ap": 0.006042271189883979,
+          "effort_at_80": 0.36689734717416383,
+          "prevalence": 0.002306805074971165,
+          "recall_at_10": 0.0
+        },
+        "invalid_literal": {
+          "ap": 0.7505767012687428,
+          "effort_at_80": 0.2013840830449829,
+          "prevalence": 0.002306805074971165,
+          "recall_at_10": 0.7746100519930675
+        },
+        "pp_min_glyph": {
+          "ap": 0.10088362864525655,
+          "effort_at_80": 0.6149942329873126,
+          "prevalence": 0.002306805074971165,
+          "recall_at_10": 0.75
+        },
+        "pp_word": {
+          "ap": 0.07208508403361344,
+          "effort_at_80": 0.5397923875432526,
+          "prevalence": 0.002306805074971165,
+          "recall_at_10": 0.75
+        },
+        "rare_format": {
+          "ap": 0.0081799591002045,
+          "effort_at_80": 0.22560553633217995,
+          "prevalence": 0.002306805074971165,
+          "recall_at_10": 0.3546012269938651
+        },
+        "tesseract": {
+          "ap": 0.1297880492390967,
+          "effort_at_80": 0.6665513264129183,
+          "prevalence": 0.002306805074971165,
+          "recall_at_10": 0.25
+        }
+      },
+      "n": 1734,
+      "trials": [
+        {
+          "alerts": 38,
+          "name": "min_glyph_below_.9",
+          "true": 2
+        },
+        {
+          "alerts": 3,
+          "name": "outside_grammar",
+          "true": 3
+        },
+        {
+          "alerts": 44,
+          "name": "inkproof",
+          "true": 0
+        }
+      ]
+    },
+    "high": {
+      "errors": 1,
+      "methods": {
+        "inkproof": {
+          "ap": 0.0029850746268656717,
+          "effort_at_80": 0.2461764705882353,
+          "prevalence": 0.0007352941176470588,
+          "recall_at_10": 0.0
+        },
+        "invalid_literal": {
+          "ap": 1.0,
+          "effort_at_80": 0.0005882352941176471,
+          "prevalence": 0.0007352941176470588,
+          "recall_at_10": 1.0
+        },
+        "pp_min_glyph": {
+          "ap": 0.023809523809523808,
+          "effort_at_80": 0.030735294117647055,
+          "prevalence": 0.0007352941176470588,
+          "recall_at_10": 1.0
+        },
+        "pp_word": {
+          "ap": 0.05555555555555555,
+          "effort_at_80": 0.013088235294117647,
+          "prevalence": 0.0007352941176470588,
+          "recall_at_10": 1.0
+        },
+        "rare_format": {
+          "ap": 0.003105590062111801,
+          "effort_at_80": 0.18941176470588236,
+          "prevalence": 0.0007352941176470588,
+          "recall_at_10": 0.42236024844720493
+        },
+        "tesseract": {
+          "ap": 0.0007390983000739098,
+          "effort_at_80": 0.89,
+          "prevalence": 0.0007352941176470588,
+          "recall_at_10": 0.0
+        }
+      },
+      "n": 1360,
+      "trials": [
+        {
+          "alerts": 16,
+          "name": "min_glyph_below_.9",
+          "true": 0
+        },
+        {
+          "alerts": 1,
+          "name": "outside_grammar",
+          "true": 1
+        },
+        {
+          "alerts": 32,
+          "name": "inkproof",
+          "true": 0
+        }
+      ]
+    },
+    "high_and_glyph": [
+      {
+        "cut": 0.8,
+        "errors": 1,
+        "methods": {
+          "inkproof": {
+            "ap": 0.0030303030303030303,
+            "effort_at_80": 0.24447739065974797,
+            "prevalence": 0.0007412898443291327,
+            "recall_at_10": 0.0
+          },
+          "invalid_literal": {
+            "ap": 1.0,
+            "effort_at_80": 0.0005930318754633062,
+            "prevalence": 0.0007412898443291327,
+            "recall_at_10": 1.0
+          },
+          "pp_min_glyph": {
+            "ap": 0.03225806451612903,
+            "effort_at_80": 0.02283172720533729,
+            "prevalence": 0.0007412898443291327,
+            "recall_at_10": 1.0
+          },
+          "pp_word": {
+            "ap": 0.14285714285714285,
+            "effort_at_80": 0.005040770941438102,
+            "prevalence": 0.0007412898443291327,
+            "recall_at_10": 1.0
+          },
+          "rare_format": {
+            "ap": 0.003125,
+            "effort_at_80": 0.18977020014825796,
+            "prevalence": 0.0007412898443291327,
+            "recall_at_10": 0.42156250000000006
+          },
+          "tesseract": {
+            "ap": 0.0007451564828614009,
+            "effort_at_80": 0.8896960711638251,
+            "prevalence": 0.0007412898443291327,
+            "recall_at_10": 0.0
+          }
+        },
+        "n": 1349,
+        "trials": [
+          {
+            "alerts": 5,
+            "name": "min_glyph_below_.9",
+            "true": 0
+          },
+          {
+            "alerts": 1,
+            "name": "outside_grammar",
+            "true": 1
+          },
+          {
+            "alerts": 31,
+            "name": "inkproof",
+            "true": 0
+          }
+        ]
+      },
+      {
+        "cut": 0.9,
+        "errors": 1,
+        "methods": {
+          "inkproof": {
+            "ap": 0.0030581039755351682,
+            "effort_at_80": 0.2431547619047619,
+            "prevalence": 0.000744047619047619,
+            "recall_at_10": 0.0
+          },
+          "invalid_literal": {
+            "ap": 1.0,
+            "effort_at_80": 0.0005952380952380953,
+            "prevalence": 0.000744047619047619,
+            "recall_at_10": 1.0
+          },
+          "pp_min_glyph": {
+            "ap": 0.038461538461538464,
+            "effort_at_80": 0.019196428571428573,
+            "prevalence": 0.000744047619047619,
+            "recall_at_10": 1.0
+          },
+          "pp_word": {
+            "ap": 0.5,
+            "effort_at_80": 0.0013392857142857143,
+            "prevalence": 0.000744047619047619,
+            "recall_at_10": 1.0
+          },
+          "rare_format": {
+            "ap": 0.003134796238244514,
+            "effort_at_80": 0.1898809523809524,
+            "prevalence": 0.000744047619047619,
+            "recall_at_10": 0.4213166144200627
+          },
+          "tesseract": {
+            "ap": 0.0007479431563201197,
+            "effort_at_80": 0.8894345238095239,
+            "prevalence": 0.000744047619047619,
+            "recall_at_10": 0.0
+          }
+        },
+        "n": 1344,
+        "trials": [
+          {
+            "alerts": 0,
+            "name": "min_glyph_below_.9",
+            "true": 0
+          },
+          {
+            "alerts": 1,
+            "name": "outside_grammar",
+            "true": 1
+          },
+          {
+            "alerts": 31,
+            "name": "inkproof",
+            "true": 0
+          }
+        ]
+      }
+    ],
+    "high_valid": {
+      "errors": 0,
+      "methods": {
+        "inkproof": {
+          "ap": null,
+          "effort_at_80": null,
+          "prevalence": 0.0,
+          "recall_at_10": null
+        },
+        "invalid_literal": {
+          "ap": null,
+          "effort_at_80": null,
+          "prevalence": 0.0,
+          "recall_at_10": null
+        },
+        "pp_min_glyph": {
+          "ap": null,
+          "effort_at_80": null,
+          "prevalence": 0.0,
+          "recall_at_10": null
+        },
+        "pp_word": {
+          "ap": null,
+          "effort_at_80": null,
+          "prevalence": 0.0,
+          "recall_at_10": null
+        },
+        "rare_format": {
+          "ap": null,
+          "effort_at_80": null,
+          "prevalence": 0.0,
+          "recall_at_10": null
+        },
+        "tesseract": {
+          "ap": null,
+          "effort_at_80": null,
+          "prevalence": 0.0,
+          "recall_at_10": null
+        }
+      },
+      "n": 1359,
+      "trials": [
+        {
+          "alerts": 16,
+          "name": "min_glyph_below_.9",
+          "true": 0
+        },
+        {
+          "alerts": 0,
+          "name": "outside_grammar",
+          "true": 0
+        },
+        {
+          "alerts": 32,
+          "name": "inkproof",
+          "true": 0
+        }
+      ]
+    },
+    "valid": {
+      "errors": 1,
+      "methods": {
+        "inkproof": {
+          "ap": 0.004201680672268907,
+          "effort_at_80": 0.13737723859041018,
+          "prevalence": 0.0005777007510109763,
+          "recall_at_10": 0.0
+        },
+        "invalid_literal": {
+          "ap": 0.0005777007510109763,
+          "effort_at_80": 0.8000000000000002,
+          "prevalence": 0.0005777007510109763,
+          "recall_at_10": 0.1
+        },
+        "pp_min_glyph": {
+          "ap": 0.0008952551477170994,
+          "effort_at_80": 0.6375505488157134,
+          "prevalence": 0.0005777007510109763,
+          "recall_at_10": 0.0
+        },
+        "pp_word": {
+          "ap": 0.0009216589861751152,
+          "effort_at_80": 0.6048526863084922,
+          "prevalence": 0.0005777007510109763,
+          "recall_at_10": 0.0
+        },
+        "rare_format": {
+          "ap": 0.00205761316872428,
+          "effort_at_80": 0.2246100519930676,
+          "prevalence": 0.0005777007510109763,
+          "recall_at_10": 0.3561728395061729
+        },
+        "tesseract": {
+          "ap": 0.0030864197530864196,
+          "effort_at_80": 0.1830155979202773,
+          "prevalence": 0.0005777007510109763,
+          "recall_at_10": 0.0
+        }
+      },
+      "n": 1731,
+      "trials": [
+        {
+          "alerts": 36,
+          "name": "min_glyph_below_.9",
+          "true": 0
+        },
+        {
+          "alerts": 0,
+          "name": "outside_grammar",
+          "true": 0
+        },
+        {
+          "alerts": 44,
+          "name": "inkproof",
+          "true": 0
+        }
+      ]
+    }
+  }
+}

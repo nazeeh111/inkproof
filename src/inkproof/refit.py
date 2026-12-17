@@ -1,5 +1,6 @@
 """Explicitly regenerate the engine findings using original, normalized claims."""
 
+from .audit import PROFILE, audit
 from .engine import verify
 from .report import Report
 
@@ -20,7 +21,13 @@ def refit(report: Report, source) -> dict:
         for k in ("embed", "detail", "share_typography", "adapt", "check_edges")
     }
     pdf = report["source"]["type"] == "pdf" and all(p["localization"] == "pdf_layer" for p in pages)
-    fresh = verify(
+    process = verify
+    if "profile" in report["settings"]:
+        if report["settings"]["profile"] != PROFILE:
+            raise ValueError("Unknown report profile")
+        process = audit
+        options.update({k: report["settings"][k] for k in ("points", "replicated")})
+    fresh = process(
         source,
         None if pdf else inputs,
         pages=[p["page"] for p in pages],

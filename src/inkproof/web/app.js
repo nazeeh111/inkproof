@@ -99,11 +99,11 @@ function activate(r){
   all=r.pages.flatMap(p=>p.findings).sort((a,b)=>rank[a.status]-rank[b.status]||score(b)-score(a)||a.page-b.page);
   $('title').textContent=r.title;
   document.title=String(r.title)+' · InkProof';
-  $('sample').hidden=!r.example?.intervention;
+  $('sample').hidden=!r.example?.intervention && r.example?.kind!=='archive';
   $('search').value='';
   $('filter').innerHTML=['all','flag','abstain','supported','done'].map(k=>`<option value="${k}">${nameOf[k]||'All findings'}</option>`).join('');
   history=reviewState(r.reviews);
-  focus=all.find(f=>!displayed(f))||all[0];
+  focus=(r.example?.target && all.find(f=>f.ids[0]===r.example.target&&!displayed(f)))||all.find(f=>!displayed(f))||all[0];
   refresh();
   selectItem(focus,true);
 }
@@ -226,6 +226,9 @@ async function selectItem(f,reset=false){
     $('load').hidden=true;
     updateLens();renderLinks();
     if(changed||reset||view!=='source')renderPage();
+    if(reset&&report.example?.kind==='archive'&&f.ids[0]===report.example.target){
+      fitMode=false;zoom=Math.max(.2,Math.min(2,$('scroll').clientWidth/560,$('scroll').clientHeight/210));
+    }
     sizePage();if(!fitMode)centerSelection();
     say(label(f)+', '+nameOf[status(f)]+'. '+f.reason);
   }catch(err){fail(err);}
@@ -276,13 +279,21 @@ function rgbCanvas(w,h,at){
   }
   ctx.putImageData(im,0,0);return c;
 }
-function overlay(src,render,mode,blend=.5,dx=0,dy=0,paper=255){
+function comparedRegion(f){
+  const scope=f.evidence.comparison?.models?.scope;
+  if(!scope)return null;
+  return scope.map((v,i)=>v-f.box[i%2]);
+}
+function overlay(src,render,mode,blend=.5,dx=0,dy=0,paper=255,scope=null){
   const {width:w,height:h}=src;
   if(!render||render.width!==w||render.height!==h)return src;
   const adjusted=buffer(w,h),ctx=adjusted.getContext('2d');
   ctx.fillStyle='rgb('+[paper,paper,paper].join(',')+')';ctx.fillRect(0,0,w,h);ctx.drawImage(render,dx,dy);
   const s=values(src),t=values(adjusted);
   return rgbCanvas(w,h,i=>{
+    if(scope&&(i%w<scope[0]||i%w>=scope[2]||Math.floor(i/w)<scope[1]||Math.floor(i/w)>=scope[3])){
+      const gray=mode==='heat'?255:s[i];return [gray,gray,gray];
+    }
     const a=Math.max(0,(paper-s[i])/255),b=Math.max(0,(paper-t[i])/255);
     if(mode==='heat'){
       const diff=Math.min(1,Math.abs(a-b)*3.6);
@@ -316,7 +327,7 @@ async function renderPage(){
     }else if(f.evidence.rasters?.[0]){
       const base=await getImage(f.evidence.rasters[f===focus?reading:0]||f.evidence.rasters[0]);
       if(seq!==paint||im!==imageData)return;
-      const block=overlay(subimage(im,f.box),base,view,.5,0,0,f.evidence.comparison?.models?.paper);
+      const block=overlay(subimage(im,f.box),base,view,.5,0,0,f.evidence.comparison?.models?.paper,comparedRegion(f));
       ctx.drawImage(block,x,y);
     }
   }
@@ -379,7 +390,7 @@ function lensCanvas(target){
   const cmp=focus.evidence.comparison;
   let image;
   if(lens==='gain')image=gainImage();
-  else if(lens==='overlay')image=overlay(source,rasters[reading],'overlay',Number($('mix').value)/100,+$('dx').value,+$('dy').value,cmp?.models?.paper);
+  else if(lens==='overlay')image=overlay(source,rasters[reading],'overlay',Number($('mix').value)/100,+$('dx').value,+$('dy').value,cmp?.models?.paper,comparedRegion(focus));
   else image=source;
   const scale=Math.max(.001,Math.min((w-36)/image.width,(h-8)/image.height));
   const inset=Boolean(w>=495 && focus.status==='flag' && cmp?.visible_difference && (cmp.box[2]-cmp.box[0])<source.width*.45 && image.width*scale<w*.6);
@@ -428,8 +439,9 @@ function choice(label,text,idx){
 }
 function lead(f){
   const info=f.evidence;
-  if(report.example?.target===f.ids[0])return 'A missing decimal point';
-  if(report.example?.control===f.ids[0])return 'The second 147';
+  if(f.kind==='point')return report.example?.target===f.ids[0]?'A point read as a dash':'Check the separator';
+  if(report.example?.target && report.example.target===f.ids[0])return 'A missing decimal point';
+  if(report.example?.control && report.example.control===f.ids[0])return 'The second 147';
   if(info.outside)return 'Ink outside the box';
   if(f.kind==='blank')return 'No visible text';
   if(f.kind==='omission'||f.kind==='unclaimed')return 'Unclaimed ink';
@@ -447,24 +459,28 @@ function renderEvidence(){
   const f=focus,e=f.evidence,cmp=e.comparison,r=displayed(f),example=report.example;
   const engines=example?.engines?.filter(o=>o.predictions[f.ids[0]])||[];
   const s=status(f),name=esc(label(f));
-  const target=example?.target===f.ids[0],control=example?.control===f.ids[0];
-  const caption=target?'A faint mark precedes the 1. If it is a decimal, the extracted delay is 1,000 times too large.':
+  const archive=example?.kind==='archive';
+  const target=!!example?.target && example.target===f.ids[0],control=!!example?.control && example.control===f.ids[0];
+  const caption=target&&archive?'A compact mark sits between the 8 and the last 0. It appears where the rest of the table predicts a raised point.':target?'A faint mark precedes the 1. If it is a decimal, the extracted delay is 1,000 times too large.':
     control?'This delay has the same three digits as A3, without the leading mark.':f.reason;
   let body=`<div class="line"><span class="status ${s}">${icon(s==='done'||s==='supported'?'check':s,16)}${nameOf[s]}</span><span class="meta">${name}</span></div><h2>${esc(lead(f))}</h2><p class="intro">${esc(caption)}</p>`;
   if(cmp?.labels?.length===2 && e.rasters?.[1]){
     body+=`<div class="readings">${choice('Extracted',cmp.labels[0],0)}${icon('arrow',20)}${choice('Alternative',cmp.labels[1],1)}</div>
       <p class="small">Select a reading to inspect its reconstruction.</p>`;
   }else if(f.text!==undefined){body+=fact('Extracted',literal(f)||'∅');}
+  if(e.forecast)body+='<button id="forecastLink" class="comparelink">Cover this cell and predict the mark '+icon('right')+'</button>';
+  if(f.kind==='point')body+='<p class="small">Only the separator is compared. Unchanged digits are shown for context.</p>';
   if(r && f.text!==undefined)body+=`<section><h3>Review decision</h3>${fact(r.action==='keep'?'Kept':'Edited',r.text||'∅')}<p class="small">Evidence refers to the original entry.</p></section>`;
   if(r && r.action==='edit' && f.text!==undefined && live)body+='<button id="recheck" class="comparelink">Recheck edited text '+icon('right')+'</button>';
   if(engines.length){
-    body+='<section><h3>Extractor agreement</h3><div class="model head"><span>Engine</span><span>Text</span><span>Score</span></div>';
+    body+='<section><h3>'+(engines.every(o=>o.predictions[f.ids[0]].text===engines[0].predictions[f.ids[0]].text)?'Extractor agreement':'Extractor readings')+'</h3><div class="model head"><span>Engine</span><span>Text</span><span>Score</span></div>';
     for(const o of engines){
       const v=o.predictions[f.ids[0]];
       body+=`<div class="model" title="${esc(o.version)}"><span>${esc(o.name)}</span><span>${esc(v.text)}</span><span>${Number(v.score).toFixed(3)}</span></div>`;
     }
     body+='<p class="small">Raw model scores. InkProof uses neither score.</p>';
-    if(target||control)body+=`<button class="comparelink" id="twins">Compare A3 and B1 ${icon('compare')}</button>`;
+    if(archive&&engines[0].predictions[f.ids[0]].glyph_scores?.length)body+=fact('Weakest PP character',Math.min(...engines[0].predictions[f.ids[0]].glyph_scores).toFixed(3));
+    if(!archive&&(target||control))body+=`<button class="comparelink" id="twins">Compare A3 and B1 ${icon('compare')}</button>`;
     body+='</section>';
   }
   if(cmp?.witness){
@@ -480,7 +496,7 @@ function renderEvidence(){
     body+=accordion('Candidate ranking',rows);
   }
   if(cmp?.models){
-    const m=cmp.models,refs=Array.from(new Map([...(m.a||[]),...(m.b||[])].flatMap(a=>a.donors||[]).map(v=>[reviewKey(v.page,v.id)+'|'+v.mark,v])).values());
+    const m=cmp.models,refs=Array.from(new Map([...(m.a||[]),...(m.b||[]),{donors:m.column_donors||[]}].flatMap(a=>a.donors||[]).map(v=>[reviewKey(v.page,v.id)+'|'+v.mark,v])).values());
     let models=fact('Face',m.face)+fact('Fit',m.fit)+fact('Ink / paper',m.dark+' / '+m.paper);
     if(refs.length){
       models+=`<p class="small">${refs.length} reference marks from different regions. Click to inspect.</p><div class="donors">`;
@@ -502,7 +518,7 @@ function renderEvidence(){
   }
   body+=accordion('Source and coordinates',fact('Page',f.page)+fact('Inspected box',f.box.join(', '))+(f.input_box?fact('Supplied box',f.input_box.join(', ')):'')+fact('Origin','Top left · pixels')+fact('Location',page.localization.replaceAll('_',' '))+
        `<p class="small">SHA-256 of input</p><div class="raw">${esc(report.source.sha256)}</div>`+
-       (example?'<p class="small">Selected synthetic example with deliberately faded punctuation. Both recognizers ran on identical localized crops. This is a demonstration, not an estimate of natural error rates.</p>':''));
+       (archive?'<p class="small">Selected after the first study. The table profile was developed with this example. The frozen verifier abstained. '+esc(example.source_note)+'</p>':example?'<p class="small">Selected synthetic example with deliberately faded punctuation. Both recognizers ran on identical localized crops. This is a demonstration, not an estimate of natural error rates.</p>':''));
   $('evidence').innerHTML=body;
   $('evidence').scrollTop=0;
   $('decisions').hidden=f.text===undefined||f.kind==='region';
@@ -541,7 +557,7 @@ function record(action){
   say(action==='edit'?'Correction saved':action==='keep'?'Kept the original entry':action==='undo'?'Undone':'Redone');
 }
 function modal(title,body,wide=false){
-  $('modal').classList.remove('challenge');
+  $('modal').classList.remove('challenge','forecast');
   $('modalTitle').textContent=title;
   $('modalContent').innerHTML=body;
   $('modal').classList.toggle('wide',wide);
@@ -553,7 +569,15 @@ function fail(error){
   modal('Could not open this document',`<p class="error">${esc(error.message||error)}</p><button class="outline" id="again">Choose another file</button>`);
   $('again').onclick=openDialog;
 }
+function revealForecast(item){
+  if(!item?.evidence?.forecast)return;
+  showForecast({report,item,modal,close:()=>$('modal').close(),proof:cropProof,
+    readImage:p=>pages.get(p)||getImage(p.image),jump:f=>selectItem(f,true),icon,esc,download}).catch(fail);
+}
 function challenge(){
+  if(report.example?.kind==='archive'){
+    revealForecast(all.find(f=>f.ids[0]===report.example.target&&f.evidence.forecast));return;
+  }
   if(!report.example?.intervention)return;
   const [a,b]=report.example.intervention.ids;
   const engines=report.example.engines;
@@ -774,7 +798,7 @@ async function recheck(){
   modal('Recheck the edited page','<p id="checking" role="status">Comparing the edited text against the original pixels…</p>');
   const loading=$('checking');
   const payload={source:original.image.split(',')[1],claims:{...claimPage,page:1},title:report.title,
-    adapt:report.settings.adapt,check_edges:report.settings.check_edges};
+    adapt:report.settings.adapt,check_edges:report.settings.check_edges,profile:report.settings.profile==='table/1'?'table':'visual'};
   try{
     const response=await fetch('/api/verify',{method:'POST',headers:{'Content-Type':'application/json','X-InkProof':'1'},body:JSON.stringify(payload)});
     const next=await response.json();
@@ -795,11 +819,11 @@ function openDialog(){
   const instructions=live?'Choose a scan and its transcription. For a PDF with embedded text, you can leave the transcription empty.':
     'Open a saved InkProof JSON report. To check a new source, start the local workbench with the command below.';
   modal('Open a document',`<p>${instructions}</p>
-    ${live?'<label for="inputPage">Image, PDF or saved report</label><input id="inputPage" type="file" accept=".json,.pdf,.jpg,.jpeg,.png,.tif,.tiff,.webp,.bmp"><label for="inputClaims">Transcription file</label><input type="file" id="inputClaims" accept=".json,.tsv,.txt,.xml,.alto"><label for="plain">Or paste text</label><textarea id="plain" rows="3" placeholder="One line per source line" spellcheck="false"></textarea><label><input type="checkbox" id="coverage"> Check for unclaimed ink across the page</label>':'<pre class="raw">inkproof serve</pre><label for="inputPage">Report JSON</label><input id="inputPage" type="file" accept=".json">'}
+    ${live?'<label for="inputPage">Image, PDF or saved report</label><input id="inputPage" type="file" accept=".json,.pdf,.jpg,.jpeg,.png,.tif,.tiff,.webp,.bmp"><label for="inputClaims">Transcription file</label><input type="file" id="inputClaims" accept=".json,.tsv,.txt,.xml,.alto"><label for="plain">Or paste text</label><textarea id="plain" rows="3" placeholder="One line per source line" spellcheck="false"></textarea><label><input type="checkbox" id="coverage"> Check for unclaimed ink across the page</label><label><input type="checkbox" id="tableCheck"> Use the experimental table profile</label>':'<pre class="raw">inkproof serve</pre><label for="inputPage">Report JSON</label><input id="inputPage" type="file" accept=".json">'}
     <div id="error" class="error" role="alert"></div>
     <div class="line group"><span class="small">${live?'Processed on this device':'Offline report'}</span><button id="submitFile" class="dark">${live?'Open and verify':'Open report'}</button></div>`);
   if(location.origin==='https://nazeeh111.github.io' && !live){
-    $('modalContent').insertAdjacentHTML('beforeend','<div class="group"><h3>Try another example</h3><p><a href="./#challenge">Two agreeing OCR systems</a> · <a href="./science.html">Scientific notation and layout</a></p><p class="small"><a href="https://github.com/nazeeh111/inkproof">Get the local workbench</a> to verify your own scans.</p></div>');
+    $('modalContent').insertAdjacentHTML('beforeend','<div class="group"><h3>Try another example</h3><p><a href="./aberdeen.html#challenge">A masked cell from 1922</a> · <a href="./#challenge">The missing decimal</a> · <a href="./science.html">Scientific notation and layout</a></p><p class="small"><a href="https://github.com/nazeeh111/inkproof">Get the local workbench</a> to verify your own scans.</p></div>');
   }
   $('submitFile').onclick=async()=>{
     const file=$('inputPage').files[0],btn=$('submitFile'),err=$('error');
@@ -823,7 +847,7 @@ function openDialog(){
         if(attachment && attachment.size>8*1024*1024)throw new Error('Use a claim file of at most 8 MiB.');
         const claims=attachment?await attachment.text():$('plain').value.trim()||null;
         const format=attachment?attachment.name.split('.').pop().toLowerCase():'auto';
-        const result=await fetch('/api/verify',{method:'POST',headers:{'Content-Type':'application/json','X-InkProof':'1'},body:JSON.stringify({source,claims,format,title:file.name,coverage:$('coverage').checked||null})});
+        const result=await fetch('/api/verify',{method:'POST',headers:{'Content-Type':'application/json','X-InkProof':'1'},body:JSON.stringify({source,claims,format,title:file.name,coverage:$('coverage').checked||null,profile:$('tableCheck').checked?'table':'visual'})});
         data=await result.json();
         if(!result.ok)throw new Error(data.error);
       }
@@ -900,6 +924,7 @@ $('evidence').onclick=e=>{
     if(link)selectItem(link);
   }
   if(e.target.closest('#twins'))twins();
+  if(e.target.closest('#forecastLink'))revealForecast(focus);
   if(e.target.closest('#recheck'))recheck();
   if(e.target.closest('#sensitivity'))sensitivity();
   if(e.target.closest('#proofCrop'))cropProof(focus);
