@@ -1,0 +1,54 @@
+name: Apple Vision reader
+on:
+  workflow_dispatch:
+permissions:
+  contents: read
+
+jobs:
+  development:
+    runs-on: macos-15
+    timeout-minutes: 28
+    steps:
+      - uses: actions/checkout@fbc6f3992d24b796d5a048ff273f7fcc4a7b6c09 # v5
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@ece7cb06caefa5fff74198d8649806c4678c61a1 # v6
+        with:
+          python-version: '3.12'
+      - name: Build and check the two development inputs
+        run: |
+          sw_vers
+          python -m pip install Pillow==13.0.0
+          (cd benchmarks/extractors/vision && python -B -m unittest test_vision)
+          python -B benchmarks/extractors/vision/run.py
+      - name: Read only the released primary boxes after the coverage check
+        run: |
+          mkdir -p runs/vision
+          cp -R benchmarks/corpus/images runs/vision/
+          python -B benchmarks/extractors/coordinates.py < benchmarks/corpus/pages.jsonl > runs/vision/coordinates.jsonl
+          python -B benchmarks/extractors/vision/reader.py runs/vision/coordinates.jsonl > runs/vision/primary.jsonl
+      - name: Preserve the public observations and their hashes for independent comparison
+        if: always()
+        run: |
+          python - <<'PY'
+          import hashlib, json
+          from pathlib import Path
+          for p in [Path("benchmarks/extractors/vision/build/dev.jsonl"), Path("runs/vision/primary.jsonl")]:
+              if not p.is_file():
+                  continue
+              print("SHA256", p.name, hashlib.sha256(p.read_bytes()).hexdigest())
+              for line in p.read_bytes().splitlines():
+                  doc = json.loads(line)
+                  print("PAGE", p.name, doc["id"], len(doc["words"]))
+                  if all(w["status"] != "error" for w in doc["words"]):
+                      print("VISION", p.name, line.decode())
+          PY
+      - uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
+        if: always()
+        with:
+          name: vision
+          path: |
+            benchmarks/extractors/vision/build/dev.jsonl
+            runs/vision/primary.jsonl
+          if-no-files-found: warn
+          retention-days: 7
