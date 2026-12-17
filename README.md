@@ -69,6 +69,14 @@ Boxes use top-left pixel coordinates with exclusive right and bottom edges. Use 
 
 InkProof never trains glyphs on the submitted values. A bank of rendered digits proposes labels for other marks, then uses disjoint source regions for adaptation. A disagreement can survive two identical OCR outputs. The same shape model can still make a systematic mistake. The exact sensitivity numbers refer to one fixed pair of rasters. Recomputing the model on a changed image is a different test.
 
+## What the first study found
+
+On 1,402 localized numbers in six publication series, the independent visual score ranked controlled errors at **.854 average precision**. The strongest single OCR comparator reached .851. The paired interval includes a loss. The original verifier flagged three of 32 real shared transcription discrepancies, with three false alerts. It missed all 12 shared discrepancies above the high-score threshold. These results rule out general claims of superiority or hands-off correction.
+
+[See every decision criterion](benchmarks/results/README.md) · [Reproduce the tables](benchmarks/REPRODUCE.md) · [Inspect uncertain labels](benchmarks/results/reading-check/README.md)
+
+[![InkProof's synchronized source, reconstructed number, and editable finding](docs/images/workbench.jpg)](https://nazeeh111.github.io/inkproof/)
+
 ## Inspect the research
 
 | Resource | What you can check |

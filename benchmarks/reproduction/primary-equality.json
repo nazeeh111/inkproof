@@ -1,0 +1,41 @@
+{
+  "actual_sha256": "acb2fee0359c2717b3e500218b48ecd102515c6ef41e488ef8c4fd676a48ecbd",
+  "capture_sha256": {
+    "ppocr": "47e3c31ef6e8151933aca6b47e7849fa4202ebb3303c1e9cb54d2fc056c09a40",
+    "tesseract": "854af3c6bd91e71896adab2d79f3efd949bbb6062b7fefddf7b07c00f97fbfab"
+  },
+  "closed_comparisons": 1402,
+  "compared_columns_by_row": 112160,
+  "decision_checks": {
+    "closed_decision": 1402,
+    "closed_strict": 1402,
+    "closed_tie": 1402,
+    "shifted_status": 1402,
+    "shifted_suggestion": 1402,
+    "status": 4206,
+    "suggestion": 4206,
+    "unadapted_status": 1402,
+    "unadapted_suggestion": 1402
+  },
+  "environment": {
+    "arch": "arm64",
+    "catalog_sha256": "0fb04909e46d97b859d0e1048af1a73f1e08786160dea27a4bfd6974ceb8d056",
+    "full_render": true,
+    "inkproof": "0.1.0",
+    "natural": true,
+    "numpy": "2.5.5",
+    "opencv": "5.1.0",
+    "pillow": "13.0.0",
+    "platform": "Darwin",
+    "python": "3.12.13",
+    "rows": 4206
+  },
+  "environment_differences": [],
+  "expected_sha256": "acb2fee0359c2717b3e500218b48ecd102515c6ef41e488ef8c4fd676a48ecbd",
+  "identical_bytes": true,
+  "mismatches": {},
+  "pages": 12,
+  "rows": 4206,
+  "sdk_calls": 60,
+  "submissions": 7010
+}

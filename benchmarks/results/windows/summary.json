@@ -1,0 +1,1794 @@
+{
+  "field_sha256": "acb2fee0359c2717b3e500218b48ecd102515c6ef41e488ef8c4fd676a48ecbd",
+  "sha256": "7422740bca67e065d0323a6266c686b69ee921109fa089aa93d5b17fd30c94a4",
+  "tolerances": {
+    "0": {
+      "all": {
+        "area_over_field_quartiles": [
+          0.0649772579597141,
+          0.11458333333333333,
+          0.1813186813186813
+        ],
+        "area_over_witness_quartiles": [
+          0.3565365025466893,
+          0.45714285714285713,
+          0.5587301587301587
+        ],
+        "both_wrong": 92,
+        "by_decision": {
+          "abstain": {
+            "certified": 457,
+            "incorrect_preferred": 370
+          },
+          "flag": {
+            "certified": 229,
+            "incorrect_preferred": 65
+          },
+          "supported": {
+            "certified": 635,
+            "incorrect_preferred": 0
+          }
+        },
+        "certificate_rate": 0.9962292609351433,
+        "certified": 1321,
+        "controls_stable": {
+          "frame": {
+            "inconclusive_blend": 5,
+            "relative_to_frame": [
+              1.0,
+              1.0,
+              1.0
+            ],
+            "tested": 1326,
+            "unavailable": 0,
+            "vertex_failure": 0
+          },
+          "heatmap": {
+            "inconclusive_blend": 5,
+            "relative_to_frame": [
+              0.6157592407592408,
+              0.6818181818181818,
+              0.7371794871794872
+            ],
+            "tested": 1326,
+            "unavailable": 0,
+            "vertex_failure": 86
+          },
+          "nominal": {
+            "inconclusive_blend": 0,
+            "relative_to_frame": [
+              0.27170370370370367,
+              0.3511488511488512,
+              0.47619047619047616
+            ],
+            "tested": 1326,
+            "unavailable": 0,
+            "vertex_failure": 1279
+          }
+        },
+        "controls_untied": {
+          "frame": {
+            "inconclusive_blend": 5,
+            "relative_to_frame": [
+              1.0,
+              1.0,
+              1.0
+            ],
+            "tested": 1402,
+            "unavailable": 0,
+            "vertex_failure": 76
+          },
+          "heatmap": {
+            "inconclusive_blend": 5,
+            "relative_to_frame": [
+              0.6195652173913043,
+              0.6818181818181818,
+              0.7371794871794872
+            ],
+            "tested": 1402,
+            "unavailable": 0,
+            "vertex_failure": 162
+          },
+          "nominal": {
+            "inconclusive_blend": 0,
+            "relative_to_frame": [
+              0.2750735294117647,
+              0.3656374427165502,
+              0.4817813765182186
+            ],
+            "tested": 1402,
+            "unavailable": 0,
+            "vertex_failure": 1355
+          }
+        },
+        "eligible_untied": 1402,
+        "failure_counts": {
+          "inconclusive_bound": 5,
+          "vertex_failure": 76
+        },
+        "finite_area_over_frame_quartiles": [
+          0.3473684210526316,
+          0.45683229813664594,
+          0.5587301587301587
+        ],
+        "heatmap_fails_vertex_on_stable": 0.06485671191553545,
+        "incorrect_preferred": 435,
+        "n": 1402,
+        "on_clean": {
+          "incorrect_preferred": 342,
+          "incorrect_suggestion": 16,
+          "n": 1046
+        },
+        "on_flagged": {
+          "incorrect_preferred": 65,
+          "n": 229
+        },
+        "optimal": 1135,
+        "optimal_among_certified": 0.8591975775927327,
+        "stable_eligible": 1326,
+        "targets": {
+          "area": true,
+          "certificate_rate": true,
+          "heatmap_warning": false,
+          "optimality": true
+        },
+        "vertices_inconclusive_blend": 217
+      },
+      "family": {
+        "census": {
+          "area_over_field_quartiles": [
+            0.09154440154440155,
+            0.1389642695612845,
+            0.21000000000000002
+          ],
+          "area_over_witness_quartiles": [
+            0.40033444816053515,
+            0.5485766045548655,
+            0.6665865384615384
+          ],
+          "both_wrong": 20,
+          "by_decision": {
+            "abstain": {
+              "certified": 96,
+              "incorrect_preferred": 65
+            },
+            "flag": {
+              "certified": 37,
+              "incorrect_preferred": 21
+            },
+            "supported": {
+              "certified": 37,
+              "incorrect_preferred": 0
+            }
+          },
+          "certificate_rate": 0.9714285714285714,
+          "certified": 170,
+          "controls_stable": {
+            "frame": {
+              "inconclusive_blend": 5,
+              "relative_to_frame": [
+                1.0,
+                1.0,
+                1.0
+              ],
+              "tested": 175,
+              "unavailable": 0,
+              "vertex_failure": 0
+            },
+            "heatmap": {
+              "inconclusive_blend": 3,
+              "relative_to_frame": [
+                0.6168831168831169,
+                0.6547619047619048,
+                0.7142857142857143
+              ],
+              "tested": 175,
+              "unavailable": 0,
+              "vertex_failure": 47
+            },
+            "nominal": {
+              "inconclusive_blend": 0,
+              "relative_to_frame": [
+                0.3116883116883117,
+                0.40625,
+                0.5295031055900621
+              ],
+              "tested": 175,
+              "unavailable": 0,
+              "vertex_failure": 168
+            }
+          },
+          "controls_untied": {
+            "frame": {
+              "inconclusive_blend": 5,
+              "relative_to_frame": [
+                1.0,
+                1.0,
+                1.0
+              ],
+              "tested": 227,
+              "unavailable": 0,
+              "vertex_failure": 52
+            },
+            "heatmap": {
+              "inconclusive_blend": 3,
+              "relative_to_frame": [
+                0.6182241671372106,
+                0.6643356643356644,
+                0.7142857142857143
+              ],
+              "tested": 227,
+              "unavailable": 0,
+              "vertex_failure": 99
+            },
+            "nominal": {
+              "inconclusive_blend": 0,
+              "relative_to_frame": [
+                0.3308080808080808,
+                0.46060606060606063,
+                0.5735177865612648
+              ],
+              "tested": 227,
+              "unavailable": 0,
+              "vertex_failure": 220
+            }
+          },
+          "eligible_untied": 227,
+          "failure_counts": {
+            "inconclusive_bound": 5,
+            "vertex_failure": 52
+          },
+          "finite_area_over_frame_quartiles": [
+            0.4006688963210703,
+            0.5420289855072464,
+            0.6751962323390894
+          ],
+          "heatmap_fails_vertex_on_stable": 0.26857142857142857,
+          "incorrect_preferred": 86,
+          "n": 227,
+          "on_clean": {
+            "incorrect_preferred": 65,
+            "incorrect_suggestion": 3,
+            "n": 127
+          },
+          "on_flagged": {
+            "incorrect_preferred": 21,
+            "n": 37
+          },
+          "optimal": 134,
+          "optimal_among_certified": 0.788235294117647,
+          "stable_eligible": 175,
+          "targets": {
+            "area": false,
+            "certificate_rate": true,
+            "heatmap_warning": true,
+            "optimality": true
+          },
+          "vertices_inconclusive_blend": 43
+        },
+        "irs": {
+          "area_over_field_quartiles": [
+            0.09154929577464789,
+            0.10845662238325282,
+            0.12400049975012495
+          ],
+          "area_over_witness_quartiles": [
+            0.4583333333333333,
+            0.5238095238095238,
+            0.5654761904761905
+          ],
+          "both_wrong": 0,
+          "by_decision": {
+            "abstain": {
+              "certified": 0,
+              "incorrect_preferred": 0
+            },
+            "flag": {
+              "certified": 48,
+              "incorrect_preferred": 0
+            },
+            "supported": {
+              "certified": 192,
+              "incorrect_preferred": 0
+            }
+          },
+          "certificate_rate": 1.0,
+          "certified": 240,
+          "controls_stable": {
+            "frame": {
+              "inconclusive_blend": 0,
+              "relative_to_frame": [
+                1.0,
+                1.0,
+                1.0
+              ],
+              "tested": 240,
+              "unavailable": 0,
+              "vertex_failure": 0
+            },
+            "heatmap": {
+              "inconclusive_blend": 0,
+              "relative_to_frame": [
+                0.6285714285714286,
+                0.6285714285714286,
+                0.6428571428571429
+              ],
+              "tested": 240,
+              "unavailable": 0,
+              "vertex_failure": 19
+            },
+            "nominal": {
+              "inconclusive_blend": 0,
+              "relative_to_frame": [
+                0.34285714285714286,
+                0.41904761904761906,
+                0.47619047619047616
+              ],
+              "tested": 240,
+              "unavailable": 0,
+              "vertex_failure": 228
+            }
+          },
+          "controls_untied": {
+            "frame": {
+              "inconclusive_blend": 0,
+              "relative_to_frame": [
+                1.0,
+                1.0,
+                1.0
+              ],
+              "tested": 240,
+              "unavailable": 0,
+              "vertex_failure": 0
+            },
+            "heatmap": {
+              "inconclusive_blend": 0,
+              "relative_to_frame": [
+                0.6285714285714286,
+                0.6285714285714286,
+                0.6428571428571429
+              ],
+              "tested": 240,
+              "unavailable": 0,
+              "vertex_failure": 19
+            },
+            "nominal": {
+              "inconclusive_blend": 0,
+              "relative_to_frame": [
+                0.34285714285714286,
+                0.41904761904761906,
+                0.47619047619047616
+              ],
+              "tested": 240,
+              "unavailable": 0,
+              "vertex_failure": 228
+            }
+          },
+          "eligible_untied": 240,
+          "failure_counts": {},
+          "finite_area_over_frame_quartiles": [
+            0.4583333333333333,
+            0.5238095238095238,
+            0.5644459706959707
+          ],
+          "heatmap_fails_vertex_on_stable": 0.07916666666666666,
+          "incorrect_preferred": 0,
+          "n": 240,
+          "on_clean": {
+            "incorrect_preferred": 0,
+            "incorrect_suggestion": 0,
+            "n": 192
+          },
+          "on_flagged": {
+            "incorrect_preferred": 0,
+            "n": 48
+          },
+          "optimal": 221,
+          "optimal_among_certified": 0.9208333333333333,
+          "stable_eligible": 240,
+          "targets": {
+            "area": false,
+            "certificate_rate": true,
+            "heatmap_warning": false,
+            "optimality": true
+          },
+          "vertices_inconclusive_blend": 24
+        },
+        "joss": {
+          "area_over_field_quartiles": [
+            0.093148388492321,
+            0.12468030690537084,
+            0.13732965606748865
+          ],
+          "area_over_witness_quartiles": [
+            0.47058823529411764,
+            0.5326513213981245,
+            0.5679347826086957
+          ],
+          "both_wrong": 0,
+          "by_decision": {
+            "abstain": {
+              "certified": 2,
+              "incorrect_preferred": 0
+            },
+            "flag": {
+              "certified": 23,
+              "incorrect_preferred": 0
+            },
+            "supported": {
+              "certified": 101,
+              "incorrect_preferred": 0
+            }
+          },
+          "certificate_rate": 1.0,
+          "certified": 126,
+          "controls_stable": {
+            "frame": {
+              "inconclusive_blend": 0,
+              "relative_to_frame": [
+                1.0,
+                1.0,
+                1.0
+              ],
+              "tested": 126,
+              "unavailable": 0,
+              "vertex_failure": 0
+            },
+            "heatmap": {
+              "inconclusive_blend": 1,
+              "relative_to_frame": [
+                0.6844444444444444,
+                0.6847826086956522,
+                0.7304347826086957
+              ],
+              "tested": 126,
+              "unavailable": 0,
+              "vertex_failure": 0
+            },
+            "nominal": {
+              "inconclusive_blend": 0,
+              "relative_to_frame": [
+                0.26902173913043476,
+                0.4300611413043478,
+                0.4592391304347826
+              ],
+              "tested": 126,
+              "unavailable": 0,
+              "vertex_failure": 122
+            }
+          },
+          "controls_untied": {
+            "frame": {
+              "inconclusive_blend": 0,
+              "relative_to_frame": [
+                1.0,
+                1.0,
+                1.0
+              ],
+              "tested": 126,
+              "unavailable": 0,
+              "vertex_failure": 0
+            },
+            "heatmap": {
+              "inconclusive_blend": 1,
+              "relative_to_frame": [
+                0.6844444444444444,
+                0.6847826086956522,
+                0.7304347826086957
+              ],
+              "tested": 126,
+              "unavailable": 0,
+              "vertex_failure": 0
+            },
+            "nominal": {
+              "inconclusive_blend": 0,
+              "relative_to_frame": [
+                0.26902173913043476,
+                0.4300611413043478,
+                0.4592391304347826
+              ],
+              "tested": 126,
+              "unavailable": 0,
+              "vertex_failure": 122
+            }
+          },
+          "eligible_untied": 126,
+          "failure_counts": {},
+          "finite_area_over_frame_quartiles": [
+            0.425,
+            0.5217391304347826,
+            0.5652173913043478
+          ],
+          "heatmap_fails_vertex_on_stable": 0.0,
+          "incorrect_preferred": 0,
+          "n": 126,
+          "on_clean": {
+            "incorrect_preferred": 0,
+            "incorrect_suggestion": 0,
+            "n": 101
+          },
+          "on_flagged": {
+            "incorrect_preferred": 0,
+            "n": 23
+          },
+          "optimal": 96,
+          "optimal_among_certified": 0.7619047619047619,
+          "stable_eligible": 126,
+          "targets": {
+            "area": false,
+            "certificate_rate": true,
+            "heatmap_warning": false,
+            "optimality": true
+          },
+          "vertices_inconclusive_blend": 36
+        },
+        "observatory": {
+          "area_over_field_quartiles": [
+            0.061167747914735865,
+            0.13725490196078433,
+            0.198292220113852
+          ],
+          "area_over_witness_quartiles": [
+            0.28421052631578947,
+            0.36428571428571427,
+            0.4444444444444444
+          ],
+          "both_wrong": 18,
+          "by_decision": {
+            "abstain": {
+              "certified": 117,
+              "incorrect_preferred": 66
+            },
+            "flag": {
+              "certified": 65,
+              "incorrect_preferred": 9
+            },
+            "supported": {
+              "certified": 211,
+              "incorrect_preferred": 0
+            }
+          },
+          "certificate_rate": 1.0,
+          "certified": 393,
+          "controls_stable": {
+            "frame": {
+              "inconclusive_blend": 0,
+              "relative_to_frame": [
+                1.0,
+                1.0,
+                1.0
+              ],
+              "tested": 393,
+              "unavailable": 0,
+              "vertex_failure": 0
+            },
+            "heatmap": {
+              "inconclusive_blend": 1,
+              "relative_to_frame": [
+                0.688034188034188,
+                0.7333333333333333,
+                0.7458646616541353
+              ],
+              "tested": 393,
+              "unavailable": 0,
+              "vertex_failure": 8
+            },
+            "nominal": {
+              "inconclusive_blend": 0,
+              "relative_to_frame": [
+                0.23333333333333334,
+                0.2807017543859649,
+                0.36
+              ],
+              "tested": 393,
+              "unavailable": 0,
+              "vertex_failure": 383
+            }
+          },
+          "controls_untied": {
+            "frame": {
+              "inconclusive_blend": 0,
+              "relative_to_frame": [
+                1.0,
+                1.0,
+                1.0
+              ],
+              "tested": 415,
+              "unavailable": 0,
+              "vertex_failure": 22
+            },
+            "heatmap": {
+              "inconclusive_blend": 1,
+              "relative_to_frame": [
+                0.6880952380952381,
+                0.7333333333333333,
+                0.7465587044534413
+              ],
+              "tested": 415,
+              "unavailable": 0,
+              "vertex_failure": 30
+            },
+            "nominal": {
+              "inconclusive_blend": 0,
+              "relative_to_frame": [
+                0.23939496176338282,
+                0.2905982905982906,
+                0.3768213733888791
+              ],
+              "tested": 415,
+              "unavailable": 0,
+              "vertex_failure": 405
+            }
+          },
+          "eligible_untied": 415,
+          "failure_counts": {
+            "vertex_failure": 22
+          },
+          "finite_area_over_frame_quartiles": [
+            0.2828282828282828,
+            0.36324786324786323,
+            0.4411764705882353
+          ],
+          "heatmap_fails_vertex_on_stable": 0.020356234096692113,
+          "incorrect_preferred": 75,
+          "n": 415,
+          "on_clean": {
+            "incorrect_preferred": 57,
+            "incorrect_suggestion": 0,
+            "n": 311
+          },
+          "on_flagged": {
+            "incorrect_preferred": 9,
+            "n": 65
+          },
+          "optimal": 355,
+          "optimal_among_certified": 0.9033078880407125,
+          "stable_eligible": 393,
+          "targets": {
+            "area": true,
+            "certificate_rate": true,
+            "heatmap_warning": false,
+            "optimality": true
+          },
+          "vertices_inconclusive_blend": 46
+        },
+        "quarter": {
+          "area_over_field_quartiles": [
+            0.040093779677113014,
+            0.05982905982905983,
+            0.31339031339031337
+          ],
+          "area_over_witness_quartiles": [
+            0.3684210526315789,
+            0.425,
+            0.6136363636363636
+          ],
+          "both_wrong": 54,
+          "by_decision": {
+            "abstain": {
+              "certified": 240,
+              "incorrect_preferred": 239
+            },
+            "flag": {
+              "certified": 35,
+              "incorrect_preferred": 35
+            },
+            "supported": {
+              "certified": 0,
+              "incorrect_preferred": 0
+            }
+          },
+          "certificate_rate": 1.0,
+          "certified": 275,
+          "controls_stable": {
+            "frame": {
+              "inconclusive_blend": 0,
+              "relative_to_frame": [
+                1.0,
+                1.0,
+                1.0
+              ],
+              "tested": 275,
+              "unavailable": 0,
+              "vertex_failure": 0
+            },
+            "heatmap": {
+              "inconclusive_blend": 0,
+              "relative_to_frame": [
+                0.4052631578947369,
+                0.47368421052631576,
+                0.7159763313609467
+              ],
+              "tested": 275,
+              "unavailable": 0,
+              "vertex_failure": 12
+            },
+            "nominal": {
+              "inconclusive_blend": 0,
+              "relative_to_frame": [
+                0.29333333333333333,
+                0.38235294117647056,
+                0.5503036437246964
+              ],
+              "tested": 275,
+              "unavailable": 0,
+              "vertex_failure": 266
+            }
+          },
+          "controls_untied": {
+            "frame": {
+              "inconclusive_blend": 0,
+              "relative_to_frame": [
+                1.0,
+                1.0,
+                1.0
+              ],
+              "tested": 277,
+              "unavailable": 0,
+              "vertex_failure": 2
+            },
+            "heatmap": {
+              "inconclusive_blend": 0,
+              "relative_to_frame": [
+                0.4105263157894737,
+                0.47368421052631576,
+                0.7159763313609467
+              ],
+              "tested": 277,
+              "unavailable": 0,
+              "vertex_failure": 14
+            },
+            "nominal": {
+              "inconclusive_blend": 0,
+              "relative_to_frame": [
+                0.29333333333333333,
+                0.38235294117647056,
+                0.5538461538461539
+              ],
+              "tested": 277,
+              "unavailable": 0,
+              "vertex_failure": 268
+            }
+          },
+          "eligible_untied": 277,
+          "failure_counts": {
+            "vertex_failure": 2
+          },
+          "finite_area_over_frame_quartiles": [
+            0.3684210526315789,
+            0.425,
+            0.6136363636363636
+          ],
+          "heatmap_fails_vertex_on_stable": 0.04363636363636364,
+          "incorrect_preferred": 274,
+          "n": 277,
+          "on_clean": {
+            "incorrect_preferred": 220,
+            "incorrect_suggestion": 13,
+            "n": 221
+          },
+          "on_flagged": {
+            "incorrect_preferred": 35,
+            "n": 35
+          },
+          "optimal": 267,
+          "optimal_among_certified": 0.9709090909090909,
+          "stable_eligible": 275,
+          "targets": {
+            "area": true,
+            "certificate_rate": true,
+            "heatmap_warning": false,
+            "optimality": true
+          },
+          "vertices_inconclusive_blend": 9
+        },
+        "usda": {
+          "area_over_field_quartiles": [
+            0.07611453425154041,
+            0.09492028179458657,
+            0.11670895251902863
+          ],
+          "area_over_witness_quartiles": [
+            0.3565365025466893,
+            0.39728353140916806,
+            0.5093378607809848
+          ],
+          "both_wrong": 0,
+          "by_decision": {
+            "abstain": {
+              "certified": 2,
+              "incorrect_preferred": 0
+            },
+            "flag": {
+              "certified": 21,
+              "incorrect_preferred": 0
+            },
+            "supported": {
+              "certified": 94,
+              "incorrect_preferred": 0
+            }
+          },
+          "certificate_rate": 1.0,
+          "certified": 117,
+          "controls_stable": {
+            "frame": {
+              "inconclusive_blend": 0,
+              "relative_to_frame": [
+                1.0,
+                1.0,
+                1.0
+              ],
+              "tested": 117,
+              "unavailable": 0,
+              "vertex_failure": 0
+            },
+            "heatmap": {
+              "inconclusive_blend": 0,
+              "relative_to_frame": [
+                0.6876061120543294,
+                0.7130730050933786,
+                0.7465437788018433
+              ],
+              "tested": 117,
+              "unavailable": 0,
+              "vertex_failure": 0
+            },
+            "nominal": {
+              "inconclusive_blend": 0,
+              "relative_to_frame": [
+                0.2614601018675722,
+                0.30560271646859083,
+                0.4855687606112054
+              ],
+              "tested": 117,
+              "unavailable": 0,
+              "vertex_failure": 112
+            }
+          },
+          "controls_untied": {
+            "frame": {
+              "inconclusive_blend": 0,
+              "relative_to_frame": [
+                1.0,
+                1.0,
+                1.0
+              ],
+              "tested": 117,
+              "unavailable": 0,
+              "vertex_failure": 0
+            },
+            "heatmap": {
+              "inconclusive_blend": 0,
+              "relative_to_frame": [
+                0.6876061120543294,
+                0.7130730050933786,
+                0.7465437788018433
+              ],
+              "tested": 117,
+              "unavailable": 0,
+              "vertex_failure": 0
+            },
+            "nominal": {
+              "inconclusive_blend": 0,
+              "relative_to_frame": [
+                0.2614601018675722,
+                0.30560271646859083,
+                0.4855687606112054
+              ],
+              "tested": 117,
+              "unavailable": 0,
+              "vertex_failure": 112
+            }
+          },
+          "eligible_untied": 117,
+          "failure_counts": {},
+          "finite_area_over_frame_quartiles": [
+            0.3361629881154499,
+            0.3548387096774194,
+            0.5093378607809848
+          ],
+          "heatmap_fails_vertex_on_stable": 0.0,
+          "incorrect_preferred": 0,
+          "n": 117,
+          "on_clean": {
+            "incorrect_preferred": 0,
+            "incorrect_suggestion": 0,
+            "n": 94
+          },
+          "on_flagged": {
+            "incorrect_preferred": 0,
+            "n": 21
+          },
+          "optimal": 62,
+          "optimal_among_certified": 0.5299145299145299,
+          "stable_eligible": 117,
+          "targets": {
+            "area": true,
+            "certificate_rate": true,
+            "heatmap_warning": false,
+            "optimality": true
+          },
+          "vertices_inconclusive_blend": 59
+        }
+      }
+    },
+    "4": {
+      "all": {
+        "area_over_field_quartiles": [
+          0.06693284708249497,
+          0.11805555555555555,
+          0.1871002871002871
+        ],
+        "area_over_witness_quartiles": [
+          0.36045112781954886,
+          0.47368421052631576,
+          0.5785164835164835
+        ],
+        "both_wrong": 91,
+        "by_decision": {
+          "abstain": {
+            "certified": 440,
+            "incorrect_preferred": 361
+          },
+          "flag": {
+            "certified": 229,
+            "incorrect_preferred": 65
+          },
+          "supported": {
+            "certified": 630,
+            "incorrect_preferred": 0
+          }
+        },
+        "certificate_rate": 0.9923605805958747,
+        "certified": 1299,
+        "controls_stable": {
+          "frame": {
+            "inconclusive_blend": 10,
+            "relative_to_frame": [
+              1.0,
+              1.0,
+              1.0
+            ],
+            "tested": 1309,
+            "unavailable": 0,
+            "vertex_failure": 0
+          },
+          "heatmap": {
+            "inconclusive_blend": 8,
+            "relative_to_frame": [
+              0.6168831168831169,
+              0.6818181818181818,
+              0.7371794871794872
+            ],
+            "tested": 1309,
+            "unavailable": 0,
+            "vertex_failure": 148
+          },
+          "nominal": {
+            "inconclusive_blend": 0,
+            "relative_to_frame": [
+              0.28125,
+              0.36705882352941177,
+              0.48695652173913045
+            ],
+            "tested": 1309,
+            "unavailable": 0,
+            "vertex_failure": 1266
+          }
+        },
+        "controls_untied": {
+          "frame": {
+            "inconclusive_blend": 10,
+            "relative_to_frame": [
+              1.0,
+              1.0,
+              1.0
+            ],
+            "tested": 1402,
+            "unavailable": 0,
+            "vertex_failure": 93
+          },
+          "heatmap": {
+            "inconclusive_blend": 8,
+            "relative_to_frame": [
+              0.6195652173913043,
+              0.6818181818181818,
+              0.7371794871794872
+            ],
+            "tested": 1402,
+            "unavailable": 0,
+            "vertex_failure": 241
+          },
+          "nominal": {
+            "inconclusive_blend": 0,
+            "relative_to_frame": [
+              0.28522920203735147,
+              0.3804347826086957,
+              0.49777777777777776
+            ],
+            "tested": 1385,
+            "unavailable": 17,
+            "vertex_failure": 1342
+          }
+        },
+        "eligible_untied": 1402,
+        "failure_counts": {
+          "inconclusive_bound": 10,
+          "vertex_failure": 93
+        },
+        "finite_area_over_frame_quartiles": [
+          0.35789473684210527,
+          0.47368421052631576,
+          0.5769230769230769
+        ],
+        "heatmap_fails_vertex_on_stable": 0.11306340718105425,
+        "incorrect_preferred": 426,
+        "n": 1402,
+        "on_clean": {
+          "incorrect_preferred": 334,
+          "incorrect_suggestion": 16,
+          "n": 1025
+        },
+        "on_flagged": {
+          "incorrect_preferred": 65,
+          "n": 229
+        },
+        "optimal": 1134,
+        "optimal_among_certified": 0.8729792147806005,
+        "stable_eligible": 1309,
+        "targets": null,
+        "vertices_inconclusive_blend": 194
+      },
+      "family": {
+        "census": {
+          "area_over_field_quartiles": [
+            0.0969345238095238,
+            0.14193548387096774,
+            0.21965426486800255
+          ],
+          "area_over_witness_quartiles": [
+            0.41422964113181504,
+            0.5613636363636364,
+            0.6832298136645962
+          ],
+          "both_wrong": 20,
+          "by_decision": {
+            "abstain": {
+              "certified": 87,
+              "incorrect_preferred": 59
+            },
+            "flag": {
+              "certified": 37,
+              "incorrect_preferred": 21
+            },
+            "supported": {
+              "certified": 35,
+              "incorrect_preferred": 0
+            }
+          },
+          "certificate_rate": 0.9520958083832335,
+          "certified": 159,
+          "controls_stable": {
+            "frame": {
+              "inconclusive_blend": 8,
+              "relative_to_frame": [
+                1.0,
+                1.0,
+                1.0
+              ],
+              "tested": 167,
+              "unavailable": 0,
+              "vertex_failure": 0
+            },
+            "heatmap": {
+              "inconclusive_blend": 5,
+              "relative_to_frame": [
+                0.6195652173913043,
+                0.6593406593406593,
+                0.717391304347826
+              ],
+              "tested": 167,
+              "unavailable": 0,
+              "vertex_failure": 50
+            },
+            "nominal": {
+              "inconclusive_blend": 0,
+              "relative_to_frame": [
+                0.32362798491830747,
+                0.4230769230769231,
+                0.5312622160448247
+              ],
+              "tested": 167,
+              "unavailable": 0,
+              "vertex_failure": 159
+            }
+          },
+          "controls_untied": {
+            "frame": {
+              "inconclusive_blend": 8,
+              "relative_to_frame": [
+                1.0,
+                1.0,
+                1.0
+              ],
+              "tested": 227,
+              "unavailable": 0,
+              "vertex_failure": 60
+            },
+            "heatmap": {
+              "inconclusive_blend": 5,
+              "relative_to_frame": [
+                0.6182241671372106,
+                0.6643356643356644,
+                0.7142857142857143
+              ],
+              "tested": 227,
+              "unavailable": 0,
+              "vertex_failure": 110
+            },
+            "nominal": {
+              "inconclusive_blend": 0,
+              "relative_to_frame": [
+                0.3369666048237477,
+                0.45584415584415583,
+                0.5755131964809385
+              ],
+              "tested": 214,
+              "unavailable": 13,
+              "vertex_failure": 206
+            }
+          },
+          "eligible_untied": 227,
+          "failure_counts": {
+            "inconclusive_bound": 8,
+            "vertex_failure": 60
+          },
+          "finite_area_over_frame_quartiles": [
+            0.41422964113181504,
+            0.5714285714285714,
+            0.6832298136645962
+          ],
+          "heatmap_fails_vertex_on_stable": 0.2994011976047904,
+          "incorrect_preferred": 80,
+          "n": 227,
+          "on_clean": {
+            "incorrect_preferred": 59,
+            "incorrect_suggestion": 3,
+            "n": 116
+          },
+          "on_flagged": {
+            "incorrect_preferred": 21,
+            "n": 37
+          },
+          "optimal": 124,
+          "optimal_among_certified": 0.779874213836478,
+          "stable_eligible": 167,
+          "targets": null,
+          "vertices_inconclusive_blend": 46
+        },
+        "irs": {
+          "area_over_field_quartiles": [
+            0.09859154929577464,
+            0.11403508771929824,
+            0.12931034482758622
+          ],
+          "area_over_witness_quartiles": [
+            0.49523809523809526,
+            0.5587301587301587,
+            0.5936507936507937
+          ],
+          "both_wrong": 0,
+          "by_decision": {
+            "abstain": {
+              "certified": 0,
+              "incorrect_preferred": 0
+            },
+            "flag": {
+              "certified": 48,
+              "incorrect_preferred": 0
+            },
+            "supported": {
+              "certified": 189,
+              "incorrect_preferred": 0
+            }
+          },
+          "certificate_rate": 1.0,
+          "certified": 237,
+          "controls_stable": {
+            "frame": {
+              "inconclusive_blend": 0,
+              "relative_to_frame": [
+                1.0,
+                1.0,
+                1.0
+              ],
+              "tested": 237,
+              "unavailable": 0,
+              "vertex_failure": 0
+            },
+            "heatmap": {
+              "inconclusive_blend": 2,
+              "relative_to_frame": [
+                0.6285714285714286,
+                0.6285714285714286,
+                0.6428571428571429
+              ],
+              "tested": 237,
+              "unavailable": 0,
+              "vertex_failure": 53
+            },
+            "nominal": {
+              "inconclusive_blend": 0,
+              "relative_to_frame": [
+                0.35714285714285715,
+                0.43174603174603177,
+                0.5059523809523809
+              ],
+              "tested": 237,
+              "unavailable": 0,
+              "vertex_failure": 225
+            }
+          },
+          "controls_untied": {
+            "frame": {
+              "inconclusive_blend": 0,
+              "relative_to_frame": [
+                1.0,
+                1.0,
+                1.0
+              ],
+              "tested": 240,
+              "unavailable": 0,
+              "vertex_failure": 3
+            },
+            "heatmap": {
+              "inconclusive_blend": 2,
+              "relative_to_frame": [
+                0.6285714285714286,
+                0.6285714285714286,
+                0.6428571428571429
+              ],
+              "tested": 240,
+              "unavailable": 0,
+              "vertex_failure": 56
+            },
+            "nominal": {
+              "inconclusive_blend": 0,
+              "relative_to_frame": [
+                0.35714285714285715,
+                0.43783720384705604,
+                0.5059523809523809
+              ],
+              "tested": 240,
+              "unavailable": 0,
+              "vertex_failure": 228
+            }
+          },
+          "eligible_untied": 240,
+          "failure_counts": {
+            "vertex_failure": 3
+          },
+          "finite_area_over_frame_quartiles": [
+            0.49523809523809526,
+            0.5587301587301587,
+            0.5936507936507937
+          ],
+          "heatmap_fails_vertex_on_stable": 0.22362869198312235,
+          "incorrect_preferred": 0,
+          "n": 240,
+          "on_clean": {
+            "incorrect_preferred": 0,
+            "incorrect_suggestion": 0,
+            "n": 189
+          },
+          "on_flagged": {
+            "incorrect_preferred": 0,
+            "n": 48
+          },
+          "optimal": 232,
+          "optimal_among_certified": 0.9789029535864979,
+          "stable_eligible": 237,
+          "targets": null,
+          "vertices_inconclusive_blend": 11
+        },
+        "joss": {
+          "area_over_field_quartiles": [
+            0.09604303501631946,
+            0.12821083064605804,
+            0.13965339542695726
+          ],
+          "area_over_witness_quartiles": [
+            0.49353394934411354,
+            0.5543478260869565,
+            0.5869565217391305
+          ],
+          "both_wrong": 0,
+          "by_decision": {
+            "abstain": {
+              "certified": 2,
+              "incorrect_preferred": 0
+            },
+            "flag": {
+              "certified": 23,
+              "incorrect_preferred": 0
+            },
+            "supported": {
+              "certified": 101,
+              "incorrect_preferred": 0
+            }
+          },
+          "certificate_rate": 1.0,
+          "certified": 126,
+          "controls_stable": {
+            "frame": {
+              "inconclusive_blend": 0,
+              "relative_to_frame": [
+                1.0,
+                1.0,
+                1.0
+              ],
+              "tested": 126,
+              "unavailable": 0,
+              "vertex_failure": 0
+            },
+            "heatmap": {
+              "inconclusive_blend": 0,
+              "relative_to_frame": [
+                0.6844444444444444,
+                0.6847826086956522,
+                0.7304347826086957
+              ],
+              "tested": 126,
+              "unavailable": 0,
+              "vertex_failure": 2
+            },
+            "nominal": {
+              "inconclusive_blend": 0,
+              "relative_to_frame": [
+                0.29347826086956524,
+                0.4463768115942029,
+                0.48695652173913045
+              ],
+              "tested": 126,
+              "unavailable": 0,
+              "vertex_failure": 122
+            }
+          },
+          "controls_untied": {
+            "frame": {
+              "inconclusive_blend": 0,
+              "relative_to_frame": [
+                1.0,
+                1.0,
+                1.0
+              ],
+              "tested": 126,
+              "unavailable": 0,
+              "vertex_failure": 0
+            },
+            "heatmap": {
+              "inconclusive_blend": 0,
+              "relative_to_frame": [
+                0.6844444444444444,
+                0.6847826086956522,
+                0.7304347826086957
+              ],
+              "tested": 126,
+              "unavailable": 0,
+              "vertex_failure": 2
+            },
+            "nominal": {
+              "inconclusive_blend": 0,
+              "relative_to_frame": [
+                0.29347826086956524,
+                0.4463768115942029,
+                0.48695652173913045
+              ],
+              "tested": 126,
+              "unavailable": 0,
+              "vertex_failure": 122
+            }
+          },
+          "eligible_untied": 126,
+          "failure_counts": {},
+          "finite_area_over_frame_quartiles": [
+            0.4891596540439458,
+            0.5434782608695652,
+            0.5736572890025575
+          ],
+          "heatmap_fails_vertex_on_stable": 0.015873015873015872,
+          "incorrect_preferred": 0,
+          "n": 126,
+          "on_clean": {
+            "incorrect_preferred": 0,
+            "incorrect_suggestion": 0,
+            "n": 101
+          },
+          "on_flagged": {
+            "incorrect_preferred": 0,
+            "n": 23
+          },
+          "optimal": 95,
+          "optimal_among_certified": 0.753968253968254,
+          "stable_eligible": 126,
+          "targets": null,
+          "vertices_inconclusive_blend": 34
+        },
+        "observatory": {
+          "area_over_field_quartiles": [
+            0.06395579268292684,
+            0.1425860666847384,
+            0.2050394754676064
+          ],
+          "area_over_witness_quartiles": [
+            0.29483805668016194,
+            0.37226315789473685,
+            0.45668859649122806
+          ],
+          "both_wrong": 18,
+          "by_decision": {
+            "abstain": {
+              "certified": 112,
+              "incorrect_preferred": 66
+            },
+            "flag": {
+              "certified": 65,
+              "incorrect_preferred": 9
+            },
+            "supported": {
+              "certified": 211,
+              "incorrect_preferred": 0
+            }
+          },
+          "certificate_rate": 1.0,
+          "certified": 388,
+          "controls_stable": {
+            "frame": {
+              "inconclusive_blend": 0,
+              "relative_to_frame": [
+                1.0,
+                1.0,
+                1.0
+              ],
+              "tested": 388,
+              "unavailable": 0,
+              "vertex_failure": 0
+            },
+            "heatmap": {
+              "inconclusive_blend": 1,
+              "relative_to_frame": [
+                0.6853383458646617,
+                0.7333333333333333,
+                0.7462116830537884
+              ],
+              "tested": 388,
+              "unavailable": 0,
+              "vertex_failure": 9
+            },
+            "nominal": {
+              "inconclusive_blend": 0,
+              "relative_to_frame": [
+                0.24610047846889951,
+                0.29154914529914533,
+                0.3671052631578947
+              ],
+              "tested": 388,
+              "unavailable": 0,
+              "vertex_failure": 379
+            }
+          },
+          "controls_untied": {
+            "frame": {
+              "inconclusive_blend": 0,
+              "relative_to_frame": [
+                1.0,
+                1.0,
+                1.0
+              ],
+              "tested": 415,
+              "unavailable": 0,
+              "vertex_failure": 27
+            },
+            "heatmap": {
+              "inconclusive_blend": 1,
+              "relative_to_frame": [
+                0.6880952380952381,
+                0.7333333333333333,
+                0.7465587044534413
+              ],
+              "tested": 415,
+              "unavailable": 0,
+              "vertex_failure": 36
+            },
+            "nominal": {
+              "inconclusive_blend": 0,
+              "relative_to_frame": [
+                0.25,
+                0.29914529914529914,
+                0.38461538461538464
+              ],
+              "tested": 413,
+              "unavailable": 2,
+              "vertex_failure": 404
+            }
+          },
+          "eligible_untied": 415,
+          "failure_counts": {
+            "vertex_failure": 27
+          },
+          "finite_area_over_frame_quartiles": [
+            0.2943859649122807,
+            0.3705263157894737,
+            0.45668859649122806
+          ],
+          "heatmap_fails_vertex_on_stable": 0.023195876288659795,
+          "incorrect_preferred": 75,
+          "n": 415,
+          "on_clean": {
+            "incorrect_preferred": 57,
+            "incorrect_suggestion": 0,
+            "n": 306
+          },
+          "on_flagged": {
+            "incorrect_preferred": 9,
+            "n": 65
+          },
+          "optimal": 354,
+          "optimal_among_certified": 0.9123711340206185,
+          "stable_eligible": 388,
+          "targets": null,
+          "vertices_inconclusive_blend": 41
+        },
+        "quarter": {
+          "area_over_field_quartiles": [
+            0.043121693121693117,
+            0.0641025641025641,
+            0.3327991452991453
+          ],
+          "area_over_witness_quartiles": [
+            0.38571428571428573,
+            0.4588235294117647,
+            0.6548767022451233
+          ],
+          "both_wrong": 53,
+          "by_decision": {
+            "abstain": {
+              "certified": 237,
+              "incorrect_preferred": 236
+            },
+            "flag": {
+              "certified": 35,
+              "incorrect_preferred": 35
+            },
+            "supported": {
+              "certified": 0,
+              "incorrect_preferred": 0
+            }
+          },
+          "certificate_rate": 0.9927007299270073,
+          "certified": 272,
+          "controls_stable": {
+            "frame": {
+              "inconclusive_blend": 2,
+              "relative_to_frame": [
+                1.0,
+                1.0,
+                1.0
+              ],
+              "tested": 274,
+              "unavailable": 0,
+              "vertex_failure": 0
+            },
+            "heatmap": {
+              "inconclusive_blend": 0,
+              "relative_to_frame": [
+                0.40263157894736845,
+                0.47368421052631576,
+                0.7159763313609467
+              ],
+              "tested": 274,
+              "unavailable": 0,
+              "vertex_failure": 34
+            },
+            "nominal": {
+              "inconclusive_blend": 0,
+              "relative_to_frame": [
+                0.3,
+                0.3888888888888889,
+                0.5833333333333334
+              ],
+              "tested": 274,
+              "unavailable": 0,
+              "vertex_failure": 265
+            }
+          },
+          "controls_untied": {
+            "frame": {
+              "inconclusive_blend": 2,
+              "relative_to_frame": [
+                1.0,
+                1.0,
+                1.0
+              ],
+              "tested": 277,
+              "unavailable": 0,
+              "vertex_failure": 3
+            },
+            "heatmap": {
+              "inconclusive_blend": 0,
+              "relative_to_frame": [
+                0.4105263157894737,
+                0.47368421052631576,
+                0.7159763313609467
+              ],
+              "tested": 277,
+              "unavailable": 0,
+              "vertex_failure": 37
+            },
+            "nominal": {
+              "inconclusive_blend": 0,
+              "relative_to_frame": [
+                0.3,
+                0.3888888888888889,
+                0.5833333333333334
+              ],
+              "tested": 275,
+              "unavailable": 2,
+              "vertex_failure": 266
+            }
+          },
+          "eligible_untied": 277,
+          "failure_counts": {
+            "inconclusive_bound": 2,
+            "vertex_failure": 3
+          },
+          "finite_area_over_frame_quartiles": [
+            0.38571428571428573,
+            0.4588235294117647,
+            0.6527306027306028
+          ],
+          "heatmap_fails_vertex_on_stable": 0.12408759124087591,
+          "incorrect_preferred": 271,
+          "n": 277,
+          "on_clean": {
+            "incorrect_preferred": 218,
+            "incorrect_suggestion": 13,
+            "n": 219
+          },
+          "on_flagged": {
+            "incorrect_preferred": 35,
+            "n": 35
+          },
+          "optimal": 249,
+          "optimal_among_certified": 0.9154411764705882,
+          "stable_eligible": 274,
+          "targets": null,
+          "vertices_inconclusive_blend": 25
+        },
+        "usda": {
+          "area_over_field_quartiles": [
+            0.07611453425154041,
+            0.10085279940674824,
+            0.12114695340501792
+          ],
+          "area_over_witness_quartiles": [
+            0.3565365025466893,
+            0.43870967741935485,
+            0.5376344086021505
+          ],
+          "both_wrong": 0,
+          "by_decision": {
+            "abstain": {
+              "certified": 2,
+              "incorrect_preferred": 0
+            },
+            "flag": {
+              "certified": 21,
+              "incorrect_preferred": 0
+            },
+            "supported": {
+              "certified": 94,
+              "incorrect_preferred": 0
+            }
+          },
+          "certificate_rate": 1.0,
+          "certified": 117,
+          "controls_stable": {
+            "frame": {
+              "inconclusive_blend": 0,
+              "relative_to_frame": [
+                1.0,
+                1.0,
+                1.0
+              ],
+              "tested": 117,
+              "unavailable": 0,
+              "vertex_failure": 0
+            },
+            "heatmap": {
+              "inconclusive_blend": 0,
+              "relative_to_frame": [
+                0.6876061120543294,
+                0.7130730050933786,
+                0.7465437788018433
+              ],
+              "tested": 117,
+              "unavailable": 0,
+              "vertex_failure": 0
+            },
+            "nominal": {
+              "inconclusive_blend": 0,
+              "relative_to_frame": [
+                0.2733446519524618,
+                0.30560271646859083,
+                0.48896434634974534
+              ],
+              "tested": 117,
+              "unavailable": 0,
+              "vertex_failure": 116
+            }
+          },
+          "controls_untied": {
+            "frame": {
+              "inconclusive_blend": 0,
+              "relative_to_frame": [
+                1.0,
+                1.0,
+                1.0
+              ],
+              "tested": 117,
+              "unavailable": 0,
+              "vertex_failure": 0
+            },
+            "heatmap": {
+              "inconclusive_blend": 0,
+              "relative_to_frame": [
+                0.6876061120543294,
+                0.7130730050933786,
+                0.7465437788018433
+              ],
+              "tested": 117,
+              "unavailable": 0,
+              "vertex_failure": 0
+            },
+            "nominal": {
+              "inconclusive_blend": 0,
+              "relative_to_frame": [
+                0.2733446519524618,
+                0.30560271646859083,
+                0.48896434634974534
+              ],
+              "tested": 117,
+              "unavailable": 0,
+              "vertex_failure": 116
+            }
+          },
+          "eligible_untied": 117,
+          "failure_counts": {},
+          "finite_area_over_frame_quartiles": [
+            0.3565365025466893,
+            0.3870967741935484,
+            0.5376344086021505
+          ],
+          "heatmap_fails_vertex_on_stable": 0.0,
+          "incorrect_preferred": 0,
+          "n": 117,
+          "on_clean": {
+            "incorrect_preferred": 0,
+            "incorrect_suggestion": 0,
+            "n": 94
+          },
+          "on_flagged": {
+            "incorrect_preferred": 0,
+            "n": 21
+          },
+          "optimal": 80,
+          "optimal_among_certified": 0.6837606837606838,
+          "stable_eligible": 117,
+          "targets": null,
+          "vertices_inconclusive_blend": 37
+        }
+      }
+    }
+  }
+}

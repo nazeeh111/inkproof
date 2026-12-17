@@ -1,0 +1,1506 @@
+[
+  {
+    "group": "primary",
+    "selection": "disagreement",
+    "page": "census-10",
+    "id": "census-10-r10c09",
+    "truth": "4,328",
+    "claim": "4, 328",
+    "box": [
+      1885,
+      1341,
+      1949,
+      1366
+    ],
+    "a": 86,
+    "b": 93
+  },
+  {
+    "group": "primary",
+    "selection": "control",
+    "page": "census-10",
+    "id": "census-10-r05c01",
+    "truth": "4,182",
+    "claim": "4,182",
+    "box": [
+      1025,
+      1205,
+      1087,
+      1230
+    ],
+    "a": 93,
+    "b": 69
+  },
+  {
+    "group": "primary",
+    "selection": "disagreement",
+    "page": "quarter-19",
+    "id": "quarter-19-r02c03",
+    "truth": "48·6",
+    "claim": "48°6",
+    "box": [
+      888,
+      804,
+      942,
+      830
+    ],
+    "a": 47,
+    "b": 24
+  },
+  {
+    "group": "primary",
+    "selection": "control",
+    "page": "census-06",
+    "id": "census-06-r09c01",
+    "truth": "14.0",
+    "claim": "14.0",
+    "box": [
+      1069,
+      1152,
+      1117,
+      1176
+    ],
+    "a": 2,
+    "b": 87
+  },
+  {
+    "group": "primary",
+    "selection": "disagreement",
+    "page": "quarter-18",
+    "id": "quarter-18-r06c01",
+    "truth": "47·9",
+    "claim": "479",
+    "box": [
+      866,
+      1100,
+      922,
+      1126
+    ],
+    "a": 84,
+    "b": 16
+  },
+  {
+    "group": "primary",
+    "selection": "control",
+    "page": "census-06",
+    "id": "census-06-r02c01",
+    "truth": "19.9",
+    "claim": "19.9",
+    "box": [
+      1070,
+      966,
+      1118,
+      990
+    ],
+    "a": 48,
+    "b": 43
+  },
+  {
+    "group": "primary",
+    "selection": "disagreement",
+    "page": "census-02",
+    "id": "census-02-r13c01",
+    "truth": "105,710,620",
+    "claim": "105, 710, 620",
+    "box": [
+      1366,
+      1251,
+      1498,
+      1276
+    ],
+    "a": 91,
+    "b": 9
+  },
+  {
+    "group": "primary",
+    "selection": "control",
+    "page": "census-10",
+    "id": "census-10-r09c05",
+    "truth": "12,743",
+    "claim": "12,743",
+    "box": [
+      1438,
+      1316,
+      1513,
+      1341
+    ],
+    "a": 21,
+    "b": 41
+  },
+  {
+    "group": "primary",
+    "selection": "disagreement",
+    "page": "quarter-19",
+    "id": "quarter-19-r01c08",
+    "truth": "·272",
+    "claim": "272",
+    "box": [
+      1246,
+      774,
+      1296,
+      800
+    ],
+    "a": 6,
+    "b": 79
+  },
+  {
+    "group": "primary",
+    "selection": "control",
+    "page": "census-02",
+    "id": "census-02-r08c02",
+    "truth": "13.0",
+    "claim": "13.0",
+    "box": [
+      1554,
+      1126,
+      1602,
+      1149
+    ],
+    "a": 36,
+    "b": 17
+  },
+  {
+    "group": "primary",
+    "selection": "disagreement",
+    "page": "quarter-19",
+    "id": "quarter-19-r15c06",
+    "truth": "·176",
+    "claim": "176",
+    "box": [
+      1094,
+      1298,
+      1146,
+      1326
+    ],
+    "a": 72,
+    "b": 15
+  },
+  {
+    "group": "primary",
+    "selection": "control",
+    "page": "usda-01",
+    "id": "usda-01-r04c02",
+    "truth": "1.55",
+    "claim": "1.55",
+    "box": [
+      874,
+      392,
+      938,
+      422
+    ],
+    "a": 26,
+    "b": 11
+  },
+  {
+    "group": "primary",
+    "selection": "disagreement",
+    "page": "quarter-19",
+    "id": "quarter-19-r09c01",
+    "truth": "33·1",
+    "claim": "331",
+    "box": [
+      746,
+      1068,
+      796,
+      1094
+    ],
+    "a": 29,
+    "b": 74
+  },
+  {
+    "group": "primary",
+    "selection": "control",
+    "page": "census-06",
+    "id": "census-06-r11c01",
+    "truth": "28.1",
+    "claim": "28.1",
+    "box": [
+      1067,
+      1203,
+      1115,
+      1226
+    ],
+    "a": 54,
+    "b": 51
+  },
+  {
+    "group": "primary",
+    "selection": "disagreement",
+    "page": "observatory-25",
+    "id": "observatory-25-r13c06",
+    "truth": "028·0",
+    "claim": "028-0",
+    "box": [
+      755,
+      2499,
+      836,
+      2525
+    ],
+    "a": 92,
+    "b": 57
+  },
+  {
+    "group": "primary",
+    "selection": "control",
+    "page": "observatory-37",
+    "id": "observatory-37-r01c04",
+    "truth": "100",
+    "claim": "100",
+    "box": [
+      739,
+      408,
+      789,
+      426
+    ],
+    "a": 1,
+    "b": 27
+  },
+  {
+    "group": "primary",
+    "selection": "disagreement",
+    "page": "census-02",
+    "id": "census-02-r01c01",
+    "truth": "5,308,483",
+    "claim": "5, 308, 483",
+    "box": [
+      1386,
+      951,
+      1494,
+      976
+    ],
+    "a": 67,
+    "b": 90
+  },
+  {
+    "group": "primary",
+    "selection": "control",
+    "page": "census-10",
+    "id": "census-10-r05c09",
+    "truth": "4,425",
+    "claim": "4,425",
+    "box": [
+      1883,
+      1203,
+      1947,
+      1228
+    ],
+    "a": 42,
+    "b": 56
+  },
+  {
+    "group": "primary",
+    "selection": "disagreement",
+    "page": "quarter-19",
+    "id": "quarter-19-r11c04",
+    "truth": "28·6",
+    "claim": "28°6",
+    "box": [
+      954,
+      1148,
+      1008,
+      1170
+    ],
+    "a": 8,
+    "b": 23
+  },
+  {
+    "group": "primary",
+    "selection": "control",
+    "page": "census-06",
+    "id": "census-06-r08c01",
+    "truth": "52.1",
+    "claim": "52.1",
+    "box": [
+      1067,
+      1117,
+      1116,
+      1139
+    ],
+    "a": 68,
+    "b": 85
+  },
+  {
+    "group": "primary",
+    "selection": "disagreement",
+    "page": "observatory-25",
+    "id": "observatory-25-r10c08",
+    "truth": "000·8",
+    "claim": "000-8",
+    "box": [
+      974,
+      2368,
+      1054,
+      2393
+    ],
+    "a": 12,
+    "b": 47
+  },
+  {
+    "group": "primary",
+    "selection": "control",
+    "page": "observatory-37",
+    "id": "observatory-37-r01c07",
+    "truth": "100",
+    "claim": "100",
+    "box": [
+      969,
+      410,
+      1017,
+      428
+    ],
+    "a": 44,
+    "b": 64
+  },
+  {
+    "group": "primary",
+    "selection": "disagreement",
+    "page": "quarter-19",
+    "id": "quarter-19-r02c04",
+    "truth": "36·8",
+    "claim": "36°8",
+    "box": [
+      958,
+      804,
+      1012,
+      832
+    ],
+    "a": 24,
+    "b": 67
+  },
+  {
+    "group": "primary",
+    "selection": "control",
+    "page": "usda-01",
+    "id": "usda-01-r05c02",
+    "truth": "1.51",
+    "claim": "1.51",
+    "box": [
+      874,
+      442,
+      936,
+      472
+    ],
+    "a": 35,
+    "b": 28
+  },
+  {
+    "group": "primary",
+    "selection": "disagreement",
+    "page": "quarter-19",
+    "id": "quarter-19-r16c07",
+    "truth": "·206",
+    "claim": "206",
+    "box": [
+      1164,
+      1340,
+      1216,
+      1362
+    ],
+    "a": 81,
+    "b": 89
+  },
+  {
+    "group": "primary",
+    "selection": "control",
+    "page": "census-06",
+    "id": "census-06-r02c02",
+    "truth": "44.0",
+    "claim": "44.0",
+    "box": [
+      1169,
+      967,
+      1219,
+      989
+    ],
+    "a": 16,
+    "b": 63
+  },
+  {
+    "group": "primary",
+    "selection": "disagreement",
+    "page": "quarter-18",
+    "id": "quarter-18-r14c03",
+    "truth": "34·7",
+    "claim": "347",
+    "box": [
+      1004,
+      1404,
+      1058,
+      1430
+    ],
+    "a": 79,
+    "b": 14
+  },
+  {
+    "group": "primary",
+    "selection": "control",
+    "page": "census-06",
+    "id": "census-06-r05c01",
+    "truth": "16.9",
+    "claim": "16.9",
+    "box": [
+      1069,
+      1041,
+      1118,
+      1064
+    ],
+    "a": 73,
+    "b": 34
+  },
+  {
+    "group": "primary",
+    "selection": "disagreement",
+    "page": "census-06",
+    "id": "census-06-r10c03",
+    "truth": "81.4",
+    "claim": "81. 4",
+    "box": [
+      1270,
+      1178,
+      1322,
+      1200
+    ],
+    "a": 58,
+    "b": 1
+  },
+  {
+    "group": "primary",
+    "selection": "control",
+    "page": "census-06",
+    "id": "census-06-r01c06",
+    "truth": "21.2",
+    "claim": "21.2",
+    "box": [
+      1583,
+      917,
+      1634,
+      939
+    ],
+    "a": 62,
+    "b": 25
+  },
+  {
+    "group": "primary",
+    "selection": "false_flag",
+    "page": "census-06",
+    "id": "census-06-r03c09",
+    "truth": "25.7",
+    "claim": "25.7",
+    "box": [
+      1900,
+      994,
+      1950,
+      1019
+    ],
+    "a": 23,
+    "b": 3
+  },
+  {
+    "group": "primary",
+    "selection": "control",
+    "page": "census-06",
+    "id": "census-06-r01c07",
+    "truth": "25.6",
+    "claim": "25.6",
+    "box": [
+      1689,
+      917,
+      1738,
+      939
+    ],
+    "a": 30,
+    "b": 52
+  },
+  {
+    "group": "primary",
+    "selection": "disagreement",
+    "page": "quarter-18",
+    "id": "quarter-18-r01c01",
+    "truth": "37·8",
+    "claim": "37°8",
+    "box": [
+      868,
+      908,
+      922,
+      934
+    ],
+    "a": 11,
+    "b": 26
+  },
+  {
+    "group": "primary",
+    "selection": "control",
+    "page": "joss-04",
+    "id": "joss-04-r13c03",
+    "truth": "8.33",
+    "claim": "8.33",
+    "box": [
+      1163,
+      1923,
+      1216,
+      1946
+    ],
+    "a": 20,
+    "b": 30
+  },
+  {
+    "group": "primary",
+    "selection": "disagreement",
+    "page": "census-02",
+    "id": "census-02-r08c01",
+    "truth": "38,558,371",
+    "claim": "38, 558, 371",
+    "box": [
+      1375,
+      1126,
+      1495,
+      1151
+    ],
+    "a": 50,
+    "b": 22
+  },
+  {
+    "group": "primary",
+    "selection": "control",
+    "page": "census-10",
+    "id": "census-10-r05c05",
+    "truth": "4,295",
+    "claim": "4,295",
+    "box": [
+      1448,
+      1204,
+      1512,
+      1229
+    ],
+    "a": 14,
+    "b": 71
+  },
+  {
+    "group": "primary",
+    "selection": "disagreement",
+    "page": "quarter-18",
+    "id": "quarter-18-r12c07",
+    "truth": "·371",
+    "claim": "371",
+    "box": [
+      1290,
+      1332,
+      1340,
+      1358
+    ],
+    "a": 55,
+    "b": 7
+  },
+  {
+    "group": "primary",
+    "selection": "control",
+    "page": "joss-04",
+    "id": "joss-04-r15c03",
+    "truth": "2.86",
+    "claim": "2.86",
+    "box": [
+      1163,
+      1995,
+      1216,
+      2018
+    ],
+    "a": 69,
+    "b": 8
+  },
+  {
+    "group": "primary",
+    "selection": "false_flag",
+    "page": "census-10",
+    "id": "census-10-r04c02",
+    "truth": "359",
+    "claim": "359",
+    "box": [
+      1155,
+      1180,
+      1194,
+      1202
+    ],
+    "a": 76,
+    "b": 32
+  },
+  {
+    "group": "primary",
+    "selection": "control",
+    "page": "census-10",
+    "id": "census-10-r03c06",
+    "truth": "489",
+    "claim": "489",
+    "box": [
+      1581,
+      1153,
+      1619,
+      1175
+    ],
+    "a": 19,
+    "b": 6
+  },
+  {
+    "group": "primary",
+    "selection": "disagreement",
+    "page": "quarter-18",
+    "id": "quarter-18-r17c07",
+    "truth": "·286",
+    "claim": "286",
+    "box": [
+      1288,
+      1520,
+      1339,
+      1542
+    ],
+    "a": 25,
+    "b": 75
+  },
+  {
+    "group": "primary",
+    "selection": "control",
+    "page": "census-02",
+    "id": "census-02-r09c02",
+    "truth": "16.9",
+    "claim": "16.9",
+    "box": [
+      1554,
+      1151,
+      1602,
+      1173
+    ],
+    "a": 52,
+    "b": 46
+  },
+  {
+    "group": "primary",
+    "selection": "false_flag",
+    "page": "census-02",
+    "id": "census-02-r12c02",
+    "truth": "30.9",
+    "claim": "30.9",
+    "box": [
+      1554,
+      1226,
+      1604,
+      1248
+    ],
+    "a": 49,
+    "b": 70
+  },
+  {
+    "group": "primary",
+    "selection": "control",
+    "page": "census-02",
+    "id": "census-02-r07c02",
+    "truth": "10.6",
+    "claim": "10.6",
+    "box": [
+      1553,
+      1101,
+      1602,
+      1123
+    ],
+    "a": 7,
+    "b": 45
+  },
+  {
+    "group": "primary",
+    "selection": "disagreement",
+    "page": "census-02",
+    "id": "census-02-r09c03",
+    "truth": "11,597,412",
+    "claim": "11, 597, 412",
+    "box": [
+      1648,
+      1151,
+      1772,
+      1176
+    ],
+    "a": 17,
+    "b": 65
+  },
+  {
+    "group": "primary",
+    "selection": "control",
+    "page": "census-10",
+    "id": "census-10-r10c04",
+    "truth": "4,110",
+    "claim": "4,110",
+    "box": [
+      1342,
+      1341,
+      1405,
+      1366
+    ],
+    "a": 61,
+    "b": 42
+  },
+  {
+    "group": "primary",
+    "selection": "disagreement",
+    "page": "census-02",
+    "id": "census-02-r11c01",
+    "truth": "75,994,575",
+    "claim": "75, 994, 575",
+    "box": [
+      1377,
+      1201,
+      1498,
+      1225
+    ],
+    "a": 66,
+    "b": 73
+  },
+  {
+    "group": "primary",
+    "selection": "control",
+    "page": "census-06",
+    "id": "census-06-r06c04",
+    "truth": "181.3",
+    "claim": "181.3",
+    "box": [
+      1364,
+      1066,
+      1426,
+      1090
+    ],
+    "a": 10,
+    "b": 76
+  },
+  {
+    "group": "primary",
+    "selection": "disagreement",
+    "page": "quarter-18",
+    "id": "quarter-18-r03c08",
+    "truth": "·197",
+    "claim": "197",
+    "box": [
+      1364,
+      994,
+      1414,
+      1020
+    ],
+    "a": 15,
+    "b": 29
+  },
+  {
+    "group": "primary",
+    "selection": "control",
+    "page": "joss-04",
+    "id": "joss-04-r14c03",
+    "truth": "4.47",
+    "claim": "4.47",
+    "box": [
+      1163,
+      1959,
+      1216,
+      1982
+    ],
+    "a": 88,
+    "b": 13
+  },
+  {
+    "group": "primary",
+    "selection": "disagreement",
+    "page": "census-02",
+    "id": "census-02-r11c02",
+    "truth": "25.6",
+    "claim": "25,6",
+    "box": [
+      1554,
+      1201,
+      1604,
+      1224
+    ],
+    "a": 43,
+    "b": 40
+  },
+  {
+    "group": "primary",
+    "selection": "control",
+    "page": "census-02",
+    "id": "census-02-r10c02",
+    "truth": "21.2",
+    "claim": "21.2",
+    "box": [
+      1553,
+      1176,
+      1604,
+      1197
+    ],
+    "a": 31,
+    "b": 72
+  },
+  {
+    "group": "primary",
+    "selection": "disagreement",
+    "page": "census-02",
+    "id": "census-02-r14c01",
+    "truth": "122,775,046",
+    "claim": "122, 775, 046",
+    "box": [
+      1366,
+      1276,
+      1498,
+      1301
+    ],
+    "a": 82,
+    "b": 59
+  },
+  {
+    "group": "primary",
+    "selection": "control",
+    "page": "census-10",
+    "id": "census-10-r05c02",
+    "truth": "4,221",
+    "claim": "4,221",
+    "box": [
+      1129,
+      1205,
+      1192,
+      1230
+    ],
+    "a": 32,
+    "b": 55
+  },
+  {
+    "group": "primary",
+    "selection": "disagreement",
+    "page": "census-10",
+    "id": "census-10-r09c01",
+    "truth": "12,212",
+    "claim": "12, 212",
+    "box": [
+      1015,
+      1319,
+      1088,
+      1343
+    ],
+    "a": 63,
+    "b": 92
+  },
+  {
+    "group": "primary",
+    "selection": "control",
+    "page": "census-10",
+    "id": "census-10-r10c05",
+    "truth": "4,158",
+    "claim": "4,158",
+    "box": [
+      1449,
+      1342,
+      1513,
+      1366
+    ],
+    "a": 87,
+    "b": 35
+  },
+  {
+    "group": "primary",
+    "selection": "disagreement",
+    "page": "quarter-19",
+    "id": "quarter-19-r01c06",
+    "truth": "·198",
+    "claim": "\"198",
+    "box": [
+      1104,
+      770,
+      1156,
+      796
+    ],
+    "a": 94,
+    "b": 81
+  },
+  {
+    "group": "primary",
+    "selection": "control",
+    "page": "joss-04",
+    "id": "joss-04-r09c02",
+    "truth": "82.2",
+    "claim": "82.2",
+    "box": [
+      1161,
+      1202,
+      1214,
+      1225
+    ],
+    "a": 90,
+    "b": 61
+  },
+  {
+    "group": "primary",
+    "selection": "disagreement",
+    "page": "quarter-19",
+    "id": "quarter-19-r05c08",
+    "truth": "·236",
+    "claim": "236",
+    "box": [
+      1242,
+      924,
+      1294,
+      952
+    ],
+    "a": 3,
+    "b": 66
+  },
+  {
+    "group": "primary",
+    "selection": "control",
+    "page": "usda-01",
+    "id": "usda-01-r04c04",
+    "truth": "1.55",
+    "claim": "1.55",
+    "box": [
+      1136,
+      392,
+      1200,
+      422
+    ],
+    "a": 53,
+    "b": 78
+  },
+  {
+    "group": "primary",
+    "selection": "disagreement",
+    "page": "census-02",
+    "id": "census-02-r09c01",
+    "truth": "50,155,783",
+    "claim": "50, 155, 783",
+    "box": [
+      1376,
+      1151,
+      1496,
+      1176
+    ],
+    "a": 38,
+    "b": 12
+  },
+  {
+    "group": "primary",
+    "selection": "control",
+    "page": "census-10",
+    "id": "census-10-r07c07",
+    "truth": "1,700",
+    "claim": "1,700",
+    "box": [
+      1665,
+      1253,
+      1730,
+      1279
+    ],
+    "a": 77,
+    "b": 31
+  },
+  {
+    "group": "primary",
+    "selection": "disagreement",
+    "page": "census-02",
+    "id": "census-02-r07c01",
+    "truth": "31,443,321",
+    "claim": "31, 443, 321",
+    "box": [
+      1375,
+      1101,
+      1496,
+      1126
+    ],
+    "a": 59,
+    "b": 10
+  },
+  {
+    "group": "primary",
+    "selection": "control",
+    "page": "census-10",
+    "id": "census-10-r07c08",
+    "truth": "1,717",
+    "claim": "1,717",
+    "box": [
+      1775,
+      1252,
+      1837,
+      1278
+    ],
+    "a": 18,
+    "b": 88
+  },
+  {
+    "group": "primary",
+    "selection": "disagreement",
+    "page": "census-10",
+    "id": "census-10-r09c02",
+    "truth": "12,427",
+    "claim": "12, 427",
+    "box": [
+      1120,
+      1317,
+      1194,
+      1343
+    ],
+    "a": 41,
+    "b": 5
+  },
+  {
+    "group": "primary",
+    "selection": "control",
+    "page": "census-10",
+    "id": "census-10-r07c04",
+    "truth": "1,638",
+    "claim": "1,638",
+    "box": [
+      1343,
+      1254,
+      1404,
+      1280
+    ],
+    "a": 85,
+    "b": 38
+  },
+  {
+    "group": "primary",
+    "selection": "disagreement",
+    "page": "quarter-19",
+    "id": "quarter-19-r09c07",
+    "truth": "·193",
+    "claim": "193",
+    "box": [
+      1170,
+      1076,
+      1220,
+      1102
+    ],
+    "a": 74,
+    "b": 94
+  },
+  {
+    "group": "primary",
+    "selection": "control",
+    "page": "joss-03",
+    "id": "joss-03-r11c02",
+    "truth": "9.92",
+    "claim": "9.92",
+    "box": [
+      950,
+      917,
+      1003,
+      940
+    ],
+    "a": 4,
+    "b": 19
+  },
+  {
+    "group": "primary",
+    "selection": "disagreement",
+    "page": "census-10",
+    "id": "census-10-r06c03",
+    "truth": "687",
+    "claim": "087",
+    "box": [
+      1262,
+      1229,
+      1299,
+      1252
+    ],
+    "a": 45,
+    "b": 50
+  },
+  {
+    "group": "primary",
+    "selection": "control",
+    "page": "census-10",
+    "id": "census-10-r03c05",
+    "truth": "482",
+    "claim": "482",
+    "box": [
+      1473,
+      1153,
+      1512,
+      1176
+    ],
+    "a": 70,
+    "b": 58
+  },
+  {
+    "group": "receipts",
+    "selection": "disagreement",
+    "page": "cord-test-061",
+    "id": "l026w00",
+    "truth": "5,000",
+    "claim": "5.000",
+    "box": [
+      364,
+      594,
+      410,
+      614
+    ],
+    "a": 83,
+    "b": 44
+  },
+  {
+    "group": "receipts",
+    "selection": "control",
+    "page": "cord-test-000",
+    "id": "l006w01",
+    "truth": "5.455",
+    "claim": "5.455",
+    "box": [
+      312,
+      484,
+      354,
+      504
+    ],
+    "a": 56,
+    "b": 84
+  },
+  {
+    "group": "receipts",
+    "selection": "disagreement",
+    "page": "cord-test-061",
+    "id": "l003w00",
+    "truth": "6,500",
+    "claim": "6.500",
+    "box": [
+      356,
+      306,
+      400,
+      324
+    ],
+    "a": 40,
+    "b": 91
+  },
+  {
+    "group": "receipts",
+    "selection": "control",
+    "page": "cord-test-009",
+    "id": "l006w01",
+    "truth": "14000",
+    "claim": "14000",
+    "box": [
+      266,
+      572,
+      328,
+      594
+    ],
+    "a": 75,
+    "b": 37
+  },
+  {
+    "group": "receipts",
+    "selection": "false_flag",
+    "page": "cord-test-005",
+    "id": "l006w01",
+    "truth": "31.000",
+    "claim": "31.000",
+    "box": [
+      695,
+      1095,
+      896,
+      1131
+    ],
+    "a": 34,
+    "b": 48
+  },
+  {
+    "group": "receipts",
+    "selection": "control",
+    "page": "cord-test-005",
+    "id": "l001w00",
+    "truth": "28.182",
+    "claim": "28.182",
+    "box": [
+      793,
+      910,
+      900,
+      944
+    ],
+    "a": 33,
+    "b": 82
+  },
+  {
+    "group": "receipts",
+    "selection": "false_flag",
+    "page": "cord-test-092",
+    "id": "l006w01",
+    "truth": "240.000",
+    "claim": "240.000",
+    "box": [
+      378,
+      474,
+      524,
+      498
+    ],
+    "a": 37,
+    "b": 39
+  },
+  {
+    "group": "receipts",
+    "selection": "control",
+    "page": "cord-test-051",
+    "id": "l013w00",
+    "truth": "303,646",
+    "claim": "303,646",
+    "box": [
+      489,
+      877,
+      569,
+      904
+    ],
+    "a": 39,
+    "b": 80
+  },
+  {
+    "group": "receipts",
+    "selection": "disagreement",
+    "page": "cord-test-062",
+    "id": "l008w01",
+    "truth": "2,000",
+    "claim": "2.000",
+    "box": [
+      638,
+      950,
+      739,
+      1001
+    ],
+    "a": 89,
+    "b": 53
+  },
+  {
+    "group": "receipts",
+    "selection": "control",
+    "page": "cord-test-085",
+    "id": "l026w00",
+    "truth": "7.000",
+    "claim": "7.000",
+    "box": [
+      1150,
+      1318,
+      1307,
+      1369
+    ],
+    "a": 9,
+    "b": 83
+  },
+  {
+    "group": "receipts",
+    "selection": "false_flag",
+    "page": "cord-test-008",
+    "id": "l012w01",
+    "truth": "50,000",
+    "claim": "50,000",
+    "box": [
+      718,
+      906,
+      858,
+      950
+    ],
+    "a": 28,
+    "b": 54
+  },
+  {
+    "group": "receipts",
+    "selection": "control",
+    "page": "cord-test-008",
+    "id": "l002w00",
+    "truth": "45,455",
+    "claim": "45,455",
+    "box": [
+      716,
+      588,
+      843,
+      632
+    ],
+    "a": 46,
+    "b": 77
+  },
+  {
+    "group": "receipts",
+    "selection": "disagreement",
+    "page": "cord-test-061",
+    "id": "l001w00",
+    "truth": "6500",
+    "claim": "5500",
+    "box": [
+      281,
+      287,
+      313,
+      307
+    ],
+    "a": 80,
+    "b": 33
+  },
+  {
+    "group": "receipts",
+    "selection": "control",
+    "page": "cord-test-061",
+    "id": "l024w00",
+    "truth": "5000",
+    "claim": "5000",
+    "box": [
+      281,
+      571,
+      316,
+      592
+    ],
+    "a": 51,
+    "b": 60
+  },
+  {
+    "group": "receipts",
+    "selection": "false_flag",
+    "page": "cord-test-005",
+    "id": "l005w01",
+    "truth": "31.000",
+    "claim": "31.000",
+    "box": [
+      695,
+      1058,
+      896,
+      1094
+    ],
+    "a": 64,
+    "b": 86
+  },
+  {
+    "group": "receipts",
+    "selection": "control",
+    "page": "cord-test-005",
+    "id": "l003w01",
+    "truth": "28.182",
+    "claim": "28.182",
+    "box": [
+      793,
+      985,
+      900,
+      1019
+    ],
+    "a": 13,
+    "b": 68
+  },
+  {
+    "group": "receipts",
+    "selection": "false_flag",
+    "page": "cord-test-014",
+    "id": "l018w01",
+    "truth": "238,000",
+    "claim": "238,000",
+    "box": [
+      750,
+      860,
+      857,
+      894
+    ],
+    "a": 60,
+    "b": 20
+  },
+  {
+    "group": "receipts",
+    "selection": "control",
+    "page": "cord-test-014",
+    "id": "l023w01",
+    "truth": "200,000",
+    "claim": "200,000",
+    "box": [
+      756,
+      1060,
+      865,
+      1092
+    ],
+    "a": 27,
+    "b": 2
+  },
+  {
+    "group": "receipts",
+    "selection": "disagreement",
+    "page": "cord-test-061",
+    "id": "l006w00",
+    "truth": "8000",
+    "claim": "3000",
+    "box": [
+      280,
+      357,
+      312,
+      375
+    ],
+    "a": 78,
+    "b": 49
+  },
+  {
+    "group": "receipts",
+    "selection": "control",
+    "page": "cord-test-000",
+    "id": "l009w01",
+    "truth": "2.00",
+    "claim": "2.00",
+    "box": [
+      207,
+      532,
+      266,
+      552
+    ],
+    "a": 57,
+    "b": 21
+  },
+  {
+    "group": "receipts",
+    "selection": "disagreement",
+    "page": "cord-test-036",
+    "id": "l007w00",
+    "truth": "40,000",
+    "claim": "40.000",
+    "box": [
+      892,
+      1110,
+      1071,
+      1172
+    ],
+    "a": 71,
+    "b": 36
+  },
+  {
+    "group": "receipts",
+    "selection": "control",
+    "page": "cord-test-085",
+    "id": "l008w00",
+    "truth": "40.000",
+    "claim": "40.000",
+    "box": [
+      1143,
+      1008,
+      1342,
+      1069
+    ],
+    "a": 5,
+    "b": 62
+  },
+  {
+    "group": "receipts",
+    "selection": "disagreement",
+    "page": "cord-test-092",
+    "id": "l008w01",
+    "truth": "10,000",
+    "claim": "10.000",
+    "box": [
+      426,
+      576,
+      492,
+      602
+    ],
+    "a": 22,
+    "b": 4
+  },
+  {
+    "group": "receipts",
+    "selection": "control",
+    "page": "cord-test-092",
+    "id": "l003w00",
+    "truth": "60.000",
+    "claim": "60.000",
+    "box": [
+      244,
+      348,
+      308,
+      372
+    ],
+    "a": 65,
+    "b": 18
+  }
+]

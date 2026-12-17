@@ -1,0 +1,137 @@
+{
+  "arch": "arm64",
+  "catalog_sha256": "7363967867e1b615608a7c85972293297def05fd288432e8e25e29ec17b2a8df",
+  "field_sha256": "deffa045db73bb928865399345f6245ddce86f62f83f46d15dd1ff36ddcb970f",
+  "full_render": true,
+  "inkproof": "0.1.0",
+  "max_rss_mib": 69.92,
+  "natural": true,
+  "numpy": "2.5.5",
+  "opencv": "5.1.0",
+  "pillow": "13.0.0",
+  "platform": "Darwin",
+  "python": "3.12.13",
+  "rows": 6480,
+  "timing": {
+    "synthetic-Bitter-fax": {
+      "cpu_s": 0.5695360000000003,
+      "n": 90,
+      "wall_s": 11.563554499996826
+    },
+    "synthetic-Bitter-micro": {
+      "cpu_s": 0.3114509999999999,
+      "n": 90,
+      "wall_s": 6.3634538329934
+    },
+    "synthetic-Bitter-print": {
+      "cpu_s": 0.488922,
+      "n": 90,
+      "wall_s": 8.938445665990002
+    },
+    "synthetic-EBGaramond-fax": {
+      "cpu_s": 0.3502689999999973,
+      "n": 90,
+      "wall_s": 9.107900292001432
+    },
+    "synthetic-EBGaramond-micro": {
+      "cpu_s": 0.2846580000000074,
+      "n": 90,
+      "wall_s": 5.949507209006697
+    },
+    "synthetic-EBGaramond-print": {
+      "cpu_s": 0.35602300000000753,
+      "n": 90,
+      "wall_s": 4.61438545800047
+    },
+    "synthetic-LibreBaskerville-fax": {
+      "cpu_s": 0.3153649999999999,
+      "n": 90,
+      "wall_s": 7.332131375005702
+    },
+    "synthetic-LibreBaskerville-micro": {
+      "cpu_s": 0.3240169999999978,
+      "n": 90,
+      "wall_s": 6.573038375005126
+    },
+    "synthetic-LibreBaskerville-print": {
+      "cpu_s": 0.8474049999999984,
+      "n": 90,
+      "wall_s": 28.26994204199582
+    },
+    "synthetic-NotoSans-fax": {
+      "cpu_s": 0.3149099999999976,
+      "n": 90,
+      "wall_s": 6.173133250005776
+    },
+    "synthetic-NotoSans-micro": {
+      "cpu_s": 0.37955000000000183,
+      "n": 90,
+      "wall_s": 6.291721082990989
+    },
+    "synthetic-NotoSans-print": {
+      "cpu_s": 0.3643860000000032,
+      "n": 90,
+      "wall_s": 5.570035750002717
+    },
+    "synthetic-Oswald-fax": {
+      "cpu_s": 0.302325999999999,
+      "n": 90,
+      "wall_s": 4.118905125011224
+    },
+    "synthetic-Oswald-micro": {
+      "cpu_s": 0.44898999999999845,
+      "n": 90,
+      "wall_s": 12.459751000002143
+    },
+    "synthetic-Oswald-print": {
+      "cpu_s": 0.3248709999999999,
+      "n": 90,
+      "wall_s": 5.560325082988129
+    },
+    "synthetic-SourceCodePro-fax": {
+      "cpu_s": 0.8153889999999961,
+      "n": 90,
+      "wall_s": 51.05925412499346
+    },
+    "synthetic-SourceCodePro-micro": {
+      "cpu_s": 0.340923999999994,
+      "n": 90,
+      "wall_s": 9.099586041003931
+    },
+    "synthetic-SourceCodePro-print": {
+      "cpu_s": 0.35636299999999466,
+      "n": 90,
+      "wall_s": 5.481423582998104
+    },
+    "synthetic-Vollkorn-fax": {
+      "cpu_s": 0.3516209999999944,
+      "n": 90,
+      "wall_s": 7.25417266599834
+    },
+    "synthetic-Vollkorn-micro": {
+      "cpu_s": 0.32363800000000253,
+      "n": 90,
+      "wall_s": 7.023138042000937
+    },
+    "synthetic-Vollkorn-print": {
+      "cpu_s": 0.4598020000000034,
+      "n": 90,
+      "wall_s": 11.528311042013229
+    },
+    "synthetic-WorkSans-fax": {
+      "cpu_s": 0.3521870000000007,
+      "n": 90,
+      "wall_s": 6.848617291994742
+    },
+    "synthetic-WorkSans-micro": {
+      "cpu_s": 0.30492900000000134,
+      "n": 90,
+      "wall_s": 4.763210375007475
+    },
+    "synthetic-WorkSans-print": {
+      "cpu_s": 0.38563100000000006,
+      "n": 90,
+      "wall_s": 8.123517583007924
+    }
+  }
+}
