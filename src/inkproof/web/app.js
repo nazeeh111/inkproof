@@ -471,7 +471,8 @@ function renderEvidence(){
     const stat=cmp.witness.metrics;
     const verdict=stat.gap>0?'Alternative':stat.gap<0?'Extracted':'Tie';
     body+=`<section><h3>Pixel comparison</h3>${fact('Closer fit',verdict)}${fact('Stable under shifts and blur',cmp.stable?'Yes':'No')}${fact('Pixel changes to tie or reverse',stat.flip_pixels)}
-      <button class="comparelink" id="sensitivity">Test the pixel evidence ${icon('right')}</button></section>`;
+      <button class="comparelink" id="sensitivity">Test the pixel evidence ${icon('right')}</button>
+      <button class="comparelink" id="proofCrop">How much can we hide? ${icon('right')}</button></section>`;
   }
   if(e.ranking?.length>1){
     let rows='<p class="small">Lower cost means a better fit in this comparison set. Costs are not probabilities.</p>';
@@ -591,7 +592,7 @@ async function twins(){
     <div class="duo"><div><h3>A3 · Delay</h3><canvas id="twinA" aria-label="A3 source"></canvas><div id="aOutcome"></div></div>
     <div><h3>B1 · Delay</h3><canvas id="twinB" aria-label="B1 source"></canvas><div id="bOutcome"></div></div></div>
     <p class="small" id="intervention" aria-live="polite"></p>
-    <div class="line"><button class="outline" id="blink" aria-pressed="false">Highlight differences</button><button class="dark" id="gotoTwin">Inspect ${focus===a?'B1':'A3'} ${icon('arrow')}</button></div>
+    <div class="line"><button class="outline" id="blink" aria-pressed="false">Highlight differences</button><button class="outline" id="proofA3">Test the original A3</button><button class="dark" id="gotoTwin">Inspect ${focus===a?'B1':'A3'} ${icon('arrow')}</button></div>
     <p class="small">A selected stress test using a fictional worksheet. A3’s point was printed at 30% contrast. A faint spot on a real scan could also be damage.</p>`,true);
   let trial=0,show=false;
   function draw(){
@@ -616,8 +617,109 @@ async function twins(){
   draw();
   for(const button of document.querySelectorAll('[data-trial]'))button.onclick=()=>{trial=+button.dataset.trial;show=false;draw();};
   $('blink').onclick=()=>{show=!show;draw();};
+  $('proofA3').onclick=()=>cropProof(a);
   $('gotoTwin').onclick=()=>{$('modal').close();selectItem(focus===a?b:a);};
 }
+function cropProof(focusItem){
+  const cmp=focusItem.evidence.comparison;
+  if(!cmp?.witness)return;
+  const winner=cmp.labels[cmp.preference===1?1:0]||'∅';
+  const rival=cmp.labels[cmp.preference===1?0:1]||'∅';
+  let test,mode=1,tolerance=0,active;
+  modal('How much can we hide?',`<div class="proofheader">
+    <div><h3 id="kept"></h3><p id="claimProof" aria-live="polite"></p></div>
+    <div id="proofCondition"><label><input type="checkbox" id="tolerate"> Allow ±4 gray levels</label></div></div>
+    <div class="proofimages">
+    <div><h3>Source</h3><canvas id="proofSource" aria-label="Source comparison region"></canvas></div>
+    <div><h3>What stays visible</h3><canvas id="proofWindow" aria-label="Disclosed source pixels"></canvas></div>
+    <div><h3>Worst fill at one setting</h3><canvas id="proofAdverse" aria-label="Simulated counterexample or adverse fill"></canvas></div></div>
+    <div class="line proofchoices">
+      <div class="switch" aria-label="How much of the source to keep"><button id="whole" data-crop="0">All pixels</button><button id="sufficient" data-crop="1">Proof crop</button><button id="trim" data-crop="2">Hide one row</button></div>
+      <button id="saveProof" class="dark">Save proof ${icon('download')}</button>
+    </div>
+    <div class="proofdetails"><h3 id="proofHeading"></h3>
+    <p id="proofDetail"></p><div id="proofFacts"></div></div>
+    <p class="small">Only these two fixed renderings compete. They were fitted with more of the page visible. The bound cannot certify the transcription, rule out damage or predict a new fit. A proof file includes both readings, their templates and the visible source pixels.</p>
+    <p id="proofError" role="alert" class="error"></p>`,true);
+  const buttons=[...document.querySelectorAll('[data-crop]')];
+  function image(id,source,info,rect,mask=false,outline=false){
+    const {w,h}=test;
+    const cv=$(id),scale=Math.max(1,Math.floor(Math.min(480/w,390/h)));
+    cv.width=scale*w;cv.height=scale*h;
+    cv.style.aspectRatio=w+'/'+h;
+    const ctx=cv.getContext('2d');ctx.imageSmoothingEnabled=false;
+    ctx.drawImage(rgbCanvas(w,h,i=>{
+      if(mask&&!info.inside(i))return (Math.floor(i/w)+i%w)%2?[198,208,219]:[218,226,234];
+      return [source[i],source[i],source[i]];
+    }),0,0,cv.width,cv.height);
+    if(scale>14){
+      ctx.strokeStyle='rgba(20,35,52,.12)';ctx.lineWidth=1;
+      for(let i=1;i<w;i++)ctx.strokeRect(i*scale,0,.1,cv.height);
+      for(let j=1;j<h;j++)ctx.strokeRect(0,j*scale,cv.width,.1);
+    }
+    if(outline){
+      const [l,t,r,b]=rect;
+      ctx.strokeStyle='#1264c8';ctx.lineWidth=Math.min(4,scale*.6);
+      ctx.strokeRect(l*scale+1,t*scale+1,(r-l)*scale-2,(b-t)*scale-2);
+    }
+  }
+  function render(){
+    const {w,h,first,sufficient,optimal,area}=test;
+    const frame=[0,0,w,h],small=(sufficient||first||frame).slice();
+    const canTrim=area(small)>1;
+    if(mode===2&&!canTrim)mode=1;
+    const trim=small.slice();
+    if(trim[3]-trim[1]>1){trim[3]--;$('trim').textContent='Hide one row';}
+    else{trim[2]--;$('trim').textContent='Hide one column';}
+    const rect=[frame,small,trim][mode];
+    active=test.assess(rect);
+    const info=active,shown=area(rect),ok=info.floor>0,reversed=info.vertex<=0;
+    image('proofSource',test.src,info,rect,false,true);
+    image('proofWindow',test.src,info,rect,true);
+    image('proofAdverse',info.completion,info,rect,false,true);
+    $('kept').textContent=shown.toLocaleString()+' of '+(w*h).toLocaleString()+' pixels visible';
+    $('claimProof').textContent=ok?'Every fill of the hidden pixels still favors '+winner+' over '+rival+'.':
+      reversed?'The visible pixels leave room for a tie or a reversal.':'All six settings agree. The bound for blends is inconclusive.';
+    $('proofHeading').textContent=ok?(optimal&&shown===area(first)?'No smaller rectangle suffices':'A sufficient rectangle'):
+      reversed?'One way to break the preference':'No continuous guarantee';
+    $('proofHeading').className=ok?'pass':reversed?'flag':'abstain';
+    let detail;
+    if(ok)detail='The positive margin holds for every shared blend of the original rendering, four half-pixel shifts and a blur. '+(optimal?
+      'The minimum area is '+area(first)+' pixels.':'The minimum area is between '+area(first)+' and '+area(sufficient)+' pixels.');
+    else if(reversed)detail='The simulated fill on the right '+(info.vertex===0?'ties the two readings':'favors '+rival)+' at '+info.probe+'. The actual source remains unchanged.';
+    else detail='A negative cross term alone cannot show that any real blend would reverse the ranking.';
+    $('proofDetail').textContent=detail;
+    $('proofFacts').innerHTML=fact('Visible box on page',info.absolute.join(', '))+
+      fact('Simulated margin · '+info.probe,info.vertex.toLocaleString())+
+      fact('Lower bound across blends',info.floor.toLocaleString());
+    $('proofError').textContent='';
+    $('saveProof').disabled=!ok;
+    $('sufficient').disabled=!sufficient&&!first;
+    $('sufficient').textContent=sufficient?'Proof crop':'Six settings';
+    $('trim').disabled=!canTrim;
+    for(const button of buttons)button.setAttribute('aria-pressed',+button.dataset.crop===mode);
+  }
+  function run(){
+    try{
+      tolerance=$('tolerate').checked?4:0;
+      test=InkWindow.solve(cmp,tolerance);
+      if(!test.sufficient&&!test.first)mode=0;
+      render();
+    }catch(error){
+      modal('No sufficient crop available','<p>'+esc(error.message)+'</p><p>Inspect the original page and both hypotheses before deciding.</p>');
+    }
+  }
+  for(const button of buttons)button.onclick=()=>{mode=+button.dataset.crop;render();};
+  $('tolerate').onchange=()=>{mode=1;run();};
+  $('saveProof').onclick=async()=>{
+    try{
+      const certificate=await active.certificate();
+      download(JSON.stringify(certificate,null,2),'application/json','inkproof-window.json');
+    }catch(error){if($('proofError'))$('proofError').textContent=String(error.message||error);}
+  };
+  run();
+}
+
 function sensitivity(){
   const p=witnessPixels();if(!p)return;
   const direction=Math.sign(p.gap),stat=p.rec.metrics;
@@ -800,6 +902,7 @@ $('evidence').onclick=e=>{
   if(e.target.closest('#twins'))twins();
   if(e.target.closest('#recheck'))recheck();
   if(e.target.closest('#sensitivity'))sensitivity();
+  if(e.target.closest('#proofCrop'))cropProof(focus);
 };
 $('edit').onclick=()=>edit(true);$('cancelEdit').onclick=()=>edit(false);$('saveEdit').onclick=()=>record('edit');
 $('keep').onclick=()=>record('keep');$('undo').onclick=()=>record('undo');$('redo').onclick=()=>record('redo');

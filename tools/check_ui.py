@@ -14,7 +14,7 @@ from tempfile import TemporaryDirectory
 
 from playwright.sync_api import expect, sync_playwright
 
-from inkproof import Report
+from inkproof import Report, sufficient_window
 from inkproof.webapp import server
 
 ROOT = Path(__file__).resolve().parents[1]
@@ -70,6 +70,14 @@ def exercise(browser, url, directory):
         expect(el("aOutcome")).to_contain_text(a)
         expect(el("bOutcome")).to_contain_text(b)
     click("blink")
+    click("proofA3")
+    expect(el("kept")).to_have_text("15 of 81 pixels visible")
+    crop0 = json.loads(download("saveProof").read_text())
+    click("trim")
+    expect(el("proofHeading")).to_have_text("One way to break the preference")
+    expect(el("saveProof")).to_be_disabled()
+    click("tolerate")
+    crop4 = json.loads(download("saveProof").read_text())
     click("closeModal")
     expect(el("progress")).to_have_text("0 of 24 reviewed")
     for mode in ("overlay", "heat", "text", "source"):
@@ -97,6 +105,10 @@ def exercise(browser, url, directory):
     click("export")
     original = Report.read(download("opt-json"))
     assert original.replay(SOURCE)["witnesses"] > 0
+    target = next(i for i in original.findings if i["ids"] == ["r3c2"])
+    for t, cert in [(0, crop0), (4, crop4)]:
+        actual = sufficient_window(target["evidence"]["comparison"], tolerance=t)
+        assert actual["certificate"] == cert
     changes = json.loads(download("opt-claims").read_text())
     assert original.transcription() == changes
     assert next(w for w in changes["pages"][0]["words"] if w["id"] == "r3c2")["text"] == ".147"
@@ -156,7 +168,7 @@ def exercise(browser, url, directory):
     assert [r for r in requests if not r.startswith(("blob:", "data:"))] == [preview], requests
     assert not errors, errors
     print(
-        "UI passed. Transfer, page views, edit, undo, redo, recheck, five downloads, PDF, "
+        "UI passed. Transfer, page views, edit, undo, redo, recheck, seven downloads, PDF, "
         "JSON, layout, four widths, offline HTML and source replay."
     )
 

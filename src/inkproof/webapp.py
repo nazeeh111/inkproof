@@ -58,7 +58,7 @@ def html(report: Report, *, live=False):
     """No external fonts or scripts. Data scope is confined to the JSON node."""
     if any("image" not in p for p in report["pages"]):
         raise ValueError("A visual report needs embedded page images")
-    script = (WEB / "app.js").read_text(encoding="utf8")
+    script = "\n".join((WEB / file).read_text(encoding="utf8") for file in ("window.js", "app.js"))
     css = (WEB / "app.css").read_text(encoding="utf8")
     for name in ("IBMPlexSans", "IBMPlexMono"):
         css = css.replace("@" + name + "@", _embed(ROOT / "assets" / (name + ".ttf")))
