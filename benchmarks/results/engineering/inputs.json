@@ -1,0 +1,14 @@
+{
+  "arch": "arm64",
+  "captures": {
+    "ppocr": "484632c79d85ccc76badd9ae39069a107e62b3ebd4009dfb175a209fffbeeafe",
+    "tesseract": "7c31face9b833376e4c3496d713a3cce4b7fcfa0e4e897ec2aa6b6fdfb5e3819"
+  },
+  "catalog": "1fc5d7a41631a47439e5053d19cfac8ea663ed396c2a5f1ef6abe37f204c0a54",
+  "code": "208d99d03abea10782c2b6b645f3c8759a5d783dc16defe09d9ef9d9a052c65e",
+  "exploratory": false,
+  "numpy": "2.5.5",
+  "opencv": "5.1.0",
+  "os": "Darwin",
+  "python": "3.12.13"
+}

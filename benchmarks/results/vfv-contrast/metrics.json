@@ -1,0 +1,126 @@
+{
+  "post_hoc": {
+    "all": {
+      "empty": 0,
+      "errors": 279,
+      "fields": 1402,
+      "inkproof": 0.8535447841718526,
+      "vfv": 0.31519057846608967,
+      "vfv_export": 0.26389779765087523
+    },
+    "by_family": {
+      "census": {
+        "empty": 0,
+        "errors": 45,
+        "fields": 227,
+        "inkproof": 0.8408866632831279,
+        "vfv": 0.3964693041765385,
+        "vfv_export": 0.31608291806081434
+      },
+      "irs": {
+        "empty": 0,
+        "errors": 48,
+        "fields": 240,
+        "inkproof": 1.0,
+        "vfv": 0.2791699374232104,
+        "vfv_export": 0.2477211207508279
+      },
+      "joss": {
+        "empty": 0,
+        "errors": 25,
+        "fields": 126,
+        "inkproof": 1.0,
+        "vfv": 0.4315428932024183,
+        "vfv_export": 0.3525863744418419
+      },
+      "observatory": {
+        "empty": 0,
+        "errors": 83,
+        "fields": 415,
+        "inkproof": 0.9462583675675597,
+        "vfv": 0.2763360436080712,
+        "vfv_export": 0.2715195627287204
+      },
+      "quarter": {
+        "empty": 0,
+        "errors": 55,
+        "fields": 277,
+        "inkproof": 0.44370359782030366,
+        "vfv": 0.34941702430002475,
+        "vfv_export": 0.25994436792861736
+      },
+      "usda": {
+        "empty": 0,
+        "errors": 23,
+        "fields": 117,
+        "inkproof": 1.0,
+        "vfv": 0.6215928179414539,
+        "vfv_export": 0.35759989677602705
+      }
+    },
+    "failures": 0,
+    "sha256": "b6b1d82cd365f3554f151956aad3456aeaebc15ece6d0ebf5046edd1b06ee091"
+  },
+  "prespecified": {
+    "all": {
+      "empty": 277,
+      "errors": 279,
+      "fields": 1402,
+      "inkproof": 0.8535447841718526,
+      "vfv": 0.22519552739236082,
+      "vfv_export": 0.21796225001416641
+    },
+    "by_family": {
+      "census": {
+        "empty": 0,
+        "errors": 45,
+        "fields": 227,
+        "inkproof": 0.8408866632831279,
+        "vfv": 0.3492446682521486,
+        "vfv_export": 0.3322551344068158
+      },
+      "irs": {
+        "empty": 0,
+        "errors": 48,
+        "fields": 240,
+        "inkproof": 1.0,
+        "vfv": 0.2566119563313162,
+        "vfv_export": 0.19674324824955267
+      },
+      "joss": {
+        "empty": 0,
+        "errors": 25,
+        "fields": 126,
+        "inkproof": 1.0,
+        "vfv": 0.33029392093410237,
+        "vfv_export": 0.2951295774307265
+      },
+      "observatory": {
+        "empty": 0,
+        "errors": 83,
+        "fields": 415,
+        "inkproof": 0.9462583675675597,
+        "vfv": 0.3177334393611884,
+        "vfv_export": 0.3042023089861838
+      },
+      "quarter": {
+        "empty": 277,
+        "errors": 55,
+        "fields": 277,
+        "inkproof": 0.44370359782030366,
+        "vfv": 0.19855595667870035,
+        "vfv_export": 0.19855595667870035
+      },
+      "usda": {
+        "empty": 0,
+        "errors": 23,
+        "fields": 117,
+        "inkproof": 1.0,
+        "vfv": 0.4495035216584326,
+        "vfv_export": 0.2969361753381716
+      }
+    },
+    "failures": 0,
+    "sha256": "64ca00aa5b2a7251b84c98fa20a3c32c62d4e87fcd6d20b07722ff832e85bbc0"
+  }
+}

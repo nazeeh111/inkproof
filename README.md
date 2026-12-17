@@ -74,6 +74,12 @@ Boxes use top-left pixel coordinates with exclusive right and bottom edges. Use 
 
 InkProof never trains glyphs on the submitted values. A bank of rendered digits proposes labels for other marks, then uses disjoint source regions for adaptation. A disagreement can survive two identical OCR outputs. The same shape model can still make a systematic mistake. The exact sensitivity numbers refer to one fixed pair of rasters. Recomputing the model on a changed image is a different test.
 
+## A second test on unopened scans
+
+On [741 fields from two new series](benchmarks/results/engineering/), the table profile caught a real tenfold discrepancy that both readers missed. It also supported a planted **5.87** where the scan reads **5.37**. The model's templates can favor the wrong reading even when a small proof checks out.
+
+The profile raised 90 correct alerts and no false alerts on 148 planted errors, with 456 abstentions across all fields. It missed the recall and coverage targets. AP reached .927, compared with .942 for PP-OCRv6. All 265 point-specific alerts in a separate deletion trial localized the missing mark, but missed 240 other points. [Check the blind sheets](benchmarks/engineering/blind/) · [Inspect all decisions](benchmarks/results/engineering/fields.jsonl)
+
 ## What the first study found
 
 On 1,402 localized numbers in six publication series, the independent visual score ranked controlled errors at **.854 average precision**. The strongest single OCR comparator reached .851. The paired interval includes a loss. The original verifier flagged three of 32 real shared transcription discrepancies, with three false alerts. It missed all 12 shared discrepancies above the high-score threshold. These results rule out general claims of superiority or hands-off correction.

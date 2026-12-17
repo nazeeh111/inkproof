@@ -35,6 +35,8 @@ jobs:
           python -u -m benchmarks.followup run benchmarks/corpus/pages.jsonl benchmarks/results/captures/primary runs/profiles/profile-primary --exploratory
           python -u -m benchmarks.followup run benchmarks/receipts/pages.jsonl benchmarks/results/captures/receipts runs/profiles/profile-receipts --exploratory
           python -u -m benchmarks.followup run benchmarks/sheets/test/pages.jsonl benchmarks/results/captures/sheets runs/profiles/profile-sheets --exploratory
+      - name: Compare field decisions and scores with the released runs
+        run: python -B -S -m benchmarks.reproduction.compare_profiles runs/profiles
       - name: Collect new ledgers and environment metadata
         uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
         with:

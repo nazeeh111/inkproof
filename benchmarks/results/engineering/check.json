@@ -1,0 +1,14 @@
+{
+  "checked_values": 3496,
+  "criteria": {
+    "agreement": null,
+    "alert": false,
+    "punctuation": true,
+    "ranking": false,
+    "selective": false
+  },
+  "field_sha256": "c90147574771452f913ed97c67b7348a9c53a9627639eb50bec17db9f70721b9",
+  "point_alerts": {
+    "tested_gap": 265
+  }
+}
