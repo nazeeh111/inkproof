@@ -119,10 +119,24 @@ def exercise(browser, url, directory):
     expect(el("modal")).not_to_be_visible(timeout=30000)
     expect(el("filter")).to_contain_text("Flagged (7)")
     expect(el("progress")).to_have_text("0 of 10 reviewed")
-    for width in (1440, 768, 390):
+    for width in (1440, 768, 390, 320):
         page.set_viewport_size({"width": width, "height": 880})
         expect(el("page")).to_be_visible()
-        assert page.locator("body").evaluate("body => body.scrollWidth <= window.innerWidth"), width
+        try:
+            page.wait_for_function("document.body.scrollWidth <= window.innerWidth", timeout=2000)
+        except Exception:
+            print(
+                "Page overflow at",
+                width,
+                page.locator("body").evaluate("""
+                body => [body.scrollWidth, window.innerWidth,
+                  [...body.querySelectorAll('*')].filter(e=>e.getBoundingClientRect().right>innerWidth+1
+                    && getComputedStyle(e).visibility==='visible' && e.clientWidth>0)
+                    .slice(0,15).map(e=>[e.id,e.className,e.scrollWidth,e.clientWidth,
+                       Math.round(e.getBoundingClientRect().right)])]
+            """),
+            )
+            raise
     for request in requests:
         assert request.startswith((url, "blob:", "data:")), request
     # Reopen the downloaded bytes through an in-memory route. Any network
@@ -143,7 +157,7 @@ def exercise(browser, url, directory):
     assert not errors, errors
     print(
         "UI passed. Transfer, page views, edit, undo, redo, recheck, five downloads, PDF, "
-        "JSON, layout, three widths, offline HTML and source replay."
+        "JSON, layout, four widths, offline HTML and source replay."
     )
 
 
