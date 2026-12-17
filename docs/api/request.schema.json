@@ -26,7 +26,7 @@
       "default": "auto"
     },
     "title": {"type": ["string", "null"], "maxLength": 256, "default": "Document"},
-    "profile": {"enum": ["visual", "table"], "default": "visual"},
+    "profile": {"enum": ["visual", "table", "guarded"], "default": "visual"},
     "dpi": {"$ref": "types.schema.json#/$defs/dpi"},
     "pages": {
       "description": "Distinct one-based source page numbers in the requested order. Omit or use null for all pages.",

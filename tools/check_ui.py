@@ -69,6 +69,7 @@ def exercise(browser, url, directory, screenshots=None):
 
     page.goto(url + "#challenge")
     expect(el("modal")).to_be_visible()
+    expect(el("modalContent")).to_contain_text("Apple Vision")
     click("reveal")
     for i, (a, b) in enumerate(
         [
@@ -192,7 +193,7 @@ def exercise(browser, url, directory, screenshots=None):
     )
     page.set_viewport_size({"width": 1400, "height": 900})
     page.goto(archive_page + "#challenge")
-    expect(el("fHeading")).to_have_text("Two readers, one dash")
+    expect(el("fHeading")).to_have_text("Three readers, one dash")
     expect(el("fNote")).to_contain_text("0.584")
     record_view("before")
     click("fAdvance")
@@ -216,6 +217,43 @@ def exercise(browser, url, directory, screenshots=None):
     record_view("historical-mobile")
     page.set_viewport_size({"width": 1440, "height": 940})
     record_view("historical")
+    # The Birr trial tests a real common reading, then changes replicated samples.
+    birr_url = url + "birr.html"
+    page.route(
+        birr_url,
+        lambda route: route.fulfill(
+            content_type="text/html", body=(ROOT / "docs/birr.html").read_bytes()
+        ),
+    )
+    page.goto(birr_url + "#challenge")
+    expect(el("caseHeading")).to_have_text("Three readers agree")
+    expect(el("caseWords")).to_contain_text("Apple Vision")
+    expect(el("caseWords")).to_contain_text("0.99944")
+    record_view("birr-claim")
+    page.get_by_role("button", name="Uncover the entry").click()
+    expect(el("caseWords")).to_contain_text("·197")
+    record_view("birr-reveal")
+    page.locator('[data-birr="2"]').click()
+    expect(el("birrWinner")).to_have_text("Blank wins")
+    expect(el("birrAfter")).to_have_text("−1,282")
+    click("usePaper")
+    expect(el("birrWinner")).to_have_text("Point wins")
+    click("paperEdits")
+    expect(el("birrAfter")).to_have_text("−2,287")
+    assert json.loads(download("caseActions button.dark").read_bytes()) == json.loads(
+        (ROOT / "examples/birr/samples-paper.json").read_bytes()
+    )
+    record_view("birr-samples")
+    click("undoGrid")
+    expect(el("birrAfter")).to_have_text("+50,065")
+    page.set_viewport_size({"width": 360, "height": 780})
+    assert el("modal").evaluate("d=>d.scrollWidth<=d.clientWidth+1")
+    click("caseOpen")
+    expect(el("evidence")).to_contain_text("A missed decimal point")
+    click("birrStudy")
+    expect(el("birrWinner")).to_have_text("Blank wins")
+    click("closeModal")
+    page.set_viewport_size({"width": 1440, "height": 940})
     # Exercise an actual high-confidence omission, its controlled fading
     # experiment, and both a path witness and its matching barrier.
     page.goto(url)
@@ -258,6 +296,22 @@ def exercise(browser, url, directory, screenshots=None):
     click("caseOpen")
     expect(el("pageNo")).to_contain_text("Page 2")
     expect(el("evidence")).to_contain_text("An incorrect support")
+    click("open")
+    el("inputPage").set_input_files(ROOT / "src/inkproof/demo/wells.tif")
+    el("inputClaims").set_input_files(ROOT / "examples/wells/claims.json")
+    el("profile").select_option("guarded")
+    expect(el("profileHint")).to_contain_text("faint marks")
+    click("submitFile")
+    expect(el("modal")).not_to_be_visible(timeout=60000)
+    page.set_viewport_size({"width": 1440, "height": 940})
+    el("search").fill("5.87")
+    row = page.locator("#queue [data-key]").filter(has_text="Row 14 · C4")
+    row.click()
+    expect(el("evidence")).to_contain_text("The stroke is open")
+    click("otherTest")
+    click("changeTest")
+    expect(el("testLabel")).to_contain_text("Barrier")
+    click("closeModal")
     assert not errors, errors
     print(
         "UI passed. Transfer, page views, edit, undo, redo, recheck, eight downloads, PDF, "

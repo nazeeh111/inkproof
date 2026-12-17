@@ -52,7 +52,7 @@ async function showWells({report,initial,modal,proof,readImage,open,icon,esc,dow
   }
   function field(id,f,mask=false){
     const [x,y,r,b]=f.box,im=imgs[f.page-1],w=r-x,h=b-y;
-    const vw= f===hit?333:308, vh=138, scale=4;
+    const vw=f===hit?574:308, vh=f===hit?238:138, scale=4;
     const l=Math.round((x+r-vw)/2),top=Math.round((y+b-vh)/2);
     const ctx=ctxOf(id,vw*scale,vh*scale);ctx.scale(scale,scale);
     ctx.drawImage(im,l,top,vw,vh,0,0,vw,vh);ctx.translate(-l,-top);
@@ -109,6 +109,8 @@ async function showWells({report,initial,modal,proof,readImage,open,icon,esc,dow
       const flag=outcome.status==='flag';
       enlarge('wellSource',hit,level,pad);
       $('fadeOut').textContent=level+'%';
+      stage.textContent=level===0?'The point has been erased':'A tenfold difference';
+      story.querySelector('.fFinding').hidden=level===0;
       $('fade').setAttribute('aria-valuetext',level+' percent, '+(level===100?'original scan':'edited copy'));
       $('whichImage').innerHTML=caption(level===100?'Original page pixels':'Edited copy · 22 pixels changed',pad?'32 × 26 px':'30 × 24 px');
       $('scoreReadings').innerHTML=engines(run);

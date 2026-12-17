@@ -1,0 +1,108 @@
+{
+  "schema": "inkproof.samples/1",
+  "witness": {
+    "box": [
+      1364,
+      994,
+      1378,
+      1020
+    ],
+    "labels": [
+      "197",
+      "·197"
+    ],
+    "metrics": {
+      "favor_a": 149,
+      "favor_b": 144,
+      "flip_patch": {
+        "capacity": 85362,
+        "intersection": [
+          3,
+          4,
+          6,
+          7
+        ],
+        "side": 3
+      },
+      "flip_pixels": 5,
+      "gap": 50065,
+      "loss_a": 93712,
+      "loss_b": 43647,
+      "pin_pixels": 119,
+      "separation": 59445,
+      "strongest": {
+        "capacity": 13320,
+        "observed": 144,
+        "replacement": 255,
+        "xy": [
+          4,
+          5
+        ]
+      }
+    },
+    "planes": [
+      "1dXHx8rK1dXU1NXV1dXV1cfHysrV1dTU1dXV1cfHmpqWlsHB0dHW1tXVx8eampaWwcHR0dbW1dXR0aCgkJC+vtPTz8/CwtHRoKCQkL6+09PPz8LC2NjExMPD1NTU1NDQw8PY2MTEw8PU1NTU0NDDw9bW0tLW1tra1dXb29fX1tbS0tbW2trV1dvb19fS0tTU1dXX19jY19fOztLS1NTV1dfX2NjX187O1NTW1tjY2NjZ2djY1dXU1NbW2NjY2NnZ2NjV1dbW19fX19nZ2dnR0crK1tbX19fX2dnZ2dHRysrX19nZ2dna2tXVzc2srNfX2dnZ2dra1dXNzays2NjZ2dnZ2NjX19DQ0dHY2NnZ2dnY2NfX0NDR0dfX19fX19fX1tbU1NXV19fX19fX19fW1tTU1dXX19bW1dXV1dbW2dnZ2dfX1tbV1dXV1tbZ2dnZ19fW1tXV1dXV1dfX2dnX19bW1dXV1dXV19fZ2Q==",
+      "2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2A==",
+      "1dXU1NPS1NTV1dbW2NjV1dPT0tLU1NXV1tbY2NLSxsbAv8vL1NTV1djY0tLCwru7yMrT1NXV2NjOza+so6S5vtDR1NTY2M3MqqWcn7W8z9HV1djYzsyuqqKlucHP0dXV2NjPzbGup6q7xNDS1NTY2NPQwL67vsbP0tTU1NjY1NPKx8XKztPU1dPT2NjV1M7Mys/R1NXW1NPY2NbW1dXT1NTV1tbV1djY1tbW1tXV1dXW1dXU2NjW1tbW1tbW1dXV1NTY2NXV1tbW1tbW1dXU1NjY1dXV1dXV1dXW1tTU2NjU1NXV1dXV1dbW1NTY2NTU1NTV1dXV1tbU1NjY1NTU1NTU1dXV1dLS2NjU1NTU1NTV1dXV0dDY2NTU1NTU1NTV1NTQz9jY1NTU1NTU1dXV1dDP2NjU1NTU1NTV1dXV09LY2NTU1NTU1NXV1dXT09jY1NTU1NTU1dXV1dXV2NjU1NTU1NTV1dXV1dXY2A=="
+    ],
+    "schema": "inkproof.witness/1",
+    "source_sha256": "9644577ecf188e32f58510e05e4cf620b06de1f857c70c45ea85a024f1abd65e"
+  },
+  "paper": 216,
+  "rounding": "half_even",
+  "preference": 1,
+  "repeat": [
+    2,
+    2
+  ],
+  "limits": [
+    0,
+    255
+  ],
+  "sample_count": 91,
+  "lower": 1,
+  "upper": 1,
+  "bounds": [
+    50065,
+    49426,
+    50279,
+    45316,
+    55019,
+    50090,
+    46226,
+    50220,
+    44518,
+    54356,
+    48719,
+    48111,
+    45440,
+    55090,
+    49576,
+    38840,
+    51048,
+    44951,
+    58261,
+    54648,
+    49252
+  ],
+  "reversal": {
+    "weights": [
+      "0",
+      "1",
+      "0",
+      "0",
+      "0",
+      "0"
+    ],
+    "changes": [
+      [
+        684,
+        499,
+        255
+      ]
+    ],
+    "before": "46226",
+    "after": "-1282",
+    "denominator": "1"
+  }
+}

@@ -1,4 +1,4 @@
-"""A selected historical failure. A local reprojection from the two original captures."""
+"""Two historical pages. Other recognizers are attached only after verification."""
 
 from __future__ import annotations
 
@@ -12,36 +12,63 @@ from .window import sufficient_window
 FOLDER = Path(__file__).resolve().parent / "demo"
 NAME = "observatory-25"
 TARGET = "observatory-25-r13c06"
+BIRR = "quarter-18"
+BIRR_TARGET = "quarter-18-r03c08"
 
 
-def archive_demo(*, validate=False):
-    """Verify the actual PP-OCRv6 output. Tesseract is attached after scoring."""
-    page = FOLDER / (NAME + ".png")
-    data = json.loads((FOLDER / (NAME + ".json")).read_text(encoding="utf8"))
+def archive_demo(*, validate=False, birr=False):
+    """Check PP-OCRv6's original output. No other reading or score reaches audit()."""
+    name, target = (BIRR, BIRR_TARGET) if birr else (NAME, TARGET)
+    page = FOLDER / (name + ".png")
+    data = json.loads((FOLDER / (name + ".json")).read_text(encoding="utf8"))
     pp = data["engines"][0]["predictions"]
     words = [{**w, "text": pp[w["id"]]["text"]} for w in data["fields"]]
-    report = audit(page, words, check_edges=False, title="Aberdeen · 1922")
+    title = "Birr Castle · 1873" if birr else "Aberdeen · 1922"
+    report = audit(page, words, check_edges=False, title=title)
     if report["source"]["sha256"] != data["sha256"]:
         raise ValueError("Archive scan and captures differ")
     report["example"] = {
-        "kind": "archive",
+        "kind": "birr" if birr else "archive",
         "engines": data["engines"],
-        "target": TARGET,
-        "source_note": "The Observatories’ Year Book, 1922 · Aberdeen · table 15 · page 25",
+        "target": target,
+        "source_note": (
+            "Quarterly Weather Report · Birr Castle · January 1873 · page 18"
+            if birr
+            else "The Observatories’ Year Book, 1922 · Aberdeen · table 15 · page 25"
+        ),
     }
+    item = next(i for i in report.findings if i["ids"] == [target])
+    evidence = item["evidence"]
+    if birr:
+        from .samples import sample_bounds
+        from .source import load
+
+        images, _, _ = load(page)
+        comparison = evidence["comparison"]
+        field = images[0].gray
+        paper = comparison["models"]["paper"]
+        report["example"]["samples"] = {
+            "grid": sample_bounds(comparison, page=field),
+            "paper": sample_bounds(comparison, page=field, limits=(paper, paper)),
+            "pixel": sample_bounds(comparison),
+        }
     if validate:
-        target = next(f for f in report.findings if f["ids"] == [TARGET])
+        pair = ["197", "·197"] if birr else ["028-0", "028·0"]
         engines = report["example"]["engines"]
-        if any(o["predictions"][TARGET]["text"] != "028-0" for o in engines):
+        if len(engines) != 3 or any(o["predictions"][target]["text"] != pair[0] for o in engines):
             raise ValueError("This release no longer has the captured agreement")
-        if target["status"] != "flag" or target["kind"] != "point":
-            raise ValueError("The supplemental profile did not detect the selected discrepancy")
-        evidence = target["evidence"]
-        record = predict_mark(page, {w["id"]: w["box"] for w in words}, TARGET)
-        record.pop("masked_page_sha256")
-        if evidence.get("forecast") != record:
-            raise ValueError("Holding the cell out changed the forecast")
-        if sufficient_window(evidence["comparison"])["status"] != "certified":
+        if item["status"] != "flag" or item["kind"] != "point":
+            raise ValueError("The table profile did not detect the selected discrepancy")
+        comparison = evidence["comparison"]
+        fit = "held-out gap" if birr else "withheld cell"
+        if comparison["models"]["fit"] != fit or comparison["labels"] != pair:
+            raise ValueError("The registered gap or pair changed")
+        if not birr:
+            record = predict_mark(page, {w["id"]: w["box"] for w in words}, target)
+            record.pop("masked_page_sha256")
+            if evidence.get("forecast") != record:
+                raise ValueError("Holding the cell out changed the forecast")
+        if sufficient_window(comparison)["status"] != "certified":
             raise ValueError("Could not certify this pair on this runtime")
         report.replay(page)
     return report

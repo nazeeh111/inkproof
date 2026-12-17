@@ -14,3 +14,8 @@ of the dataset distribution.
 The historical well pages are credited to the U.S. Geological Survey,
 Leland K. Wenzel and Vinton C. Fishel. Packaged case credits and
 alterations are documented in src/inkproof/demo/NOTICE.md.
+
+The Fort William benchmark includes public sector information licensed
+under the Open Government Licence v2.0. Credits and adaptations are in
+benchmarks/pressure/NOTICE.md. Thanks to Philip Brohan, the Met Office,
+Ed Hawkins, the University of Reading and the Weather Rescue volunteers.

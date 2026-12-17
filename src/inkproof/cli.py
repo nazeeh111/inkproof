@@ -38,7 +38,13 @@ def parser():
         "verify", help="Check a PDF text layer or a transcription against an image."
     )
     scan.add_argument("source", type=Path)
-    scan.add_argument(
+    profiles = scan.add_mutually_exclusive_group()
+    profiles.add_argument(
+        "--guarded",
+        action="store_true",
+        help="Challenge table findings at crop edges and at open strokes.",
+    )
+    profiles.add_argument(
         "--table",
         action="store_true",
         help="Add held-out mark checks and extra typography safeguards for tables.",
@@ -142,12 +148,41 @@ def parser():
     opening.add_argument("id", help="Field with a single aligned digit substitution")
     opening.add_argument("--page", type=int, default=1)
     opening.add_argument("--source", type=Path, help="Bind to original source bytes too")
-    for command in (pair, box, transfer, forecast, opening):
+    mark = commands.add_parser(
+        "mark", help="Test a localized printed mark against blank paper across 42 renderings."
+    )
+    mark.add_argument("source", type=Path)
+    mark.add_argument("--box", type=int, nargs=4, required=True, metavar=("X", "Y", "R", "B"))
+    mark.add_argument("--glyph", choices=[".", "·", ",", "-", "+"], default=".")
+    mark.add_argument("--page", type=int, default=1)
+    mark.add_argument("--dpi", type=int, default=180)
+    samples = commands.add_parser(
+        "samples",
+        help="Bound changes to replicated source samples across a blend of registered views.",
+    )
+    samples.add_argument("report", type=Path)
+    samples.add_argument("id", help="Word with a fixed comparison")
+    samples.add_argument("--page", type=int, default=1)
+    samples.add_argument("--source", type=Path, help="Also verify original bytes")
+    samples.add_argument(
+        "--pixels",
+        action="store_true",
+        help="Allow copies of a repeated sample to change independently",
+    )
+    samples.add_argument(
+        "--limits",
+        type=int,
+        nargs=2,
+        metavar=("LOW", "HIGH"),
+        default=(0, 255),
+        help="Allow replacement luminances only in this range",
+    )
+    for command in (pair, box, transfer, forecast, opening, mark, samples):
         command.add_argument(
             "-o", "--output", type=Path, help="Write JSON here. Default is stdout."
         )
     show = commands.add_parser("demo", help="Rerun one of the captured two-engine examples.")
-    show.add_argument("--case", choices=("relay", "aberdeen", "wells"), default="relay")
+    show.add_argument("--case", choices=("relay", "aberdeen", "wells", "birr"), default="relay")
     show.add_argument(
         "-o", "--output", type=Path, action="append", help="Default is inkproof-demo.html"
     )
@@ -170,7 +205,9 @@ def parser():
     serve.add_argument("--port", type=int, default=8765)
     initial = serve.add_mutually_exclusive_group()
     initial.add_argument("--report", type=Path, help="Initial verification report JSON")
-    initial.add_argument("--case", choices=("relay", "aberdeen", "wells"), help="Open an example")
+    initial.add_argument(
+        "--case", choices=("relay", "aberdeen", "wells", "birr"), help="Open an example"
+    )
     serve.add_argument(
         "--open", action="store_true", help="Open the loopback URL in your default browser"
     )
@@ -210,7 +247,9 @@ def main(argv=None):
     args = parser().parse_args(argv)
     try:
         if args.command == "verify":
-            process = audit if args.table else verify
+            from .guard import verify_guarded
+
+            process = verify_guarded if args.guarded else audit if args.table else verify
             report = process(
                 args.source,
                 args.claims,
@@ -228,6 +267,15 @@ def main(argv=None):
                 report["summary"]["flag"]
                 or (args.fail_on == "review" and report["summary"]["abstain"])
             ):
+                return 2
+        elif args.command == "mark":
+            from .marks import mark_certificate
+            from .source import load
+
+            images, _, _ = load(args.source, dpi=args.dpi, pages=[args.page])
+            proof = mark_certificate(images[0].gray, args.box, args.glyph)
+            _json_result(proof, args.output, args.source)
+            if not proof["all_prefer_ink"]:
                 return 2
         elif args.command == "forecast":
             if args.boxes.stat().st_size > 8 * 1024**2:
@@ -251,7 +299,7 @@ def main(argv=None):
                 dpi=args.dpi,
             )
             _json_result(result, args.output, args.source)
-        elif args.command in ("window", "opening"):
+        elif args.command in ("window", "opening", "samples"):
             r = Report.read(args.report)
             r.replay(args.source)
             target = next(
@@ -264,6 +312,26 @@ def main(argv=None):
             )
             if target is None:
                 raise ValueError("Unknown word on the selected page")
+            if args.command == "samples":
+                from base64 import b64decode
+
+                from .samples import sample_bounds
+                from .source import load
+
+                if args.source is None:
+                    page = next(p for p in r["pages"] if p["page"] == args.page)
+                    image = b64decode(page["image"].split(",", 1)[1], validate=True)
+                    raster = load(image)[0][0].gray
+                else:
+                    raster = load(args.source, dpi=r["source"]["dpi"], pages=[args.page])[0][0].gray
+                result = sample_bounds(
+                    target["evidence"].get("comparison"),
+                    page=raster,
+                    repeat=(1, 1) if args.pixels else None,
+                    limits=args.limits,
+                )
+                _json_result(result, args.output, args.report, args.source)
+                return 0 if result["lower"] > 0 else 2
             if args.command == "opening":
                 from .opening import opening_certificate
 

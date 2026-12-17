@@ -28,7 +28,7 @@
         "envelope": {"type": "boolean"},
         "embed": {"type": "boolean"},
         "check_edges": {"type": "boolean"},
-        "profile": {"const": "table/1"},
+        "profile": {"enum": ["table/1", "guarded/1"]},
         "points": {"enum": ["auto", "row", "gap", "off"]},
         "replicated": {"type": "boolean"}
       },

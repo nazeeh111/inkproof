@@ -51,6 +51,17 @@ jobs:
           python -m benchmarks.followup lock
           python -B -S -m unittest benchmarks.reproduction.test_table benchmarks.reproduction.test_structure
           python -B -S -m benchmarks.reproduction.table
+          python -B -S -m unittest benchmarks.reproduction.test_guard_records
+          python -I -S tools/check_samples.py examples/birr/samples-paper.json --witness examples/birr/witness.json
+          python -I -S tools/check_mark.py examples/wells/faint-mark.json
+          python -I -S benchmarks/openings/check_disclosure.py benchmarks/openings/disclosure.json --opening src/inkproof/demo/opening.json
+          python -B -S -m benchmarks.openings.evidence
+          python -m unittest benchmarks.openings.test_openings
+          python -c "from benchmarks.boundary.generate import check; check()"
+          python -B benchmarks/pressure/audit.py
+          (cd benchmarks/extractors/vision && python -B -S -m unittest test_evaluate)
+          python -B -S -m benchmarks.extractors.vision.agreements > "$RUNNER_TEMP/agreement.json"
+          diff benchmarks/results/vision/agreements.json "$RUNNER_TEMP/agreement.json"
           python -m benchmarks.vfv.diagnostics.report
           python -I -S tools/check_window.py examples/aberdeen/window.json --witness examples/aberdeen/witness.json
           python -I -S tools/check_window.py examples/wells/caught-window.json --witness examples/wells/caught-witness.json

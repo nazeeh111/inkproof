@@ -2,7 +2,11 @@
 
 **Check a transcription against the page that produced it.** InkProof is a local review tool for printed numbers, short text and document layout. It compares competing readings against the same image and lets you inspect the pixels that change the result.
 
-[**Inspect a tenfold error and a wrong verification**](https://nazeeh111.github.io/inkproof/wells.html#challenge) · [Predict a hidden cell in a 1922 scan](https://nazeeh111.github.io/inkproof/aberdeen.html#challenge) · [Try the blind challenge](https://nazeeh111.github.io/inkproof/#challenge) · [Check the scientific worksheet](https://nazeeh111.github.io/inkproof/science.html) · [Review the study design](benchmarks/STUDY.md) · [Explore the source evidence](benchmarks/extractors/README.md)
+[**Try the three-reader challenge**](https://nazeeh111.github.io/inkproof/birr.html#challenge) · [Inspect a tenfold error and a wrong verification](https://nazeeh111.github.io/inkproof/wells.html#challenge) · [Predict a hidden cell in a 1922 scan](https://nazeeh111.github.io/inkproof/aberdeen.html#challenge) · [Try the blind challenge](https://nazeeh111.github.io/inkproof/#challenge) · [Check the scientific worksheet](https://nazeeh111.github.io/inkproof/science.html) · [Review the study design](benchmarks/STUDY.md) · [Explore the source evidence](benchmarks/extractors/README.md)
+
+## Three readers, one thousandfold discrepancy
+
+PP-OCRv6, Apple Vision and Tesseract all read **197** in a [Birr Castle weather table](examples/birr/). Two scores exceed .99. Reveal the printed entry, inspect the other sixteen marks that predict its shape and replace a single source sample to overturn the visual comparison. [Check the proof](docs/research/samples.md) · [See where all three readers agreed](benchmarks/results/vision/)
 
 ## Even a correct proof can favor the wrong digit
 
@@ -10,7 +14,7 @@ The most useful case we found includes a mistake by InkProof itself. Try [two we
 
 ## Before you uncover the paper
 
-On a [real Aberdeen pressure sheet](examples/aberdeen/README.md), two OCR engines read **028-0**. InkProof can fit a point from neighboring rows and columns with the entire target field covered. Uncover it, inspect the registered shape, and test how much evidence is needed to prefer **028·0**. The experimental table profile was developed with this example. The original verifier abstained.
+On a [real Aberdeen pressure sheet](examples/aberdeen/README.md), three OCR engines read **028-0**. InkProof can fit a point from neighboring rows and columns with the entire target field covered. Uncover it, inspect the registered shape, and test how much evidence is needed to prefer **028·0**. The experimental table profile was developed with this example. The original verifier abstained.
 
 ## Two recognizers. One missing point.
 
@@ -21,7 +25,7 @@ In a [controlled laboratory worksheet](benchmarks/extractors/relay/relay.png), P
 | A3 | 147 | 147 | .147 |
 | B1 | 147 | 147 | 147 |
 
-[Inspect the captured reads and reproduce the example](benchmarks/extractors/README.md). This synthetic case was selected after varying punctuation contrast. It illustrates a real failure of two local recognizers. It cannot estimate how often they agree incorrectly on naturally occurring documents.
+[Inspect the captured reads and reproduce the example](benchmarks/extractors/README.md). Apple Vision read both fields correctly in a later run. This synthetic case was selected after varying punctuation contrast. It illustrates a real failure of two local recognizers. It cannot estimate how often they agree incorrectly on naturally occurring documents.
 
 See how the flag follows the point when it moves between cells. [Inspect all four reruns and the hidden-layer PDF](examples/README.md).
 
@@ -47,6 +51,8 @@ Open [the local workbench](http://127.0.0.1:8765/). Select **Compare A3 and B1**
 To make a self-contained report, use the command line.
 
 ```sh
+inkproof demo --case birr -o birr.html -o birr.json
+inkproof samples birr.json quarter-18-r03c08 --limits 216 216 -o sample-proof.json
 inkproof demo --case wells -o wells.html
 inkproof demo --case aberdeen -o weather.html
 inkproof demo -o review.html -o proof.json
@@ -99,6 +105,8 @@ On 1,402 localized numbers in six publication series, the independent visual sco
 | --- | --- |
 | [API and JSON schemas](docs/api/) | Local HTTP, Python SDK, replay and export |
 | [Matched receipt comparison](benchmarks/locus/) | LOCUS and PARSeq did substantially better on 924 Tesseract claims |
+| [Guarded review](docs/api/#optional-challenges) | Optional margin, opening and overlap checks |
+| [Fort William](benchmarks/pressure/) | Six scans aligned to volunteer-derived measurements and a [prospective plan](benchmarks/boundary/PLAN.md) |
 | [Placement and omission study](benchmarks/results/structure/) | Paired trials on 1,198 cell neighborhoods from 37 tables |
 | [Prior work](docs/research/prior-art.md) | Related systems, 13 patent publications, and limits on novelty claims |
 | [Differentiable registration](docs/research/inverse.md) | Why fitting blur and contrast can hide an error |

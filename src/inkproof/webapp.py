@@ -40,6 +40,16 @@ def demo():
         "target": "r3c2",
         "control": "r5c2",
     }
+    vision = json.loads((directory / "relay-vision.json").read_bytes())
+    if vision["sha256"] != report["source"]["sha256"]:
+        raise ValueError("Supplemental OCR capture is stale")
+    report["example"]["later_reader"] = {
+        "name": "Apple Vision",
+        "version": vision["version"],
+        "predictions": {
+            s["id"]: {"text": s["text"], "score": s["confidence"]} for s in vision["words"]
+        },
+    }
     record = directory / "intervention.json"
     if record.is_file():
         history = json.loads(record.read_text())
@@ -51,17 +61,17 @@ def demo():
     return report
 
 
-EXAMPLES = ("relay", "aberdeen", "wells")
+EXAMPLES = ("relay", "aberdeen", "wells", "birr")
 
 
 def example(name, *, validate=False):
     """Build a shipped example from its own registered input and recorded claims."""
     if name == "relay":
         return demo()
-    if name == "aberdeen":
+    if name in ("aberdeen", "birr"):
         from .archive import archive_demo
 
-        return archive_demo(validate=validate)
+        return archive_demo(validate=validate, birr=name == "birr")
     if name == "wells":
         from .wells import wells_demo
 
@@ -79,7 +89,7 @@ def html(report: Report, *, live=False):
         raise ValueError("A visual report needs embedded page images")
     script = "\n".join(
         (WEB / file).read_text(encoding="utf8")
-        for file in ("window.js", "forecast.js", "wells.js", "app.js")
+        for file in ("window.js", "forecast.js", "wells.js", "birr.js", "challenges.js", "app.js")
     )
     css = (WEB / "app.css").read_text(encoding="utf8")
     for name in ("IBMPlexSans", "IBMPlexMono"):
@@ -116,12 +126,16 @@ def _api(request):
     claims = request.get("claims")
     if isinstance(claims, str):
         claims = parse_claims(claims, request.get("format", "auto"))
-    if request.get("profile", "visual") not in ("visual", "table"):
-        raise ValueError("Use the visual or table profile")
+    if request.get("profile", "visual") not in ("visual", "table", "guarded"):
+        raise ValueError("Use the visual, table or guarded profile")
     for key in ("share_typography", "check_edges", "adapt", "coverage"):
         if request.get(key) is not None and type(request[key]) is not bool:
             raise ValueError(key + " must be true or false")
-    check = audit if request.get("profile") == "table" else verify
+    from .guard import verify_guarded
+
+    check = {"visual": verify, "table": audit, "guarded": verify_guarded}[
+        request.get("profile", "visual")
+    ]
     return check(
         raw,
         claims,

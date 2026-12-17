@@ -1,0 +1,1770 @@
+{
+  "pages": [
+    {
+      "page": 1,
+      "size": [
+        2864,
+        3702
+      ],
+      "relations": [],
+      "coverage": false,
+      "words": [
+        {
+          "id": "quarter-18-r01c01",
+          "box": [
+            868,
+            908,
+            922,
+            934
+          ],
+          "text": "37°8",
+          "mode": "auto",
+          "alternatives": [],
+          "label": "2 Jan · 8am"
+        },
+        {
+          "id": "quarter-18-r01c02",
+          "box": [
+            938,
+            908,
+            992,
+            936
+          ],
+          "text": "38°9",
+          "mode": "auto",
+          "alternatives": [],
+          "label": "2 Jan · 4pm"
+        },
+        {
+          "id": "quarter-18-r01c03",
+          "box": [
+            1008,
+            910,
+            1064,
+            936
+          ],
+          "text": "41*6",
+          "mode": "auto",
+          "alternatives": [],
+          "label": "2 Jan · Midn."
+        },
+        {
+          "id": "quarter-18-r01c04",
+          "box": [
+            1078,
+            910,
+            1134,
+            938
+          ],
+          "text": "36°6",
+          "mode": "auto",
+          "alternatives": [],
+          "label": "2 Jan · Min"
+        },
+        {
+          "id": "quarter-18-r01c05",
+          "box": [
+            1148,
+            912,
+            1204,
+            940
+          ],
+          "text": "47°6",
+          "mode": "auto",
+          "alternatives": [],
+          "label": "2 Jan · Max"
+        },
+        {
+          "id": "quarter-18-r01c06",
+          "box": [
+            1224,
+            912,
+            1276,
+            936
+          ],
+          "text": "208",
+          "mode": "auto",
+          "alternatives": [],
+          "label": "2 Jan · Vap. 8am"
+        },
+        {
+          "id": "quarter-18-r01c07",
+          "box": [
+            1294,
+            916,
+            1344,
+            942
+          ],
+          "text": "194",
+          "mode": "auto",
+          "alternatives": [],
+          "label": "2 Jan · Vap. 4pm"
+        },
+        {
+          "id": "quarter-18-r01c08",
+          "box": [
+            1364,
+            918,
+            1416,
+            944
+          ],
+          "text": "229",
+          "mode": "auto",
+          "alternatives": [],
+          "label": "2 Jan · Vap. midn."
+        },
+        {
+          "id": "quarter-18-r02c01",
+          "box": [
+            868,
+            948,
+            922,
+            974
+          ],
+          "text": "42*9",
+          "mode": "auto",
+          "alternatives": [],
+          "label": "3 Jan · 8am"
+        },
+        {
+          "id": "quarter-18-r02c02",
+          "box": [
+            938,
+            948,
+            990,
+            974
+          ],
+          "text": "39'1",
+          "mode": "auto",
+          "alternatives": [],
+          "label": "3 Jan · 4pm"
+        },
+        {
+          "id": "quarter-18-r02c03",
+          "box": [
+            1008,
+            950,
+            1062,
+            976
+          ],
+          "text": "35*4",
+          "mode": "auto",
+          "alternatives": [],
+          "label": "3 Jan · Midn."
+        },
+        {
+          "id": "quarter-18-r02c04",
+          "box": [
+            1078,
+            948,
+            1132,
+            976
+          ],
+          "text": "36*7",
+          "mode": "auto",
+          "alternatives": [],
+          "label": "3 Jan · Min"
+        },
+        {
+          "id": "quarter-18-r02c05",
+          "box": [
+            1148,
+            950,
+            1202,
+            976
+          ],
+          "text": "46*1",
+          "mode": "auto",
+          "alternatives": [],
+          "label": "3 Jan · Max"
+        },
+        {
+          "id": "quarter-18-r02c06",
+          "box": [
+            1224,
+            954,
+            1274,
+            978
+          ],
+          "text": "203",
+          "mode": "auto",
+          "alternatives": [],
+          "label": "3 Jan · Vap. 8am"
+        },
+        {
+          "id": "quarter-18-r02c07",
+          "box": [
+            1294,
+            954,
+            1346,
+            976
+          ],
+          "text": "200",
+          "mode": "auto",
+          "alternatives": [],
+          "label": "3 Jan · Vap. 4pm"
+        },
+        {
+          "id": "quarter-18-r02c08",
+          "box": [
+            1364,
+            954,
+            1416,
+            982
+          ],
+          "text": "189",
+          "mode": "auto",
+          "alternatives": [],
+          "label": "3 Jan · Vap. midn."
+        },
+        {
+          "id": "quarter-18-r03c01",
+          "box": [
+            868,
+            986,
+            922,
+            1012
+          ],
+          "text": "44*4",
+          "mode": "auto",
+          "alternatives": [],
+          "label": "4 Jan · 8am"
+        },
+        {
+          "id": "quarter-18-r03c02",
+          "box": [
+            938,
+            986,
+            992,
+            1012
+          ],
+          "text": "40*3",
+          "mode": "auto",
+          "alternatives": [],
+          "label": "4 Jan · 4pm"
+        },
+        {
+          "id": "quarter-18-r03c03",
+          "box": [
+            1008,
+            988,
+            1064,
+            1014
+          ],
+          "text": "35'2",
+          "mode": "auto",
+          "alternatives": [],
+          "label": "4 Jan · Midn."
+        },
+        {
+          "id": "quarter-18-r03c04",
+          "box": [
+            1078,
+            988,
+            1132,
+            1014
+          ],
+          "text": "34'I",
+          "mode": "auto",
+          "alternatives": [],
+          "label": "4 Jan · Min"
+        },
+        {
+          "id": "quarter-18-r03c05",
+          "box": [
+            1148,
+            986,
+            1204,
+            1014
+          ],
+          "text": "46*0",
+          "mode": "auto",
+          "alternatives": [],
+          "label": "4 Jan · Max"
+        },
+        {
+          "id": "quarter-18-r03c06",
+          "box": [
+            1224,
+            992,
+            1276,
+            1016
+          ],
+          "text": "274",
+          "mode": "auto",
+          "alternatives": [],
+          "label": "4 Jan · Vap. 8am"
+        },
+        {
+          "id": "quarter-18-r03c07",
+          "box": [
+            1294,
+            992,
+            1344,
+            1018
+          ],
+          "text": "233",
+          "mode": "auto",
+          "alternatives": [],
+          "label": "4 Jan · Vap. 4pm"
+        },
+        {
+          "id": "quarter-18-r03c08",
+          "box": [
+            1364,
+            994,
+            1414,
+            1020
+          ],
+          "text": "197",
+          "mode": "auto",
+          "alternatives": [],
+          "label": "4 Jan · Vap. midn."
+        },
+        {
+          "id": "quarter-18-r04c01",
+          "box": [
+            868,
+            1022,
+            922,
+            1050
+          ],
+          "text": "36°3",
+          "mode": "auto",
+          "alternatives": [],
+          "label": "5 Jan · 8am"
+        },
+        {
+          "id": "quarter-18-r04c02",
+          "box": [
+            938,
+            1024,
+            992,
+            1052
+          ],
+          "text": "37'9",
+          "mode": "auto",
+          "alternatives": [],
+          "label": "5 Jan · 4pm"
+        },
+        {
+          "id": "quarter-18-r04c03",
+          "box": [
+            1008,
+            1022,
+            1064,
+            1050
+          ],
+          "text": "476",
+          "mode": "auto",
+          "alternatives": [],
+          "label": "5 Jan · Midn."
+        },
+        {
+          "id": "quarter-18-r04c04",
+          "box": [
+            1078,
+            1026,
+            1132,
+            1052
+          ],
+          "text": "32'7",
+          "mode": "auto",
+          "alternatives": [],
+          "label": "5 Jan · Min"
+        },
+        {
+          "id": "quarter-18-r04c05",
+          "box": [
+            1148,
+            1026,
+            1204,
+            1052
+          ],
+          "text": "45'8",
+          "mode": "auto",
+          "alternatives": [],
+          "label": "5 Jan · Max"
+        },
+        {
+          "id": "quarter-18-r04c06",
+          "box": [
+            1224,
+            1028,
+            1276,
+            1048
+          ],
+          "text": "\"200",
+          "mode": "auto",
+          "alternatives": [],
+          "label": "5 Jan · Vap. 8am"
+        },
+        {
+          "id": "quarter-18-r04c07",
+          "box": [
+            1294,
+            1028,
+            1344,
+            1056
+          ],
+          "text": "183",
+          "mode": "auto",
+          "alternatives": [],
+          "label": "5 Jan · Vap. 4pm"
+        },
+        {
+          "id": "quarter-18-r04c08",
+          "box": [
+            1362,
+            1030,
+            1416,
+            1058
+          ],
+          "text": "298",
+          "mode": "auto",
+          "alternatives": [],
+          "label": "5 Jan · Vap. midn."
+        },
+        {
+          "id": "quarter-18-r05c01",
+          "box": [
+            868,
+            1062,
+            922,
+            1088
+          ],
+          "text": "50°4",
+          "mode": "auto",
+          "alternatives": [],
+          "label": "6 Jan · 8am"
+        },
+        {
+          "id": "quarter-18-r05c02",
+          "box": [
+            938,
+            1062,
+            992,
+            1088
+          ],
+          "text": "51*2",
+          "mode": "auto",
+          "alternatives": [],
+          "label": "6 Jan · 4pm"
+        },
+        {
+          "id": "quarter-18-r05c03",
+          "box": [
+            1010,
+            1064,
+            1064,
+            1088
+          ],
+          "text": "5o'g",
+          "mode": "auto",
+          "alternatives": [],
+          "label": "6 Jan · Midn."
+        },
+        {
+          "id": "quarter-18-r05c04",
+          "box": [
+            1078,
+            1062,
+            1134,
+            1090
+          ],
+          "text": "36°0",
+          "mode": "auto",
+          "alternatives": [],
+          "label": "6 Jan · Min"
+        },
+        {
+          "id": "quarter-18-r05c05",
+          "box": [
+            1150,
+            1064,
+            1202,
+            1090
+          ],
+          "text": "SI'4",
+          "mode": "auto",
+          "alternatives": [],
+          "label": "6 Jan · Max"
+        },
+        {
+          "id": "quarter-18-r05c07",
+          "box": [
+            1292,
+            1066,
+            1344,
+            1092
+          ],
+          "text": "306",
+          "mode": "auto",
+          "alternatives": [],
+          "label": "6 Jan · Vap. 4pm"
+        },
+        {
+          "id": "quarter-18-r05c08",
+          "box": [
+            1362,
+            1068,
+            1414,
+            1094
+          ],
+          "text": "318",
+          "mode": "auto",
+          "alternatives": [],
+          "label": "6 Jan · Vap. midn."
+        },
+        {
+          "id": "quarter-18-r06c01",
+          "box": [
+            866,
+            1100,
+            922,
+            1126
+          ],
+          "text": "479",
+          "mode": "auto",
+          "alternatives": [],
+          "label": "7 Jan · 8am"
+        },
+        {
+          "id": "quarter-18-r06c02",
+          "box": [
+            938,
+            1100,
+            994,
+            1126
+          ],
+          "text": "47'0",
+          "mode": "auto",
+          "alternatives": [],
+          "label": "7 Jan · 4pm"
+        },
+        {
+          "id": "quarter-18-r06c03",
+          "box": [
+            1008,
+            1098,
+            1062,
+            1126
+          ],
+          "text": "48'5",
+          "mode": "auto",
+          "alternatives": [],
+          "label": "7 Jan · Midn."
+        },
+        {
+          "id": "quarter-18-r06c04",
+          "box": [
+            1078,
+            1102,
+            1134,
+            1126
+          ],
+          "text": "47'0",
+          "mode": "auto",
+          "alternatives": [],
+          "label": "7 Jan · Min"
+        },
+        {
+          "id": "quarter-18-r06c05",
+          "box": [
+            1148,
+            1102,
+            1202,
+            1128
+          ],
+          "text": "52*7",
+          "mode": "auto",
+          "alternatives": [],
+          "label": "7 Jan · Max"
+        },
+        {
+          "id": "quarter-18-r06c07",
+          "box": [
+            1292,
+            1102,
+            1342,
+            1126
+          ],
+          "text": "281",
+          "mode": "auto",
+          "alternatives": [],
+          "label": "7 Jan · Vap. 4pm"
+        },
+        {
+          "id": "quarter-18-r06c08",
+          "box": [
+            1362,
+            1106,
+            1414,
+            1132
+          ],
+          "text": "249",
+          "mode": "auto",
+          "alternatives": [],
+          "label": "7 Jan · Vap. midn."
+        },
+        {
+          "id": "quarter-18-r07c01",
+          "box": [
+            862,
+            1131,
+            922,
+            1164
+          ],
+          "text": "43'8",
+          "mode": "auto",
+          "alternatives": [],
+          "label": "8 Jan · 8am"
+        },
+        {
+          "id": "quarter-18-r07c02",
+          "box": [
+            938,
+            1138,
+            993,
+            1162
+          ],
+          "text": "42*0",
+          "mode": "auto",
+          "alternatives": [],
+          "label": "8 Jan · 4pm"
+        },
+        {
+          "id": "quarter-18-r07c03",
+          "box": [
+            1008,
+            1138,
+            1064,
+            1164
+          ],
+          "text": "41*9",
+          "mode": "auto",
+          "alternatives": [],
+          "label": "8 Jan · Midn."
+        },
+        {
+          "id": "quarter-18-r07c04",
+          "box": [
+            1078,
+            1140,
+            1133,
+            1166
+          ],
+          "text": "42'9",
+          "mode": "auto",
+          "alternatives": [],
+          "label": "8 Jan · Min"
+        },
+        {
+          "id": "quarter-18-r07c05",
+          "box": [
+            1148,
+            1140,
+            1203,
+            1166
+          ],
+          "text": "52'0",
+          "mode": "auto",
+          "alternatives": [],
+          "label": "8 Jan · Max"
+        },
+        {
+          "id": "quarter-18-r07c06",
+          "box": [
+            1213,
+            1140,
+            1275,
+            1166
+          ],
+          "text": "239",
+          "mode": "auto",
+          "alternatives": [],
+          "label": "8 Jan · Vap. 8am"
+        },
+        {
+          "id": "quarter-18-r07c08",
+          "box": [
+            1362,
+            1144,
+            1412,
+            1170
+          ],
+          "text": "244",
+          "mode": "auto",
+          "alternatives": [],
+          "label": "8 Jan · Vap. midn."
+        },
+        {
+          "id": "quarter-18-r08c01",
+          "box": [
+            866,
+            1176,
+            922,
+            1202
+          ],
+          "text": "42'0",
+          "mode": "auto",
+          "alternatives": [],
+          "label": "9 Jan · 8am"
+        },
+        {
+          "id": "quarter-18-r08c02",
+          "box": [
+            938,
+            1174,
+            992,
+            1202
+          ],
+          "text": "48'5",
+          "mode": "auto",
+          "alternatives": [],
+          "label": "9 Jan · 4pm"
+        },
+        {
+          "id": "quarter-18-r08c03",
+          "box": [
+            1008,
+            1176,
+            1062,
+            1202
+          ],
+          "text": "45*2",
+          "mode": "auto",
+          "alternatives": [],
+          "label": "9 Jan · Midn."
+        },
+        {
+          "id": "quarter-18-r08c04",
+          "box": [
+            1078,
+            1174,
+            1132,
+            1202
+          ],
+          "text": "36°7",
+          "mode": "auto",
+          "alternatives": [],
+          "label": "9 Jan · Min"
+        },
+        {
+          "id": "quarter-18-r08c05",
+          "box": [
+            1148,
+            1178,
+            1202,
+            1204
+          ],
+          "text": "47'5",
+          "mode": "auto",
+          "alternatives": [],
+          "label": "9 Jan · Max"
+        },
+        {
+          "id": "quarter-18-r08c06",
+          "box": [
+            1222,
+            1178,
+            1274,
+            1204
+          ],
+          "text": "238",
+          "mode": "auto",
+          "alternatives": [],
+          "label": "9 Jan · Vap. 8am"
+        },
+        {
+          "id": "quarter-18-r08c07",
+          "box": [
+            1292,
+            1180,
+            1343,
+            1206
+          ],
+          "text": "322",
+          "mode": "auto",
+          "alternatives": [],
+          "label": "9 Jan · Vap. 4pm"
+        },
+        {
+          "id": "quarter-18-r08c08",
+          "box": [
+            1362,
+            1180,
+            1414,
+            1204
+          ],
+          "text": "266",
+          "mode": "auto",
+          "alternatives": [],
+          "label": "9 Jan · Vap. midn."
+        },
+        {
+          "id": "quarter-18-r09c01",
+          "box": [
+            866,
+            1214,
+            922,
+            1240
+          ],
+          "text": "45'4",
+          "mode": "auto",
+          "alternatives": [],
+          "label": "10 Jan · 8am"
+        },
+        {
+          "id": "quarter-18-r09c02",
+          "box": [
+            936,
+            1210,
+            990,
+            1238
+          ],
+          "text": "46*1",
+          "mode": "auto",
+          "alternatives": [],
+          "label": "10 Jan · 4pm"
+        },
+        {
+          "id": "quarter-18-r09c03",
+          "box": [
+            1008,
+            1214,
+            1062,
+            1240
+          ],
+          "text": "41'7",
+          "mode": "auto",
+          "alternatives": [],
+          "label": "10 Jan · Midn."
+        },
+        {
+          "id": "quarter-18-r09c04",
+          "box": [
+            1078,
+            1214,
+            1132,
+            1240
+          ],
+          "text": "40*9",
+          "mode": "auto",
+          "alternatives": [],
+          "label": "10 Jan · Min"
+        },
+        {
+          "id": "quarter-18-r09c06",
+          "box": [
+            1222,
+            1214,
+            1272,
+            1242
+          ],
+          "text": "263",
+          "mode": "auto",
+          "alternatives": [],
+          "label": "10 Jan · Vap. 8am"
+        },
+        {
+          "id": "quarter-18-r09c07",
+          "box": [
+            1292,
+            1216,
+            1343,
+            1244
+          ],
+          "text": "26g",
+          "mode": "auto",
+          "alternatives": [],
+          "label": "10 Jan · Vap. 4pm"
+        },
+        {
+          "id": "quarter-18-r09c08",
+          "box": [
+            1362,
+            1220,
+            1412,
+            1246
+          ],
+          "text": "247",
+          "mode": "auto",
+          "alternatives": [],
+          "label": "10 Jan · Vap. midn."
+        },
+        {
+          "id": "quarter-18-r10c01",
+          "box": [
+            866,
+            1250,
+            920,
+            1276
+          ],
+          "text": "40'8",
+          "mode": "auto",
+          "alternatives": [],
+          "label": "11 Jan · 8am"
+        },
+        {
+          "id": "quarter-18-r10c02",
+          "box": [
+            936,
+            1248,
+            990,
+            1276
+          ],
+          "text": "467",
+          "mode": "auto",
+          "alternatives": [],
+          "label": "11 Jan · 4pm"
+        },
+        {
+          "id": "quarter-18-r10c03",
+          "box": [
+            1008,
+            1248,
+            1062,
+            1276
+          ],
+          "text": "43°6",
+          "mode": "auto",
+          "alternatives": [],
+          "label": "11 Jan · Midn."
+        },
+        {
+          "id": "quarter-18-r10c04",
+          "box": [
+            1078,
+            1254,
+            1130,
+            1278
+          ],
+          "text": "39-7",
+          "mode": "auto",
+          "alternatives": [],
+          "label": "11 Jan · Min"
+        },
+        {
+          "id": "quarter-18-r10c05",
+          "box": [
+            1146,
+            1254,
+            1200,
+            1278
+          ],
+          "text": "49°r",
+          "mode": "auto",
+          "alternatives": [],
+          "label": "11 Jan · Max"
+        },
+        {
+          "id": "quarter-18-r10c07",
+          "box": [
+            1292,
+            1254,
+            1342,
+            1276
+          ],
+          "text": "28o",
+          "mode": "auto",
+          "alternatives": [],
+          "label": "11 Jan · Vap. 4pm"
+        },
+        {
+          "id": "quarter-18-r10c08",
+          "box": [
+            1360,
+            1258,
+            1412,
+            1284
+          ],
+          "text": "249",
+          "mode": "auto",
+          "alternatives": [],
+          "label": "11 Jan · Vap. midn."
+        },
+        {
+          "id": "quarter-18-r11c01",
+          "box": [
+            866,
+            1288,
+            920,
+            1314
+          ],
+          "text": "34'9",
+          "mode": "auto",
+          "alternatives": [],
+          "label": "12 Jan · 8am"
+        },
+        {
+          "id": "quarter-18-r11c02",
+          "box": [
+            936,
+            1288,
+            988,
+            1314
+          ],
+          "text": "45'1",
+          "mode": "auto",
+          "alternatives": [],
+          "label": "12 Jan · 4pm"
+        },
+        {
+          "id": "quarter-18-r11c03",
+          "box": [
+            1006,
+            1286,
+            1060,
+            1316
+          ],
+          "text": "46*5",
+          "mode": "auto",
+          "alternatives": [],
+          "label": "12 Jan · Midn."
+        },
+        {
+          "id": "quarter-18-r11c04",
+          "box": [
+            1076,
+            1288,
+            1132,
+            1316
+          ],
+          "text": "33°6",
+          "mode": "auto",
+          "alternatives": [],
+          "label": "12 Jan · Min"
+        },
+        {
+          "id": "quarter-18-r11c05",
+          "box": [
+            1148,
+            1292,
+            1200,
+            1316
+          ],
+          "text": "5o'3",
+          "mode": "auto",
+          "alternatives": [],
+          "label": "12 Jan · Max"
+        },
+        {
+          "id": "quarter-18-r11c07",
+          "box": [
+            1290,
+            1294,
+            1342,
+            1320
+          ],
+          "text": "239",
+          "mode": "auto",
+          "alternatives": [],
+          "label": "12 Jan · Vap. 4pm"
+        },
+        {
+          "id": "quarter-18-r11c08",
+          "box": [
+            1360,
+            1294,
+            1412,
+            1322
+          ],
+          "text": "276",
+          "mode": "auto",
+          "alternatives": [],
+          "label": "12 Jan · Vap. midn."
+        },
+        {
+          "id": "quarter-18-r12c01",
+          "box": [
+            860,
+            1322,
+            920,
+            1359
+          ],
+          "text": "50'9",
+          "mode": "auto",
+          "alternatives": [],
+          "label": "13 Jan · 8am"
+        },
+        {
+          "id": "quarter-18-r12c02",
+          "box": [
+            936,
+            1326,
+            990,
+            1352
+          ],
+          "text": "51*8",
+          "mode": "auto",
+          "alternatives": [],
+          "label": "13 Jan · 4pm"
+        },
+        {
+          "id": "quarter-18-r12c03",
+          "box": [
+            1006,
+            1328,
+            1058,
+            1352
+          ],
+          "text": "51\"1",
+          "mode": "auto",
+          "alternatives": [],
+          "label": "13 Jan · Midn."
+        },
+        {
+          "id": "quarter-18-r12c04",
+          "box": [
+            1076,
+            1330,
+            1130,
+            1356
+          ],
+          "text": "34*5",
+          "mode": "auto",
+          "alternatives": [],
+          "label": "13 Jan · Min"
+        },
+        {
+          "id": "quarter-18-r12c05",
+          "box": [
+            1146,
+            1330,
+            1200,
+            1354
+          ],
+          "text": "52'4",
+          "mode": "auto",
+          "alternatives": [],
+          "label": "13 Jan · Max"
+        },
+        {
+          "id": "quarter-18-r12c06",
+          "box": [
+            1211,
+            1326,
+            1272,
+            1356
+          ],
+          "text": "359",
+          "mode": "auto",
+          "alternatives": [],
+          "label": "13 Jan · Vap. 8am"
+        },
+        {
+          "id": "quarter-18-r12c07",
+          "box": [
+            1290,
+            1332,
+            1340,
+            1358
+          ],
+          "text": "371",
+          "mode": "auto",
+          "alternatives": [],
+          "label": "13 Jan · Vap. 4pm"
+        },
+        {
+          "id": "quarter-18-r12c08",
+          "box": [
+            1360,
+            1332,
+            1410,
+            1360
+          ],
+          "text": "365",
+          "mode": "auto",
+          "alternatives": [],
+          "label": "13 Jan · Vap. midn."
+        },
+        {
+          "id": "quarter-18-r13c01",
+          "box": [
+            866,
+            1364,
+            920,
+            1390
+          ],
+          "text": "so°6",
+          "mode": "auto",
+          "alternatives": [],
+          "label": "14 Jan · 8am"
+        },
+        {
+          "id": "quarter-18-r13c02",
+          "box": [
+            936,
+            1364,
+            990,
+            1390
+          ],
+          "text": "50'2",
+          "mode": "auto",
+          "alternatives": [],
+          "label": "14 Jan · 4pm"
+        },
+        {
+          "id": "quarter-18-r13c03",
+          "box": [
+            1006,
+            1366,
+            1060,
+            1392
+          ],
+          "text": "499",
+          "mode": "auto",
+          "alternatives": [],
+          "label": "14 Jan · Midn."
+        },
+        {
+          "id": "quarter-18-r13c04",
+          "box": [
+            1074,
+            1364,
+            1130,
+            1392
+          ],
+          "text": "48.6",
+          "mode": "auto",
+          "alternatives": [],
+          "label": "14 Jan · Min"
+        },
+        {
+          "id": "quarter-18-r13c05",
+          "box": [
+            1146,
+            1364,
+            1200,
+            1390
+          ],
+          "text": "53:1",
+          "mode": "auto",
+          "alternatives": [],
+          "label": "14 Jan · Max"
+        },
+        {
+          "id": "quarter-18-r13c06",
+          "box": [
+            1220,
+            1370,
+            1272,
+            1394
+          ],
+          "text": "322",
+          "mode": "auto",
+          "alternatives": [],
+          "label": "14 Jan · Vap. 8am"
+        },
+        {
+          "id": "quarter-18-r13c07",
+          "box": [
+            1290,
+            1370,
+            1340,
+            1396
+          ],
+          "text": "323",
+          "mode": "auto",
+          "alternatives": [],
+          "label": "14 Jan · Vap. 4pm"
+        },
+        {
+          "id": "quarter-18-r13c08",
+          "box": [
+            1360,
+            1370,
+            1410,
+            1398
+          ],
+          "text": "3o6",
+          "mode": "auto",
+          "alternatives": [],
+          "label": "14 Jan · Vap. midn."
+        },
+        {
+          "id": "quarter-18-r14c02",
+          "box": [
+            934,
+            1402,
+            988,
+            1428
+          ],
+          "text": "42'1",
+          "mode": "auto",
+          "alternatives": [],
+          "label": "15 Jan · 4pm"
+        },
+        {
+          "id": "quarter-18-r14c03",
+          "box": [
+            1004,
+            1404,
+            1058,
+            1430
+          ],
+          "text": "347",
+          "mode": "auto",
+          "alternatives": [],
+          "label": "15 Jan · Midn."
+        },
+        {
+          "id": "quarter-18-r14c04",
+          "box": [
+            1074,
+            1406,
+            1128,
+            1432
+          ],
+          "text": "42'5",
+          "mode": "auto",
+          "alternatives": [],
+          "label": "15 Jan · Min"
+        },
+        {
+          "id": "quarter-18-r14c05",
+          "box": [
+            1146,
+            1406,
+            1200,
+            1430
+          ],
+          "text": "52*7",
+          "mode": "auto",
+          "alternatives": [],
+          "label": "15 Jan · Max"
+        },
+        {
+          "id": "quarter-18-r14c06",
+          "box": [
+            1220,
+            1406,
+            1270,
+            1434
+          ],
+          "text": "267",
+          "mode": "auto",
+          "alternatives": [],
+          "label": "15 Jan · Vap. 8am"
+        },
+        {
+          "id": "quarter-18-r14c07",
+          "box": [
+            1290,
+            1406,
+            1341,
+            1434
+          ],
+          "text": "246",
+          "mode": "auto",
+          "alternatives": [],
+          "label": "15 Jan · Vap. 4pm"
+        },
+        {
+          "id": "quarter-18-r14c08",
+          "box": [
+            1358,
+            1410,
+            1410,
+            1436
+          ],
+          "text": "183",
+          "mode": "auto",
+          "alternatives": [],
+          "label": "15 Jan · Vap. midn."
+        },
+        {
+          "id": "quarter-18-r15c01",
+          "box": [
+            864,
+            1440,
+            920,
+            1466
+          ],
+          "text": "34\"9",
+          "mode": "auto",
+          "alternatives": [],
+          "label": "16 Jan · 8am"
+        },
+        {
+          "id": "quarter-18-r15c02",
+          "box": [
+            934,
+            1440,
+            988,
+            1466
+          ],
+          "text": "39'2",
+          "mode": "auto",
+          "alternatives": [],
+          "label": "16 Jan · 4pm"
+        },
+        {
+          "id": "quarter-18-r15c03",
+          "box": [
+            1004,
+            1440,
+            1060,
+            1466
+          ],
+          "text": "33'6",
+          "mode": "auto",
+          "alternatives": [],
+          "label": "16 Jan · Midn."
+        },
+        {
+          "id": "quarter-18-r15c04",
+          "box": [
+            1074,
+            1444,
+            1126,
+            1468
+          ],
+          "text": "32'1",
+          "mode": "auto",
+          "alternatives": [],
+          "label": "16 Jan · Min"
+        },
+        {
+          "id": "quarter-18-r15c05",
+          "box": [
+            1146,
+            1444,
+            1198,
+            1470
+          ],
+          "text": "44*7",
+          "mode": "auto",
+          "alternatives": [],
+          "label": "16 Jan · Max"
+        },
+        {
+          "id": "quarter-18-r15c07",
+          "box": [
+            1288,
+            1446,
+            1340,
+            1472
+          ],
+          "text": "209",
+          "mode": "auto",
+          "alternatives": [],
+          "label": "16 Jan · Vap. 4pm"
+        },
+        {
+          "id": "quarter-18-r15c08",
+          "box": [
+            1358,
+            1448,
+            1410,
+            1474
+          ],
+          "text": "179",
+          "mode": "auto",
+          "alternatives": [],
+          "label": "16 Jan · Vap. midn."
+        },
+        {
+          "id": "quarter-18-r16c01",
+          "box": [
+            864,
+            1476,
+            918,
+            1504
+          ],
+          "text": "38°9",
+          "mode": "auto",
+          "alternatives": [],
+          "label": "17 Jan · 8am"
+        },
+        {
+          "id": "quarter-18-r16c02",
+          "box": [
+            932,
+            1476,
+            988,
+            1504
+          ],
+          "text": "38*9",
+          "mode": "auto",
+          "alternatives": [],
+          "label": "17 Jan · 4pm"
+        },
+        {
+          "id": "quarter-18-r16c03",
+          "box": [
+            1004,
+            1478,
+            1060,
+            1506
+          ],
+          "text": "34°6",
+          "mode": "auto",
+          "alternatives": [],
+          "label": "17 Jan · Midn."
+        },
+        {
+          "id": "quarter-18-r16c04",
+          "box": [
+            1074,
+            1482,
+            1128,
+            1508
+          ],
+          "text": "31*9",
+          "mode": "auto",
+          "alternatives": [],
+          "label": "17 Jan · Min"
+        },
+        {
+          "id": "quarter-18-r16c05",
+          "box": [
+            1144,
+            1482,
+            1198,
+            1508
+          ],
+          "text": "40°r",
+          "mode": "auto",
+          "alternatives": [],
+          "label": "17 Jan · Max"
+        },
+        {
+          "id": "quarter-18-r16c06",
+          "box": [
+            1210,
+            1479,
+            1270,
+            1510
+          ],
+          "text": "199",
+          "mode": "auto",
+          "alternatives": [],
+          "label": "17 Jan · Vap. 8am"
+        },
+        {
+          "id": "quarter-18-r16c07",
+          "box": [
+            1288,
+            1482,
+            1340,
+            1506
+          ],
+          "text": "182",
+          "mode": "auto",
+          "alternatives": [],
+          "label": "17 Jan · Vap. 4pm"
+        },
+        {
+          "id": "quarter-18-r16c08",
+          "box": [
+            1358,
+            1484,
+            1410,
+            1508
+          ],
+          "text": "*168",
+          "mode": "auto",
+          "alternatives": [],
+          "label": "17 Jan · Vap. midn."
+        },
+        {
+          "id": "quarter-18-r17c01",
+          "box": [
+            862,
+            1518,
+            918,
+            1542
+          ],
+          "text": "41'9",
+          "mode": "auto",
+          "alternatives": [],
+          "label": "18 Jan · 8am"
+        },
+        {
+          "id": "quarter-18-r17c03",
+          "box": [
+            1004,
+            1516,
+            1058,
+            1542
+          ],
+          "text": "416",
+          "mode": "auto",
+          "alternatives": [],
+          "label": "18 Jan · Midn."
+        },
+        {
+          "id": "quarter-18-r17c04",
+          "box": [
+            1074,
+            1520,
+            1126,
+            1546
+          ],
+          "text": "32*5",
+          "mode": "auto",
+          "alternatives": [],
+          "label": "18 Jan · Min"
+        },
+        {
+          "id": "quarter-18-r17c05",
+          "box": [
+            1144,
+            1520,
+            1198,
+            1546
+          ],
+          "text": "44*7",
+          "mode": "auto",
+          "alternatives": [],
+          "label": "18 Jan · Max"
+        },
+        {
+          "id": "quarter-18-r17c06",
+          "box": [
+            1218,
+            1522,
+            1270,
+            1548
+          ],
+          "text": "237",
+          "mode": "auto",
+          "alternatives": [],
+          "label": "18 Jan · Vap. 8am"
+        },
+        {
+          "id": "quarter-18-r17c07",
+          "box": [
+            1288,
+            1520,
+            1339,
+            1542
+          ],
+          "text": "286",
+          "mode": "auto",
+          "alternatives": [],
+          "label": "18 Jan · Vap. 4pm"
+        },
+        {
+          "id": "quarter-18-r17c08",
+          "box": [
+            1358,
+            1524,
+            1410,
+            1544
+          ],
+          "text": "220",
+          "mode": "auto",
+          "alternatives": [],
+          "label": "18 Jan · Vap. midn."
+        },
+        {
+          "id": "quarter-18-r18c01",
+          "box": [
+            862,
+            1554,
+            916,
+            1582
+          ],
+          "text": "35'9",
+          "mode": "auto",
+          "alternatives": [],
+          "label": "19 Jan · 8am"
+        },
+        {
+          "id": "quarter-18-r18c02",
+          "box": [
+            932,
+            1554,
+            984,
+            1582
+          ],
+          "text": "33*5",
+          "mode": "auto",
+          "alternatives": [],
+          "label": "19 Jan · 4pm"
+        },
+        {
+          "id": "quarter-18-r18c03",
+          "box": [
+            1004,
+            1556,
+            1058,
+            1582
+          ],
+          "text": "29*o",
+          "mode": "auto",
+          "alternatives": [],
+          "label": "19 Jan · Midn."
+        },
+        {
+          "id": "quarter-18-r18c04",
+          "box": [
+            1072,
+            1558,
+            1128,
+            1584
+          ],
+          "text": "34*o",
+          "mode": "auto",
+          "alternatives": [],
+          "label": "19 Jan · Min"
+        },
+        {
+          "id": "quarter-18-r18c05",
+          "box": [
+            1142,
+            1556,
+            1198,
+            1584
+          ],
+          "text": "48.8",
+          "mode": "auto",
+          "alternatives": [],
+          "label": "19 Jan · Max"
+        },
+        {
+          "id": "quarter-18-r18c06",
+          "box": [
+            1218,
+            1558,
+            1270,
+            1582
+          ],
+          "text": "188",
+          "mode": "auto",
+          "alternatives": [],
+          "label": "19 Jan · Vap. 8am"
+        },
+        {
+          "id": "quarter-18-r18c07",
+          "box": [
+            1288,
+            1558,
+            1339,
+            1582
+          ],
+          "text": "180",
+          "mode": "auto",
+          "alternatives": [],
+          "label": "19 Jan · Vap. 4pm"
+        },
+        {
+          "id": "quarter-18-r18c08",
+          "box": [
+            1356,
+            1562,
+            1412,
+            1592
+          ],
+          "text": "134",
+          "mode": "auto",
+          "alternatives": [],
+          "label": "19 Jan · Vap. midn."
+        }
+      ]
+    }
+  ]
+}

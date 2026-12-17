@@ -68,6 +68,7 @@ def test_published_artifacts():
     cases = {
         "relay": ("witness", "window"),
         "aberdeen": ("boxes", "claims", "forecast", "witness", "window"),
+        "birr": ("boxes", "claims", "witness", "window"),
         "science": ("claims",),
         "wells": ("claims", "caught-witness", "caught-window", "missed-witness", "missed-window"),
     }

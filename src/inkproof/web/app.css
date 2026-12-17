@@ -473,3 +473,30 @@ body:has(#modal.challenge[open])>:is(header,#body){visibility:hidden}
   .caseGrid{padding:12px}.caseFoot{display:flex;padding:10px 12px}
   .wellTest{grid-template-columns:minmax(0,1fr) 96px}
 }
+
+#modalContent #profile{width:100%;padding:10px 12px}
+#modalContent #profileHint{margin-top:8px}
+#evidence .extraEvidence{border-left:3px solid var(--accent);border-top:0;padding:2px 0 0 14px;margin:16px 0}
+#modalContent .otherTest .duo>div{min-width:0}
+#modalContent .otherTest canvas{width:auto;height:auto;max-width:100%;max-height:240px;image-rendering:pixelated;border-radius:2px}
+.otherTest .small{margin-top:12px}
+
+/* Leading point and the duplicated observations on the Birr Castle scan. */
+.birrDetails{display:grid;grid-template-columns:minmax(0,1.924fr) minmax(0,1fr);gap:16px;margin-top:16px;align-items:center}
+#well .birrDetails canvas,#birrGrid{image-rendering:pixelated}
+.birrLedger{display:flex;align-items:center;justify-content:space-between;gap:8px;background:#f4f6f8;margin-top:20px;padding:16px;border-radius:8px;color:var(--muted);font-size:13px}
+.birrLedger strong{display:block;font:500 19px/1.4 var(--mono);color:var(--accent);margin-top:3px}
+#birrWinner{font-size:16px;font-weight:600}
+.birrModes{display:flex;gap:4px;margin:16px auto;background:var(--soft);padding:3px;border-radius:8px}
+.birrModes button{flex:1;min-height:36px}
+.birrModes button[aria-pressed=true]{background:white;box-shadow:0 1px 4px #0002;color:var(--accent)}
+#birrValue{width:calc(100% - 12px);margin-inline:6px;min-height:36px}
+#birrReadout{font:14px var(--mono)}
+.birr .fFinding{font-size:28px}
+.birr #casePicture p.small{margin-top:14px}
+@media(max-width:520px){
+  .birrLedger{font-size:11px;padding:12px 8px}
+  .birrLedger strong,#birrWinner{font-size:14px}
+  .birr .wellPresets button{font-size:12px;padding:0 5px}
+  .birr .caseCaption{font-size:11px;gap:6px}
+}

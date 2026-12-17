@@ -54,13 +54,13 @@
       "get": {
         "operationId": "getExample",
         "summary": "Load one packaged demonstration as a report",
-        "description": "Relay checks two identical delay readings. Aberdeen tests a separator in a historical table. Wells contains two pages with a detected discrepancy and a missed one. This GET uses the same Host and Origin checks as the health endpoint.",
+        "description": "Relay checks two identical delay readings. Aberdeen tests a separator in a historical table. Birr examines a missed raised point in a scan with repeated pixels. Wells contains two pages with a detected discrepancy and a missed one. This GET uses the same Host and Origin checks as the health endpoint.",
         "parameters": [
           {
             "name": "name",
             "in": "path",
             "required": true,
-            "schema": {"type": "string", "enum": ["relay", "aberdeen", "wells"]},
+            "schema": {"type": "string", "enum": ["relay", "aberdeen", "wells", "birr"]},
             "example": "wells"
           }
         ],

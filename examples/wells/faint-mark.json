@@ -1,0 +1,79 @@
+{
+  "schema": "inkproof.mark/1",
+  "box": [
+    1528,
+    1048,
+    1535,
+    1056
+  ],
+  "mark_box": [
+    1529,
+    1049,
+    1534,
+    1055
+  ],
+  "glyph": ".",
+  "source": "////////////////mf//mZmZmZn//5mZmZmZ//+ZmZmZmf//mZmZmf//////mZn///////////8=",
+  "source_sha256": "5662bd29e91401b8568b643bd4662997ea0375bc918fcd54c771242db3dfcc4f",
+  "stamps": [
+    {
+      "face": "Tinos",
+      "ink": "AAAAAAAAAAAZeat4GQAAq/r/+qoAAP3////9AAD9/////AAAqvr/+qkAABp6q3kZAAAAAAAAAAA="
+    },
+    {
+      "face": "Arimo",
+      "ink": "AAAAAAAAAAD/////vgAA/////74AAP////++AAD/////vgAA/////74AAP////++AAAAAAAAAAA="
+    },
+    {
+      "face": "Tinos-Bold",
+      "ink": "AAAAAAAAAAAMfLt8DAAAhP///4UAAN3////eAADd////3gAAhP///4YAAAx8vH0MAAAAAAAAAAA="
+    },
+    {
+      "face": "Cousine",
+      "ink": "AAAAAAAAAADB////1QAAwf///9UAAMH////VAADB////1QAAwf///9UAAMH////VAAAAAAAAAAA="
+    },
+    {
+      "face": "IBMPlexSans",
+      "ink": "AAAAAAAAAAAQea+XLQAAefr//skAAL3/////AAC//////wAAhfz//9UAABiX0bc+AAAAAAAAAAA="
+    },
+    {
+      "face": "IBMPlexMono",
+      "ink": "AAAAAAAAAAAzz/nWQAAArf///8IAANz////xAADc////8QAArf///8MAADPP+tdAAAAAAAAAAAA="
+    },
+    {
+      "face": "SourceSerif4",
+      "ink": "AAAAAAAAAAAcufi5GwAAoP///54AAPD////vAADw////8AAAoP///58AABy6+bkbAAAAAAAAAAA="
+    }
+  ],
+  "exposure_times_four": [
+    204,
+    510
+  ],
+  "vertices": 42,
+  "minimum_erased": 4,
+  "all_prefer_ink": true,
+  "reversal": {
+    "face": "Arimo",
+    "probe": "left",
+    "erase": [
+      [
+        1529,
+        1050
+      ],
+      [
+        1530,
+        1050
+      ],
+      [
+        1531,
+        1050
+      ],
+      [
+        1529,
+        1051
+      ]
+    ],
+    "before": 174334320,
+    "after": -37907280
+  }
+}

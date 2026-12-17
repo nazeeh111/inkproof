@@ -1,0 +1,265 @@
+{
+  "family": "fort-william",
+  "commit": "168a8d56cac059a52bdac83ae801d8aa99b3326f",
+  "licence": "OGL-UK-2.0",
+  "upstream": "https://github.com/philip-brohan/OCR-weatherrescue/tree/168a8d56cac059a52bdac83ae801d8aa99b3326f",
+  "reference": {
+    "python": "3.12.13",
+    "pillow": "13.0.0",
+    "libjpeg_turbo": "3.2.0",
+    "zlib": "1.3.1.zlib-ng"
+  },
+  "selection_sha256": "b87a933dbfeb2b5a754079d86f0902df96b5d3284c4b21c8b334b1468bc00544",
+  "opening_sha256": "ef0e004f8a3ea8ad4bfa14751bbdcb787b29dc7e6f51284dcf1b3e63aa67c349",
+  "reading_sha256": "45381e43d20afb080f09311a8b52b92f2061db62524faab1aeaf1d90e81c17c1",
+  "shared_header_rgb_sha256": "4b75bc0b302521158e865f75cb9ba4a6b8414c313ccf32657c967bd71fb83097",
+  "annotations_sha256": "5a323469eeced196888c51f0a9b689873bf30137ffa4fafe9b788c032427b605",
+  "catalog_sha256": "1c79e5352d1ef560dc89410b80cd9921c5c2e5033c694beeed524c8211392792",
+  "decisions": {
+    "flagged": 40,
+    "accepted": 548,
+    "flagged-disagreement": 1,
+    "unreadable": 10,
+    "disagreement": 1
+  },
+  "pages": [
+    {
+      "id": "fw-1898-02",
+      "image": "images/fw-1898-02.png",
+      "sha256": "f9ec86acf0f8ee42afe197e27f0e949a87df16282e878681f252740771469df9",
+      "width": 2718,
+      "height": 1710,
+      "pixels_sha256": "e2eb7d09b3baa2bc2fe7921c312cb410c1e5e6c3a6fa3e51ce0a69a806e1ccd4"
+    },
+    {
+      "id": "fw-1899-04",
+      "image": "images/fw-1899-04.png",
+      "sha256": "2b575cc97c8982116bf47ab16eacdd8a5bf39814c2dcc509045403c52273da1f",
+      "width": 2718,
+      "height": 1710,
+      "pixels_sha256": "11dd9d7f19fe2e088aeea13729f10edfc0d824d64f4e9b990afb04e4120d2577"
+    },
+    {
+      "id": "fw-1900-06",
+      "image": "images/fw-1900-06.png",
+      "sha256": "265a7806eb7ddbc4d8d61ba2f4f6a6f2983f8918d78aed73b319990261559958",
+      "width": 2718,
+      "height": 1710,
+      "pixels_sha256": "85dd904150e0bceca91cd42fa2aeb8e09d4aa22e543605ce841c708da338f7dd"
+    },
+    {
+      "id": "fw-1901-08",
+      "image": "images/fw-1901-08.png",
+      "sha256": "bf8b8c1477fb02cb6d998c06d9ff9a15a35be4c65f1b459caa8de8123aff4fe7",
+      "width": 2718,
+      "height": 1710,
+      "pixels_sha256": "1d9bdafb0d124d69d9859288f3c8cf70ce552f0b60757fdb9d7bf5e86d039b16"
+    },
+    {
+      "id": "fw-1902-10",
+      "image": "images/fw-1902-10.png",
+      "sha256": "b29d7bdf7badd35c23a4cc7bb931b03c1305f28fa9663c4b86ef599cf565e2cb",
+      "width": 2718,
+      "height": 1710,
+      "pixels_sha256": "5794b3a0b9ca53ed2b60051f4fa497a41fac596ade258481ce2418818ca1468e"
+    },
+    {
+      "id": "fw-1903-12",
+      "image": "images/fw-1903-12.png",
+      "sha256": "ae60fbd6de458bce410682512fa43fec97b4995e0ce6a8c61b4d13a266c677a0",
+      "width": 2718,
+      "height": 1710,
+      "pixels_sha256": "d7aead5b54aa2e8a7bf22028f1f96399fad243d70539110d522d61e967b95fce"
+    }
+  ],
+  "sheets": {
+    "01.png": {
+      "sha256": "a7bb6246087bab22786ac0496c796e2507aff0c19baa2dff4d464b1af4deda2f",
+      "pixels_sha256": "1f1274daa0d81d60e29299bc0969f80dec0fe1072165b33540622a2ae5aa705c"
+    },
+    "02.png": {
+      "sha256": "d600c6dfb1c40a3dee11544e3eac543e69b0b17ea9445a3a8e463126076dbde8",
+      "pixels_sha256": "d84fee24ece11eedf4e8d851d93099882d23ce17ba757801780c46eaf4844316"
+    },
+    "03.png": {
+      "sha256": "d36bab4f97611d3d6a8c3a6b051737b547f3eac0eb3d85d5152ed198d262ca4f",
+      "pixels_sha256": "afe9122abf28a5676e1870ef64f03ee95bcdc52a90434dd44e3567ce5b26bbae"
+    },
+    "04.png": {
+      "sha256": "44a59653f87e28c3865912b85c9424ab7f2e22d40a0247e3d5c87e6e527434d7",
+      "pixels_sha256": "4cfebef5d5f47a0758e4b2a1a4b17bd71e7bd19ac38c4defe1ca14b820c5ec39"
+    },
+    "05.png": {
+      "sha256": "7cebfdcbaa16d8ba19fbdc6fd0caadd4509e601d3aa503fe1164215dbb366889",
+      "pixels_sha256": "a41c54b885b4bf2685d7c26c89a172d9c1434a36a6d4284a6ebb680993642bcd"
+    },
+    "06.png": {
+      "sha256": "37b58cda7c1a537f33bec0bb19637d4eea223e5d1670bb030b37a4cdeb71b6f5",
+      "pixels_sha256": "2db454e3e86ce15f4fe893e2a816b80fccf201220af449beadcfc82f577cdd6c"
+    },
+    "07.png": {
+      "sha256": "185efe1853f7261d4d3840d3ae62baf2e93e36ff096c90b2a06a111153d50e72",
+      "pixels_sha256": "310894edbee6896d2f86c2fec120c52ae3617d6c39240f67df7ab980369cff7d"
+    },
+    "08.png": {
+      "sha256": "de4a74ef3f1373414134302b0bbc9f366118fd2077f5936bd91d9b778848eb7e",
+      "pixels_sha256": "fcb777ad9d19e5b9ede58f35951b7a03a545e59afd412f6459b9c31a9112fce9"
+    },
+    "09.png": {
+      "sha256": "b0b6aca87f534607d679028a916bc7d9ecf8ebf510f0070e9409e7377b3537df",
+      "pixels_sha256": "33282a2ac961454e110b6587611047e6c69a129e2ba6d89b6ef0ffccd06e5c4b"
+    },
+    "10.png": {
+      "sha256": "cdce5b14cc7c2d6da15e55ac334e338e1a235af41cbd93778700eb30056eaffa",
+      "pixels_sha256": "6c765468638d3185f277bc301b27c05f584fdb28cf3f6dbfd2dcd33382db9edf"
+    },
+    "11.png": {
+      "sha256": "255913bc8bb087a63191922aba12a22565946fc31ae47f8d4a0397b2b9c962ed",
+      "pixels_sha256": "e5f1674dc9fc098a9771aa7efd58bba9a4e55c8067c7efe80a5cb918ddddd7cd"
+    },
+    "12.png": {
+      "sha256": "7a7e5edce7deb08b5ff2fe2703ce0025dde8c67aa71f8ea340dcff453c3674f1",
+      "pixels_sha256": "f43cf36d0b756c8aff635be2136b0c2592229fb000e40c0b63961cca19f70884"
+    }
+  },
+  "sources": {
+    "images/1898-02.jpg": {
+      "file": "1898-02.jpg",
+      "url": "https://raw.githubusercontent.com/philip-brohan/OCR-weatherrescue/168a8d56cac059a52bdac83ae801d8aa99b3326f/images/1898-02.jpg",
+      "git_blob": "6ff76b809e251d62814b836f706168c1ad9a6e83",
+      "nbytes": 770345,
+      "sha256": "24051ffa62142d51a5e6fb7c69b4ea3d209262ca98820df8a1a7dba5f526d756"
+    },
+    "images/1899-04.jpg": {
+      "file": "1899-04.jpg",
+      "url": "https://raw.githubusercontent.com/philip-brohan/OCR-weatherrescue/168a8d56cac059a52bdac83ae801d8aa99b3326f/images/1899-04.jpg",
+      "git_blob": "51b13fbe146374ccac2c02c73c4f36aa84efc874",
+      "nbytes": 881524,
+      "sha256": "5d9fc419761d6086879116bbd2e5ea0e2d02bf227349ca78a5541ab941a69141"
+    },
+    "images/1900-06.jpg": {
+      "file": "1900-06.jpg",
+      "url": "https://raw.githubusercontent.com/philip-brohan/OCR-weatherrescue/168a8d56cac059a52bdac83ae801d8aa99b3326f/images/1900-06.jpg",
+      "git_blob": "2894ec0220b9bb4f3c65533fb1acee2784f49ddd",
+      "nbytes": 803911,
+      "sha256": "63b9877795516b4b37ef137a8f61a7822f37a4ded2485f6de170e1b26612c8dc"
+    },
+    "images/1901-08.jpg": {
+      "file": "1901-08.jpg",
+      "url": "https://raw.githubusercontent.com/philip-brohan/OCR-weatherrescue/168a8d56cac059a52bdac83ae801d8aa99b3326f/images/1901-08.jpg",
+      "git_blob": "0f6c5705e5f784cdc2356aebd79f6768334138ec",
+      "nbytes": 859698,
+      "sha256": "b94a4ebb292de0e4745a70e6a8f3a18733fee5a52842cb66e5dbf03681749a9a"
+    },
+    "images/1902-10.jpg": {
+      "file": "1902-10.jpg",
+      "url": "https://raw.githubusercontent.com/philip-brohan/OCR-weatherrescue/168a8d56cac059a52bdac83ae801d8aa99b3326f/images/1902-10.jpg",
+      "git_blob": "64757aabe4c2210c030fbaf7d89de3fdd86f55cc",
+      "nbytes": 875736,
+      "sha256": "63e9ef2b5faad15f129d9fd5708d69edc7c086581136276174e9f27d3ec4e947"
+    },
+    "images/1903-12.jpg": {
+      "file": "1903-12.jpg",
+      "url": "https://raw.githubusercontent.com/philip-brohan/OCR-weatherrescue/168a8d56cac059a52bdac83ae801d8aa99b3326f/images/1903-12.jpg",
+      "git_blob": "14b35ee05e724a8a463cbfc84704a9ccbe14488c",
+      "nbytes": 856057,
+      "sha256": "cb04f0401643f4d42a87dc67f111bef03679c26cef0fccf6e88e3450e434ebb9"
+    },
+    "data/1898-02.csv": {
+      "file": "1898-02.csv",
+      "url": "https://raw.githubusercontent.com/philip-brohan/OCR-weatherrescue/168a8d56cac059a52bdac83ae801d8aa99b3326f/data/1898-02.csv",
+      "git_blob": "81f6057eb617d1d0c5d1c83dc13eb015e9988efe",
+      "nbytes": 6240,
+      "sha256": "6b8ba13fba8af59c56cf6bf8075692fed89d8a7af0a2302468bceb72769c188e"
+    },
+    "data/1899-04.csv": {
+      "file": "1899-04.csv",
+      "url": "https://raw.githubusercontent.com/philip-brohan/OCR-weatherrescue/168a8d56cac059a52bdac83ae801d8aa99b3326f/data/1899-04.csv",
+      "git_blob": "98f79156f3d5ec79c3f307f85036603e8f1320fb",
+      "nbytes": 6656,
+      "sha256": "b031a7ace3bec42a34389b0640207ef94f1c61b42c95de59e19553d1bd2a39e1"
+    },
+    "data/1900-06.csv": {
+      "file": "1900-06.csv",
+      "url": "https://raw.githubusercontent.com/philip-brohan/OCR-weatherrescue/168a8d56cac059a52bdac83ae801d8aa99b3326f/data/1900-06.csv",
+      "git_blob": "2d0ac0a9b4b23ada75c921671b7395e8ec2f0db7",
+      "nbytes": 6656,
+      "sha256": "053b584639df7ced65339b4029ea58f6506deb2338812672e3a810096267019e"
+    },
+    "data/1901-08.csv": {
+      "file": "1901-08.csv",
+      "url": "https://raw.githubusercontent.com/philip-brohan/OCR-weatherrescue/168a8d56cac059a52bdac83ae801d8aa99b3326f/data/1901-08.csv",
+      "git_blob": "0e26cf0071e61bbd0edeabafa0d4553f4f902de2",
+      "nbytes": 6864,
+      "sha256": "39cd739f4a0c123de3e4c79a065fed96d59d6f44b8bd924ade2859b240f08f8f"
+    },
+    "data/1902-10.csv": {
+      "file": "1902-10.csv",
+      "url": "https://raw.githubusercontent.com/philip-brohan/OCR-weatherrescue/168a8d56cac059a52bdac83ae801d8aa99b3326f/data/1902-10.csv",
+      "git_blob": "006a4c41cf88d40ab4c16162ef75c3c17a23e122",
+      "nbytes": 6864,
+      "sha256": "a87d2f08594a51e8acb96917dd87b1afba74ef003e4550dc615190f3a0eed801"
+    },
+    "data/1903-12.csv": {
+      "file": "1903-12.csv",
+      "url": "https://raw.githubusercontent.com/philip-brohan/OCR-weatherrescue/168a8d56cac059a52bdac83ae801d8aa99b3326f/data/1903-12.csv",
+      "git_blob": "9032cc575b9ceb1ea73ed68201efbbfa7d9a027c",
+      "nbytes": 6864,
+      "sha256": "793788d2f9da5bf652cfc296d94498dd505038be316527594fe4fc2d517c32e3"
+    },
+    "images/1898-01.jpg": {
+      "file": "1898-01.jpg",
+      "url": "https://raw.githubusercontent.com/philip-brohan/OCR-weatherrescue/168a8d56cac059a52bdac83ae801d8aa99b3326f/images/1898-01.jpg",
+      "git_blob": "0d51f48c8f4e31e99fff25b750075e23964f7507",
+      "nbytes": 953402,
+      "sha256": "0912583502809a07164b0acf5f97ba73eea758f7212d8fed9518e2c462f05fdb"
+    },
+    "docs/index.rst": {
+      "file": "index.rst",
+      "url": "https://raw.githubusercontent.com/philip-brohan/OCR-weatherrescue/168a8d56cac059a52bdac83ae801d8aa99b3326f/docs/index.rst",
+      "git_blob": "f00a32736853f94b837fca858536afef1474aad8",
+      "nbytes": 1075,
+      "sha256": "95cf925848150ccdd50feda6a1ef891dff42fda103d5ef60e7fcdaecb5c1b062"
+    },
+    "docs/credits.rst": {
+      "file": "credits.rst",
+      "url": "https://raw.githubusercontent.com/philip-brohan/OCR-weatherrescue/168a8d56cac059a52bdac83ae801d8aa99b3326f/docs/credits.rst",
+      "git_blob": "71b89ab29b31b2425af029bb741652253565b21d",
+      "nbytes": 1338,
+      "sha256": "8eb4bd1276352b6e40383f8cbb250efa6acb5ceabe24b3f9cbe5e474b47cd16c"
+    },
+    "docs/source.rst": {
+      "file": "source.rst",
+      "url": "https://raw.githubusercontent.com/philip-brohan/OCR-weatherrescue/168a8d56cac059a52bdac83ae801d8aa99b3326f/docs/source.rst",
+      "git_blob": "5566889134258dc657176c295304e189669ebd08",
+      "nbytes": 1687,
+      "sha256": "fe2ecd3c55593793de7d0593330fd3a37e6b3db54b6da0a3cd7d5689f486655a"
+    },
+    "docs/instructions.rst": {
+      "file": "instructions.rst",
+      "url": "https://raw.githubusercontent.com/philip-brohan/OCR-weatherrescue/168a8d56cac059a52bdac83ae801d8aa99b3326f/docs/instructions.rst",
+      "git_blob": "b75ce2428e7397c4c00a01c8bd50af2255adf533",
+      "nbytes": 1094,
+      "sha256": "6d7750694e899b5b729f72dcb9d8655cb696e121bfb5705c6482e8c26aec5e8c"
+    },
+    "scripts/create_data_files.py": {
+      "file": "create_data_files.py",
+      "url": "https://raw.githubusercontent.com/philip-brohan/OCR-weatherrescue/168a8d56cac059a52bdac83ae801d8aa99b3326f/scripts/create_data_files.py",
+      "git_blob": "b244ecb0e4c13b02a4b5f58c77438c26e0e23bc2",
+      "nbytes": 2301,
+      "sha256": "c92add184fc29419d23e60b635de997596164cc9de9adabbbe37c4bc17dc8f89"
+    },
+    "scripts/select_images.py": {
+      "file": "select_images.py",
+      "url": "https://raw.githubusercontent.com/philip-brohan/OCR-weatherrescue/168a8d56cac059a52bdac83ae801d8aa99b3326f/scripts/select_images.py",
+      "git_blob": "de50527ccadb7a8b9352642bdb4724e8bf18caa2",
+      "nbytes": 1021,
+      "sha256": "7fba569dbe9d2b9f284d6b5ccdf742cd160fe2642eb2c6fd11024169c2d8ce73"
+    }
+  },
+  "opening_code_sha256": {
+    "regions.py": "37fbfb8e12a91c36234282a49c53a770cf68970eb81ef166d82d9ca730fd43f3",
+    "sheets.py": "af3146d7a2018f5fbcfb7fb57516165b976c534392a89bb502fa228626b2837f"
+  },
+  "secondary_sha256": "4c246d69c738c6cef75ad07b45260acf85b6b676af1a27aa6b22467fc42181e8"
+}

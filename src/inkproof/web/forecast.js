@@ -11,7 +11,7 @@ async function showForecast({report,item,modal,close,proof,readImage,jump,icon,e
   const engines=example?.engines?.filter(e=>e.predictions[item.ids[0]])||[];
   const table=engines.map(e=>{
     const reading=e.predictions[item.ids[0]];
-    return `<div class="model"><span>${esc(e.name)}</span><span>${esc(reading.text)}</span><span>${Number(reading.score).toFixed(3)}</span></div>`;
+    return `<div class="model"><span>${esc(e.name)}</span><span>${esc(reading.text)}</span><span>${reading.score==null?"—":Number(reading.score).toFixed(3)}</span></div>`;
   }).join('');
   const word=evidence.comparison.labels[0], answer=evidence.comparison.labels[1];
   const page=report.pages.find(r=>r.page===item.page);
@@ -33,7 +33,7 @@ async function showForecast({report,item,modal,close,proof,readImage,jump,icon,e
   }
   fg.putImageData(plane,0,0);
   const stamp=`<div class="model head"><span>Source</span><span>Claim</span><span>Score</span></div>${table}`;
-  const heading=isArchive?'Two readers, one dash':'Check a printed mark';
+  const heading=isArchive?'Three readers, one dash':'Check a printed mark';
   modal(label,`<section id="forecast">
     <div class="forecastRail">
       <button data-show="0" aria-pressed="true">1 &nbsp; Hide</button>
@@ -156,8 +156,8 @@ async function showForecast({report,item,modal,close,proof,readImage,jump,icon,e
     $('fHeading').textContent=[heading,'A point in the gap','What the paper shows'][state];
     let content;
     if(!state){
-      content=isArchive?`<p>Two OCR engines returned the same reading for the March minimum in a pressure table. We covered that entire cell. Can the rest of the table explain what belongs there?</p>${stamp}
-        <p class="small">These word scores use different scales. The PP-OCR score for the dash alone was 0.584.</p>`:
+      content=isArchive?`<p>Three OCR engines returned the same reading for the March minimum in a pressure table. We covered that entire cell. Can the rest of the table explain what belongs there?</p>${stamp}
+        <p class="small">Scores use different scales. Apple Vision ran later. The PP-OCR score for the dash alone was 0.584.</p>`:
         `<p>We covered the complete field. The visible rows and columns can still help locate a mark inside it. This is a replay of that check.</p>`;
     }else if(state===1){
       content=`<p>InkProof uses ${p.row.length} marks across the row and ${p.column.length} down the column to predict where a point would land.</p>

@@ -2,12 +2,13 @@
 
 [Play the three-step reveal](https://nazeeh111.github.io/inkproof/aberdeen.html#challenge) · [Inspect the scan](../../benchmarks/corpus/images/observatory-25.png) · [Source, selection and rights](../../benchmarks/corpus/README.md)
 
-On page 25 of *The Observatories’ Year Book, 1922*, Table 15 gives Aberdeen's daily pressure extremes. Look at the **March minimum on day 13**. Two local OCR engines working on the identical crop read `028-0`. Both original screeners and [both later readers](../../benchmarks/results/reading-check/README.md) read `028·0`. They are model readers from the same family. The entire word occupies the half-open rectangle `[755, 2499, 836, 2525)` in a 2,856 × 3,606 image.
+On page 25 of *The Observatories’ Year Book, 1922*, Table 15 gives Aberdeen's daily pressure extremes. Look at the **March minimum on day 13**. All three recognizers working on the identical crop read `028-0`. Both original screeners and [both later readers](../../benchmarks/results/reading-check/README.md) read `028·0`. They are model readers from the same family. The entire word occupies the half-open rectangle `[755, 2499, 836, 2525)` in a 2,856 × 3,606 image.
 
 | Engine | Text | Word score | Evidence |
 | --- | --- | ---: | --- |
 | PP-OCRv6 small | 028-0 | 0.90375 | [Original capture](../../benchmarks/results/captures/primary/ppocr.jsonl) |
 | Tesseract | 028-0 | 0.94 | [Original capture](../../benchmarks/results/captures/primary/tesseract.jsonl) |
+| Apple Vision (later) | 028-0 | 1.00 | [Retrospective capture](../../benchmarks/results/vision/) |
 
 The PP-OCR score for the dash alone was **0.58436**. The word average hides that weakness. A regular expression for unsigned decimals can flag the dash too. See [the comparison with format and confidence checks](../../benchmarks/results/alternatives.md). The verification question is what the source supports at that position.
 

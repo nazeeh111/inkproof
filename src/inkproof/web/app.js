@@ -99,8 +99,8 @@ function activate(r){
   all=r.pages.flatMap(p=>p.findings).sort((a,b)=>rank[a.status]-rank[b.status]||score(b)-score(a)||a.page-b.page);
   $('title').textContent=r.title;
   document.title=String(r.title)+' · InkProof';
-  $('sample').hidden=!r.example?.intervention && !['archive','wells'].includes(r.example?.kind);
-  $('sample').textContent=r.example?.kind==='wells'?'Explore cases':'Try blind';
+  $('sample').hidden=!r.example?.intervention && !['archive','wells','birr'].includes(r.example?.kind);
+  $('sample').textContent=r.example?.kind==='wells'?'Explore cases':r.example?.kind==='birr'?'Test the reading':'Try blind';
   $('search').value='';
   $('filter').innerHTML=['all','flag','abstain','supported','done'].map(k=>`<option value="${k}">${nameOf[k]||'All findings'}</option>`).join('');
   history=reviewState(r.reviews);
@@ -227,7 +227,7 @@ async function selectItem(f,reset=false){
     $('load').hidden=true;
     updateLens();renderLinks();
     if(changed||reset||view!=='source')renderPage();
-    if(reset && ['archive','wells'].includes(report.example?.kind) && [report.example.target,report.example.missed].includes(f.ids[0])){
+    if(reset && ['archive','wells','birr'].includes(report.example?.kind) && [report.example.target,report.example.missed].includes(f.ids[0])){
       fitMode=false;zoom=Math.max(.2,Math.min(2,$('scroll').clientWidth/560,$('scroll').clientHeight/210));
     }
     sizePage();if(!fitMode)centerSelection();
@@ -440,7 +440,10 @@ function choice(label,text,idx){
 }
 function lead(f){
   const info=f.evidence;
+  if(info.challenge)return info.challenge.kind==='opening'?'The stroke is open':'A faint mark at the edge';
+  if(info.ownership)return 'Shared ink in these boxes';
   if(report.example?.kind==='wells' && report.example.missed===f.ids[0])return 'An incorrect support';
+  if(report.example?.kind==='birr'&&report.example.target===f.ids[0])return 'A missed decimal point';
   if(f.kind==='point')return report.example?.target===f.ids[0]?'A point read as a dash':'Check the separator';
   if(report.example?.target && report.example.target===f.ids[0])return 'A missing decimal point';
   if(report.example?.control && report.example.control===f.ids[0])return 'The second 147';
@@ -459,20 +462,34 @@ function lead(f){
 }
 function renderEvidence(){
   const f=focus,e=f.evidence,cmp=e.comparison,r=displayed(f),example=report.example;
-  const engines=example?.engines?.filter(o=>o.predictions[f.ids[0]])||[];
+  const engines=[...(example?.engines||[]),example?.later_reader].filter(o=>o?.predictions[f.ids[0]]);
   const s=status(f),name=esc(label(f));
-  const archive=example?.kind==='archive',wells=example?.kind==='wells';
+  const archive=example?.kind==='archive',birr=example?.kind==='birr',wells=example?.kind==='wells';
   const anError=wells&&example.missed===f.ids[0];
   const target=!!example?.target && example.target===f.ids[0],control=!!example?.control && example.control===f.ids[0];
   const caption=target&&wells?'Both engines reported 4. A point to the left makes the printed number ten times smaller. Inspect the mark before deciding.':
     anError?'The submitted 5.87 is a planted error. The source reads 5.37. InkProof favored the wrong digit, even under every stability check. Inspect the openings in the 3.':
+    target&&birr?'Three readers saw 197. A raised point before the 1 makes the printed entry a thousand times smaller. Check how few samples could change the result.':
     target&&archive?'A compact mark sits between the 8 and the last 0. It appears where the rest of the table predicts a raised point.':target?'A faint mark precedes the 1. If it is a decimal, the extracted delay is 1,000 times too large.':
     control?'This delay has the same three digits as A3, without the leading mark.':f.reason;
   let body=`<div class="line"><span class="status ${s}">${icon(s==='done'||s==='supported'?'check':s,16)}${nameOf[s]}</span><span class="meta">${name}</span></div><h2>${esc(lead(f))}</h2><p class="intro">${esc(caption)}</p>`;
+  if(e.challenge){
+    const c=e.challenge;
+    body+='<section class="extraEvidence"><h3>Guarded review</h3>'+fact('Original assessment',nameOf[c.original_status])+
+      fact('Inspect this reading',c.alternative)+
+      (c.test?.source?'<button id="otherTest" class="comparelink">Inspect the challenge '+icon('right')+'</button>':'<p class="small">Use a detailed report to inspect the challenge.</p>')+
+      '<p class="small">The original reconstruction is preserved below. The new test makes no automatic edit.</p></section>';
+  }
+  if(e.ownership){
+    body+='<section class="extraEvidence"><h3>Guarded review</h3>'+fact('Original assessment',nameOf[e.ownership.original_status])+
+      fact('Without contested strokes',nameOf[e.ownership.remeasured_status])+
+      fact('Shared pixels per field',e.ownership.shared_ink_pixels.join(', '))+'</section>';
+  }
   if(cmp?.labels?.length===2 && e.rasters?.[1]){
     body+=`<div class="readings">${choice(wells&&f.page===2?'Submitted':'Extracted',cmp.labels[0],0)}${icon('arrow',20)}${choice('Alternative',cmp.labels[1],1)}</div>
       <p class="small">Select a reading to inspect its reconstruction.</p>`;
   }else if(f.text!==undefined){body+=fact('Extracted',literal(f)||'∅');}
+  if(birr&&target)body+='<button id="birrStudy" class="comparelink">Change a single sample '+icon('right')+'</button>';
   if(wells&&(target||anError))body+='<button id="wellStudy" class="comparelink">'+(target?'Vary the point contrast':'Trace the open strokes')+icon('right')+'</button>';
   if(wells&&f.page===2)body+='<p class="small">Controlled trial. The submitted text can differ from both original readings.</p>';
   if(e.forecast)body+='<button id="forecastLink" class="comparelink">Cover this cell and predict the mark '+icon('right')+'</button>';
@@ -483,10 +500,10 @@ function renderEvidence(){
     body+='<section><h3>'+(engines.every(o=>o.predictions[f.ids[0]].text===engines[0].predictions[f.ids[0]].text)?'Extractor agreement':'Extractor readings')+'</h3><div class="model head"><span>Engine</span><span>Text</span><span>Score</span></div>';
     for(const o of engines){
       const v=o.predictions[f.ids[0]];
-      body+=`<div class="model" title="${esc(o.version)}"><span>${esc(o.name)}</span><span>${esc(v.text)}</span><span>${Number(v.score).toFixed(3)}</span></div>`;
+      body+=`<div class="model" title="${esc(o.version)}"><span>${esc(o.name)}</span><span>${esc(v.text)}</span><span>${v.score==null?'—':Number(v.score).toFixed(3)}</span></div>`;
     }
-    body+='<p class="small">Raw model scores. InkProof uses neither score.</p>';
-    if(archive&&engines[0].predictions[f.ids[0]].glyph_scores?.length)body+=fact('Weakest PP character',Math.min(...engines[0].predictions[f.ids[0]].glyph_scores).toFixed(3));
+    body+='<p class="small">Raw scores on different scales. No score enters the visual check.</p>';
+    if((archive||birr)&&engines[0].predictions[f.ids[0]].glyph_scores?.length)body+=fact('Weakest PP character',Math.min(...engines[0].predictions[f.ids[0]].glyph_scores).toFixed(3));
     if(example?.intervention&&(target||control))body+=`<button class="comparelink" id="twins">Compare A3 and B1 ${icon('compare')}</button>`;
     body+='</section>';
   }
@@ -525,7 +542,7 @@ function renderEvidence(){
   }
   body+=accordion('Source and coordinates',fact('Page',f.page)+fact('Inspected box',f.box.join(', '))+(f.input_box?fact('Supplied box',f.input_box.join(', ')):'')+fact('Origin','Top left · pixels')+fact('Location',page.localization.replaceAll('_',' '))+
        `<p class="small">SHA-256 of input</p><div class="raw">${esc(report.source.sha256)}</div>`+
-       (wells?'<p class="small">USGS Water-Supply Paper 887, page '+(f.page===1?'120':'144')+'. Two cases selected after evaluation. The first page uses PP-OCRv6 readings. The second includes deliberate transcription errors.</p>':archive?'<p class="small">Selected after the first study. The table profile was developed with this example. The frozen verifier abstained. '+esc(example.source_note)+'</p>':example?'<p class="small">Selected synthetic example with deliberately faded punctuation. Both recognizers ran on identical localized crops. Its selection precludes estimating natural error rates.</p>':''));
+       (wells?'<p class="small">USGS Water-Supply Paper 887, page '+(f.page===1?'120':'144')+'. Two cases selected after evaluation. The first page uses PP-OCRv6 readings. The second includes deliberate transcription errors.</p>':birr?'<p class="small">Selected after scoring. Only the punctuation gap is held out. '+esc(example.source_note)+'</p>':archive?'<p class="small">Selected after the first study. The table profile was developed with this example. The frozen verifier abstained. '+esc(example.source_note)+'</p>':example?'<p class="small">Selected synthetic example with deliberately faded punctuation. All readers saw the same crops. Apple Vision ran later. Its selection precludes estimating natural error rates.</p>':''));
   $('evidence').innerHTML=body;
   $('evidence').scrollTop=0;
   $('decisions').hidden=f.text===undefined||f.kind==='region';
@@ -585,7 +602,12 @@ function wellChallenge(initial=0){
   showWells({report,initial,modal,proof:cropProof,readImage:p=>pages.get(p)||getImage(p.image),
     open:f=>{$('modal').close();selectItem(f,true);},icon,esc,download}).catch(fail);
 }
+function birrChallenge(initial=0){
+  showBirr({report,initial,modal,proof:cropProof,readImage:p=>pages.get(p)||getImage(p.image),
+    open:f=>{$('modal').close();selectItem(f,true);},icon,esc,download}).catch(fail);
+}
 function challenge(){
+  if(report.example?.kind==='birr'){birrChallenge();return;}
   if(report.example?.kind==='wells'){wellChallenge();return;}
   if(report.example?.kind==='archive'){
     revealForecast(all.find(f=>f.ids[0]===report.example.target&&f.evidence.forecast));return;
@@ -603,7 +625,7 @@ function challenge(){
     <div class="model head"><span>A3 · Delay</span><span>Text</span><span>Score</span></div>${agreement}
     <div class="model head"><span>B1 · Delay</span><span>Text</span><span>Score</span></div>${peer}
     <button class="dark" id="reveal">Check the pixels ${icon('arrow')}</button>
-    </div></div><p class="small">These are captured scores on identical source regions in a deliberately difficult synthetic test. The two engines use different scoring rules.</p>`,true);
+    </div></div><p class="small">These are captured scores on identical source regions in a deliberately difficult synthetic test. These scores use different scales.${report.example.later_reader?' A later Apple Vision run distinguished '+esc(report.example.later_reader.predictions[a].text)+' from '+esc(report.example.later_reader.predictions[b].text)+'.':''}</p>`,true);
   $('modal').classList.add('challenge');
   $('reveal').focus({preventScroll:true});
   $('reveal').onclick=async()=>{
@@ -810,7 +832,7 @@ async function recheck(){
   modal('Recheck the edited page','<p id="checking" role="status">Comparing the edited text against the original pixels…</p>');
   const loading=$('checking');
   const payload={source:original.image.split(',')[1],claims:{...claimPage,page:1},title:report.title,
-    adapt:report.settings.adapt,check_edges:report.settings.check_edges,profile:report.settings.profile==='table/1'?'table':'visual'};
+    adapt:report.settings.adapt,check_edges:report.settings.check_edges,profile:report.settings.profile==='guarded/1'?'guarded':report.settings.profile==='table/1'?'table':'visual'};
   try{
     const response=await fetch('/api/verify',{method:'POST',headers:{'Content-Type':'application/json','X-InkProof':'1'},body:JSON.stringify(payload)});
     const next=await response.json();
@@ -831,14 +853,21 @@ function openDialog(){
   const instructions=live?'Choose a scan and its transcription. For a PDF with embedded text, you can leave the transcription empty.':
     'Open a saved InkProof JSON report. To check a new source, start the local workbench with the command below.';
   modal('Open a document',`<p>${instructions}</p>
-    ${live?'<label for="inputPage">Image, PDF or saved report</label><input id="inputPage" type="file" accept=".json,.pdf,.jpg,.jpeg,.png,.tif,.tiff,.webp,.bmp"><label for="inputClaims">Transcription file</label><input type="file" id="inputClaims" accept=".json,.tsv,.txt,.xml,.alto"><label for="plain">Or paste text</label><textarea id="plain" rows="3" placeholder="One line per source line" spellcheck="false"></textarea><label><input type="checkbox" id="coverage"> Check for unclaimed ink across the page</label><label><input type="checkbox" id="tableCheck"> Use the experimental table profile</label>':'<pre class="raw">inkproof serve</pre><label for="inputPage">Report JSON</label><input id="inputPage" type="file" accept=".json">'}
+    ${live?'<label for="inputPage">Image, PDF or saved report</label><input id="inputPage" type="file" accept=".json,.pdf,.jpg,.jpeg,.png,.tif,.tiff,.webp,.bmp"><label for="inputClaims">Transcription file</label><input type="file" id="inputClaims" accept=".json,.tsv,.txt,.xml,.alto"><label for="plain">Or paste text</label><textarea id="plain" rows="3" placeholder="One line per source line" spellcheck="false"></textarea><label><input type="checkbox" id="coverage"> Check for unclaimed ink across the page</label><label for="profile">Verification</label><select id="profile"><option value="visual">Standard · text and layout</option><option value="table">Tables · repeated marks</option><option value="guarded">Guarded · challenge the fit</option></select><p id="profileHint" class="small">Compare fitted text with the source. See help for the limits of support.</p>':'<pre class="raw">inkproof serve</pre><label for="inputPage">Report JSON</label><input id="inputPage" type="file" accept=".json">'}
     <div id="error" class="error" role="alert"></div>
     <div class="line group"><span class="small">${live?'Processed on this device':'Offline report'}</span><button id="submitFile" class="dark">${live?'Open and verify':'Open report'}</button></div>`);
   if(location.origin==='https://nazeeh111.github.io' && !live){
-    $('modalContent').insertAdjacentHTML('beforeend','<div class="group"><h3>Try another example</h3><p><a href="./wells.html#challenge">A tenfold error in a well record</a> · <a href="./aberdeen.html#challenge">A masked cell from 1922</a> · <a href="./#challenge">The missing decimal</a> · <a href="./science.html">Scientific notation and layout</a></p><p class="small"><a href="https://github.com/nazeeh111/inkproof">Get the local workbench</a> to verify your own scans.</p></div>');
+    $('modalContent').insertAdjacentHTML('beforeend','<div class="group"><h3>Try another example</h3><p><a href="./birr.html#challenge">Three readers and one raised point</a> · <a href="./wells.html#challenge">A tenfold error in a well record</a> · <a href="./aberdeen.html#challenge">A masked cell from 1922</a> · <a href="./#challenge">The missing decimal</a> · <a href="./science.html">Scientific notation and layout</a></p><p class="small"><a href="https://github.com/nazeeh111/inkproof">Get the local workbench</a> to verify your own scans.</p></div>');
   }
   if(live){
-    $('modalContent').insertAdjacentHTML('beforeend','<section class="group"><h3>Explore a case</h3><div id="samples"><button data-case="wells" class="option">Well measurements · 1942 '+icon('right')+'</button><button data-case="aberdeen" class="option">Air pressure · 1922 '+icon('right')+'</button><button data-case="relay" class="option">Relay calibration · Synthetic '+icon('right')+'</button></div></section>');
+    $('profile').onchange=()=>{
+      $('profileHint').textContent={
+        visual:'Compare each reading with the source, including embedded text on PDFs.',
+        table:'Learn additional digit shapes and test the placement of small marks across a table.',
+        guarded:'Start with the table profile. Check faint marks at edges, open loops and overlapping cells. Experimental and slower.'
+      }[$('profile').value];
+    };
+    $('modalContent').insertAdjacentHTML('beforeend','<section class="group"><h3>Explore a case</h3><div id="samples"><button data-case="birr" class="option">Birr Castle · 1873 '+icon('right')+'</button><button data-case="wells" class="option">Well measurements · 1942 '+icon('right')+'</button><button data-case="aberdeen" class="option">Air pressure · 1922 '+icon('right')+'</button><button data-case="relay" class="option">Relay calibration · Synthetic '+icon('right')+'</button></div></section>');
     $('samples').onclick=async event=>{
       const button=event.target.closest('[data-case]');
       if(!button||!button.isConnected)return;
@@ -878,7 +907,7 @@ function openDialog(){
         if(attachment && attachment.size>8*1024*1024)throw new Error('Use a claim file of at most 8 MiB.');
         const claims=attachment?await attachment.text():$('plain').value.trim()||null;
         const format=attachment?attachment.name.split('.').pop().toLowerCase():'auto';
-        const result=await fetch('/api/verify',{method:'POST',headers:{'Content-Type':'application/json','X-InkProof':'1'},body:JSON.stringify({source,claims,format,title:file.name,coverage:$('coverage').checked||null,profile:$('tableCheck').checked?'table':'visual'})});
+        const result=await fetch('/api/verify',{method:'POST',headers:{'Content-Type':'application/json','X-InkProof':'1'},body:JSON.stringify({source,claims,format,title:file.name,coverage:$('coverage').checked||null,profile:$('profile').value})});
         data=await result.json();
         if(!result.ok)throw new Error(data.error);
       }
@@ -955,6 +984,10 @@ $('evidence').onclick=e=>{
     if(link)selectItem(link);
   }
   if(e.target.closest('#twins'))twins();
+  if(e.target.closest('#otherTest')){
+    try{presentChallenge({item:focus,modal,esc,fact,icon,download});}catch(error){fail(error);}
+  }
+  if(e.target.closest('#birrStudy'))birrChallenge(2);
   if(e.target.closest('#wellStudy'))wellChallenge(focus.page===1?1:3);
   if(e.target.closest('#forecastLink'))revealForecast(focus);
   if(e.target.closest('#recheck'))recheck();

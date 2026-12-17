@@ -1,0 +1,385 @@
+{
+  "engineering": {
+    "catalog_sha256": "1fc5d7a41631a47439e5053d19cfac8ea663ed396c2a5f1ef6abe37f204c0a54",
+    "ledger_sha256": "c90147574771452f913ed97c67b7348a9c53a9627639eb50bec17db9f70721b9",
+    "profile": "table",
+    "rules": {
+      "cut": {
+        "clean_correct": 1,
+        "controlled_correct": 1,
+        "controlled_wrong": 7,
+        "gain": 53,
+        "harm": 1
+      },
+      "ninth": {
+        "clean_correct": 5,
+        "controlled_correct": 3,
+        "controlled_wrong": 8,
+        "gain": 53,
+        "harm": 5
+      },
+      "no_blank_row": {
+        "controlled_wrong": 7,
+        "gain": 53
+      },
+      "paired_holes": {
+        "clean_correct": 13,
+        "controlled_correct": 10,
+        "controlled_wrong": 27,
+        "gain": 69,
+        "harm": 12
+      },
+      "shared": {
+        "controlled_wrong": 7,
+        "gain": 53
+      },
+      "spanning": {
+        "controlled_wrong": 7,
+        "gain": 51
+      },
+      "two_exits": {
+        "controlled_wrong": 7,
+        "gain": 55
+      },
+      "two_shared": {
+        "controlled_wrong": 7,
+        "gain": 48
+      }
+    },
+    "tracks": {
+      "clean": {
+        "digits": 1969,
+        "errors": 0,
+        "fields": 741,
+        "no_blank_row": 688,
+        "spanning": 688,
+        "supported_correct": 247,
+        "tested": 688,
+        "winner_errors": 152
+      },
+      "controlled": {
+        "already_flagged": 3,
+        "challenged_support_wrong": 1,
+        "challenged_wrong": 7,
+        "errors": 148,
+        "fields": 741,
+        "supported_correct": 194,
+        "supported_wrong": 1
+      },
+      "ppocr": {
+        "errors": 57,
+        "fields": 741,
+        "supported_correct": 231
+      },
+      "tesseract": {
+        "errors": 299,
+        "fields": 741,
+        "supported_correct": 181
+      }
+    }
+  },
+  "primary": {
+    "catalog_sha256": "0fb04909e46d97b859d0e1048af1a73f1e08786160dea27a4bfd6974ceb8d056",
+    "ledger_sha256": "acb2fee0359c2717b3e500218b48ecd102515c6ef41e488ef8c4fd676a48ecbd",
+    "profile": "visual",
+    "rules": {
+      "cut": {
+        "controlled_wrong": 11,
+        "still_wrong": 1
+      },
+      "ninth": {
+        "controlled_wrong": 11
+      },
+      "no_blank_row": {
+        "controlled_wrong": 11
+      },
+      "paired_holes": {
+        "clean_correct": 29,
+        "controlled_correct": 23,
+        "controlled_wrong": 72,
+        "gain": 45,
+        "harm": 30,
+        "still_wrong": 16
+      },
+      "shared": {
+        "controlled_wrong": 11
+      },
+      "spanning": {
+        "controlled_wrong": 11
+      },
+      "two_exits": {
+        "controlled_wrong": 10,
+        "still_wrong": 3
+      },
+      "two_shared": {
+        "controlled_wrong": 2,
+        "still_wrong": 1
+      }
+    },
+    "tracks": {
+      "clean": {
+        "digits": 4419,
+        "errors": 0,
+        "fields": 1402,
+        "no_blank_row": 1315,
+        "spanning": 1315,
+        "tested": 1316,
+        "winner_errors": 181
+      },
+      "controlled": {
+        "already_flagged": 10,
+        "challenged_wrong": 11,
+        "errors": 279,
+        "fields": 1402,
+        "supported_correct": 635
+      },
+      "ppocr": {
+        "errors": 385,
+        "fields": 1402,
+        "supported_correct": 764
+      },
+      "tesseract": {
+        "already_flagged": 1,
+        "challenged_wrong": 1,
+        "errors": 661,
+        "fields": 1402,
+        "supported_correct": 656,
+        "supported_wrong": 4
+      }
+    }
+  },
+  "profile-primary": {
+    "catalog_sha256": "0fb04909e46d97b859d0e1048af1a73f1e08786160dea27a4bfd6974ceb8d056",
+    "ledger_sha256": "587478eae1182cb6934fd78e3230ee323b3c84e3896e334bf284188ff11b6e73",
+    "profile": "table",
+    "rules": {
+      "cut": {
+        "controlled_wrong": 11,
+        "still_wrong": 1
+      },
+      "ninth": {
+        "controlled_wrong": 11
+      },
+      "no_blank_row": {
+        "controlled_wrong": 11
+      },
+      "paired_holes": {
+        "clean_correct": 28,
+        "controlled_correct": 21,
+        "controlled_wrong": 73,
+        "gain": 5,
+        "harm": 29,
+        "still_wrong": 3
+      },
+      "shared": {
+        "controlled_wrong": 11
+      },
+      "spanning": {
+        "controlled_wrong": 11
+      },
+      "two_exits": {
+        "controlled_wrong": 10
+      },
+      "two_shared": {
+        "controlled_wrong": 2
+      }
+    },
+    "tracks": {
+      "clean": {
+        "digits": 4419,
+        "errors": 0,
+        "fields": 1402,
+        "no_blank_row": 1315,
+        "spanning": 1315,
+        "supported_correct": 972,
+        "tested": 1316,
+        "winner_errors": 33
+      },
+      "controlled": {
+        "already_flagged": 11,
+        "challenged_wrong": 11,
+        "errors": 279,
+        "fields": 1402,
+        "supported_correct": 778
+      },
+      "ppocr": {
+        "errors": 385,
+        "fields": 1402,
+        "supported_correct": 853,
+        "supported_wrong": 1
+      },
+      "tesseract": {
+        "already_flagged": 1,
+        "challenged_wrong": 1,
+        "errors": 661,
+        "fields": 1402,
+        "supported_correct": 688,
+        "supported_wrong": 1
+      }
+    }
+  },
+  "receipts": {
+    "catalog_sha256": "6abf91e2cf939b508115f851a661fde9bc993af2702acbbb5cb8b1997f08033a",
+    "ledger_sha256": "a625ccec088ee32cf3e30a512f7eee4c874c538053b50d3a0471bfaec1671e15",
+    "profile": "visual",
+    "rules": {
+      "cut": {
+        "clean_correct": 11,
+        "controlled_correct": 10,
+        "controlled_wrong": 2,
+        "gain": 1,
+        "harm": 1
+      },
+      "ninth": {
+        "clean_correct": 11,
+        "controlled_correct": 10,
+        "controlled_wrong": 2,
+        "gain": 2
+      },
+      "no_blank_row": {
+        "clean_correct": 1,
+        "controlled_correct": 1,
+        "controlled_wrong": 2,
+        "gain": 1
+      },
+      "paired_holes": {
+        "clean_correct": 87,
+        "controlled_correct": 70,
+        "controlled_wrong": 37,
+        "gain": 9,
+        "harm": 105
+      },
+      "shared": {
+        "clean_correct": 11,
+        "controlled_correct": 10,
+        "controlled_wrong": 2,
+        "gain": 1
+      },
+      "spanning": {
+        "clean_correct": 1,
+        "controlled_correct": 1,
+        "controlled_wrong": 2,
+        "gain": 1
+      },
+      "two_exits": {
+        "clean_correct": 11,
+        "controlled_correct": 10,
+        "controlled_wrong": 3,
+        "gain": 4
+      },
+      "two_shared": {
+        "clean_correct": 8,
+        "controlled_correct": 7,
+        "controlled_wrong": 2,
+        "gain": 3
+      }
+    },
+    "tracks": {
+      "clean": {
+        "challenged_correct": 11,
+        "challenged_digits": 15,
+        "digits": 1939,
+        "errors": 0,
+        "fields": 924,
+        "no_blank_row": 585,
+        "spanning": 578,
+        "tested": 593,
+        "winner_errors": 99,
+        "with_blank_row": 14
+      },
+      "controlled": {
+        "already_flagged": 2,
+        "challenged_correct": 10,
+        "challenged_wrong": 2,
+        "errors": 182,
+        "fields": 924,
+        "supported_correct": 301
+      },
+      "ppocr": {
+        "challenged_correct": 10,
+        "challenged_wrong": 1,
+        "errors": 70,
+        "fields": 924,
+        "supported_correct": 374,
+        "supported_wrong": 2
+      },
+      "tesseract": {
+        "already_flagged": 2,
+        "challenged_correct": 6,
+        "challenged_wrong": 4,
+        "errors": 561,
+        "fields": 924,
+        "supported_correct": 211,
+        "supported_wrong": 3
+      }
+    }
+  },
+  "sheets": {
+    "catalog_sha256": "7363967867e1b615608a7c85972293297def05fd288432e8e25e29ec17b2a8df",
+    "ledger_sha256": "deffa045db73bb928865399345f6245ddce86f62f83f46d15dd1ff36ddcb970f",
+    "profile": "visual",
+    "rules": {
+      "cut": {
+        "controlled_wrong": 16
+      },
+      "ninth": {
+        "controlled_wrong": 24
+      },
+      "no_blank_row": {
+        "controlled_wrong": 16
+      },
+      "paired_holes": {
+        "clean_correct": 55,
+        "controlled_correct": 43,
+        "controlled_wrong": 97,
+        "gain": 58,
+        "harm": 64,
+        "still_wrong": 6
+      },
+      "shared": {
+        "controlled_wrong": 16
+      },
+      "spanning": {
+        "controlled_wrong": 16
+      },
+      "two_exits": {
+        "controlled_wrong": 26
+      },
+      "two_shared": {
+        "controlled_wrong": 23
+      }
+    },
+    "tracks": {
+      "clean": {
+        "digits": 7844,
+        "errors": 0,
+        "fields": 2160,
+        "no_blank_row": 1885,
+        "spanning": 1879,
+        "tested": 1887,
+        "winner_errors": 233
+      },
+      "controlled": {
+        "already_flagged": 14,
+        "challenged_wrong": 16,
+        "errors": 432,
+        "fields": 2160,
+        "supported_correct": 954,
+        "supported_wrong": 2
+      },
+      "ppocr": {
+        "errors": 41,
+        "fields": 2160,
+        "supported_correct": 1198
+      },
+      "tesseract": {
+        "already_flagged": 3,
+        "challenged_wrong": 3,
+        "errors": 426,
+        "fields": 2160,
+        "supported_correct": 1097,
+        "supported_wrong": 1
+      }
+    }
+  }
+}

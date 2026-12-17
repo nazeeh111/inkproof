@@ -1,0 +1,617 @@
+{
+  "metric": "literal whole-field accuracy",
+  "sha256": {
+    "vision": "9e408d9c592f35c6b0c4765084ee17aad3af7ccd9651d222018f0e5d67871be8",
+    "dev": "8d1cc8a16d840013871ca41f8ba304e0a0cb9975ea222c396303ca6fbb19d58a",
+    "corpus": "0fb04909e46d97b859d0e1048af1a73f1e08786160dea27a4bfd6974ceb8d056",
+    "ppocr": "47e3c31ef6e8151933aca6b47e7849fa4202ebb3303c1e9cb54d2fc056c09a40",
+    "tesseract": "854af3c6bd91e71896adab2d79f3efd949bbb6062b7fefddf7b07c00f97fbfab"
+  },
+  "development": {
+    "relay_fields": 24,
+    "nics_fields": 125,
+    "nics_nonempty": 109,
+    "errors": 0
+  },
+  "vision_version": "Apple Vision 8.0.92 revision 3 (Version 15.8.3 (Build 24H241))",
+  "pooled": {
+    "fields": 1402,
+    "readers": {
+      "vision": {
+        "exact": 793,
+        "empty": 89,
+        "errors": 0,
+        "alone_exact": 5,
+        "accuracy": 0.5656205420827389
+      },
+      "ppocr": {
+        "exact": 1017,
+        "empty": 0,
+        "errors": 0,
+        "alone_exact": 187,
+        "accuracy": 0.7253922967189729
+      },
+      "tesseract": {
+        "exact": 741,
+        "empty": 0,
+        "errors": 0,
+        "alone_exact": 3,
+        "accuracy": 0.5285306704707561
+      }
+    },
+    "paired": {
+      "vision_vs_ppocr": {
+        "wins": 8,
+        "losses": 232,
+        "both_exact": 785,
+        "both_missed": 377
+      },
+      "vision_vs_tesseract": {
+        "wins": 100,
+        "losses": 48,
+        "both_exact": 693,
+        "both_missed": 561
+      },
+      "ppocr_vs_tesseract": {
+        "wins": 282,
+        "losses": 6,
+        "both_exact": 735,
+        "both_missed": 379
+      }
+    }
+  },
+  "pages": {
+    "census-02": {
+      "fields": 42,
+      "readers": {
+        "vision": {
+          "exact": 8,
+          "empty": 0,
+          "errors": 0,
+          "alone_exact": 0,
+          "accuracy": 0.19047619047619047
+        },
+        "ppocr": {
+          "exact": 21,
+          "empty": 0,
+          "errors": 0,
+          "alone_exact": 9,
+          "accuracy": 0.5
+        },
+        "tesseract": {
+          "exact": 9,
+          "empty": 0,
+          "errors": 0,
+          "alone_exact": 0,
+          "accuracy": 0.21428571428571427
+        }
+      },
+      "paired": {
+        "vision_vs_ppocr": {
+          "wins": 0,
+          "losses": 13,
+          "both_exact": 8,
+          "both_missed": 21
+        },
+        "vision_vs_tesseract": {
+          "wins": 3,
+          "losses": 4,
+          "both_exact": 5,
+          "both_missed": 30
+        },
+        "ppocr_vs_tesseract": {
+          "wins": 12,
+          "losses": 0,
+          "both_exact": 9,
+          "both_missed": 21
+        }
+      }
+    },
+    "census-06": {
+      "fields": 97,
+      "readers": {
+        "vision": {
+          "exact": 57,
+          "empty": 0,
+          "errors": 0,
+          "alone_exact": 3,
+          "accuracy": 0.5876288659793815
+        },
+        "ppocr": {
+          "exact": 91,
+          "empty": 0,
+          "errors": 0,
+          "alone_exact": 32,
+          "accuracy": 0.9381443298969072
+        },
+        "tesseract": {
+          "exact": 29,
+          "empty": 0,
+          "errors": 0,
+          "alone_exact": 0,
+          "accuracy": 0.29896907216494845
+        }
+      },
+      "paired": {
+        "vision_vs_ppocr": {
+          "wins": 4,
+          "losses": 38,
+          "both_exact": 53,
+          "both_missed": 2
+        },
+        "vision_vs_tesseract": {
+          "wins": 34,
+          "losses": 6,
+          "both_exact": 23,
+          "both_missed": 34
+        },
+        "ppocr_vs_tesseract": {
+          "wins": 63,
+          "losses": 1,
+          "both_exact": 28,
+          "both_missed": 5
+        }
+      }
+    },
+    "census-10": {
+      "fields": 88,
+      "readers": {
+        "vision": {
+          "exact": 51,
+          "empty": 0,
+          "errors": 0,
+          "alone_exact": 2,
+          "accuracy": 0.5795454545454546
+        },
+        "ppocr": {
+          "exact": 77,
+          "empty": 0,
+          "errors": 0,
+          "alone_exact": 19,
+          "accuracy": 0.875
+        },
+        "tesseract": {
+          "exact": 42,
+          "empty": 0,
+          "errors": 0,
+          "alone_exact": 2,
+          "accuracy": 0.4772727272727273
+        }
+      },
+      "paired": {
+        "vision_vs_ppocr": {
+          "wins": 3,
+          "losses": 29,
+          "both_exact": 48,
+          "both_missed": 8
+        },
+        "vision_vs_tesseract": {
+          "wins": 21,
+          "losses": 12,
+          "both_exact": 30,
+          "both_missed": 25
+        },
+        "ppocr_vs_tesseract": {
+          "wins": 38,
+          "losses": 3,
+          "both_exact": 39,
+          "both_missed": 8
+        }
+      }
+    },
+    "observatory-25": {
+      "fields": 178,
+      "readers": {
+        "vision": {
+          "exact": 0,
+          "empty": 0,
+          "errors": 0,
+          "alone_exact": 0,
+          "accuracy": 0.0
+        },
+        "ppocr": {
+          "exact": 112,
+          "empty": 0,
+          "errors": 0,
+          "alone_exact": 112,
+          "accuracy": 0.6292134831460674
+        },
+        "tesseract": {
+          "exact": 0,
+          "empty": 0,
+          "errors": 0,
+          "alone_exact": 0,
+          "accuracy": 0.0
+        }
+      },
+      "paired": {
+        "vision_vs_ppocr": {
+          "wins": 0,
+          "losses": 112,
+          "both_exact": 0,
+          "both_missed": 66
+        },
+        "vision_vs_tesseract": {
+          "wins": 0,
+          "losses": 0,
+          "both_exact": 0,
+          "both_missed": 178
+        },
+        "ppocr_vs_tesseract": {
+          "wins": 112,
+          "losses": 0,
+          "both_exact": 0,
+          "both_missed": 66
+        }
+      }
+    },
+    "observatory-37": {
+      "fields": 237,
+      "readers": {
+        "vision": {
+          "exact": 198,
+          "empty": 3,
+          "errors": 0,
+          "alone_exact": 0,
+          "accuracy": 0.8354430379746836
+        },
+        "ppocr": {
+          "exact": 233,
+          "empty": 0,
+          "errors": 0,
+          "alone_exact": 13,
+          "accuracy": 0.9831223628691983
+        },
+        "tesseract": {
+          "exact": 192,
+          "empty": 0,
+          "errors": 0,
+          "alone_exact": 1,
+          "accuracy": 0.810126582278481
+        }
+      },
+      "paired": {
+        "vision_vs_ppocr": {
+          "wins": 1,
+          "losses": 36,
+          "both_exact": 197,
+          "both_missed": 3
+        },
+        "vision_vs_tesseract": {
+          "wins": 30,
+          "losses": 24,
+          "both_exact": 168,
+          "both_missed": 15
+        },
+        "ppocr_vs_tesseract": {
+          "wins": 43,
+          "losses": 2,
+          "both_exact": 190,
+          "both_missed": 2
+        }
+      }
+    },
+    "quarter-18": {
+      "fields": 135,
+      "readers": {
+        "vision": {
+          "exact": 0,
+          "empty": 47,
+          "errors": 0,
+          "alone_exact": 0,
+          "accuracy": 0.0
+        },
+        "ppocr": {
+          "exact": 0,
+          "empty": 0,
+          "errors": 0,
+          "alone_exact": 0,
+          "accuracy": 0.0
+        },
+        "tesseract": {
+          "exact": 0,
+          "empty": 0,
+          "errors": 0,
+          "alone_exact": 0,
+          "accuracy": 0.0
+        }
+      },
+      "paired": {
+        "vision_vs_ppocr": {
+          "wins": 0,
+          "losses": 0,
+          "both_exact": 0,
+          "both_missed": 135
+        },
+        "vision_vs_tesseract": {
+          "wins": 0,
+          "losses": 0,
+          "both_exact": 0,
+          "both_missed": 135
+        },
+        "ppocr_vs_tesseract": {
+          "wins": 0,
+          "losses": 0,
+          "both_exact": 0,
+          "both_missed": 135
+        }
+      }
+    },
+    "quarter-19": {
+      "fields": 142,
+      "readers": {
+        "vision": {
+          "exact": 0,
+          "empty": 37,
+          "errors": 0,
+          "alone_exact": 0,
+          "accuracy": 0.0
+        },
+        "ppocr": {
+          "exact": 0,
+          "empty": 0,
+          "errors": 0,
+          "alone_exact": 0,
+          "accuracy": 0.0
+        },
+        "tesseract": {
+          "exact": 0,
+          "empty": 0,
+          "errors": 0,
+          "alone_exact": 0,
+          "accuracy": 0.0
+        }
+      },
+      "paired": {
+        "vision_vs_ppocr": {
+          "wins": 0,
+          "losses": 0,
+          "both_exact": 0,
+          "both_missed": 142
+        },
+        "vision_vs_tesseract": {
+          "wins": 0,
+          "losses": 0,
+          "both_exact": 0,
+          "both_missed": 142
+        },
+        "ppocr_vs_tesseract": {
+          "wins": 0,
+          "losses": 0,
+          "both_exact": 0,
+          "both_missed": 142
+        }
+      }
+    },
+    "irs-69": {
+      "fields": 120,
+      "readers": {
+        "vision": {
+          "exact": 120,
+          "empty": 0,
+          "errors": 0,
+          "alone_exact": 0,
+          "accuracy": 1.0
+        },
+        "ppocr": {
+          "exact": 120,
+          "empty": 0,
+          "errors": 0,
+          "alone_exact": 0,
+          "accuracy": 1.0
+        },
+        "tesseract": {
+          "exact": 120,
+          "empty": 0,
+          "errors": 0,
+          "alone_exact": 0,
+          "accuracy": 1.0
+        }
+      },
+      "paired": {
+        "vision_vs_ppocr": {
+          "wins": 0,
+          "losses": 0,
+          "both_exact": 120,
+          "both_missed": 0
+        },
+        "vision_vs_tesseract": {
+          "wins": 0,
+          "losses": 0,
+          "both_exact": 120,
+          "both_missed": 0
+        },
+        "ppocr_vs_tesseract": {
+          "wins": 0,
+          "losses": 0,
+          "both_exact": 120,
+          "both_missed": 0
+        }
+      }
+    },
+    "irs-75": {
+      "fields": 120,
+      "readers": {
+        "vision": {
+          "exact": 120,
+          "empty": 0,
+          "errors": 0,
+          "alone_exact": 0,
+          "accuracy": 1.0
+        },
+        "ppocr": {
+          "exact": 120,
+          "empty": 0,
+          "errors": 0,
+          "alone_exact": 0,
+          "accuracy": 1.0
+        },
+        "tesseract": {
+          "exact": 120,
+          "empty": 0,
+          "errors": 0,
+          "alone_exact": 0,
+          "accuracy": 1.0
+        }
+      },
+      "paired": {
+        "vision_vs_ppocr": {
+          "wins": 0,
+          "losses": 0,
+          "both_exact": 120,
+          "both_missed": 0
+        },
+        "vision_vs_tesseract": {
+          "wins": 0,
+          "losses": 0,
+          "both_exact": 120,
+          "both_missed": 0
+        },
+        "ppocr_vs_tesseract": {
+          "wins": 0,
+          "losses": 0,
+          "both_exact": 120,
+          "both_missed": 0
+        }
+      }
+    },
+    "usda-01": {
+      "fields": 117,
+      "readers": {
+        "vision": {
+          "exact": 117,
+          "empty": 0,
+          "errors": 0,
+          "alone_exact": 0,
+          "accuracy": 1.0
+        },
+        "ppocr": {
+          "exact": 117,
+          "empty": 0,
+          "errors": 0,
+          "alone_exact": 0,
+          "accuracy": 1.0
+        },
+        "tesseract": {
+          "exact": 117,
+          "empty": 0,
+          "errors": 0,
+          "alone_exact": 0,
+          "accuracy": 1.0
+        }
+      },
+      "paired": {
+        "vision_vs_ppocr": {
+          "wins": 0,
+          "losses": 0,
+          "both_exact": 117,
+          "both_missed": 0
+        },
+        "vision_vs_tesseract": {
+          "wins": 0,
+          "losses": 0,
+          "both_exact": 117,
+          "both_missed": 0
+        },
+        "ppocr_vs_tesseract": {
+          "wins": 0,
+          "losses": 0,
+          "both_exact": 117,
+          "both_missed": 0
+        }
+      }
+    },
+    "joss-03": {
+      "fields": 84,
+      "readers": {
+        "vision": {
+          "exact": 82,
+          "empty": 0,
+          "errors": 0,
+          "alone_exact": 0,
+          "accuracy": 0.9761904761904762
+        },
+        "ppocr": {
+          "exact": 84,
+          "empty": 0,
+          "errors": 0,
+          "alone_exact": 1,
+          "accuracy": 1.0
+        },
+        "tesseract": {
+          "exact": 71,
+          "empty": 0,
+          "errors": 0,
+          "alone_exact": 0,
+          "accuracy": 0.8452380952380952
+        }
+      },
+      "paired": {
+        "vision_vs_ppocr": {
+          "wins": 0,
+          "losses": 2,
+          "both_exact": 82,
+          "both_missed": 0
+        },
+        "vision_vs_tesseract": {
+          "wins": 12,
+          "losses": 1,
+          "both_exact": 70,
+          "both_missed": 1
+        },
+        "ppocr_vs_tesseract": {
+          "wins": 13,
+          "losses": 0,
+          "both_exact": 71,
+          "both_missed": 0
+        }
+      }
+    },
+    "joss-04": {
+      "fields": 42,
+      "readers": {
+        "vision": {
+          "exact": 40,
+          "empty": 2,
+          "errors": 0,
+          "alone_exact": 0,
+          "accuracy": 0.9523809523809523
+        },
+        "ppocr": {
+          "exact": 42,
+          "empty": 0,
+          "errors": 0,
+          "alone_exact": 1,
+          "accuracy": 1.0
+        },
+        "tesseract": {
+          "exact": 41,
+          "empty": 0,
+          "errors": 0,
+          "alone_exact": 0,
+          "accuracy": 0.9761904761904762
+        }
+      },
+      "paired": {
+        "vision_vs_ppocr": {
+          "wins": 0,
+          "losses": 2,
+          "both_exact": 40,
+          "both_missed": 0
+        },
+        "vision_vs_tesseract": {
+          "wins": 0,
+          "losses": 1,
+          "both_exact": 40,
+          "both_missed": 1
+        },
+        "ppocr_vs_tesseract": {
+          "wins": 1,
+          "losses": 0,
+          "both_exact": 41,
+          "both_missed": 0
+        }
+      }
+    }
+  }
+}

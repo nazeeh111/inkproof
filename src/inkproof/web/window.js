@@ -129,6 +129,6 @@ const InkWindow = (() => {
     }
     return {w,h,src,first,sufficient,assess,area,optimal:!!sufficient&&area(first)===area(sufficient)};
   }
-  return Object.freeze({solve});
+  return Object.freeze({solve,prepare});
 })();
 if(typeof module!=='undefined'&&module.exports)module.exports=InkWindow;

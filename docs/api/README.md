@@ -71,7 +71,7 @@ The server handles one request at a time on `127.0.0.1`. It accepts `Host` value
 | --- | --- |
 | `GET /` | Workbench HTML with the initial demonstration or `--report` |
 | `GET /api/health` | `{"version":"0.1.0"}` for a report produced by 0.1.0. The version comes from the initial report. |
-| `GET /api/examples/{name}` | The packaged `relay`, `aberdeen` or `wells` report with embedded pages and supplemental `example` metadata |
+| `GET /api/examples/{name}` | The packaged `relay`, `aberdeen`, `birr` or `wells` report with embedded pages and supplemental `example` metadata |
 | `POST /api/verify` | A complete report with embedded pages and detailed evidence. The initial report stays unchanged. |
 
 For example, `GET /api/examples/wells` returns a two-page report with `example.kind` set to `wells`. Look up the word IDs in `example.target` and `example.missed` to compare a detected discrepancy on the first page with a controlled error that received support on the second. The GET routes require no custom header.
@@ -133,7 +133,7 @@ The following claim describes both delay cells in the full relay image. The `ord
 | `share_typography` | `false` | Pool typography across selected pages. Point forecasts use the target page. |
 | `check_edges` | `true` | Inspect nearby signs and separators. A finding can retain `input_box` and expand its inspected `box`. Check ownership before editing. |
 | `title` | File name or `Document` | Display title, up to 256 characters |
-| `profile` | `visual` | HTTP only. `table` calls `audit` and records `settings.profile` as `table/1`. The visual profile omits that key. |
+| `profile` | `visual` | HTTP only. `table` calls `audit` and records `settings.profile` as `table/1`. `guarded` calls `verify_guarded` and records `guarded/1`. The visual profile omits that key. |
 | `embed`, `detail` | Both true | Python only. Control full-page images and detailed comparisons separately. CLI equivalents are `--no-embed` and `--compact`. |
 
 `audit` also accepts `points="auto"` and `replicated=True`. The automatic check can use a withheld cell or a gap between digits. Inspect `comparison.models.fit` to see which test produced a point flag. The diagnostic `points` choices are `row`, `gap` and `off`. The server exposes only the profile choice for these settings.
@@ -241,3 +241,19 @@ print(proof["box"], proof["k"], proof["shared"]["k"])
 ```
 
 The CLI equivalent is `inkproof opening wells.json wsp887-144-r14c04 --page 2 -o paths.json` after `inkproof demo --case wells -o wells.json`. An unsuitable comparison exits 2. Missing words and invalid inputs exit 1.
+
+## Optional challenges
+
+Use `from inkproof.guard import verify_guarded` with the same arguments as `audit`, `inkproof verify --guarded`, or the **Guarded** profile in the local workbench. This later profile is separate from both registered verifiers in the first two studies. Inference runs all table checks before applying the following challenges.
+
+* **Margin**. Where the crop hides faint punctuation, changing the extent by one pixel of white paper can reveal an isolated impression inside the original rectangle. Require exactly one new faint mark and identical locations and shape classes for all old slots. The test compares a mark with blank paper using seven fonts at six settings. It flags if at least two erasures are necessary within the fixed model, otherwise abstains. Dust may still win this test. See [mark evidence](../research/marks.md).
+* **Opening**. A supported digit with an enclosed region can be challenged by open paths visible in the source. The closed and open interpretations must meet strict cross-font tests. The verifier withdraws support and makes no edit. [Conditions and failures](../../benchmarks/openings/)
+* **Ownership**. A supported relation can depend on a neighbor's ink inside overlapping boxes. Remeasure after excluding components without unshared foreground. Conflicting remeasurements withdraw support. A table rule crossing both words can defeat the test. [Transfer test](../../benchmarks/results/ownership/)
+
+For word changes inspect `evidence.challenge`. It includes `original_status`, `original_score`, `original_reason`, an `alternative`, a `kind` and the local `test`. The earlier comparison still describes the original table decision. A layout change has `evidence.ownership`. No challenge creates a suggested edit or converts a flag or abstention to support. `detail=False` omits certificate planes from the output, though the guarded method still computes the detailed table fit internally. `refit` compares the regenerated findings, including challenges. Replay alone checks available underlying witnesses and journal structure. Use the dedicated checkers for additional certificates. Example metadata and native scores stay outside inference and refit.
+
+## Replication and sensitivity
+
+Use `from inkproof.samples import sample_bounds` on one detailed comparison. A page array binds the comparison to that source and detects exact replication on the whole page. A specified `repeat=(sx,sy)` ties equal values on the corresponding grid. `limits=(lo,hi)` restricts replacement shades. Both default to ordinary byte values on an unreplicated page. See [mathematical scope, validation and CLI options](../research/samples.md).
+
+For example, `inkproof samples birr.json quarter-18-r03c08 --limits 216 216` provides a standalone record of the number of paper-colored edits needed to remove the preference. Check this JSON with `python -I -S tools/check_samples.py FILE`. The `lower` bound certifies survival up to one fewer changes, the optional `upper` includes an explicit reversal, and the two need not coincide. One source tile can include many displayed pixels. No statistical independence is assumed.
