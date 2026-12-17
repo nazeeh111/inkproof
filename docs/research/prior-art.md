@@ -8,6 +8,8 @@ This review separates features that already exist from experiments that could es
 
 [Search scope and queries](search-boundary.json) · [Evidence ledger](evidence.csv) · [Development experiment](translation.md)
 
+Also see the [follow-up on LOCUS, industrial optical character verification and minimal evidence](locus.md).
+
 ## The nearest working systems
 
 | Precedent | What its authors or code describe | Comparison that matters |
