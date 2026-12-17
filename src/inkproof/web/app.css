@@ -272,7 +272,9 @@ details[open] summary{margin-bottom:8px}
 #order svg{width:15px;height:15px}
 .trialTabs{width:max-content;max-width:100%;margin:16px auto}
 .trialTabs button{min-height:34px;padding:0 16px;font-size:14px}
-#modal.challenge{width:min(1020px,95vw)}
+#modal.challenge{width:min(1020px,95vw);box-shadow:0 16px 40px rgba(18,24,28,.08)}
+#modal.challenge::backdrop{background:#eef0f3}
+body:has(#modal.challenge[open])>:is(header,#body){visibility:hidden}
 .introcase{display:grid;grid-template-columns:minmax(0,1.65fr) minmax(280px,1fr);gap:32px;align-items:center;margin-bottom:16px}
 .introcase img{max-width:100%;border:1px solid var(--edge)}
 .introcase h3{font-size:23px}

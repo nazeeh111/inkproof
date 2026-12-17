@@ -86,10 +86,13 @@ def exercise(browser, url, directory):
     click("redo")
     click("recheck")
     expect(el("modalTitle")).to_have_text("Edited reading", timeout=30000)
-    expect(el("modalContent")).to_contain_text("Supported")
+    # The scan still contains a doubtful mark even after a correct edit.
+    expect(el("modalContent")).to_contain_text("Undecided")
     recheck = Report.read(download("saveCheck"))
     assert recheck.replay()["pages"] == 1
     assert recheck["summary"]["flag"] == 0
+    revised = next(f for f in recheck.findings if f["ids"] == ["r3c2"])
+    assert revised["status"] == "abstain" and "faint" in revised["evidence"]["warnings"]
     click("closeModal")
     click("export")
     original = Report.read(download("opt-json"))

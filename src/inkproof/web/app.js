@@ -568,6 +568,7 @@ function challenge(){
     <button class="dark" id="reveal">Check the pixels ${icon('arrow')}</button>
     </div></div><p class="small">These are captured scores on identical source regions in a deliberately difficult synthetic test. The two engines use different scoring rules.</p>`,true);
   $('modal').classList.add('challenge');
+  $('reveal').focus({preventScroll:true});
   $('reveal').onclick=async()=>{
     const f=all.find(r=>r.ids[0]===a);
     if(f)await selectItem(f,true);
