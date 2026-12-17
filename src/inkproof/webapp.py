@@ -50,6 +50,10 @@ def demo():
             s["id"]: {"text": s["text"], "score": s["confidence"]} for s in vision["words"]
         },
     }
+    from .ranking import rank_numeric
+
+    field = next(t for t in data["words"] if t["id"] == "r3c2")
+    report["example"]["ranking"] = rank_numeric(page, field["box"], ["147", ".147", "1.47", "14.7"])
     record = directory / "intervention.json"
     if record.is_file():
         history = json.loads(record.read_text())
@@ -89,7 +93,15 @@ def html(report: Report, *, live=False):
         raise ValueError("A visual report needs embedded page images")
     script = "\n".join(
         (WEB / file).read_text(encoding="utf8")
-        for file in ("window.js", "forecast.js", "wells.js", "birr.js", "challenges.js", "app.js")
+        for file in (
+            "window.js",
+            "forecast.js",
+            "wells.js",
+            "birr.js",
+            "rank.js",
+            "challenges.js",
+            "app.js",
+        )
     )
     css = (WEB / "app.css").read_text(encoding="utf8")
     for name in ("IBMPlexSans", "IBMPlexMono"):
@@ -149,6 +161,24 @@ def _api(request):
     )
 
 
+def _rank_api(request):
+    """A local upload only. Never interpret a string in a request as a disk path."""
+    from .ranking import rank_numeric
+
+    if (
+        not isinstance(request, dict)
+        or set(request)
+        - {"source", "box", "readings", "context_boxes", "page", "dpi", "detail", "adapt"}
+        or not isinstance(request.get("source"), str)
+    ):
+        raise ValueError("Supply the page, field box and numerical readings")
+    opts = request.copy()
+    raw = base64.b64decode(opts.pop("source"), validate=True)
+    if not {"box", "readings"} <= opts.keys():
+        raise ValueError("Supply a field box and at least two literal readings")
+    return rank_numeric(raw, **opts)
+
+
 def server(port=8765, initial=None):
     """Construct a single-user local HTTP server. No path-to-file endpoint."""
     initial = initial if initial is not None else demo()
@@ -198,7 +228,7 @@ def server(port=8765, initial=None):
                 return self.answer(
                     403, {"error": "Expected a same-origin request with X-InkProof: 1"}
                 )
-            if self.path != "/api/verify":
+            if self.path not in ("/api/verify", "/api/rank"):
                 return self.answer(404, {"error": "Unknown route"})
             if self.headers.get_content_type() != "application/json":
                 return self.answer(415, {"error": "Send JSON"})
@@ -208,7 +238,7 @@ def server(port=8765, initial=None):
                 if not 0 < n <= MAX_REQUEST:
                     return self.answer(413, {"error": "Request exceeds 48 MiB"})
                 payload = self.rfile.read(n)
-                result = _api(json.loads(payload))
+                result = (_rank_api if self.path == "/api/rank" else _api)(json.loads(payload))
                 body = canonical(result)
             except (ValueError, TypeError, KeyError, OverflowError) as exc:
                 return self.answer(400, {"error": str(exc)[:280]})

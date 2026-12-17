@@ -66,9 +66,9 @@ def test_schemas_and_openapi_resolve_offline():
 
 def test_published_artifacts():
     cases = {
-        "relay": ("witness", "window"),
+        "relay": ("witness", "window", "rank"),
         "aberdeen": ("boxes", "claims", "forecast", "witness", "window"),
-        "birr": ("boxes", "claims", "witness", "window"),
+        "birr": ("boxes", "claims", "witness", "window", "rank"),
         "science": ("claims",),
         "wells": ("claims", "caught-witness", "caught-window", "missed-witness", "missed-window"),
     }

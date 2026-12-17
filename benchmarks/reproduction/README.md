@@ -44,3 +44,19 @@ export OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 VECLIB_MAXIMUM_THREADS=1
 ```
 
 The environment export uses POSIX shell syntax. Different native rendering libraries can affect strict equality. See [OCR adapters](../extractors/README.md) and [VFV](../vfv/README.md) for the separate external pipelines.
+
+
+## Fort William replay
+
+With a completed Fort William run under `benchmarks/results/boundary`, run from the InkProof checkout with Python 3.10 or later.
+
+```sh
+python -B -m unittest benchmarks.reproduction.test_boundary
+python -B -m benchmarks.reproduction.boundary
+```
+
+The auditor uses the standard library. It reads the archived pressure photographs, screening records, original recognition logs, study lock and completed benchmark results. To compare with an existing recognition image directory too, append `--images path/to/images`. Add `--json` for every independently computed metric. Any discrepancy raises an error. Timings are checked for complete pass identities, field counts and finite nonnegative values.
+
+The default replay decodes the source PNGs, recalculates Otsu masks, replays exclusions and seeded sampling, reconstructs all matched sheets and checks a fixed digest binding the original PNG hashes to the decoded sheet pixels. This avoids depending on a particular PNG compressor. The optional image comparison checks the actual 24 archived job files directly. Recognition log pins refer to the published files, which include run timings.
+
+The replay checks saved statuses and guard transitions, then independently computes all reported count, ranking, target and paired resampling results. It cannot establish whether OCR or InkProof produced a particular saved output without rerunning inference. The first visual screening and external strings are read from the published TSV. The independent upstream source audit is in `benchmarks/pressure/`.

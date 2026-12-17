@@ -1,0 +1,141 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://nazeeh111.github.io/inkproof/api/samples.schema.json",
+  "title": "Bounds on replicated sample changes",
+  "type": "object",
+  "required": [
+    "schema",
+    "witness",
+    "paper",
+    "rounding",
+    "preference",
+    "repeat",
+    "limits",
+    "sample_count",
+    "lower",
+    "upper",
+    "bounds",
+    "reversal"
+  ],
+  "properties": {
+    "schema": {
+      "const": "inkproof.samples/1"
+    },
+    "witness": {
+      "$ref": "witness.schema.json"
+    },
+    "paper": {
+      "$ref": "types.schema.json#/$defs/byte"
+    },
+    "rounding": {
+      "enum": [
+        "half_even",
+        "half_up"
+      ]
+    },
+    "preference": {
+      "enum": [
+        -1,
+        1
+      ]
+    },
+    "repeat": {
+      "type": "array",
+      "items": {
+        "$ref": "types.schema.json#/$defs/positive"
+      },
+      "minItems": 2,
+      "maxItems": 2
+    },
+    "limits": {
+      "type": "array",
+      "items": {
+        "$ref": "types.schema.json#/$defs/byte"
+      },
+      "minItems": 2,
+      "maxItems": 2
+    },
+    "sample_count": {
+      "$ref": "types.schema.json#/$defs/positive"
+    },
+    "lower": {
+      "$ref": "types.schema.json#/$defs/count"
+    },
+    "upper": {
+      "type": [
+        "integer",
+        "null"
+      ],
+      "minimum": 0
+    },
+    "bounds": {
+      "oneOf": [
+        {
+          "type": "array",
+          "items": {
+            "type": "integer"
+          },
+          "minItems": 21,
+          "maxItems": 21
+        },
+        {
+          "type": "null"
+        }
+      ]
+    },
+    "reversal": {
+      "oneOf": [
+        {
+          "type": "null"
+        },
+        {
+          "type": "object",
+          "required": [
+            "weights",
+            "changes",
+            "before",
+            "after",
+            "denominator"
+          ],
+          "properties": {
+            "weights": {
+              "type": "array",
+              "items": {
+                "type": "string",
+                "pattern": "^[0-9]+$"
+              },
+              "minItems": 6,
+              "maxItems": 6
+            },
+            "changes": {
+              "type": "array",
+              "items": {
+                "type": "array",
+                "items": {
+                  "$ref": "types.schema.json#/$defs/count"
+                },
+                "minItems": 3,
+                "maxItems": 3
+              },
+              "minItems": 0,
+              "maxItems": 16384
+            },
+            "before": {
+              "type": "string",
+              "pattern": "^-?[0-9]+$"
+            },
+            "after": {
+              "type": "string",
+              "pattern": "^-?[0-9]+$"
+            },
+            "denominator": {
+              "type": "string",
+              "pattern": "^[0-9]+$"
+            }
+          }
+        }
+      ]
+    }
+  },
+  "additionalProperties": false
+}

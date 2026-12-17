@@ -123,6 +123,16 @@ def test_service_on_loopback():
         assert status == 200
         assert Report(json.loads(body)).replay(raw)["witnesses"] == 1
         assert request("/api/verify", "{}", opt)[0] == 400
+        assert request("/api/rank", "{}", opt)[0] == 400
+        assert request("/api/rank", data)[0] == 403
+        item = json.loads(body)["pages"][0]["words"][0]
+        rank_request = {
+            "source": json.loads(data)["source"],
+            "box": item["box"],
+            "readings": ["34", "3.4", "3·4"],
+        }
+        status, out = request("/api/rank", json.dumps(rank_request), opt)
+        assert status == 200 and json.loads(out)["schema"] == "inkproof.rank/1"
     finally:
         app.shutdown()
         thread.join(timeout=2)

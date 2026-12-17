@@ -1,0 +1,128 @@
+{
+  "family": "standard-atmosphere",
+  "record": "https://ntrs.nasa.gov/citations/19770009539",
+  "rights": "Work of the US Gov. Public Use Permitted.",
+  "source": {
+    "url": "https://raw.githubusercontent.com/NWiktor/Celestial_navigation_system/dcea13b1ee7e777a06ea81c7f417868dd71598ce/Docs/US_Standard_Atmosphere_1976.pdf",
+    "git_blob": "753d6e33f284b4aedcb953e3f31f29b432abf65e",
+    "nbytes": 17860351,
+    "sha256": "38dcab0b78182c13a60a115f87d6ba42ef4f5639327b1babf6bdab140e144026"
+  },
+  "selection_sha256": "51e7a43405a9a209cd7f0680b9ecedca1e76951e7f3e4d1167a48647f1c8a051",
+  "first_sha256": "8e16a49f84528bb091d3fcc490f06d6804ff81f7a99905d5355f732d6ae5d88a",
+  "opening_sha256": "d8225e4d328837a7e228e25af294096e603f4cec1f6ffc0851de8126d50fc684",
+  "candidates_sha256": "2b1a2103215b2cbc79b3a18b4d8bce9175da0a416aa035f5b883644ef65f3d2a",
+  "versions": {
+    "python": "3.12.13",
+    "pypdfium2": "5.13.0",
+    "pdfium": "153.0.7999.0",
+    "pillow": "13.0.0",
+    "zlib": "1.3.1.zlib-ng"
+  },
+  "pages": [
+    {
+      "id": "ussa-097",
+      "number": 97,
+      "printed": 82,
+      "source_width": 3296,
+      "source_height": 2544,
+      "clockwise_degrees": 90,
+      "width": 2544,
+      "height": 3296,
+      "image": "images/ussa-097.png",
+      "sha256": "ab912260e7613813a9d78ebddf027e80cd4bb3fe9ad1e5d12a88b42de548a3e4",
+      "pixels_sha256": "22c56f9420839756a67bbd070891fc2e5593f100a60395b861921967044c094a",
+      "stored_pixels_sha256": "80f5f5b3931c41bc7d2ca568fff3ed23eb7ab80f90245fef7a88541f1691d3e5"
+    },
+    {
+      "id": "ussa-098",
+      "number": 98,
+      "printed": 83,
+      "source_width": 3296,
+      "source_height": 2544,
+      "clockwise_degrees": 90,
+      "width": 2544,
+      "height": 3296,
+      "image": "images/ussa-098.png",
+      "sha256": "bad73c0805d11fe2db9e192c61e1a8a2cccf74afc37311b378ac3817b29ccbdf",
+      "pixels_sha256": "6be39a5d3e61523ae0f2cc84a4e31f3b9a5308a90b9f79c318a286797fbea8af",
+      "stored_pixels_sha256": "e49140161d0b0c031db49df5e32ed08ee33f4487de2e710a52b60010f91f1dd1"
+    },
+    {
+      "id": "ussa-099",
+      "number": 99,
+      "printed": 84,
+      "source_width": 3296,
+      "source_height": 2544,
+      "clockwise_degrees": 90,
+      "width": 2544,
+      "height": 3296,
+      "image": "images/ussa-099.png",
+      "sha256": "6c219833985f26221275d0aeaa418c7ad76af4e45187d36273c6aeaa7c691a98",
+      "pixels_sha256": "e51d7526748bad69b21ae7661436cdfa425876cdfcc4a2766e0c2e7bda347051",
+      "stored_pixels_sha256": "fd6b5b0239067ec683eeacb816759f2db191f2a2d5a7c7180fd1f8e810c841f9"
+    },
+    {
+      "id": "ussa-100",
+      "number": 100,
+      "printed": 85,
+      "source_width": 3296,
+      "source_height": 2544,
+      "clockwise_degrees": 90,
+      "width": 2544,
+      "height": 3296,
+      "image": "images/ussa-100.png",
+      "sha256": "38a8602a70842930e724578797fbbd359fc7a83f369d00422d00cb2b8fda090b",
+      "pixels_sha256": "94ced86da0e07f77f118e79869c1be845929c25b9c2c14a88fec2e3d65e0f2c2",
+      "stored_pixels_sha256": "39e0653c254dd03a77b13b5d63348f389104ede34adbbb15474e9e5aeb848df9"
+    },
+    {
+      "id": "ussa-101",
+      "number": 101,
+      "printed": 86,
+      "source_width": 3296,
+      "source_height": 2544,
+      "clockwise_degrees": 90,
+      "width": 2544,
+      "height": 3296,
+      "image": "images/ussa-101.png",
+      "sha256": "d77e4f35dd3dd95e7a5bcd393ee46e03b42f9d4bb3a240ee529583c8e9f0db35",
+      "pixels_sha256": "48ccba05e861a85d68724f4d1bc8c5b06d3139dc47bf8f0b818baa99a0cd44ce",
+      "stored_pixels_sha256": "ccf799aa19a77e8c1cf51dabdb828c5f0a24d483a2b3311897b85824d322ea42"
+    }
+  ],
+  "sheets": {
+    "01.png": {
+      "sha256": "befc7c6d798e1666de396e9e8634629745960b0d41e2e6f0baadc258969bd4b3",
+      "pixels_sha256": "58a506a4454156de122b9466cc621caf35348e69d91af05aeed24fa74253eddf"
+    },
+    "02.png": {
+      "sha256": "dd9a69996e1c8fc5a411c82644b42835b9659d88f7616ca208a6f510cce30a21",
+      "pixels_sha256": "b392f11671652f58ca17e0c4515aec71342d397ed8ea233de55514e7838c8f92"
+    },
+    "03.png": {
+      "sha256": "79737285d448a480547b2241b04d4c9851fe70ed1040d1fa3fb6947a6ce7ace5",
+      "pixels_sha256": "9e61f9bafc4c6655f45f6d78b702fe6e0a639461e6c11847e16092269c78d097"
+    },
+    "04.png": {
+      "sha256": "1389b24992f4d6b86a55684e8b59886c4dc89eeb7a242c5d723cf6c669746da2",
+      "pixels_sha256": "aa5feda37ec739c02efbefcf24a5a15318240b362b0676b3cd19085d4d9bf857"
+    },
+    "05.png": {
+      "sha256": "0b46d840f1e2270c6bd682827f08018b12d5b101656c0e68e3fe91e962707879",
+      "pixels_sha256": "ccaaca8cc34c0bf6d2f7277da7b0b82343bb76323188b9c74b7c40b289428cd5"
+    },
+    "06.png": {
+      "sha256": "fb8fb03d051020e8e1192e5c8e1636c356fdf1f1141ccfa089ef822f6f70c4df",
+      "pixels_sha256": "716d5f4fd213ba2ff2e5101517190bdf08af19901c205d15e330f5dd8e0abfe2"
+    },
+    "07.png": {
+      "sha256": "8661d5eef48d7d98e233d773a0b128c1e348bba9a9e80e83f1c31ddc12b2e5d7",
+      "pixels_sha256": "7d1e751de18cce4797fabff2b16d4be71091bae2f6e93471c2114025fc7a5fa5"
+    },
+    "08.png": {
+      "sha256": "f68e782362226bd1a617fff2c9e595106dc2e27396b78f4fc4e1562e5a61a3f0",
+      "pixels_sha256": "843be87d98b80d5cf26bacba328bc32d45bda6f371ea12abb7058a70d0c18ba0"
+    }
+  }
+}

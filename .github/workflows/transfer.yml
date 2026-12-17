@@ -1,0 +1,50 @@
+name: Reproduce the two decimal-location studies
+on:
+  workflow_dispatch:
+permissions:
+  contents: read
+
+jobs:
+  fit:
+    strategy:
+      fail-fast: false
+      matrix:
+        study: [boundary, decimal]
+    runs-on: ubuntu-latest
+    timeout-minutes: 28
+    env:
+      OMP_NUM_THREADS: 1
+      MKL_NUM_THREADS: 1
+      OPENBLAS_NUM_THREADS: 1
+    steps:
+      - uses: actions/checkout@fbc6f3992d24b796d5a048ff273f7fcc4a7b6c09 # v5
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@ece7cb06caefa5fff74198d8649806c4678c61a1 # v6
+        with:
+          python-version: '3.12'
+      - name: Check both input panels and frozen implementations
+        run: |
+          python -m pip install -e . -r benchmarks/engineering/requirements.txt scipy==1.18.1 opencv-python-headless==5.1.0.95
+          python benchmarks/pressure/audit.py
+          python benchmarks/atmosphere/audit.py
+          python -c "from benchmarks.decimal.run import check; check()"
+          python -BS -m unittest benchmarks.reproduction.test_boundary
+      - name: Refit and remeasure using the registered reader captures
+        run: python -u -m benchmarks.reproduction.transfer ${{ matrix.study }} runs/transfer
+      - name: Independently check the reconstructed Fort William images and decisions
+        if: matrix.study == 'boundary'
+        run: |
+          mkdir -p runs/copy
+          cp -a src benchmarks runs/copy/
+          mkdir -p runs/copy/benchmarks/results
+          cp -aT runs/transfer/boundary runs/copy/benchmarks/results/boundary
+          python -BS -m benchmarks.reproduction.boundary --benchmarks runs/copy/benchmarks --images runs/transfer/sheets/images
+      - name: Preserve the regenerated records
+        if: always()
+        uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
+        with:
+          name: ${{ matrix.study }}-transfer
+          path: runs/transfer/${{ matrix.study }}/*.json*
+          if-no-files-found: warn
+          retention-days: 7

@@ -71,6 +71,7 @@ The server handles one request at a time on `127.0.0.1`. It accepts `Host` value
 | --- | --- |
 | `GET /` | Workbench HTML with the initial demonstration or `--report` |
 | `GET /api/health` | `{"version":"0.1.0"}` for a report produced by 0.1.0. The version comes from the initial report. |
+| `POST /api/rank` | [Fixed alternative set](rank-request.schema.json) on one numeric field. Returns a [ranking](rank.schema.json), possibly undecided. |
 | `GET /api/examples/{name}` | The packaged `relay`, `aberdeen`, `birr` or `wells` report with embedded pages and supplemental `example` metadata |
 | `POST /api/verify` | A complete report with embedded pages and detailed evidence. The initial report stays unchanged. |
 
@@ -257,3 +258,28 @@ For word changes inspect `evidence.challenge`. It includes `original_status`, `o
 Use `from inkproof.samples import sample_bounds` on one detailed comparison. A page array binds the comparison to that source and detects exact replication on the whole page. A specified `repeat=(sx,sy)` ties equal values on the corresponding grid. `limits=(lo,hi)` restricts replacement shades. Both default to ordinary byte values on an unreplicated page. See [mathematical scope, validation and CLI options](../research/samples.md).
 
 For example, `inkproof samples birr.json quarter-18-r03c08 --limits 216 216` provides a standalone record of the number of paper-colored edits needed to remove the preference. Check this JSON with `python -I -S tools/check_samples.py FILE`. The `lower` bound certifies survival up to one fewer changes, the optional `upper` includes an explicit reversal, and the two need not coincide. One source tile can include many displayed pixels. No statistical independence is assumed.
+
+## Compare your own numeric alternatives
+
+Choose **Rank alternative readings** on a numeric finding in the local workbench. Enter two to twelve distinct readings, one per line. Leading zeros and spaces are retained. Leave the context option off for a separate font fit on this field. With it on, the workbench uses up to 48 nearby unlabeled boxes on the same page. No text is taken from those boxes. Page references in the new raster test are local to the single uploaded page. The result does not change a review decision.
+
+~~~python
+from inkproof.ranking import rank_numeric
+
+test = rank_numeric(
+    "src/inkproof/demo/relay.png", [730, 465, 806, 501],
+    ["147", ".147", "1.47", "14.7"],
+)
+print(test["decision"], test["minimum_changes"])
+~~~
+
+~~~sh
+inkproof rank src/inkproof/demo/relay.png 147 .147 1.47 14.7 --box 730 465 806 501 -o rank.json
+python -I -S tools/check_rank.py rank.json
+~~~
+
+In a closed comparison every supplied hypothesis may be wrong. The [example](../../examples/relay/rank.json) returns a strict preference for `.147` against all three rivals. Each fit uses the same full frame and physical perturbations. A decision requires a unique lowest nominal squared loss, adequate segmentation, a consistent number of digits and a strict preference after any one sample edit under every shared blend of six registrations against every rival. A tie, insufficient separation, changing the number of digits, or unreliable alignment forces abstention. The nominal order is still available when possible. The checker verifies the winning arithmetic against all saved rivals. It does not recompute alignment, confirm that all plausible readings were nominated or establish their correctness.
+
+On [Birr](../../examples/birr/rank.json) the generic font fit favors the three bare digits, but fails both the alignment and stability requirements. The separate table comparison uses the page’s raised points and flags a possible omission. Both results should remain visible to the reviewer. Selecting only the more confident result after looking at the answer would invalidate an evaluation.
+
+For `POST /api/rank` send the usual JSON base64 source and header, one `box` and `readings`. Optional `context_boxes` may specify up to 400 additional boxes, without labels. Each rectangle must fit a 512-pixel side and 16,384-pixel area. The total limit is 2 megapixels. Use `page` and `dpi` for multi-page inputs. `adapt=false` disables document adaptation. `detail=false` omits the proof rasters, like the CLI’s `--compact`. The CLI returns 2 on abstention and 1 on invalid input. [Request](rank-request.schema.json) · [Response](rank.schema.json) · [Sample proof](samples.schema.json)

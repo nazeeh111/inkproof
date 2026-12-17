@@ -19,3 +19,7 @@ The Fort William benchmark includes public sector information licensed
 under the Open Government Licence v2.0. Credits and adaptations are in
 benchmarks/pressure/NOTICE.md. Thanks to Philip Brohan, the Met Office,
 Ed Hawkins, the University of Reading and the Weather Rescue volunteers.
+
+The adjacent integer and decimal fields derive from U.S. Standard
+Atmosphere, 1976. Credit NOAA, NASA and the U.S. Air Force. Source,
+page mapping and adaptations are in benchmarks/atmosphere/README.md.

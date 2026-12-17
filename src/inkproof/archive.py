@@ -40,12 +40,16 @@ def archive_demo(*, validate=False, birr=False):
     item = next(i for i in report.findings if i["ids"] == [target])
     evidence = item["evidence"]
     if birr:
+        from .ranking import rank_numeric
         from .samples import sample_bounds
         from .source import load
 
         images, _, _ = load(page)
         comparison = evidence["comparison"]
         field = images[0].gray
+        report["example"]["ranking"] = rank_numeric(
+            page, item["box"], ["197", ".197", "·197", "19.7"]
+        )
         paper = comparison["models"]["paper"]
         report["example"]["samples"] = {
             "grid": sample_bounds(comparison, page=field),

@@ -84,3 +84,26 @@ def test_point_location_control():
     assert r["locations"]["component"]["exact"] == 2
     assert r["tracks"]["high"]["errors"] == 1
     json.dumps(r, allow_nan=False)
+
+
+def test_preferred_set_verification_and_tampering():
+    from copy import deepcopy
+    from pathlib import Path
+
+    from tools.check_rank import check as checked_rank
+
+    path = Path(__file__).resolve().parents[1] / "examples"
+    a = json.loads((path / "relay/rank.json").read_bytes())
+    assert checked_rank(a)["preferred"] == ".147"
+    for change in (
+        lambda x: x["comparisons"].pop(),
+        lambda x: x.update(decision="147"),
+        lambda x: x["ranking"][0].update(loss=0),
+        lambda x: x["comparisons"][0].update(lower=45),
+    ):
+        b = deepcopy(a)
+        change(b)
+        with pytest.raises(ValueError):
+            checked_rank(b)
+    with pytest.raises(ValueError):
+        checked_rank(json.loads((path / "birr/rank.json").read_bytes()))

@@ -1,0 +1,13 @@
+{
+  "second_sha256": "211f0ccf506433b58b2dee71a5ac0a52a015648400614f0155beb032863e7509",
+  "annotations_sha256": "c577e98e32feda6ab6df9ceadca6759668b4171cd90a5b7d5c11ae67fcef0299",
+  "catalog_sha256": "5e42370a82a6493ce7512987d4ddeb30e053f17fe499a12fe921a3470a5a6ef0",
+  "decisions": {
+    "accepted": 387,
+    "flagged": 11,
+    "disagreement": 1,
+    "flagged-disagreement": 1
+  },
+  "complete_rows": 87,
+  "accepted_periods": 190
+}

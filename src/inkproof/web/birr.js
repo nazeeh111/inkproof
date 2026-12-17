@@ -104,8 +104,8 @@ async function showBirr({report,initial,modal,proof,readImage,open,icon,esc,down
       <p class="small">Positive favors a point. Negative favors blank paper. The gap is the difference of squared pixel errors. The OCR and fitting stages stay fixed.</p>`;
     story.innerHTML=`<p>The scan repeats each value in a 2 × 2 square. Four changed pixels can amount to one changed sample.</p>
       <div class="birrModes" aria-label="Hypothetical changes">
-        <button id="turnWhite" aria-pressed="true">White</button>
-        <button id="paperEdits" aria-pressed="false">Paper</button>
+        <button id="turnWhite" aria-pressed="true">One sample</button>
+        <button id="paperEdits" aria-pressed="false">Two samples</button>
       </div>
       <p id="birrLimit"></p>
       <div class="wellSlider"><label for="birrValue">Replace with gray</label><output id="birrReadout" for="birrValue"></output></div>
@@ -160,7 +160,7 @@ async function showBirr({report,initial,modal,proof,readImage,open,icon,esc,down
       $('turnWhite').setAttribute('aria-pressed',single);
       $('paperEdits').setAttribute('aria-pressed',!single);
       $('birrLimit').textContent=single?'With a half-pixel shift, changing one sample to pure white reverses the fit. Try the paper shade instead.':'With replacements fixed at the paper shade, one change never suffices. Two suffice even without a shift.';
-      $('birrSetting').textContent=(single?'Template shifted ½ pixel right.':'Original registration.')+' Blue outlines the comparison. Red shows the selected samples. The scan stays intact.';
+      $('birrSetting').textContent=(single?'Template shifted ½ pixel right.':'Original registration.')+' Blue outlines the comparison. Red shows the selected samples. The proof covers the preset, independent of the slider.';
       edit(single?255:216);
     }
     $('turnWhite').onclick=()=>select('grid');
@@ -170,7 +170,7 @@ async function showBirr({report,initial,modal,proof,readImage,open,icon,esc,down
     $('useWhite').onclick=()=>edit(255);
     val.oninput=()=>edit(val.value);
     select(preset);
-    action('Save proof',()=>download(JSON.stringify(ex.samples[preset],null,2),'application/json','inkproof-samples-'+preset+'.json'));
+    action('Save preset proof',()=>download(JSON.stringify(ex.samples[preset],null,2),'application/json','inkproof-samples-'+preset+'.json'));
     action('Inspect the original',()=>open(f),false);
   }
   function scene(i,focus=true){

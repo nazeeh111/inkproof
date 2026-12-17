@@ -1,0 +1,240 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://nazeeh111.github.io/inkproof/api/rank.schema.json",
+  "title": "Closed comparison of numeric readings",
+  "type": "object",
+  "required": [
+    "schema",
+    "status",
+    "decision",
+    "page",
+    "box",
+    "choices",
+    "repeat",
+    "source_crop_sha256",
+    "ranking",
+    "comparisons",
+    "blocked",
+    "reason",
+    "source",
+    "context",
+    "adapt"
+  ],
+  "properties": {
+    "schema": {
+      "const": "inkproof.rank/1"
+    },
+    "status": {
+      "enum": [
+        "preferred",
+        "abstain"
+      ]
+    },
+    "decision": {
+      "oneOf": [
+        {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 32,
+          "pattern": "^(?=.*[0-9])[0-9.,·+− \\-]+$"
+        },
+        {
+          "type": "null"
+        }
+      ]
+    },
+    "page": {
+      "$ref": "types.schema.json#/$defs/positive"
+    },
+    "box": {
+      "$ref": "types.schema.json#/$defs/box"
+    },
+    "choices": {
+      "type": "array",
+      "items": {
+        "type": "string",
+        "minLength": 1,
+        "maxLength": 32,
+        "pattern": "^(?=.*[0-9])[0-9.,·+− \\-]+$"
+      },
+      "minItems": 2,
+      "maxItems": 12,
+      "uniqueItems": true
+    },
+    "repeat": {
+      "type": "array",
+      "items": {
+        "$ref": "types.schema.json#/$defs/positive"
+      },
+      "minItems": 2,
+      "maxItems": 2
+    },
+    "source_crop_sha256": {
+      "$ref": "types.schema.json#/$defs/sha256"
+    },
+    "ranking": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": [
+          "text",
+          "loss",
+          "losses"
+        ],
+        "properties": {
+          "text": {
+            "type": "string",
+            "minLength": 1,
+            "maxLength": 32,
+            "pattern": "^(?=.*[0-9])[0-9.,·+− \\-]+$"
+          },
+          "loss": {
+            "$ref": "types.schema.json#/$defs/count"
+          },
+          "losses": {
+            "type": "object",
+            "minProperties": 6,
+            "maxProperties": 6,
+            "additionalProperties": {
+              "$ref": "types.schema.json#/$defs/count"
+            }
+          }
+        }
+      },
+      "minItems": 0,
+      "maxItems": 12
+    },
+    "comparisons": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": [
+          "rival",
+          "gap",
+          "lower",
+          "upper"
+        ],
+        "properties": {
+          "rival": {
+            "type": "string",
+            "minLength": 1,
+            "maxLength": 32,
+            "pattern": "^(?=.*[0-9])[0-9.,·+− \\-]+$"
+          },
+          "gap": {
+            "$ref": "types.schema.json#/$defs/count"
+          },
+          "lower": {
+            "$ref": "types.schema.json#/$defs/count"
+          },
+          "upper": {
+            "type": [
+              "integer",
+              "null"
+            ],
+            "minimum": 0
+          },
+          "certificate": {
+            "$ref": "samples.schema.json"
+          }
+        }
+      },
+      "minItems": 0,
+      "maxItems": 11
+    },
+    "blocked": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      },
+      "minItems": 0,
+      "maxItems": 12
+    },
+    "reason": {
+      "type": "string"
+    },
+    "source": {
+      "type": "object",
+      "required": [
+        "type",
+        "sha256",
+        "page_sha256",
+        "dpi"
+      ],
+      "properties": {
+        "type": {
+          "$ref": "types.schema.json#/$defs/sourceType"
+        },
+        "sha256": {
+          "$ref": "types.schema.json#/$defs/sha256"
+        },
+        "page_sha256": {
+          "$ref": "types.schema.json#/$defs/sha256"
+        },
+        "dpi": {
+          "$ref": "types.schema.json#/$defs/dpi"
+        }
+      }
+    },
+    "context": {
+      "type": "array",
+      "items": {
+        "$ref": "types.schema.json#/$defs/box"
+      },
+      "minItems": 0,
+      "maxItems": 400
+    },
+    "adapt": {
+      "type": "boolean"
+    },
+    "minimum_changes": {
+      "type": "object",
+      "required": [
+        "lower",
+        "upper"
+      ],
+      "properties": {
+        "lower": {
+          "$ref": "types.schema.json#/$defs/count"
+        },
+        "upper": {
+          "type": [
+            "integer",
+            "null"
+          ],
+          "minimum": 0
+        }
+      }
+    },
+    "nominal_margin": {
+      "$ref": "types.schema.json#/$defs/count"
+    }
+  },
+  "if": {
+    "properties": {
+      "status": {
+        "const": "preferred"
+      }
+    }
+  },
+  "then": {
+    "properties": {
+      "decision": {
+        "type": "string",
+        "minLength": 1,
+        "maxLength": 32,
+        "pattern": "^(?=.*[0-9])[0-9.,·+− \\-]+$"
+      },
+      "ranking": {
+        "minItems": 2
+      },
+      "comparisons": {
+        "minItems": 1
+      }
+    },
+    "required": [
+      "minimum_changes",
+      "nominal_margin"
+    ]
+  }
+}

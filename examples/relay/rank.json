@@ -1,0 +1,681 @@
+{
+  "schema": "inkproof.rank/1",
+  "status": "preferred",
+  "decision": ".147",
+  "page": 1,
+  "box": [
+    730,
+    465,
+    806,
+    501
+  ],
+  "choices": [
+    ".147",
+    "1.47",
+    "14.7",
+    "147"
+  ],
+  "repeat": [
+    1,
+    1
+  ],
+  "source_crop_sha256": "4b26ad553665506cd4f6ec92401215627fd90183171e7b654fa00de05386f869",
+  "ranking": [
+    {
+      "text": ".147",
+      "loss": 664538,
+      "losses": {
+        "nominal": 664538,
+        "shift(0.5,0)": 1564726,
+        "shift(-0.5,0)": 1325748,
+        "shift(0,0.5)": 1244364,
+        "shift(0,-0.5)": 966914,
+        "blur(0.65)": 844429
+      },
+      "operations": [
+        {
+          "slot": 0,
+          "glyph": ".",
+          "method": "Tinos",
+          "opacity": 0.36,
+          "box": [
+            738,
+            490,
+            743,
+            495
+          ]
+        },
+        {
+          "slot": 1,
+          "glyph": "1",
+          "method": "Tinos",
+          "opacity": 1.0,
+          "box": [
+            749,
+            471,
+            760,
+            495
+          ]
+        },
+        {
+          "slot": 2,
+          "glyph": "4",
+          "method": "Cousine",
+          "opacity": 1.0,
+          "box": [
+            764,
+            471,
+            781,
+            495
+          ]
+        },
+        {
+          "slot": 3,
+          "glyph": "7",
+          "method": "Tinos",
+          "opacity": 1.0,
+          "box": [
+            784,
+            471,
+            799,
+            495
+          ]
+        }
+      ]
+    },
+    {
+      "text": "147",
+      "loss": 700248,
+      "losses": {
+        "nominal": 700248,
+        "shift(0.5,0)": 1600719,
+        "shift(-0.5,0)": 1360807,
+        "shift(0,0.5)": 1280114,
+        "shift(0,-0.5)": 998302,
+        "blur(0.65)": 886236
+      },
+      "operations": [
+        {
+          "slot": 0,
+          "glyph": "",
+          "method": "blank"
+        },
+        {
+          "slot": 1,
+          "glyph": "1",
+          "method": "Tinos",
+          "opacity": 1.0,
+          "box": [
+            749,
+            471,
+            760,
+            495
+          ]
+        },
+        {
+          "slot": 2,
+          "glyph": "4",
+          "method": "Cousine",
+          "opacity": 1.0,
+          "box": [
+            764,
+            471,
+            781,
+            495
+          ]
+        },
+        {
+          "slot": 3,
+          "glyph": "7",
+          "method": "Tinos",
+          "opacity": 1.0,
+          "box": [
+            784,
+            471,
+            799,
+            495
+          ]
+        }
+      ]
+    },
+    {
+      "text": "1.47",
+      "loss": 1100137,
+      "losses": {
+        "nominal": 1100137,
+        "shift(0.5,0)": 1988217,
+        "shift(-0.5,0)": 1678319,
+        "shift(0,0.5)": 1615004,
+        "shift(0,-0.5)": 1367640,
+        "blur(0.65)": 1179488
+      },
+      "operations": [
+        {
+          "slot": 0,
+          "glyph": "",
+          "method": "blank"
+        },
+        {
+          "slot": 1,
+          "glyph": "1",
+          "method": "Tinos",
+          "opacity": 1.0,
+          "box": [
+            749,
+            471,
+            760,
+            495
+          ]
+        },
+        {
+          "slot": 2,
+          "glyph": ".",
+          "method": "Tinos",
+          "opacity": 1.0,
+          "box": [
+            760,
+            491,
+            764,
+            495
+          ],
+          "space_ratio": 1.0
+        },
+        {
+          "slot": 2,
+          "glyph": "4",
+          "method": "Cousine",
+          "opacity": 1.0,
+          "box": [
+            764,
+            471,
+            781,
+            495
+          ]
+        },
+        {
+          "slot": 3,
+          "glyph": "7",
+          "method": "Tinos",
+          "opacity": 1.0,
+          "box": [
+            784,
+            471,
+            799,
+            495
+          ]
+        }
+      ]
+    },
+    {
+      "text": "14.7",
+      "loss": 1159301,
+      "losses": {
+        "nominal": 1159301,
+        "shift(0.5,0)": 2005390,
+        "shift(-0.5,0)": 1764480,
+        "shift(0,0.5)": 1687800,
+        "shift(0,-0.5)": 1405842,
+        "blur(0.65)": 1224197
+      },
+      "operations": [
+        {
+          "slot": 0,
+          "glyph": "",
+          "method": "blank"
+        },
+        {
+          "slot": 1,
+          "glyph": "1",
+          "method": "Tinos",
+          "opacity": 1.0,
+          "box": [
+            749,
+            471,
+            760,
+            495
+          ]
+        },
+        {
+          "slot": 2,
+          "glyph": "4",
+          "method": "Cousine",
+          "opacity": 1.0,
+          "box": [
+            764,
+            471,
+            781,
+            495
+          ]
+        },
+        {
+          "slot": 3,
+          "glyph": ".",
+          "method": "Tinos",
+          "opacity": 1.0,
+          "box": [
+            780,
+            491,
+            784,
+            495
+          ],
+          "space_ratio": 0.75
+        },
+        {
+          "slot": 3,
+          "glyph": "7",
+          "method": "Tinos",
+          "opacity": 1.0,
+          "box": [
+            784,
+            471,
+            799,
+            495
+          ]
+        }
+      ]
+    }
+  ],
+  "comparisons": [
+    {
+      "rival": "147",
+      "gap": 35710,
+      "lower": 3,
+      "upper": 3,
+      "certificate": {
+        "schema": "inkproof.samples/1",
+        "witness": {
+          "schema": "inkproof.witness/1",
+          "box": [
+            730,
+            465,
+            806,
+            501
+          ],
+          "labels": [
+            ".147",
+            "147"
+          ],
+          "source_sha256": "4b26ad553665506cd4f6ec92401215627fd90183171e7b654fa00de05386f869",
+          "planes": [
+            "+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pf4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj49/f3+Pj4+Pj49/f39/f39/f39/f39/f3+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj49vb4+fj4+Pj4+Pj4+Pj4+Pj4+Pj49/j5+Pj4+Pj4+fn5+fn5+fn5+fn5+fn5+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj39Pnv4PP4+Pj4+Pj4+Pj4+Pj4+Pj49/fo2uf4+Pj4+PPc2tra2tra2tra2tra2ef4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj19/DMdlDS+vb4+Pj4+Pj4+Pj4+Pj49/jgZzaN8vX49vnPSzo7Ozs7Ozs7Ozs6OzeL8fX4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pb389qMOhswy/n2+Pj4+Pj4+Pj4+Pj4+PXsgiAZe/H1+Pb5yS8ZGBcXFxcXFxcXFRobjfP1+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pf35p5GIR4dMsz59vj4+Pj4+Pj4+Pj4+PX0rCweGXvx9fj2+covN1xdXl5eXl5eXVMkOM/69vj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pf1uV1AaJM3GTHM+fb4+Pj4+Pj4+Pj4+Pb2z0MbHhh68fX49vnMMIPl7e7u7u7u7uioJH3v9fj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj38JqX0uzhQxoxzPn2+Pj4+Pj4+Pj4+Pj252YuTh4ZevH1+Pb5yzOr9PT29vb29vXlWzLK+fb4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pf09Pn33UEZMcz59vj4+Pj4+Pj4+Pj17pIoi40aGHrx9fj3+dyL2fn3+Pj4+PX2sCV27vX4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj49vX2999BGTHM+fb4+Pj4+Pj4+Pj19rsxXd2PGhh68fX4+Pj38/f4+Pj4+Pj36F0wxvf2+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj49/jfQRkxzPn2+Pj4+Pj4+Pj399lPPcjwjRsZevH1+Pj4+PX3+Pj4+Pj1968kce32+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pf430EZMcz59vj4+Pj4+Pj49et3Kqjz9ZAbGXrx9fj4+Pj4+Pj4+Pj49+hcLMD49fj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj3+N9BGTHM+fb4+Pj4+Pj49fOhKn7s8/OQGxl68fX4+Pj4+Pj4+Pj49favJWrs9vj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj49/jfQRkxzPn2+Pj4+Pj49vbGOlfe9/TzkBsZevH1+Pj4+Pj4+Pj4+PfnXCm4+PX4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pf430EZMcz59vj4+Pj49/fhWjnF9vb085AbGXrx9fj4+Pj4+Pj4+PX2ryVk6vf4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj3+N9BGTHM+fb4+Pj4+PXthSui8vX49fOQGxl68fX4+Pj4+Pj4+Pj351wmsfj1+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj49/jfQRkxzPn2+Pj4+PX1rSt26/T19fPxjxsYee/z9vj4+Pj4+Pj19q4lXOj3+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pf430EZMcz59vj4+Pb20ERU3vb4+fn38JMbGnzt9/n4+Pj4+Pj49+dcI6r29fj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj3+N9BGTHM+fb4+Pj36mkjgbSztrW1s7JtGxpesbTH9fj4+Pj49fauJVbl+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj49/jfQRkxzPn2+Pj3+tU4HSQjIyQjIyMjIBsbHiUgW+v3+Pj4+PfnXSGj9vX4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj39/f4+Pj4+Pj4+Pf430EZMcz59vj49/rUPSIkIyMjIyMjIyAbGx4lIFvr9/j4+PX2rSVQ4fj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pr4+Pj4+Pj4+Pj3+N9BGTHM+fb4+Pj57b21trW1tbW1s7JtGxpesbTH9fj4+Pj35l0gnfP1+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj39ebZ5PT4+Pj4+Pj49/jfQRkxzPn2+Pj4+Pn5+fn5+fn5+ffwkxsafO33+fj4+Pj19qwmSt339/j4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj3+OO8tbvg+ff4+Pj19fT230EZMcv39PX1+Pj49fX19fX19fXz8Y8bGHnv8/b4+Pj49+ddHpbx9fj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj49/jTtbm10ff3+Pj49fHv7NNAGzHA6+/x9Pj4+Pj4+Pj4+Pj49fSSHRt78vX4+Pj49fWvJ0TY9/f4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pf53be3ttv59/j38qh8blxJIRgdRFpqfJ3r+ff4+Pj4+Pj4+PXzjhoZePD1+Pj4+PfkWiGP8PX4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+PPazNjy+Pj49/Ckg4aEh4mKiYWEhYab6/n3+Pj4+Pj4+Pj29saKirn29/j4+Pf54ZKR3fj3+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+fb5+Pj4+Pj49fLy8vLz8/Py8vLy9Pj4+Pj4+Pj4+Pj4+Pf58/P49/j4+Pj49/jz9Pf3+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pf39/j4+Pj4+PX19fX19fX19fX19fX4+Pj4+Pj4+Pj4+Pj49vX19vj4+Pj4+Pj39fX3+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4",
+            "+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pbu1qh0QVfE9vj4+Pj4+Pj4+Pj4+Pj48rlSJSh74Pf4+Pj4IiIiIiIiIiIiIiIiIiMt+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pjo1K15TC9UxPb4+Pj4+Pj4+Pj4+Pj49tx+MSMoe+D3+Pj4+CIlKCgoKCgoKCgoJyQmSfj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4wJxuSzEkU8T2+Pj4+Pj4+Pj4+Pj49+ukRiYjKXvg9/j4+PgnS32CgoKCgoKCgnJBN4z4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+IxwYGE7JFPE9vj4+Pj4+Pj4+Pj4+PPFYjA0Kil74Pf4+Pj4Mofo8fHx8fHx8ey3UV/G+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+PiIiJmYTCRTxPb4+Pj4+Pj4+Pj4+PbehzhRYTcqe+D3+Pj4+EWo8/j4+Pj4+PjmiUKV5/j4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4wcjZu1MkU8T2+Pj4+Pj4+Pj4+Pjwr0g8kYw8Knvg9/j4+Pib2Pb4+Pj4+Pj3yU1cx/T4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+PDx9MZUJFPE9vj4+Pj4+Pj4+PjzxWA1fdSbPSp74Pf4+Pj48/b4+Pj4+Pj47IE9lOv4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+PbGVCRTxPb4+Pj4+Pj4+Pj234g2Wr3snD0qe+D3+Pj4+Pj4+Pj4+Pj49cpJWsb1+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj2xlQkU8T2+Pj4+Pj4+Pj47a5JQpno8Zw9Knvg9/j4+Pj4+Pj4+Pj49+mKOo7n9/j4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj49sZUJFPE9vj4+Pj4+Pj49M5mNnbW9vGcPSp74Pf4+Pj4+Pj4+Pj4+PTEUk7I9fj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+PbGVCRTxPb4+Pj4+Pj49+WPN1W68vjxnD0qe+D3+Pj4+Pj4+Pj4+PfpiDiG6vj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj2xlQkU8T2+Pj4+Pj4+PK8Rj2S6vf48Zw9Knvg9/j4+Pj4+Pj4+Pj0w1VDx/X4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj49sZUJFPE9vj4+Pj4+PXTXjR24Pf4+PGcPSp74Pf4+Pj4+Pj4+Pj344c6fu74+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+PbGVCRTxPb4+Pj4+PjhjTRVwPT4+PjxnD0qe+D3+Pj4+Pj4+Pj49MBTSr32+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj2xlQkU8T2+Pj4+Pj4q0Q8l+r19vb275s9Knre9fb4+Pj4+Pj4+OaKOX7h+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj49sZUJFPE9vj4+Pj4+FQsUK/IysrKysSCNyhot8rS+Pj4+Pj4+PbFUkm18vj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+PbGVCRTxPb4+Pj4+PgoJTROUVFRUVFQPSgkNkxUb/j4+Pj4+Pjvhzl33Pf4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj2xlQkU8T2+Pj4+Pj4KysrLCwsLCwsLCgjIiYrMFH4+Pj4+Pj20UtGrfD4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj49sZUJFPE9vj4+Pj4+KqqqqqqqqqqqqZwMydbm6u4+Pj4+Pj47Ioxc+H3+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj47s7Azu/4+Pj4+Pj4+PbGVCRTxPb4+Pj4+Pjz8/Pz8/Pz8/Ptmj0qedzy9Pj4+Pj49MhNQ6/y+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Lerq6u3+Pj4+Pj49fTyw1QkUsDx9PX4+Pj4+Pj4+Pj4+Pj48Zw9Knvg9/j4+Pj49+aMNm3d9/j4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pirq6urq/j4+Pj4+ODb06xOJE2q09vg+Pj4+Pj4+Pj4+Pj4+PGcPSp74Pf4+Pj4+PXCVjiu8vj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4t6urq7j4+Pj4+PiimIxyPSM8cYuYovj4+Pj4+Pj4+Pj4+PjxnD0qe+D3+Pj4+PfnjTdf3/f4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+O7OwM7v+Pj4+Pj4ZlpQQy0iLUNQWmb4+Pj4+Pj4+Pj4+Pj48Zw9Knvg9/j4+Pj1zF8xmvL4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4",
+            "+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pbu1qh0QVfE9vj4+Pj4+Pj4+Pj4+Pj48rlSJSh74Pf4+Pj4IiIiIiIiIiIiIiIiIiMt+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pjo1K15TC9UxPb4+Pj4+Pj4+Pj4+Pj49tx+MSMoe+D3+Pj4+CIlKCgoKCgoKCgoJyQmSfj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4wJxuSzEkU8T2+Pj4+Pj4+Pj4+Pj49+ukRiYjKXvg9/j4+PgnS32CgoKCgoKCgnJBN4z4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+IxwYGE7JFPE9vj4+Pj4+Pj4+Pj4+PPFYjA0Kil74Pf4+Pj4Mofo8fHx8fHx8ey3UV/G+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+PiIiJmYTCRTxPb4+Pj4+Pj4+Pj4+PbehzhRYTcqe+D3+Pj4+EWo8/j4+Pj4+PjmiUKV5/j4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4wcjZu1MkU8T2+Pj4+Pj4+Pj4+Pjwr0g8kYw8Knvg9/j4+Pib2Pb4+Pj4+Pj3yU1cx/T4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+PDx9MZUJFPE9vj4+Pj4+Pj4+PjzxWA1fdSbPSp74Pf4+Pj48/b4+Pj4+Pj47IE9lOv4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+PbGVCRTxPb4+Pj4+Pj4+Pj234g2Wr3snD0qe+D3+Pj4+Pj4+Pj4+Pj49cpJWsb1+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj2xlQkU8T2+Pj4+Pj4+Pj47a5JQpno8Zw9Knvg9/j4+Pj4+Pj4+Pj49+mKOo7n9/j4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj49sZUJFPE9vj4+Pj4+Pj49M5mNnbW9vGcPSp74Pf4+Pj4+Pj4+Pj4+PTEUk7I9fj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+PbGVCRTxPb4+Pj4+Pj49+WPN1W68vjxnD0qe+D3+Pj4+Pj4+Pj4+PfpiDiG6vj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj2xlQkU8T2+Pj4+Pj4+PK8Rj2S6vf48Zw9Knvg9/j4+Pj4+Pj4+Pj0w1VDx/X4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj49sZUJFPE9vj4+Pj4+PXTXjR24Pf4+PGcPSp74Pf4+Pj4+Pj4+Pj344c6fu74+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+PbGVCRTxPb4+Pj4+PjhjTRVwPT4+PjxnD0qe+D3+Pj4+Pj4+Pj49MBTSr32+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj2xlQkU8T2+Pj4+Pj4q0Q8l+r19vb275s9Knre9fb4+Pj4+Pj4+OaKOX7h+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj49sZUJFPE9vj4+Pj4+FQsUK/IysrKysSCNyhot8rS+Pj4+Pj4+PbFUkm18vj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+PbGVCRTxPb4+Pj4+PgoJTROUVFRUVFQPSgkNkxUb/j4+Pj4+Pjvhzl33Pf4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj2xlQkU8T2+Pj4+Pj4KysrLCwsLCwsLCgjIiYrMFH4+Pj4+Pj20UtGrfD4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj49sZUJFPE9vj4+Pj4+KqqqqqqqqqqqqZwMydbm6u4+Pj4+Pj47Ioxc+H3+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+PbGVCRTxPb4+Pj4+Pjz8/Pz8/Pz8/Ptmj0qedzy9Pj4+Pj49MhNQ6/y+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj49fTyw1QkUsDx9PX4+Pj4+Pj4+Pj4+Pj48Zw9Knvg9/j4+Pj49+aMNm3d9/j4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+ODb06xOJE2q09vg+Pj4+Pj4+Pj4+Pj4+PGcPSp74Pf4+Pj4+PXCVjiu8vj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+PiimIxyPSM8cYuYovj4+Pj4+Pj4+Pj4+PjxnD0qe+D3+Pj4+PfnjTdf3/f4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4ZlpQQy0iLUNQWmb4+Pj4+Pj4+Pj4+Pj48Zw9Knvg9/j4+Pj1zF8xmvL4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4"
+          ],
+          "metrics": {
+            "loss_a": 664538,
+            "loss_b": 700248,
+            "gap": -35710,
+            "separation": 95680,
+            "favor_a": 15,
+            "favor_b": 9,
+            "flip_pixels": 4,
+            "pin_pixels": 12,
+            "flip_patch": {
+              "side": 2,
+              "intersection": [
+                10,
+                27,
+                12,
+                29
+              ],
+              "capacity": 44506
+            },
+            "strongest": {
+              "xy": [
+                10,
+                26
+              ],
+              "observed": 181,
+              "replacement": 255,
+              "capacity": 11396
+            }
+          }
+        },
+        "paper": 248,
+        "rounding": "half_even",
+        "preference": -1,
+        "repeat": [
+          1,
+          1
+        ],
+        "limits": [
+          0,
+          255
+        ],
+        "sample_count": 2736,
+        "lower": 3,
+        "upper": 3,
+        "bounds": [
+          12918,
+          17411,
+          16894,
+          16958,
+          14811,
+          18180,
+          13201,
+          22853,
+          20142,
+          17978,
+          19217,
+          12267,
+          19581,
+          17417,
+          18792,
+          12958,
+          22060,
+          19674,
+          8596,
+          17533,
+          19311
+        ],
+        "reversal": {
+          "weights": [
+            "0",
+            "0",
+            "0",
+            "0",
+            "1",
+            "0"
+          ],
+          "changes": [
+            [
+              740,
+              491,
+              255
+            ],
+            [
+              739,
+              492,
+              255
+            ],
+            [
+              741,
+              492,
+              255
+            ]
+          ],
+          "before": "31388",
+          "after": "-2800",
+          "denominator": "1"
+        }
+      }
+    },
+    {
+      "rival": "1.47",
+      "gap": 435599,
+      "lower": 4,
+      "upper": 4,
+      "certificate": {
+        "schema": "inkproof.samples/1",
+        "witness": {
+          "schema": "inkproof.witness/1",
+          "box": [
+            730,
+            465,
+            806,
+            501
+          ],
+          "labels": [
+            ".147",
+            "1.47"
+          ],
+          "source_sha256": "4b26ad553665506cd4f6ec92401215627fd90183171e7b654fa00de05386f869",
+          "planes": [
+            "+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pf4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj49/f3+Pj4+Pj49/f39/f39/f39/f39/f3+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj49vb4+fj4+Pj4+Pj4+Pj4+Pj4+Pj49/j5+Pj4+Pj4+fn5+fn5+fn5+fn5+fn5+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj39Pnv4PP4+Pj4+Pj4+Pj4+Pj4+Pj49/fo2uf4+Pj4+PPc2tra2tra2tra2tra2ef4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj19/DMdlDS+vb4+Pj4+Pj4+Pj4+Pj49/jgZzaN8vX49vnPSzo7Ozs7Ozs7Ozs6OzeL8fX4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pb389qMOhswy/n2+Pj4+Pj4+Pj4+Pj4+PXsgiAZe/H1+Pb5yS8ZGBcXFxcXFxcXFRobjfP1+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pf35p5GIR4dMsz59vj4+Pj4+Pj4+Pj4+PX0rCweGXvx9fj2+covN1xdXl5eXl5eXVMkOM/69vj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pf1uV1AaJM3GTHM+fb4+Pj4+Pj4+Pj4+Pb2z0MbHhh68fX49vnMMIPl7e7u7u7u7uioJH3v9fj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj38JqX0uzhQxoxzPn2+Pj4+Pj4+Pj4+Pj252YuTh4ZevH1+Pb5yzOr9PT29vb29vXlWzLK+fb4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pf09Pn33UEZMcz59vj4+Pj4+Pj4+Pj17pIoi40aGHrx9fj3+dyL2fn3+Pj4+PX2sCV27vX4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj49vX2999BGTHM+fb4+Pj4+Pj4+Pj19rsxXd2PGhh68fX4+Pj38/f4+Pj4+Pj36F0wxvf2+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj49/jfQRkxzPn2+Pj4+Pj4+Pj399lPPcjwjRsZevH1+Pj4+PX3+Pj4+Pj1968kce32+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pf430EZMcz59vj4+Pj4+Pj49et3Kqjz9ZAbGXrx9fj4+Pj4+Pj4+Pj49+hcLMD49fj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj3+N9BGTHM+fb4+Pj4+Pj49fOhKn7s8/OQGxl68fX4+Pj4+Pj4+Pj49favJWrs9vj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj49/jfQRkxzPn2+Pj4+Pj49vbGOlfe9/TzkBsZevH1+Pj4+Pj4+Pj4+PfnXCm4+PX4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pf430EZMcz59vj4+Pj49/fhWjnF9vb085AbGXrx9fj4+Pj4+Pj4+PX2ryVk6vf4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj3+N9BGTHM+fb4+Pj4+PXthSui8vX49fOQGxl68fX4+Pj4+Pj4+Pj351wmsfj1+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj49/jfQRkxzPn2+Pj4+PX1rSt26/T19fPxjxsYee/z9vj4+Pj4+Pj19q4lXOj3+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pf430EZMcz59vj4+Pb20ERU3vb4+fn38JMbGnzt9/n4+Pj4+Pj49+dcI6r29fj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj3+N9BGTHM+fb4+Pj36mkjgbSztrW1s7JtGxpesbTH9fj4+Pj49fauJVbl+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj49/jfQRkxzPn2+Pj3+tU4HSQjIyQjIyMjIBsbHiUgW+v3+Pj4+PfnXSGj9vX4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj39/f4+Pj4+Pj4+Pf430EZMcz59vj49/rUPSIkIyMjIyMjIyAbGx4lIFvr9/j4+PX2rSVQ4fj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pr4+Pj4+Pj4+Pj3+N9BGTHM+fb4+Pj57b21trW1tbW1s7JtGxpesbTH9fj4+Pj35l0gnfP1+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj39ebZ5PT4+Pj4+Pj49/jfQRkxzPn2+Pj4+Pn5+fn5+fn5+ffwkxsafO33+fj4+Pj19qwmSt339/j4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj3+OO8tbvg+ff4+Pj19fT230EZMcv39PX1+Pj49fX19fX19fXz8Y8bGHnv8/b4+Pj49+ddHpbx9fj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj49/jTtbm10ff3+Pj49fHv7NNAGzHA6+/x9Pj4+Pj4+Pj4+Pj49fSSHRt78vX4+Pj49fWvJ0TY9/f4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pf53be3ttv59/j38qh8blxJIRgdRFpqfJ3r+ff4+Pj4+Pj4+PXzjhoZePD1+Pj4+PfkWiGP8PX4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+PPazNjy+Pj49/Ckg4aEh4mKiYWEhYab6/n3+Pj4+Pj4+Pj29saKirn29/j4+Pf54ZKR3fj3+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+fb5+Pj4+Pj49fLy8vLz8/Py8vLy9Pj4+Pj4+Pj4+Pj4+Pf58/P49/j4+Pj49/jz9Pf3+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pf39/j4+Pj4+PX19fX19fX19fX19fX4+Pj4+Pj4+Pj4+Pj49vX19vj4+Pj4+Pj39fX3+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4",
+            "+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pbu1qh0QVfE9vj4+Pj4+Pj4+Pj4+Pj48rlSJSh74Pf4+Pj4IiIiIiIiIiIiIiIiIiMt+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pjo1K15TC9UxPb4+Pj4+Pj4+Pj4+Pj49tx+MSMoe+D3+Pj4+CIlKCgoKCgoKCgoJyQmSfj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4wJxuSzEkU8T2+Pj4+Pj4+Pj4+Pj49+ukRiYjKXvg9/j4+PgnS32CgoKCgoKCgnJBN4z4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+IxwYGE7JFPE9vj4+Pj4+Pj4+Pj4+PPFYjA0Kil74Pf4+Pj4Mofo8fHx8fHx8ey3UV/G+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+PiIiJmYTCRTxPb4+Pj4+Pj4+Pj4+PbehzhRYTcqe+D3+Pj4+EWo8/j4+Pj4+PjmiUKV5/j4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4wcjZu1MkU8T2+Pj4+Pj4+Pj4+Pjwr0g8kYw8Knvg9/j4+Pib2Pb4+Pj4+Pj3yU1cx/T4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+PDx9MZUJFPE9vj4+Pj4+Pj4+PjzxWA1fdSbPSp74Pf4+Pj48/b4+Pj4+Pj47IE9lOv4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+PbGVCRTxPb4+Pj4+Pj4+Pj234g2Wr3snD0qe+D3+Pj4+Pj4+Pj4+Pj49cpJWsb1+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj2xlQkU8T2+Pj4+Pj4+Pj47a5JQpno8Zw9Knvg9/j4+Pj4+Pj4+Pj49+mKOo7n9/j4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj49sZUJFPE9vj4+Pj4+Pj49M5mNnbW9vGcPSp74Pf4+Pj4+Pj4+Pj4+PTEUk7I9fj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+PbGVCRTxPb4+Pj4+Pj49+WPN1W68vjxnD0qe+D3+Pj4+Pj4+Pj4+PfpiDiG6vj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj2xlQkU8T2+Pj4+Pj4+PK8Rj2S6vf48Zw9Knvg9/j4+Pj4+Pj4+Pj0w1VDx/X4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj49sZUJFPE9vj4+Pj4+PXTXjR24Pf4+PGcPSp74Pf4+Pj4+Pj4+Pj344c6fu74+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+PbGVCRTxPb4+Pj4+PjhjTRVwPT4+PjxnD0qe+D3+Pj4+Pj4+Pj49MBTSr32+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj2xlQkU8T2+Pj4+Pj4q0Q8l+r19vb275s9Knre9fb4+Pj4+Pj4+OaKOX7h+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj49sZUJFPE9vj4+Pj4+FQsUK/IysrKysSCNyhot8rS+Pj4+Pj4+PbFUkm18vj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+PbGVCRTxPb4+Pj4+PgoJTROUVFRUVFQPSgkNkxUb/j4+Pj4+Pjvhzl33Pf4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj2xlQkU8T2+Pj4+Pj4KysrLCwsLCwsLCgjIiYrMFH4+Pj4+Pj20UtGrfD4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj49sZUJFPE9vj4+Pj4+KqqqqqqqqqqqqZwMydbm6u4+Pj4+Pj47Ioxc+H3+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj47s7Azu/4+Pj4+Pj4+PbGVCRTxPb4+Pj4+Pjz8/Pz8/Pz8/Ptmj0qedzy9Pj4+Pj49MhNQ6/y+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Lerq6u3+Pj4+Pj49fTyw1QkUsDx9PX4+Pj4+Pj4+Pj4+Pj48Zw9Knvg9/j4+Pj49+aMNm3d9/j4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pirq6urq/j4+Pj4+ODb06xOJE2q09vg+Pj4+Pj4+Pj4+Pj4+PGcPSp74Pf4+Pj4+PXCVjiu8vj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4t6urq7j4+Pj4+PiimIxyPSM8cYuYovj4+Pj4+Pj4+Pj4+PjxnD0qe+D3+Pj4+PfnjTdf3/f4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+O7OwM7v+Pj4+Pj4ZlpQQy0iLUNQWmb4+Pj4+Pj4+Pj4+Pj48Zw9Knvg9/j4+Pj1zF8xmvL4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4",
+            "+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pbu1qh0QVfE9vj4+Pj4+Pj4+Pj4+Pj48rlSJSh74Pf4+Pj4IiIiIiIiIiIiIiIiIiMt+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pjo1K15TC9UxPb4+Pj4+Pj4+Pj4+Pj49tx+MSMoe+D3+Pj4+CIlKCgoKCgoKCgoJyQmSfj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4wJxuSzEkU8T2+Pj4+Pj4+Pj4+Pj49+ukRiYjKXvg9/j4+PgnS32CgoKCgoKCgnJBN4z4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+IxwYGE7JFPE9vj4+Pj4+Pj4+Pj4+PPFYjA0Kil74Pf4+Pj4Mofo8fHx8fHx8ey3UV/G+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+PiIiJmYTCRTxPb4+Pj4+Pj4+Pj4+PbehzhRYTcqe+D3+Pj4+EWo8/j4+Pj4+PjmiUKV5/j4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4wcjZu1MkU8T2+Pj4+Pj4+Pj4+Pjwr0g8kYw8Knvg9/j4+Pib2Pb4+Pj4+Pj3yU1cx/T4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+PDx9MZUJFPE9vj4+Pj4+Pj4+PjzxWA1fdSbPSp74Pf4+Pj48/b4+Pj4+Pj47IE9lOv4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+PbGVCRTxPb4+Pj4+Pj4+Pj234g2Wr3snD0qe+D3+Pj4+Pj4+Pj4+Pj49cpJWsb1+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj2xlQkU8T2+Pj4+Pj4+Pj47a5JQpno8Zw9Knvg9/j4+Pj4+Pj4+Pj49+mKOo7n9/j4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj49sZUJFPE9vj4+Pj4+Pj49M5mNnbW9vGcPSp74Pf4+Pj4+Pj4+Pj4+PTEUk7I9fj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+PbGVCRTxPb4+Pj4+Pj49+WPN1W68vjxnD0qe+D3+Pj4+Pj4+Pj4+PfpiDiG6vj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj2xlQkU8T2+Pj4+Pj4+PK8Rj2S6vf48Zw9Knvg9/j4+Pj4+Pj4+Pj0w1VDx/X4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj49sZUJFPE9vj4+Pj4+PXTXjR24Pf4+PGcPSp74Pf4+Pj4+Pj4+Pj344c6fu74+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+PbGVCRTxPb4+Pj4+PjhjTRVwPT4+PjxnD0qe+D3+Pj4+Pj4+Pj49MBTSr32+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj2xlQkU8T2+Pj4+Pj4q0Q8l+r19vb275s9Knre9fb4+Pj4+Pj4+OaKOX7h+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj49sZUJFPE9vj4+Pj4+FQsUK/IysrKysSCNyhot8rS+Pj4+Pj4+PbFUkm18vj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+PbGVCRTxPb4+Pj4+PgoJTROUVFRUVFQPSgkNkxUb/j4+Pj4+Pjvhzl33Pf4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj2xlQkU8T2+Pj4+Pj4KysrLCwsLCwsLCgjIiYrMFH4+Pj4+Pj20UtGrfD4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj49sZUJFPE9vj4+Pj4+KqqqqqqqqqqqqZwMydbm6u4+Pj4+Pj47Ioxc+H3+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+PbGVCRTxPb4+Pj4+Pjz8/Pz8/Pz8/Ptmj0qedzy9Pj4+Pj49MhNQ6/y+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj49fTyw1QkUsDx9PW7XFy8+Pj4+Pj4+Pj48Zw9Knvg9/j4+Pj49+aMNm3d9/j4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+ODb06xOJE2q09vgLSIiLvj4+Pj4+Pj4+PGcPSp74Pf4+Pj4+PXCVjiu8vj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+PiimIxyPSM8cYuYoi4iIi74+Pj4+Pj4+PjxnD0qe+D3+Pj4+PfnjTdf3/f4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4ZlpQQy0iLUNQWma7W1u8+Pj4+Pj4+Pj48Zw9Knvg9/j4+Pj1zF8xmvL4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4"
+          ],
+          "metrics": {
+            "loss_a": 664538,
+            "loss_b": 1100137,
+            "gap": -435599,
+            "separation": 555097,
+            "favor_a": 30,
+            "favor_b": 10,
+            "flip_pixels": 5,
+            "pin_pixels": 10,
+            "flip_patch": {
+              "side": 3,
+              "intersection": [
+                31,
+                26,
+                34,
+                29
+              ],
+              "capacity": 803932
+            },
+            "strongest": {
+              "xy": [
+                32,
+                28
+              ],
+              "observed": 249,
+              "replacement": 0,
+              "capacity": 106572
+            }
+          }
+        },
+        "paper": 248,
+        "rounding": "half_even",
+        "preference": -1,
+        "repeat": [
+          1,
+          1
+        ],
+        "limits": [
+          0,
+          255
+        ],
+        "sample_count": 2736,
+        "lower": 4,
+        "upper": 4,
+        "bounds": [
+          116739,
+          97419,
+          63359,
+          74437,
+          83944,
+          69261,
+          107607,
+          42246,
+          66647,
+          66677,
+          63566,
+          39675,
+          23975,
+          42183,
+          29631,
+          63700,
+          30210,
+          42290,
+          88246,
+          51758,
+          40039
+        ],
+        "reversal": {
+          "weights": [
+            "0",
+            "0",
+            "1",
+            "0",
+            "0",
+            "0"
+          ],
+          "changes": [
+            [
+              761,
+              492,
+              0
+            ],
+            [
+              762,
+              493,
+              0
+            ],
+            [
+              762,
+              492,
+              0
+            ],
+            [
+              760,
+              492,
+              0
+            ]
+          ],
+          "before": "352571",
+          "after": "-61829",
+          "denominator": "1"
+        }
+      }
+    },
+    {
+      "rival": "14.7",
+      "gap": 494763,
+      "lower": 4,
+      "upper": 4,
+      "certificate": {
+        "schema": "inkproof.samples/1",
+        "witness": {
+          "schema": "inkproof.witness/1",
+          "box": [
+            730,
+            465,
+            806,
+            501
+          ],
+          "labels": [
+            ".147",
+            "14.7"
+          ],
+          "source_sha256": "4b26ad553665506cd4f6ec92401215627fd90183171e7b654fa00de05386f869",
+          "planes": [
+            "+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pf4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj49/f3+Pj4+Pj49/f39/f39/f39/f39/f3+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj49vb4+fj4+Pj4+Pj4+Pj4+Pj4+Pj49/j5+Pj4+Pj4+fn5+fn5+fn5+fn5+fn5+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj39Pnv4PP4+Pj4+Pj4+Pj4+Pj4+Pj49/fo2uf4+Pj4+PPc2tra2tra2tra2tra2ef4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj19/DMdlDS+vb4+Pj4+Pj4+Pj4+Pj49/jgZzaN8vX49vnPSzo7Ozs7Ozs7Ozs6OzeL8fX4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pb389qMOhswy/n2+Pj4+Pj4+Pj4+Pj4+PXsgiAZe/H1+Pb5yS8ZGBcXFxcXFxcXFRobjfP1+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pf35p5GIR4dMsz59vj4+Pj4+Pj4+Pj4+PX0rCweGXvx9fj2+covN1xdXl5eXl5eXVMkOM/69vj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pf1uV1AaJM3GTHM+fb4+Pj4+Pj4+Pj4+Pb2z0MbHhh68fX49vnMMIPl7e7u7u7u7uioJH3v9fj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj38JqX0uzhQxoxzPn2+Pj4+Pj4+Pj4+Pj252YuTh4ZevH1+Pb5yzOr9PT29vb29vXlWzLK+fb4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pf09Pn33UEZMcz59vj4+Pj4+Pj4+Pj17pIoi40aGHrx9fj3+dyL2fn3+Pj4+PX2sCV27vX4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj49vX2999BGTHM+fb4+Pj4+Pj4+Pj19rsxXd2PGhh68fX4+Pj38/f4+Pj4+Pj36F0wxvf2+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj49/jfQRkxzPn2+Pj4+Pj4+Pj399lPPcjwjRsZevH1+Pj4+PX3+Pj4+Pj1968kce32+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pf430EZMcz59vj4+Pj4+Pj49et3Kqjz9ZAbGXrx9fj4+Pj4+Pj4+Pj49+hcLMD49fj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj3+N9BGTHM+fb4+Pj4+Pj49fOhKn7s8/OQGxl68fX4+Pj4+Pj4+Pj49favJWrs9vj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj49/jfQRkxzPn2+Pj4+Pj49vbGOlfe9/TzkBsZevH1+Pj4+Pj4+Pj4+PfnXCm4+PX4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pf430EZMcz59vj4+Pj49/fhWjnF9vb085AbGXrx9fj4+Pj4+Pj4+PX2ryVk6vf4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj3+N9BGTHM+fb4+Pj4+PXthSui8vX49fOQGxl68fX4+Pj4+Pj4+Pj351wmsfj1+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj49/jfQRkxzPn2+Pj4+PX1rSt26/T19fPxjxsYee/z9vj4+Pj4+Pj19q4lXOj3+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pf430EZMcz59vj4+Pb20ERU3vb4+fn38JMbGnzt9/n4+Pj4+Pj49+dcI6r29fj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj3+N9BGTHM+fb4+Pj36mkjgbSztrW1s7JtGxpesbTH9fj4+Pj49fauJVbl+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj49/jfQRkxzPn2+Pj3+tU4HSQjIyQjIyMjIBsbHiUgW+v3+Pj4+PfnXSGj9vX4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj39/f4+Pj4+Pj4+Pf430EZMcz59vj49/rUPSIkIyMjIyMjIyAbGx4lIFvr9/j4+PX2rSVQ4fj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pr4+Pj4+Pj4+Pj3+N9BGTHM+fb4+Pj57b21trW1tbW1s7JtGxpesbTH9fj4+Pj35l0gnfP1+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj39ebZ5PT4+Pj4+Pj49/jfQRkxzPn2+Pj4+Pn5+fn5+fn5+ffwkxsafO33+fj4+Pj19qwmSt339/j4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj3+OO8tbvg+ff4+Pj19fT230EZMcv39PX1+Pj49fX19fX19fXz8Y8bGHnv8/b4+Pj49+ddHpbx9fj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj49/jTtbm10ff3+Pj49fHv7NNAGzHA6+/x9Pj4+Pj4+Pj4+Pj49fSSHRt78vX4+Pj49fWvJ0TY9/f4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pf53be3ttv59/j38qh8blxJIRgdRFpqfJ3r+ff4+Pj4+Pj4+PXzjhoZePD1+Pj4+PfkWiGP8PX4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+PPazNjy+Pj49/Ckg4aEh4mKiYWEhYab6/n3+Pj4+Pj4+Pj29saKirn29/j4+Pf54ZKR3fj3+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+fb5+Pj4+Pj49fLy8vLz8/Py8vLy9Pj4+Pj4+Pj4+Pj4+Pf58/P49/j4+Pj49/jz9Pf3+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pf39/j4+Pj4+PX19fX19fX19fX19fX4+Pj4+Pj4+Pj4+Pj49vX19vj4+Pj4+Pj39fX3+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4",
+            "+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pbu1qh0QVfE9vj4+Pj4+Pj4+Pj4+Pj48rlSJSh74Pf4+Pj4IiIiIiIiIiIiIiIiIiMt+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pjo1K15TC9UxPb4+Pj4+Pj4+Pj4+Pj49tx+MSMoe+D3+Pj4+CIlKCgoKCgoKCgoJyQmSfj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4wJxuSzEkU8T2+Pj4+Pj4+Pj4+Pj49+ukRiYjKXvg9/j4+PgnS32CgoKCgoKCgnJBN4z4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+IxwYGE7JFPE9vj4+Pj4+Pj4+Pj4+PPFYjA0Kil74Pf4+Pj4Mofo8fHx8fHx8ey3UV/G+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+PiIiJmYTCRTxPb4+Pj4+Pj4+Pj4+PbehzhRYTcqe+D3+Pj4+EWo8/j4+Pj4+PjmiUKV5/j4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4wcjZu1MkU8T2+Pj4+Pj4+Pj4+Pjwr0g8kYw8Knvg9/j4+Pib2Pb4+Pj4+Pj3yU1cx/T4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+PDx9MZUJFPE9vj4+Pj4+Pj4+PjzxWA1fdSbPSp74Pf4+Pj48/b4+Pj4+Pj47IE9lOv4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+PbGVCRTxPb4+Pj4+Pj4+Pj234g2Wr3snD0qe+D3+Pj4+Pj4+Pj4+Pj49cpJWsb1+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj2xlQkU8T2+Pj4+Pj4+Pj47a5JQpno8Zw9Knvg9/j4+Pj4+Pj4+Pj49+mKOo7n9/j4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj49sZUJFPE9vj4+Pj4+Pj49M5mNnbW9vGcPSp74Pf4+Pj4+Pj4+Pj4+PTEUk7I9fj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+PbGVCRTxPb4+Pj4+Pj49+WPN1W68vjxnD0qe+D3+Pj4+Pj4+Pj4+PfpiDiG6vj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj2xlQkU8T2+Pj4+Pj4+PK8Rj2S6vf48Zw9Knvg9/j4+Pj4+Pj4+Pj0w1VDx/X4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj49sZUJFPE9vj4+Pj4+PXTXjR24Pf4+PGcPSp74Pf4+Pj4+Pj4+Pj344c6fu74+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+PbGVCRTxPb4+Pj4+PjhjTRVwPT4+PjxnD0qe+D3+Pj4+Pj4+Pj49MBTSr32+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj2xlQkU8T2+Pj4+Pj4q0Q8l+r19vb275s9Knre9fb4+Pj4+Pj4+OaKOX7h+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj49sZUJFPE9vj4+Pj4+FQsUK/IysrKysSCNyhot8rS+Pj4+Pj4+PbFUkm18vj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+PbGVCRTxPb4+Pj4+PgoJTROUVFRUVFQPSgkNkxUb/j4+Pj4+Pjvhzl33Pf4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj2xlQkU8T2+Pj4+Pj4KysrLCwsLCwsLCgjIiYrMFH4+Pj4+Pj20UtGrfD4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj49sZUJFPE9vj4+Pj4+KqqqqqqqqqqqqZwMydbm6u4+Pj4+Pj47Ioxc+H3+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj47s7Azu/4+Pj4+Pj4+PbGVCRTxPb4+Pj4+Pjz8/Pz8/Pz8/Ptmj0qedzy9Pj4+Pj49MhNQ6/y+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Lerq6u3+Pj4+Pj49fTyw1QkUsDx9PX4+Pj4+Pj4+Pj4+Pj48Zw9Knvg9/j4+Pj49+aMNm3d9/j4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pirq6urq/j4+Pj4+ODb06xOJE2q09vg+Pj4+Pj4+Pj4+Pj4+PGcPSp74Pf4+Pj4+PXCVjiu8vj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4t6urq7j4+Pj4+PiimIxyPSM8cYuYovj4+Pj4+Pj4+Pj4+PjxnD0qe+D3+Pj4+PfnjTdf3/f4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+O7OwM7v+Pj4+Pj4ZlpQQy0iLUNQWmb4+Pj4+Pj4+Pj4+Pj48Zw9Knvg9/j4+Pj1zF8xmvL4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4",
+            "+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pbu1qh0QVfE9vj4+Pj4+Pj4+Pj4+Pj48rlSJSh74Pf4+Pj4IiIiIiIiIiIiIiIiIiMt+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pjo1K15TC9UxPb4+Pj4+Pj4+Pj4+Pj49tx+MSMoe+D3+Pj4+CIlKCgoKCgoKCgoJyQmSfj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4wJxuSzEkU8T2+Pj4+Pj4+Pj4+Pj49+ukRiYjKXvg9/j4+PgnS32CgoKCgoKCgnJBN4z4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+IxwYGE7JFPE9vj4+Pj4+Pj4+Pj4+PPFYjA0Kil74Pf4+Pj4Mofo8fHx8fHx8ey3UV/G+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+PiIiJmYTCRTxPb4+Pj4+Pj4+Pj4+PbehzhRYTcqe+D3+Pj4+EWo8/j4+Pj4+PjmiUKV5/j4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4wcjZu1MkU8T2+Pj4+Pj4+Pj4+Pjwr0g8kYw8Knvg9/j4+Pib2Pb4+Pj4+Pj3yU1cx/T4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+PDx9MZUJFPE9vj4+Pj4+Pj4+PjzxWA1fdSbPSp74Pf4+Pj48/b4+Pj4+Pj47IE9lOv4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+PbGVCRTxPb4+Pj4+Pj4+Pj234g2Wr3snD0qe+D3+Pj4+Pj4+Pj4+Pj49cpJWsb1+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj2xlQkU8T2+Pj4+Pj4+Pj47a5JQpno8Zw9Knvg9/j4+Pj4+Pj4+Pj49+mKOo7n9/j4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj49sZUJFPE9vj4+Pj4+Pj49M5mNnbW9vGcPSp74Pf4+Pj4+Pj4+Pj4+PTEUk7I9fj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+PbGVCRTxPb4+Pj4+Pj49+WPN1W68vjxnD0qe+D3+Pj4+Pj4+Pj4+PfpiDiG6vj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj2xlQkU8T2+Pj4+Pj4+PK8Rj2S6vf48Zw9Knvg9/j4+Pj4+Pj4+Pj0w1VDx/X4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj49sZUJFPE9vj4+Pj4+PXTXjR24Pf4+PGcPSp74Pf4+Pj4+Pj4+Pj344c6fu74+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+PbGVCRTxPb4+Pj4+PjhjTRVwPT4+PjxnD0qe+D3+Pj4+Pj4+Pj49MBTSr32+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj2xlQkU8T2+Pj4+Pj4q0Q8l+r19vb275s9Knre9fb4+Pj4+Pj4+OaKOX7h+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj49sZUJFPE9vj4+Pj4+FQsUK/IysrKysSCNyhot8rS+Pj4+Pj4+PbFUkm18vj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+PbGVCRTxPb4+Pj4+PgoJTROUVFRUVFQPSgkNkxUb/j4+Pj4+Pjvhzl33Pf4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj2xlQkU8T2+Pj4+Pj4KysrLCwsLCwsLCgjIiYrMFH4+Pj4+Pj20UtGrfD4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj49sZUJFPE9vj4+Pj4+KqqqqqqqqqqqqZwMydbm6u4+Pj4+Pj47Ioxc+H3+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+PbGVCRTxPb4+Pj4+Pjz8/Pz8/Pz8/Ptmj0qedzy9Pj4+Pj49MhNQ6/y+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj49fTyw1QkUsDx9PX4+Pj4+Pj4+Pj4+Pj48Zw9Knvg97tcXLz49+aMNm3d9/j4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+ODb06xOJE2q09vg+Pj4+Pj4+Pj4+Pj4+PGcPSp74PctIiIu+PXCVjiu8vj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+PiimIxyPSM8cYuYovj4+Pj4+Pj4+Pj4+PjxnD0qe+D3LiIiLvfnjTdf3/f4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4ZlpQQy0iLUNQWmb4+Pj4+Pj4+Pj4+Pj48Zw9Knvg97tbW7z1zF8xmvL4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4"
+          ],
+          "metrics": {
+            "loss_a": 664538,
+            "loss_b": 1159301,
+            "gap": -494763,
+            "separation": 555097,
+            "favor_a": 31,
+            "favor_b": 9,
+            "flip_pixels": 5,
+            "pin_pixels": 10,
+            "flip_patch": {
+              "side": 3,
+              "intersection": [
+                50,
+                27,
+                53,
+                30
+              ],
+              "capacity": 811456
+            },
+            "strongest": {
+              "xy": [
+                51,
+                27
+              ],
+              "observed": 248,
+              "replacement": 0,
+              "capacity": 106144
+            }
+          }
+        },
+        "paper": 248,
+        "rounding": "half_even",
+        "preference": -1,
+        "repeat": [
+          1,
+          1
+        ],
+        "limits": [
+          0,
+          255
+        ],
+        "sample_count": 2736,
+        "lower": 4,
+        "upper": 4,
+        "bounds": [
+          176331,
+          128370,
+          127390,
+          134939,
+          132439,
+          118649,
+          125208,
+          79012,
+          94028,
+          92181,
+          90761,
+          123276,
+          93520,
+          90678,
+          89928,
+          130956,
+          87025,
+          94173,
+          126448,
+          91660,
+          85144
+        ],
+        "reversal": {
+          "weights": [
+            "0",
+            "0",
+            "0",
+            "0",
+            "0",
+            "1"
+          ],
+          "changes": [
+            [
+              781,
+              492,
+              0
+            ],
+            [
+              782,
+              492,
+              0
+            ],
+            [
+              781,
+              493,
+              0
+            ],
+            [
+              782,
+              493,
+              0
+            ]
+          ],
+          "before": "379768",
+          "after": "-13064",
+          "denominator": "1"
+        }
+      }
+    }
+  ],
+  "blocked": [],
+  "paper": 248,
+  "face": "Tinos",
+  "dark": 34,
+  "fold": 3,
+  "nominal_margin": 35710,
+  "minimum_changes": {
+    "lower": 3,
+    "upper": 3
+  },
+  "reason": "Lowest squared error against every supplied rival, even after one sample edit",
+  "source": {
+    "type": "image",
+    "sha256": "6bc77da472d46d0d7c3eba250fcb27cdf2b9627046be1d8d1d28a7fe0736d1f5",
+    "dpi": 180,
+    "page_sha256": "dd08a617a2b85ee46232e3f7123527a01efc8f12c7eefe676c6ead61c4555947"
+  },
+  "context": [],
+  "adapt": true
+}

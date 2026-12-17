@@ -1,0 +1,647 @@
+{
+  "schema": "inkproof.rank/1",
+  "status": "abstain",
+  "decision": null,
+  "page": 1,
+  "box": [
+    1364,
+    994,
+    1414,
+    1020
+  ],
+  "choices": [
+    ".197",
+    "19.7",
+    "197",
+    "·197"
+  ],
+  "repeat": [
+    2,
+    2
+  ],
+  "source_crop_sha256": "352bd1e03b43e751d9e8801fb289b8119b2b142090b752bf5754da5f32e99d73",
+  "ranking": [
+    {
+      "text": "197",
+      "loss": 287770,
+      "losses": {
+        "nominal": 287770,
+        "shift(0.5,0)": 276205,
+        "shift(-0.5,0)": 325957,
+        "shift(0,0.5)": 263468,
+        "shift(0,-0.5)": 315866,
+        "blur(0.65)": 250800
+      },
+      "operations": [
+        {
+          "slot": 0,
+          "glyph": "",
+          "method": "blank"
+        },
+        {
+          "slot": 1,
+          "glyph": "1",
+          "method": "Tinos-Bold",
+          "opacity": 1.0,
+          "box": [
+            1376,
+            998,
+            1384,
+            1012
+          ]
+        },
+        {
+          "slot": 2,
+          "glyph": "9",
+          "method": "SourceSerif4",
+          "opacity": 1.0,
+          "box": [
+            1388,
+            998,
+            1400,
+            1018
+          ]
+        },
+        {
+          "slot": 3,
+          "glyph": "7",
+          "method": "Tinos-Bold",
+          "opacity": 1.0,
+          "box": [
+            1402,
+            998,
+            1412,
+            1018
+          ]
+        }
+      ]
+    },
+    {
+      "text": ".197",
+      "loss": 317308,
+      "losses": {
+        "nominal": 317308,
+        "shift(0.5,0)": 301617,
+        "shift(-0.5,0)": 351709,
+        "shift(0,0.5)": 287408,
+        "shift(0,-0.5)": 340460,
+        "blur(0.65)": 269818
+      },
+      "operations": [
+        {
+          "slot": 0,
+          "glyph": ".",
+          "method": "Tinos",
+          "opacity": 1.0,
+          "box": [
+            1366,
+            1015,
+            1370,
+            1018
+          ]
+        },
+        {
+          "slot": 1,
+          "glyph": "1",
+          "method": "Tinos-Bold",
+          "opacity": 1.0,
+          "box": [
+            1376,
+            998,
+            1384,
+            1012
+          ]
+        },
+        {
+          "slot": 2,
+          "glyph": "9",
+          "method": "SourceSerif4",
+          "opacity": 1.0,
+          "box": [
+            1388,
+            998,
+            1400,
+            1018
+          ]
+        },
+        {
+          "slot": 3,
+          "glyph": "7",
+          "method": "Tinos-Bold",
+          "opacity": 1.0,
+          "box": [
+            1402,
+            998,
+            1412,
+            1018
+          ]
+        }
+      ]
+    },
+    {
+      "text": "·197",
+      "loss": 325879,
+      "losses": {
+        "nominal": 325879,
+        "shift(0.5,0)": 310103,
+        "shift(-0.5,0)": 359439,
+        "shift(0,0.5)": 295626,
+        "shift(0,-0.5)": 347078,
+        "blur(0.65)": 276346
+      },
+      "operations": [
+        {
+          "slot": 0,
+          "glyph": "·",
+          "method": "Tinos",
+          "opacity": 1.0,
+          "box": [
+            1366,
+            1008,
+            1370,
+            1011
+          ]
+        },
+        {
+          "slot": 1,
+          "glyph": "1",
+          "method": "Tinos-Bold",
+          "opacity": 1.0,
+          "box": [
+            1376,
+            998,
+            1384,
+            1012
+          ]
+        },
+        {
+          "slot": 2,
+          "glyph": "9",
+          "method": "SourceSerif4",
+          "opacity": 1.0,
+          "box": [
+            1388,
+            998,
+            1400,
+            1018
+          ]
+        },
+        {
+          "slot": 3,
+          "glyph": "7",
+          "method": "Tinos-Bold",
+          "opacity": 1.0,
+          "box": [
+            1402,
+            998,
+            1412,
+            1018
+          ]
+        }
+      ]
+    },
+    {
+      "text": "19.7",
+      "loss": 606297,
+      "losses": {
+        "nominal": 606297,
+        "shift(0.5,0)": 589243,
+        "shift(-0.5,0)": 597933,
+        "shift(0,0.5)": 590017,
+        "shift(0,-0.5)": 593783,
+        "blur(0.65)": 540714
+      },
+      "operations": [
+        {
+          "slot": 0,
+          "glyph": "1",
+          "method": "Tinos",
+          "opacity": 1.0,
+          "box": [
+            1366,
+            996,
+            1370,
+            1000
+          ]
+        },
+        {
+          "slot": 1,
+          "glyph": "9",
+          "method": "Tinos-Bold",
+          "opacity": 1.0,
+          "box": [
+            1376,
+            998,
+            1384,
+            1012
+          ]
+        },
+        {
+          "slot": 2,
+          "glyph": ".",
+          "method": "Tinos",
+          "opacity": 1.0,
+          "box": [
+            1388,
+            1015,
+            1400,
+            1018
+          ]
+        },
+        {
+          "slot": 3,
+          "glyph": "7",
+          "method": "Tinos-Bold",
+          "opacity": 1.0,
+          "box": [
+            1402,
+            998,
+            1412,
+            1018
+          ]
+        }
+      ]
+    }
+  ],
+  "comparisons": [
+    {
+      "rival": ".197",
+      "gap": 29538,
+      "lower": 1,
+      "upper": 1,
+      "certificate": {
+        "schema": "inkproof.samples/1",
+        "witness": {
+          "schema": "inkproof.witness/1",
+          "box": [
+            1364,
+            994,
+            1414,
+            1020
+          ],
+          "labels": [
+            "197",
+            ".197"
+          ],
+          "source_sha256": "352bd1e03b43e751d9e8801fb289b8119b2b142090b752bf5754da5f32e99d73",
+          "planes": [
+            "1dXHx8rK1dXU1NXV1dXW1tfX19fW1tXV1dXY2NjY19fX19jY2dnS0tHR1NTS0tTU1dXV1cfHysrV1dTU1dXV1dbW19fX19bW1dXV1djY2NjX19fX2NjZ2dLS0dHU1NLS1NTV1cfHmpqWlsHB0dHW1tXV1tbW1tXV1NTT09PT0tLX19jY0dHU1NbWy8vIyNXV09PT09LSx8eampaWwcHR0dbW1dXW1tbW1dXU1NPT09PS0tfX2NjR0dTU1tbLy8jI1dXT09PT0tLR0aCgkJC+vtPTz8/Cwre3sLC5ucbG1dXX18DAr6+1tcrK1NTY2LCwr6/BwcLCyMjNzdHRoKCQkL6+09PPz8LCt7ewsLm5xsbV1dfXwMCvr7W1ysrU1NjYsLCvr8HBwsLIyM3N2NjExMPD1NTU1NDQw8Ofn4GBpqbNzdfXy8uamqurtrakpL+/0dG0tJWVlpaCgqmpzMzY2MTEw8PU1NTU0NDDw5+fgYGmps3N19fLy5qaq6u2tqSkv7/R0bS0lZWWloKCqanMzNbW0tLW1tra1dXb29fXsrKOjr292dnY2LS0pqbS0tLSpqaxscrKs7OsrLKylpaxsdDQ1tbS0tbW2trV1dvb19eyso6Ovb3Z2djYtLSmptLS0tKmprGxysqzs6yssrKWlrGx0NDS0tTU1dXX19jY19fOzq2tjo7ExNXV09Ojo6Cgzs7X16urqqrExLm5yMjPz62tv7/V1dLS1NTV1dfX2NjX187Ora2OjsTE1dXT06OjoKDOztfXq6uqqsTEubnIyM/Pra2/v9XV1NTW1tjY2NjZ2djY1dW0tKCgycnS0s7OoKCbm8/P2Nixsampzc3JydLSv7+np8fH2dnU1NbW2NjY2NnZ2NjV1bS0oKDJydLSzs6goJubz8/Y2LGxqanNzcnJ0tK/v6enx8fZ2dbW19fX19nZ2dnR0crKmpqHh7a20tLZ2by8oaG7u7m5m5u6utHR19fU1KmpoKDNzdra1tbX19fX2dnZ2dHRysqamoeHtrbS0tnZvLyhobu7ubmbm7q60dHX19TUqamgoM3N2trX19nZ2dna2tXVzc2srJKSjo6srMTE09POzrm5trarq4yMvr7V1draycmamqysz8/X19fX2dnZ2dra1dXNzayskpKOjqysxMTT087Oubm2tqurjIy+vtXV2trJyZqarKzPz9fX2NjZ2dnZ2NjX19DQ0dHOzs3N0NDV1dfX2dnX187OpKSjo8zM19fW1ry8lZW7u8/P1NTY2NnZ2dnY2NfX0NDR0c7Ozc3Q0NXV19fZ2dfXzs6kpKOjzMzX19bWvLyVlbu7z8/U1NfX19fX19fX1tbU1NXV1dXV1dbW19fX19TUubmfn5SUwsLW1tHR0NCZmZaWyMjT09TU19fX19fX19fW1tTU1dXV1dXV1tbX19fX1NS5uZ+flJTCwtbW0dHQ0JmZlpbIyNPT1NTX19bW1dXV1dbW2dnZ2dra2trb29ra0tLIyLu7s7PHx9LS19fT08fHqamzs9DQ1NTX19fX1tbV1dXV1tbZ2dnZ2tra2tvb2trS0sjIu7uzs8fH0tLX19PTx8epqbOz0NDU1NfX19fW1tXV1dXV1dfX2dna2tvb2dnX19XV09PX19ra3NzY2NTU09PU1MzMzs7V1djY2trX19bW1dXV1dXV19fZ2dra29vZ2dfX1dXT09fX2trc3NjY1NTT09TUzMzOztXV2Nja2g==",
+            "2dnZ2dnZ2dnZ2dnZ2dnZ2dnZ2dnZ2dnZ2dnZ2dnZ2dnZ2dnZ2dnZ2dnZ2dnZ2dnZ2dnZ2dnZ2dnZ2dnZ2dnZ2dnZ2dnZ2dnZ2dnZ2dnZ2dnZ2dnZ2dnZ2dnZ2dnZ2dnZ2dnZ2dnZ2dnZ2dnZ2dnZ2dnZ2dnZ2dnZ2dnZ2dnZ2dnZ2dnZ2dnZ2dnZ2dnZ2dnZ2dnZ2dnZ2dnZ2dnZ2dnZ2dnZ2dnZ2dnZ2dnZ2dnZ2dnZ2dnZ2dnZ2dnZ2dnZ2dnZ2dnZ2dnZ2dnZ2dnZ2dnZ2dnZ2dnGuaebmazK2NnZ2dm7tKafn6GgnqCouMHZ2ZWVlZaWlpWVlpbZ2dnZ2dnZ2dnZ2dnZ2bOpnpiZrMrY2dnZ2bSto6GlqaijoKSyutnZlpeXmJiYl5eWl9nZ2dnZ2dnZ2dnZ2dnZqKadl5isytjZ2dnZp6OgprK6uK+joKet2dmYmp6goZ+cmpmZ2dnZ2dnZ2dnZ2dnZ2dm8uKaYmKzK2NnZ2dmdnaKuwcrIvKmfn6LZ2Z2iqa6uqqSenJ3Z2dnZ2dnZ2dnZ2dnZ2dLHq5iYrMrY2dnZ2ZmapbbL09HGsKGbnNnZpay2vL21qqGgotnZ2dnZ2dnZ2dnZ2dnZ18qsmJisytjZ2dnZl5qou8/W1cy2pJqY2dmzu8XLyb2tpKar2dnZ2dnZ2dnZ2dnZ2dnYyqyYmKzK2NnZ2dmXmae7z9bWz7qmmZfZ2cHGztLMvKymrLTZ2dnZ2dnZ2dnZ2dnZ2djKrJiYrMrY2dnZ2ZiZpLXK09TOuqeZl9nZztDU08q3qKezvdnZ2dnZ2dnZ2dnZ2dnZ2MqsmJisytjZ2dnZm5ugrL7Iy8a0pJmX2dnV1tbRw7ClqrrG2dnZ2dnZ2dnZ2dnZ2dnYyqyYmKzK2NnZ2dmin56ksLm8t6ugmJfZ2djY1s28qqSuwMzZ2dnZ2dnZ2dnZ2dnZ2dfKrJiYrMrX2dnZ2bKso6GkqKqooZuZmdnZ2djTxrSlprXH0tnZ2dnZ2dnZ2dnZ2dnZ0sWqmJiqxdLZ2dnZwbywqqeoqKagm5qc2dnZ18/AraOpuszV2dnZ2dnZ2dnZ2dnZ2dm8s6KXl6KzvNnZ2dnPzMO9ubezraOdn6LZ2djUybinoq7B0NfZ2dnZ2dnZ2dnZ2dnZ2aWhmpaWmqGl2dnZ2dfV0c7Lx76xo5+mrNnZ19HDsKOktMfT2NnZ2dnZ2dnZ2dnZ2dnZ2dnZ2dnZ2dnZ2dnZ2djX1dHLvK6io6+32dnVzbyqoai6y9bZ2dnZ2dnZ2dnZ2dnZ2dnZ2dnZ2dnZ2dnZ2dnY2NbTysCwpqSsvcbZ2dDFs6ShrcHQ19nZ2dnZ2dnZ2dnZ2dnZ2dnZ2dnZ2dnZ2dnZ2dbUz8i9sqilrLjJ0NnZyr6toaKzxtPY2dnZ2dnZ2dnZ2dnZ2dnZ2dnZ2dnZ2dnZ2dnZzsrAt62op626xtLW2dnCt6afprnL1tnZ2dnZ2dnZ2dnZ2dnZ2dnZ2dnZ2dnZ2dnZ2dnEvbCppaevusjR19jZ2buwop6pvs/X2dnZ2dnZ2dnZ2dnZ2dnZ2dnZ2dnZ2dnZ2dnZ2b62qKOjqbbCz9XY2dnZuK2gnqvB0NjZ2dnZ2dnZ2dnZ2dnZ2dnZ2dnZ2dnZ2dnZ2dnZ2dnZ2dnZ2dnZ2dnZ2dnZ2dnZ2dnZ2dnZ2dnZ2dnZ2dnZ2dnZ2dnZ2dnZ2dnZ2dnZ2dnZ2dnZ2dnZ2dnZ2dnZ2dnZ2dnZ2dnZ2dnZ2Q==",
+            "2dnZ2dnZ2dnZ2dnZ2dnZ2dnZ2dnZ2dnZ2dnZ2dnZ2dnZ2dnZ2dnZ2dnZ2dnZ2dnZ2dnZ2dnZ2dnZ2dnZ2dnZ2dnZ2dnZ2dnZ2dnZ2dnZ2dnZ2dnZ2dnZ2dnZ2dnZ2dnZ2dnZ2dnZ2dnZ2dnZ2dnZ2dnZ2dnZ2dnZ2dnZ2dnZ2dnZ2dnZ2dnZ2dnZ2dnZ2dnZ2dnZ2dnZ2dnZ2dnZ2dnZ2dnZ2dnZ2dnZ2dnZ2dnZ2dnZ2dnZ2dnZ2dnZ2dnZ2dnZ2dnZ2dnZ2dnZ2dnZ2dnZ2dnZ2dnGuaebmazK2NnZ2dm7tKafn6GgnqCouMHZ2ZWVlZaWlpWVlpbZ2dnZ2dnZ2dnZ2dnZ2bOpnpiZrMrY2dnZ2bSto6GlqaijoKSyutnZlpeXmJiYl5eWl9nZ2dnZ2dnZ2dnZ2dnZqKadl5isytjZ2dnZp6OgprK6uK+joKet2dmYmp6goZ+cmpmZ2dnZ2dnZ2dnZ2dnZ2dm8uKaYmKzK2NnZ2dmdnaKuwcrIvKmfn6LZ2Z2iqa6uqqSenJ3Z2dnZ2dnZ2dnZ2dnZ2dLHq5iYrMrY2dnZ2ZmapbbL09HGsKGbnNnZpay2vL21qqGgotnZ2dnZ2dnZ2dnZ2dnZ18qsmJisytjZ2dnZl5qou8/W1cy2pJqY2dmzu8XLyb2tpKar2dnZ2dnZ2dnZ2dnZ2dnYyqyYmKzK2NnZ2dmXmae7z9bWz7qmmZfZ2cHGztLMvKymrLTZ2dnZ2dnZ2dnZ2dnZ2djKrJiYrMrY2dnZ2ZiZpLXK09TOuqeZl9nZztDU08q3qKezvdnZ2dnZ2dnZ2dnZ2dnZ2MqsmJisytjZ2dnZm5ugrL7Iy8a0pJmX2dnV1tbRw7ClqrrG2dnZ2dnZ2dnZ2dnZ2dnYyqyYmKzK2NnZ2dmin56ksLm8t6ugmJfZ2djY1s28qqSuwMzZ2dnZ2dnZ2dnZ2dnZ2dfKrJiYrMrX2dnZ2bKso6GkqKqooZuZmdnZ2djTxrSlprXH0tnZ2dnZ2dnZ2dnZ2dnZ0sWqmJiqxdLZ2dnZwbywqqeoqKagm5qc2dnZ18/AraOpuszV2dnZ2dnZ2dnZ2dnZ2dm8s6KXl6KzvNnZ2dnPzMO9ubezraOdn6LZ2djUybinoq7B0NfZ2dnZ2dnZ2dnZ2dnZ2aWhmpaWmqGl2dnZ2dfV0c7Lx76xo5+mrNnZ19HDsKOktMfT2NnZ2dnZ2dnZ2dnZ2dnZ2dnZ2dnZ2dnZ2dnZ2djX1dHLvK6io6+32dnVzbyqoai6y9bZ2dnZ2dnZ2dnZ2dnZ2dnZ2dnZ2dnZ2dnZ2dnY2NbTysCwpqSsvcbZ2dDFs6ShrcHQ19nZ2dnZ2dnZ2dnZ2dnZ2dnZ2dnZ2dnZ2dnZ2dbUz8i9sqilrLjJ0NnZyr6toaKzxtPY2dnZ2dm8o6O82dnZ2dnZ2dnZ2dnZ2dnZ2dnZzsrAt62op626xtLW2dnCt6afprnL1tnZ2dnZ2ZaVlZbZ2dnZ2dnZ2dnZ2dnZ2dnZ2dnEvbCppaevusjR19jZ2buwop6pvs/X2dnZ2dnZvKOjvNnZ2dnZ2dnZ2dnZ2dnZ2dnZ2b62qKOjqbbCz9XY2dnZuK2gnqvB0NjZ2dnZ2dnZ2dnZ2dnZ2dnZ2dnZ2dnZ2dnZ2dnZ2dnZ2dnZ2dnZ2dnZ2dnZ2dnZ2dnZ2dnZ2dnZ2dnZ2dnZ2dnZ2dnZ2dnZ2dnZ2dnZ2dnZ2dnZ2dnZ2dnZ2dnZ2dnZ2dnZ2dnZ2dnZ2Q=="
+          ],
+          "metrics": {
+            "loss_a": 287770,
+            "loss_b": 317308,
+            "gap": -29538,
+            "separation": 33254,
+            "favor_a": 12,
+            "favor_b": 0,
+            "flip_pixels": 2,
+            "pin_pixels": 10,
+            "flip_patch": {
+              "side": 2,
+              "intersection": [
+                3,
+                21,
+                5,
+                23
+              ],
+              "capacity": 104512
+            },
+            "strongest": {
+              "xy": [
+                3,
+                22
+              ],
+              "observed": 214,
+              "replacement": 0,
+              "capacity": 29104
+            }
+          }
+        },
+        "paper": 217,
+        "rounding": "half_even",
+        "preference": -1,
+        "repeat": [
+          2,
+          2
+        ],
+        "limits": [
+          0,
+          255
+        ],
+        "sample_count": 325,
+        "lower": 1,
+        "upper": 1,
+        "bounds": [
+          29538,
+          25618,
+          25788,
+          24040,
+          24367,
+          23070,
+          25412,
+          21196,
+          21023,
+          21350,
+          20739,
+          25752,
+          21193,
+          21520,
+          20909,
+          23940,
+          17869,
+          19610,
+          24594,
+          19937,
+          19018
+        ],
+        "reversal": {
+          "weights": [
+            "1",
+            "0",
+            "0",
+            "0",
+            "0",
+            "0"
+          ],
+          "changes": [
+            [
+              683,
+              508,
+              0
+            ]
+          ],
+          "before": "29538",
+          "after": "-63766",
+          "denominator": "1"
+        }
+      }
+    },
+    {
+      "rival": "·197",
+      "gap": 38109,
+      "lower": 1,
+      "upper": 1,
+      "certificate": {
+        "schema": "inkproof.samples/1",
+        "witness": {
+          "schema": "inkproof.witness/1",
+          "box": [
+            1364,
+            994,
+            1414,
+            1020
+          ],
+          "labels": [
+            "197",
+            "·197"
+          ],
+          "source_sha256": "352bd1e03b43e751d9e8801fb289b8119b2b142090b752bf5754da5f32e99d73",
+          "planes": [
+            "1dXHx8rK1dXU1NXV1dXW1tfX19fW1tXV1dXY2NjY19fX19jY2dnS0tHR1NTS0tTU1dXV1cfHysrV1dTU1dXV1dbW19fX19bW1dXV1djY2NjX19fX2NjZ2dLS0dHU1NLS1NTV1cfHmpqWlsHB0dHW1tXV1tbW1tXV1NTT09PT0tLX19jY0dHU1NbWy8vIyNXV09PT09LSx8eampaWwcHR0dbW1dXW1tbW1dXU1NPT09PS0tfX2NjR0dTU1tbLy8jI1dXT09PT0tLR0aCgkJC+vtPTz8/Cwre3sLC5ucbG1dXX18DAr6+1tcrK1NTY2LCwr6/BwcLCyMjNzdHRoKCQkL6+09PPz8LCt7ewsLm5xsbV1dfXwMCvr7W1ysrU1NjYsLCvr8HBwsLIyM3N2NjExMPD1NTU1NDQw8Ofn4GBpqbNzdfXy8uamqurtrakpL+/0dG0tJWVlpaCgqmpzMzY2MTEw8PU1NTU0NDDw5+fgYGmps3N19fLy5qaq6u2tqSkv7/R0bS0lZWWloKCqanMzNbW0tLW1tra1dXb29fXsrKOjr292dnY2LS0pqbS0tLSpqaxscrKs7OsrLKylpaxsdDQ1tbS0tbW2trV1dvb19eyso6Ovb3Z2djYtLSmptLS0tKmprGxysqzs6yssrKWlrGx0NDS0tTU1dXX19jY19fOzq2tjo7ExNXV09Ojo6Cgzs7X16urqqrExLm5yMjPz62tv7/V1dLS1NTV1dfX2NjX187Ora2OjsTE1dXT06OjoKDOztfXq6uqqsTEubnIyM/Pra2/v9XV1NTW1tjY2NjZ2djY1dW0tKCgycnS0s7OoKCbm8/P2Nixsampzc3JydLSv7+np8fH2dnU1NbW2NjY2NnZ2NjV1bS0oKDJydLSzs6goJubz8/Y2LGxqanNzcnJ0tK/v6enx8fZ2dbW19fX19nZ2dnR0crKmpqHh7a20tLZ2by8oaG7u7m5m5u6utHR19fU1KmpoKDNzdra1tbX19fX2dnZ2dHRysqamoeHtrbS0tnZvLyhobu7ubmbm7q60dHX19TUqamgoM3N2trX19nZ2dna2tXVzc2srJKSjo6srMTE09POzrm5trarq4yMvr7V1draycmamqysz8/X19fX2dnZ2dra1dXNzayskpKOjqysxMTT087Oubm2tqurjIy+vtXV2trJyZqarKzPz9fX2NjZ2dnZ2NjX19DQ0dHOzs3N0NDV1dfX2dnX187OpKSjo8zM19fW1ry8lZW7u8/P1NTY2NnZ2dnY2NfX0NDR0c7Ozc3Q0NXV19fZ2dfXzs6kpKOjzMzX19bWvLyVlbu7z8/U1NfX19fX19fX1tbU1NXV1dXV1dbW19fX19TUubmfn5SUwsLW1tHR0NCZmZaWyMjT09TU19fX19fX19fW1tTU1dXV1dXV1tbX19fX1NS5uZ+flJTCwtbW0dHQ0JmZlpbIyNPT1NTX19bW1dXV1dbW2dnZ2dra2trb29ra0tLIyLu7s7PHx9LS19fT08fHqamzs9DQ1NTX19fX1tbV1dXV1tbZ2dnZ2tra2tvb2trS0sjIu7uzs8fH0tLX19PTx8epqbOz0NDU1NfX19fW1tXV1dXV1dfX2dna2tvb2dnX19XV09PX19ra3NzY2NTU09PU1MzMzs7V1djY2trX19bW1dXV1dXV19fZ2dra29vZ2dfX1dXT09fX2trc3NjY1NTT09TUzMzOztXV2Nja2g==",
+            "2dnZ2dnZ2dnZ2dnZ2dnZ2dnZ2dnZ2dnZ2dnZ2dnZ2dnZ2dnZ2dnZ2dnZ2dnZ2dnZ2dnZ2dnZ2dnZ2dnZ2dnZ2dnZ2dnZ2dnZ2dnZ2dnZ2dnZ2dnZ2dnZ2dnZ2dnZ2dnZ2dnZ2dnZ2dnZ2dnZ2dnZ2dnZ2dnZ2dnZ2dnZ2dnZ2dnZ2dnZ2dnZ2dnZ2dnZ2dnZ2dnZ2dnZ2dnZ2dnZ2dnZ2dnZ2dnZ2dnZ2dnZ2dnZ2dnZ2dnZ2dnZ2dnZ2dnZ2dnZ2dnZ2dnZ2dnZ2dnZ2dnZ2dnZ2dnGuaebmazK2NnZ2dm7tKafn6GgnqCouMHZ2ZWVlZaWlpWVlpbZ2dnZ2dnZ2dnZ2dnZ2bOpnpiZrMrY2dnZ2bSto6GlqaijoKSyutnZlpeXmJiYl5eWl9nZ2dnZ2dnZ2dnZ2dnZqKadl5isytjZ2dnZp6OgprK6uK+joKet2dmYmp6goZ+cmpmZ2dnZ2dnZ2dnZ2dnZ2dm8uKaYmKzK2NnZ2dmdnaKuwcrIvKmfn6LZ2Z2iqa6uqqSenJ3Z2dnZ2dnZ2dnZ2dnZ2dLHq5iYrMrY2dnZ2ZmapbbL09HGsKGbnNnZpay2vL21qqGgotnZ2dnZ2dnZ2dnZ2dnZ18qsmJisytjZ2dnZl5qou8/W1cy2pJqY2dmzu8XLyb2tpKar2dnZ2dnZ2dnZ2dnZ2dnYyqyYmKzK2NnZ2dmXmae7z9bWz7qmmZfZ2cHGztLMvKymrLTZ2dnZ2dnZ2dnZ2dnZ2djKrJiYrMrY2dnZ2ZiZpLXK09TOuqeZl9nZztDU08q3qKezvdnZ2dnZ2dnZ2dnZ2dnZ2MqsmJisytjZ2dnZm5ugrL7Iy8a0pJmX2dnV1tbRw7ClqrrG2dnZ2dnZ2dnZ2dnZ2dnYyqyYmKzK2NnZ2dmin56ksLm8t6ugmJfZ2djY1s28qqSuwMzZ2dnZ2dnZ2dnZ2dnZ2dfKrJiYrMrX2dnZ2bKso6GkqKqooZuZmdnZ2djTxrSlprXH0tnZ2dnZ2dnZ2dnZ2dnZ0sWqmJiqxdLZ2dnZwbywqqeoqKagm5qc2dnZ18/AraOpuszV2dnZ2dnZ2dnZ2dnZ2dm8s6KXl6KzvNnZ2dnPzMO9ubezraOdn6LZ2djUybinoq7B0NfZ2dnZ2dnZ2dnZ2dnZ2aWhmpaWmqGl2dnZ2dfV0c7Lx76xo5+mrNnZ19HDsKOktMfT2NnZ2dnZ2dnZ2dnZ2dnZ2dnZ2dnZ2dnZ2dnZ2djX1dHLvK6io6+32dnVzbyqoai6y9bZ2dnZ2dnZ2dnZ2dnZ2dnZ2dnZ2dnZ2dnZ2dnY2NbTysCwpqSsvcbZ2dDFs6ShrcHQ19nZ2dnZ2dnZ2dnZ2dnZ2dnZ2dnZ2dnZ2dnZ2dbUz8i9sqilrLjJ0NnZyr6toaKzxtPY2dnZ2dnZ2dnZ2dnZ2dnZ2dnZ2dnZ2dnZ2dnZzsrAt62op626xtLW2dnCt6afprnL1tnZ2dnZ2dnZ2dnZ2dnZ2dnZ2dnZ2dnZ2dnZ2dnEvbCppaevusjR19jZ2buwop6pvs/X2dnZ2dnZ2dnZ2dnZ2dnZ2dnZ2dnZ2dnZ2dnZ2b62qKOjqbbCz9XY2dnZuK2gnqvB0NjZ2dnZ2dnZ2dnZ2dnZ2dnZ2dnZ2dnZ2dnZ2dnZ2dnZ2dnZ2dnZ2dnZ2dnZ2dnZ2dnZ2dnZ2dnZ2dnZ2dnZ2dnZ2dnZ2dnZ2dnZ2dnZ2dnZ2dnZ2dnZ2dnZ2dnZ2dnZ2dnZ2dnZ2dnZ2Q==",
+            "2dnZ2dnZ2dnZ2dnZ2dnZ2dnZ2dnZ2dnZ2dnZ2dnZ2dnZ2dnZ2dnZ2dnZ2dnZ2dnZ2dnZ2dnZ2dnZ2dnZ2dnZ2dnZ2dnZ2dnZ2dnZ2dnZ2dnZ2dnZ2dnZ2dnZ2dnZ2dnZ2dnZ2dnZ2dnZ2dnZ2dnZ2dnZ2dnZ2dnZ2dnZ2dnZ2dnZ2dnZ2dnZ2dnZ2dnZ2dnZ2dnZ2dnZ2dnZ2dnZ2dnZ2dnZ2dnZ2dnZ2dnZ2dnZ2dnZ2dnZ2dnZ2dnZ2dnZ2dnZ2dnZ2dnZ2dnZ2dnZ2dnZ2dnZ2dnGuaebmazK2NnZ2dm7tKafn6GgnqCouMHZ2ZWVlZaWlpWVlpbZ2dnZ2dnZ2dnZ2dnZ2bOpnpiZrMrY2dnZ2bSto6GlqaijoKSyutnZlpeXmJiYl5eWl9nZ2dnZ2dnZ2dnZ2dnZqKadl5isytjZ2dnZp6OgprK6uK+joKet2dmYmp6goZ+cmpmZ2dnZ2dnZ2dnZ2dnZ2dm8uKaYmKzK2NnZ2dmdnaKuwcrIvKmfn6LZ2Z2iqa6uqqSenJ3Z2dnZ2dnZ2dnZ2dnZ2dLHq5iYrMrY2dnZ2ZmapbbL09HGsKGbnNnZpay2vL21qqGgotnZ2dnZ2dnZ2dnZ2dnZ18qsmJisytjZ2dnZl5qou8/W1cy2pJqY2dmzu8XLyb2tpKar2dnZ2dnZ2dnZ2dnZ2dnYyqyYmKzK2NnZ2dmXmae7z9bWz7qmmZfZ2cHGztLMvKymrLTZ2dnZ2dnZ2dnZ2dnZ2djKrJiYrMrY2dnZ2ZiZpLXK09TOuqeZl9nZztDU08q3qKezvdnZ2dnZ2dnZ2dnZ2dnZ2MqsmJisytjZ2dnZm5ugrL7Iy8a0pJmX2dnV1tbRw7ClqrrG2dnZ2dnZ2dnZ2dnZ2dnYyqyYmKzK2NnZ2dmin56ksLm8t6ugmJfZ2djY1s28qqSuwMzZ2dnZtZmZttnZ2dnZ2dfKrJiYrMrX2dnZ2bKso6GkqKqooZuZmdnZ2djTxrSlprXH0tnZ2dmVlZWV2dnZ2dnZ0sWqmJiqxdLZ2dnZwbywqqeoqKagm5qc2dnZ18/AraOpuszV2dnZ2bWZmbXZ2dnZ2dm8s6KXl6KzvNnZ2dnPzMO9ubezraOdn6LZ2djUybinoq7B0NfZ2dnZ2dnZ2dnZ2dnZ2aWhmpaWmqGl2dnZ2dfV0c7Lx76xo5+mrNnZ19HDsKOktMfT2NnZ2dnZ2dnZ2dnZ2dnZ2dnZ2dnZ2dnZ2dnZ2djX1dHLvK6io6+32dnVzbyqoai6y9bZ2dnZ2dnZ2dnZ2dnZ2dnZ2dnZ2dnZ2dnZ2dnY2NbTysCwpqSsvcbZ2dDFs6ShrcHQ19nZ2dnZ2dnZ2dnZ2dnZ2dnZ2dnZ2dnZ2dnZ2dbUz8i9sqilrLjJ0NnZyr6toaKzxtPY2dnZ2dnZ2dnZ2dnZ2dnZ2dnZ2dnZ2dnZ2dnZzsrAt62op626xtLW2dnCt6afprnL1tnZ2dnZ2dnZ2dnZ2dnZ2dnZ2dnZ2dnZ2dnZ2dnEvbCppaevusjR19jZ2buwop6pvs/X2dnZ2dnZ2dnZ2dnZ2dnZ2dnZ2dnZ2dnZ2dnZ2b62qKOjqbbCz9XY2dnZuK2gnqvB0NjZ2dnZ2dnZ2dnZ2dnZ2dnZ2dnZ2dnZ2dnZ2dnZ2dnZ2dnZ2dnZ2dnZ2dnZ2dnZ2dnZ2dnZ2dnZ2dnZ2dnZ2dnZ2dnZ2dnZ2dnZ2dnZ2dnZ2dnZ2dnZ2dnZ2dnZ2dnZ2dnZ2dnZ2dnZ2Q=="
+          ],
+          "metrics": {
+            "loss_a": 287770,
+            "loss_b": 325879,
+            "gap": -38109,
+            "separation": 39993,
+            "favor_a": 12,
+            "favor_b": 0,
+            "flip_pixels": 2,
+            "pin_pixels": 10,
+            "flip_patch": {
+              "side": 2,
+              "intersection": [
+                3,
+                15,
+                5,
+                17
+              ],
+              "capacity": 114032
+            },
+            "strongest": {
+              "xy": [
+                2,
+                15
+              ],
+              "observed": 215,
+              "replacement": 0,
+              "capacity": 29240
+            }
+          }
+        },
+        "paper": 217,
+        "rounding": "half_even",
+        "preference": -1,
+        "repeat": [
+          2,
+          2
+        ],
+        "limits": [
+          0,
+          255
+        ],
+        "sample_count": 325,
+        "lower": 1,
+        "upper": 1,
+        "bounds": [
+          38109,
+          33825,
+          33585,
+          31901,
+          31462,
+          30334,
+          33898,
+          28293,
+          28589,
+          28150,
+          27835,
+          33482,
+          28415,
+          27908,
+          27617,
+          32158,
+          24382,
+          26707,
+          31212,
+          26223,
+          25546
+        ],
+        "reversal": {
+          "weights": [
+            "1",
+            "0",
+            "0",
+            "0",
+            "0",
+            "0"
+          ],
+          "changes": [
+            [
+              683,
+              504,
+              0
+            ]
+          ],
+          "before": "38109",
+          "after": "-63371",
+          "denominator": "1"
+        }
+      }
+    },
+    {
+      "rival": "19.7",
+      "gap": 318527,
+      "lower": 4,
+      "upper": 4,
+      "certificate": {
+        "schema": "inkproof.samples/1",
+        "witness": {
+          "schema": "inkproof.witness/1",
+          "box": [
+            1364,
+            994,
+            1414,
+            1020
+          ],
+          "labels": [
+            "197",
+            "19.7"
+          ],
+          "source_sha256": "352bd1e03b43e751d9e8801fb289b8119b2b142090b752bf5754da5f32e99d73",
+          "planes": [
+            "1dXHx8rK1dXU1NXV1dXW1tfX19fW1tXV1dXY2NjY19fX19jY2dnS0tHR1NTS0tTU1dXV1cfHysrV1dTU1dXV1dbW19fX19bW1dXV1djY2NjX19fX2NjZ2dLS0dHU1NLS1NTV1cfHmpqWlsHB0dHW1tXV1tbW1tXV1NTT09PT0tLX19jY0dHU1NbWy8vIyNXV09PT09LSx8eampaWwcHR0dbW1dXW1tbW1dXU1NPT09PS0tfX2NjR0dTU1tbLy8jI1dXT09PT0tLR0aCgkJC+vtPTz8/Cwre3sLC5ucbG1dXX18DAr6+1tcrK1NTY2LCwr6/BwcLCyMjNzdHRoKCQkL6+09PPz8LCt7ewsLm5xsbV1dfXwMCvr7W1ysrU1NjYsLCvr8HBwsLIyM3N2NjExMPD1NTU1NDQw8Ofn4GBpqbNzdfXy8uamqurtrakpL+/0dG0tJWVlpaCgqmpzMzY2MTEw8PU1NTU0NDDw5+fgYGmps3N19fLy5qaq6u2tqSkv7/R0bS0lZWWloKCqanMzNbW0tLW1tra1dXb29fXsrKOjr292dnY2LS0pqbS0tLSpqaxscrKs7OsrLKylpaxsdDQ1tbS0tbW2trV1dvb19eyso6Ovb3Z2djYtLSmptLS0tKmprGxysqzs6yssrKWlrGx0NDS0tTU1dXX19jY19fOzq2tjo7ExNXV09Ojo6Cgzs7X16urqqrExLm5yMjPz62tv7/V1dLS1NTV1dfX2NjX187Ora2OjsTE1dXT06OjoKDOztfXq6uqqsTEubnIyM/Pra2/v9XV1NTW1tjY2NjZ2djY1dW0tKCgycnS0s7OoKCbm8/P2Nixsampzc3JydLSv7+np8fH2dnU1NbW2NjY2NnZ2NjV1bS0oKDJydLSzs6goJubz8/Y2LGxqanNzcnJ0tK/v6enx8fZ2dbW19fX19nZ2dnR0crKmpqHh7a20tLZ2by8oaG7u7m5m5u6utHR19fU1KmpoKDNzdra1tbX19fX2dnZ2dHRysqamoeHtrbS0tnZvLyhobu7ubmbm7q60dHX19TUqamgoM3N2trX19nZ2dna2tXVzc2srJKSjo6srMTE09POzrm5trarq4yMvr7V1draycmamqysz8/X19fX2dnZ2dra1dXNzayskpKOjqysxMTT087Oubm2tqurjIy+vtXV2trJyZqarKzPz9fX2NjZ2dnZ2NjX19DQ0dHOzs3N0NDV1dfX2dnX187OpKSjo8zM19fW1ry8lZW7u8/P1NTY2NnZ2dnY2NfX0NDR0c7Ozc3Q0NXV19fZ2dfXzs6kpKOjzMzX19bWvLyVlbu7z8/U1NfX19fX19fX1tbU1NXV1dXV1dbW19fX19TUubmfn5SUwsLW1tHR0NCZmZaWyMjT09TU19fX19fX19fW1tTU1dXV1dXV1tbX19fX1NS5uZ+flJTCwtbW0dHQ0JmZlpbIyNPT1NTX19bW1dXV1dbW2dnZ2dra2trb29ra0tLIyLu7s7PHx9LS19fT08fHqamzs9DQ1NTX19fX1tbV1dXV1tbZ2dnZ2tra2tvb2trS0sjIu7uzs8fH0tLX19PTx8epqbOz0NDU1NfX19fW1tXV1dXV1dfX2dna2tvb2dnX19XV09PX19ra3NzY2NTU09PU1MzMzs7V1djY2trX19bW1dXV1dXV19fZ2dra29vZ2dfX1dXT09fX2trc3NjY1NTT09TUzMzOztXV2Nja2g==",
+            "2dnZ2dnZ2dnZ2dnZ2dnZ2dnZ2dnZ2dnZ2dnZ2dnZ2dnZ2dnZ2dnZ2dnZ2dnZ2dnZ2dnZ2dnZ2dnZ2dnZ2dnZ2dnZ2dnZ2dnZ2dnZ2dnZ2dnZ2dnZ2dnZ2dnZ2dnZ2dnZ2dnZ2dnZ2dnZ2dnZ2dnZ2dnZ2dnZ2dnZ2dnZ2dnZ2dnZ2dnZ2dnZ2dnZ2dnZ2dnZ2dnZ2dnZ2dnZ2dnZ2dnZ2dnZ2dnZ2dnZ2dnZ2dnZ2dnZ2dnZ2dnZ2dnZ2dnZ2dnZ2dnZ2dnZ2dnZ2dnZ2dnZ2dnZ2dnGuaebmazK2NnZ2dm7tKafn6GgnqCouMHZ2ZWVlZaWlpWVlpbZ2dnZ2dnZ2dnZ2dnZ2bOpnpiZrMrY2dnZ2bSto6GlqaijoKSyutnZlpeXmJiYl5eWl9nZ2dnZ2dnZ2dnZ2dnZqKadl5isytjZ2dnZp6OgprK6uK+joKet2dmYmp6goZ+cmpmZ2dnZ2dnZ2dnZ2dnZ2dm8uKaYmKzK2NnZ2dmdnaKuwcrIvKmfn6LZ2Z2iqa6uqqSenJ3Z2dnZ2dnZ2dnZ2dnZ2dLHq5iYrMrY2dnZ2ZmapbbL09HGsKGbnNnZpay2vL21qqGgotnZ2dnZ2dnZ2dnZ2dnZ18qsmJisytjZ2dnZl5qou8/W1cy2pJqY2dmzu8XLyb2tpKar2dnZ2dnZ2dnZ2dnZ2dnYyqyYmKzK2NnZ2dmXmae7z9bWz7qmmZfZ2cHGztLMvKymrLTZ2dnZ2dnZ2dnZ2dnZ2djKrJiYrMrY2dnZ2ZiZpLXK09TOuqeZl9nZztDU08q3qKezvdnZ2dnZ2dnZ2dnZ2dnZ2MqsmJisytjZ2dnZm5ugrL7Iy8a0pJmX2dnV1tbRw7ClqrrG2dnZ2dnZ2dnZ2dnZ2dnYyqyYmKzK2NnZ2dmin56ksLm8t6ugmJfZ2djY1s28qqSuwMzZ2dnZ2dnZ2dnZ2dnZ2dfKrJiYrMrX2dnZ2bKso6GkqKqooZuZmdnZ2djTxrSlprXH0tnZ2dnZ2dnZ2dnZ2dnZ0sWqmJiqxdLZ2dnZwbywqqeoqKagm5qc2dnZ18/AraOpuszV2dnZ2dnZ2dnZ2dnZ2dm8s6KXl6KzvNnZ2dnPzMO9ubezraOdn6LZ2djUybinoq7B0NfZ2dnZ2dnZ2dnZ2dnZ2aWhmpaWmqGl2dnZ2dfV0c7Lx76xo5+mrNnZ19HDsKOktMfT2NnZ2dnZ2dnZ2dnZ2dnZ2dnZ2dnZ2dnZ2dnZ2djX1dHLvK6io6+32dnVzbyqoai6y9bZ2dnZ2dnZ2dnZ2dnZ2dnZ2dnZ2dnZ2dnZ2dnY2NbTysCwpqSsvcbZ2dDFs6ShrcHQ19nZ2dnZ2dnZ2dnZ2dnZ2dnZ2dnZ2dnZ2dnZ2dbUz8i9sqilrLjJ0NnZyr6toaKzxtPY2dnZ2dnZ2dnZ2dnZ2dnZ2dnZ2dnZ2dnZ2dnZzsrAt62op626xtLW2dnCt6afprnL1tnZ2dnZ2dnZ2dnZ2dnZ2dnZ2dnZ2dnZ2dnZ2dnEvbCppaevusjR19jZ2buwop6pvs/X2dnZ2dnZ2dnZ2dnZ2dnZ2dnZ2dnZ2dnZ2dnZ2b62qKOjqbbCz9XY2dnZuK2gnqvB0NjZ2dnZ2dnZ2dnZ2dnZ2dnZ2dnZ2dnZ2dnZ2dnZ2dnZ2dnZ2dnZ2dnZ2dnZ2dnZ2dnZ2dnZ2dnZ2dnZ2dnZ2dnZ2dnZ2dnZ2dnZ2dnZ2dnZ2dnZ2dnZ2dnZ2dnZ2dnZ2dnZ2dnZ2dnZ2Q==",
+            "2dnZ2dnZ2dnZ2dnZ2dnZ2dnZ2dnZ2dnZ2dnZ2dnZ2dnZ2dnZ2dnZ2dnZ2dnZ2dnZ2dnZ2dnZ2dnZ2dnZ2dnZ2dnZ2dnZ2dnZ2dnZ2dnZ2dnZ2dnZ2dnZ2dnZ2dnZ2dnZ2dnZ2dnZzLO52dnZ2dnZ2dnZ2dnZ2dnZ2dnZ2dnZ2dnZ2dnZ2dnZ2dnZ2dnZ2dnZ2dnZ2dnZ2dnZurnZ2dnZ2dnZ2dnZ2dnZ2dnZ2dnZ2dnZ2dnZ2dnZ2dnZ2dnZ2dnZ2dnZ2dnZ2dnZ2dm6udnZ2dnZ2dmtpJycnJ6otNnZ2dnZ2dnZ2dnZ2dnZ2dnZ2ZWVlZaWlpWVlpbZ2dnZzbKxzdnZ2dnZ2aSfnqOjn6Or2dnZ2dnZ2dnZ2dnZ2dnZ2dnZlpeXmJiYl5eWl9nZ2dnZ2dnZ2dnZ2dnZmpqir6+inJ7Z2dnZ2dnZ2dnZ2dnZ2dnZ2dmYmp6goZ+cmpmZ2dnZ2dnZ2dnZ2dnZ2dmWmaa5uaaZmNnZ2dnZ2dnZ2dnZ2dnZ2dnZ2Z2iqa6uqqSenJ3Z2dnZ2dnZ2dnZ2dnZ2ZaZp7y9qZmW2dnZ2dnZ2dnZ2dnZ2dnZ2dnZpay2vL21qqGgotnZ2dnZ2dnZ2dnZ2dnZl5mktrmomZXZ2dnZ2dnZ2dnZ2dnZ2dnZ2dmzu8XLyb2tpKar2dnZ2dnZ2dnZ2dnZ2dmfnKCrraKYldnZ2dnZ2dnZ2dnZ2dnZ2dnZ2cHGztLMvKymrLTZ2dnZ2dnZ2dnZ2dnZ2a+ppaemnpeV2dnZ2dnZ2dnZ2dnZ2dnZ2dnZztDU08q3qKezvdnZ2dnZ2dnZ2dnZ2dnZwLu2s6ufl5XZ2dnZ2dnZ2dnZ2dnZ2dnZ2dnV1tbRw7ClqrrG2dnZ2dnZ2dnZ2dnZ2dnAw8fFtqOYl9nZ2dnZ2dnZ2dnZ2dnZ2dnZ2djY1s28qqSuwMzZ2dnZ2dnZ2dnZ2dnZ2bK7yMq3opqb2dnZ2dnZ2dnZ2dnZ2dnZ2dnZ2djTxrSlprXH0tnZ2dnZ2dnZ2dnZ2dnZo628vq6fn6XZ2dnZ2dnZ2dnZ2dnZ2dnZ2dnZ18/AraOpuszV2dnZ2dnZ2dnZ2dnZ2dmeoqqro6CqtdnZ2dnZ2dnZ2dnZ2dnZ2dnZ2djUybinoq7B0NfZ2dnZ2dnZ2dnZ2dnZ2Z2dn5+dorLB2dnZ2dnZ2dnZ2dnZ2dnZ2dnZ19HDsKOktMfT2NnZ2dnZ2dnZ2dnZ2dnZ2dnZ2dnZ2dnZ2dnZ2dnZ2dnZ2dnZ2dnZ2dnVzbyqoai6y9bZ2dnZ2dnZ2dnZ2dnZ2dnZ2dnZ2dnZ2dnZ2dnZ2dnZ2dnZ2dnZ2dnZ2dDFs6ShrcHQ19nZ2dnZ2dnZ2dnZ2dnZ2dnZ2dnZ2dnZ2dnZ2dnZ2dnZ2dnZ2dnZ2dnZyr6toaKzxtPY2dnZ2dnZ2dnZ2dnZ2dnZ2dnZ2dnZ2dnZ2dnZ0r6mmJWVlZWZp77S2dnCt6afprnL1tnZ2dnZ2dnZ2dnZ2dnZ2dnZ2dnZ2dnZ2dnZ2dmVlZWVlZWVlZWVlZXZ2buwop6pvs/X2dnZ2dnZ2dnZ2dnZ2dnZ2dnZ2dnZ2dnZ2dnZ2dK+ppiVlZWVmKa+0tnZuK2gnqvB0NjZ2dnZ2dnZ2dnZ2dnZ2dnZ2dnZ2dnZ2dnZ2dnZ2dnZ2dnZ2dnZ2dnZ2dnZ2dnZ2dnZ2dnZ2dnZ2dnZ2dnZ2dnZ2dnZ2dnZ2dnZ2dnZ2dnZ2dnZ2dnZ2dnZ2dnZ2dnZ2dnZ2dnZ2dnZ2Q=="
+          ],
+          "metrics": {
+            "loss_a": 287770,
+            "loss_b": 606297,
+            "gap": -318527,
+            "separation": 573497,
+            "favor_a": 258,
+            "favor_b": 98,
+            "flip_pixels": 13,
+            "pin_pixels": 224,
+            "flip_patch": {
+              "side": 6,
+              "intersection": [
+                30,
+                18,
+                36,
+                24
+              ],
+              "capacity": 378156
+            },
+            "strongest": {
+              "xy": [
+                35,
+                22
+              ],
+              "observed": 215,
+              "replacement": 0,
+              "capacity": 28810
+            }
+          }
+        },
+        "paper": 217,
+        "rounding": "half_even",
+        "preference": -1,
+        "repeat": [
+          2,
+          2
+        ],
+        "limits": [
+          0,
+          255
+        ],
+        "sample_count": 325,
+        "lower": 4,
+        "upper": 4,
+        "bounds": [
+          38571,
+          66526,
+          45682,
+          42201,
+          14446,
+          48312,
+          77678,
+          78882,
+          71842,
+          49181,
+          76296,
+          40986,
+          50117,
+          28152,
+          53364,
+          54191,
+          20675,
+          57010,
+          401,
+          29164,
+          60718
+        ],
+        "reversal": {
+          "weights": [
+            "1",
+            "0",
+            "0",
+            "0",
+            "0",
+            "0"
+          ],
+          "changes": [
+            [
+              688,
+              501,
+              0
+            ],
+            [
+              691,
+              503,
+              0
+            ],
+            [
+              691,
+              502,
+              0
+            ],
+            [
+              698,
+              508,
+              0
+            ]
+          ],
+          "before": "318527",
+          "after": "-50889",
+          "denominator": "1"
+        }
+      }
+    }
+  ],
+  "blocked": [
+    "alignment",
+    "unstable"
+  ],
+  "paper": 217,
+  "face": "Tinos",
+  "dark": 149,
+  "fold": 2,
+  "nominal_margin": 29538,
+  "minimum_changes": {
+    "lower": 1,
+    "upper": 1
+  },
+  "reason": "At least one required alignment or stability condition failed",
+  "source": {
+    "type": "image",
+    "sha256": "517e4ccda5531f0ef43f3cad55248a0ab146841fb06e73bd0497f25f64d4ba0c",
+    "dpi": 180,
+    "page_sha256": "7d443f83594ff302a399909f14b8344b6bd48554379d6599ef19c52a022df305"
+  },
+  "context": [],
+  "adapt": true
+}

@@ -177,11 +177,31 @@ def parser():
         default=(0, 255),
         help="Allow replacement luminances only in this range",
     )
-    for command in (pair, box, transfer, forecast, opening, mark, samples):
+    rank = commands.add_parser(
+        "rank", help="Rank two to twelve user-supplied numeric readings and test each rival."
+    )
+    rank.add_argument("source", type=Path)
+    rank.add_argument("readings", nargs="+", metavar="TEXT")
+    rank.add_argument("--box", type=int, nargs=4, required=True, metavar=("X", "Y", "R", "B"))
+    rank.add_argument("--page", type=int, default=1)
+    rank.add_argument("--dpi", type=int, default=180)
+    rank.add_argument(
+        "--context",
+        type=int,
+        nargs=4,
+        action="append",
+        default=[],
+        metavar=("X", "Y", "R", "B"),
+        help="Repeat for other unlabeled numbers on this page",
+    )
+    rank.add_argument(
+        "--compact", action="store_true", help="Omit local proofs and rendering steps"
+    )
+    for command in (pair, box, transfer, forecast, opening, mark, samples, rank):
         command.add_argument(
             "-o", "--output", type=Path, help="Write JSON here. Default is stdout."
         )
-    show = commands.add_parser("demo", help="Rerun one of the captured two-engine examples.")
+    show = commands.add_parser("demo", help="Rerun a captured example.")
     show.add_argument("--case", choices=("relay", "aberdeen", "wells", "birr"), default="relay")
     show.add_argument(
         "-o", "--output", type=Path, action="append", help="Default is inkproof-demo.html"
@@ -288,6 +308,20 @@ def main(argv=None):
                 dpi=args.dpi,
             )
             _json_result(record, args.output, args.source, args.boxes)
+        elif args.command == "rank":
+            from .ranking import rank_numeric
+
+            result = rank_numeric(
+                args.source,
+                args.box,
+                args.readings,
+                page=args.page,
+                dpi=args.dpi,
+                context_boxes=args.context,
+                detail=not args.compact,
+            )
+            _json_result(result, args.output, args.source)
+            return 2 if result["decision"] is None else 0
         elif args.command == "duel":
             result = duel(
                 args.source,

@@ -491,6 +491,9 @@ function renderEvidence(){
   }else if(f.text!==undefined){body+=fact('Extracted',literal(f)||'∅');}
   if(birr&&target)body+='<button id="birrStudy" class="comparelink">Change a single sample '+icon('right')+'</button>';
   if(wells&&(target||anError))body+='<button id="wellStudy" class="comparelink">'+(target?'Vary the point contrast':'Trace the open strokes')+icon('right')+'</button>';
+  if((live&&['number','point'].includes(f.kind)&&f.box[2]-f.box[0]<=512)||(target&&example?.ranking)){
+    body+='<button id="rankReadings" class="comparelink">'+(live?'Rank alternative readings':'Compare the font fit')+icon('right')+'</button>';
+  }
   if(wells&&f.page===2)body+='<p class="small">Controlled trial. The submitted text can differ from both original readings.</p>';
   if(e.forecast)body+='<button id="forecastLink" class="comparelink">Cover this cell and predict the mark '+icon('right')+'</button>';
   if(f.kind==='point')body+='<p class="small">Only the separator is compared. Unchanged digits are shown for context.</p>';
@@ -510,7 +513,7 @@ function renderEvidence(){
   if(cmp?.witness){
     const stat=cmp.witness.metrics;
     const verdict=stat.gap>0?'Alternative':stat.gap<0?'Extracted':'Tie';
-    body+=`<section><h3>Pixel comparison</h3>${fact('Closer fit',verdict)}${fact('Stable under shifts and blur',cmp.stable?'Yes':'No')}${fact('Pixel changes to tie or reverse',stat.flip_pixels)}
+    body+=`<section><h3>Pixel comparison</h3>${fact('Closer fit',verdict)}${fact('Stable under shifts and blur',cmp.stable?'Yes':'No')}${fact('Pixels to tie or reverse · nominal',stat.flip_pixels)}${birr&&target&&example.samples?fact("Samples · any tested blend",example.samples.grid.lower):''}
       <button class="comparelink" id="sensitivity">Test the pixel evidence ${icon('right')}</button>
       <button class="comparelink" id="proofCrop">How much can we hide? ${icon('right')}</button></section>`;
   }
@@ -581,7 +584,7 @@ function record(action){
   say(action==='edit'?'Correction saved':action==='keep'?'Kept the original entry':action==='undo'?'Undone':'Redone');
 }
 function modal(title,body,wide=false){
-  $('modal').classList.remove('challenge','forecast','wells','sampling');
+  $('modal').classList.remove('challenge','forecast','wells','sampling','tournament');
   $('modalTitle').textContent=title;
   $('modalContent').innerHTML=body;
   $('modal').classList.toggle('wide',wide);
@@ -986,6 +989,12 @@ $('evidence').onclick=e=>{
   if(e.target.closest('#twins'))twins();
   if(e.target.closest('#otherTest')){
     try{presentChallenge({item:focus,modal,esc,fact,icon,download});}catch(error){fail(error);}
+  }
+  if(e.target.closest('#rankReadings')){
+    try{
+      const loaded=report.example?.target===focus.ids[0]?report.example.ranking:null;
+      compareReadings({f:focus,page,loaded,live,dialog:modal,esc,icon,download,rgb:rgbCanvas,overlay});
+    }catch(err){fail(err);}
   }
   if(e.target.closest('#birrStudy'))birrChallenge(2);
   if(e.target.closest('#wellStudy'))wellChallenge(focus.page===1?1:3);

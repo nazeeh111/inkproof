@@ -1,0 +1,54 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://nazeeh111.github.io/inkproof/api/rank-request.schema.json",
+  "title": "Rank numeric readings on one source field",
+  "type": "object",
+  "required": [
+    "box",
+    "source",
+    "readings"
+  ],
+  "properties": {
+    "source": {
+      "$ref": "types.schema.json#/$defs/base64",
+      "description": "Base64 of the original image or PDF bytes.",
+      "maxLength": 50331648
+    },
+    "box": {
+      "$ref": "types.schema.json#/$defs/box"
+    },
+    "readings": {
+      "type": "array",
+      "items": {
+        "type": "string",
+        "minLength": 1,
+        "maxLength": 32,
+        "pattern": "^(?=.*[0-9])[0-9.,·+− \\-]+$"
+      },
+      "minItems": 2,
+      "maxItems": 12,
+      "uniqueItems": true
+    },
+    "page": {
+      "$ref": "types.schema.json#/$defs/positive"
+    },
+    "dpi": {
+      "$ref": "types.schema.json#/$defs/dpi"
+    },
+    "context_boxes": {
+      "type": "array",
+      "items": {
+        "$ref": "types.schema.json#/$defs/box"
+      },
+      "minItems": 0,
+      "maxItems": 400
+    },
+    "detail": {
+      "type": "boolean"
+    },
+    "adapt": {
+      "type": "boolean"
+    }
+  },
+  "additionalProperties": false
+}

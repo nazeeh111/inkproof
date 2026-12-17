@@ -500,3 +500,25 @@ body:has(#modal.challenge[open])>:is(header,#body){visibility:hidden}
   .birr .wellPresets button{font-size:12px;padding:0 5px}
   .birr .caseCaption{font-size:11px;gap:6px}
 }
+
+/* Closed numeric reading set. */
+#modal.tournament{width:min(860px,96vw);max-height:94dvh}
+#chooseSet label{font-size:13px}
+#chooseSet textarea{font:15px/1.35 var(--mono)}
+#rankMessage{margin:8px 0 16px}
+#rankResult{font-size:22px;letter-spacing:-.3px;margin:6px 0 6px}
+#rankResult b{font-weight:500;font-family:var(--mono);color:var(--accent)}
+.rankGrid{margin:18px auto;display:grid;grid-template-columns:minmax(280px,1.1fr) minmax(0,1fr);gap:20px;align-items:start}
+#rankSet .rankRow{display:grid;grid-template-columns:1fr auto minmax(25%,min-content);gap:12px;width:100%;min-width:0;min-height:43px;text-align:right;padding:8px 10px;font:14px var(--mono);align-items:center;border-bottom:1px solid var(--line)}
+#rankSet .rankRow:first-child{font:12px "IBM Plex Sans",sans-serif;color:var(--muted);min-height:30px}
+#rankSet .rankRow span:first-child{text-align:left;white-space:pre-wrap;overflow-wrap:anywhere;min-width:0}
+#rankSet .rankRow[aria-pressed=true]{color:#104e94;background:#eaf2fc;outline:1px solid #175cae}
+#rankPicture{display:flex;flex-direction:column;gap:12px;background:var(--soft);color:var(--muted);text-align:center;border-radius:6px;padding:12px;font-size:12px;overflow-wrap:anywhere}
+#modalContent #rankPicture canvas{width:100%;height:98px;object-fit:contain;margin:0 auto 4px;image-rendering:pixelated;background:white}
+.rankFoot{display:flex;flex-wrap:wrap;gap:10px;padding-top:12px;margin-top:16px;border-top:1px solid var(--line)}
+@media(max-width:700px){
+  .rankGrid{grid-template-columns:1fr;gap:14px}
+  #rankSet .rankRow{font-size:12px;padding-inline:5px;gap:6px}
+  #modalContent #rankPicture canvas{height:72px}
+  #chooseSet .line{flex-wrap:wrap;gap:8px}
+}

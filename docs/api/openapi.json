@@ -82,6 +82,93 @@
         }
       }
     },
+    "/api/rank": {
+      "post": {
+        "operationId": "rankReadings",
+        "summary": "Compare two to twelve alternative numeric readings",
+        "description": "A closed set. Every candidate can be wrong. Supply an image or PDF and one numeric rectangle. Include other unlabeled rectangles for typography estimation. Default detail includes local certificates.",
+        "parameters": [
+          {
+            "name": "X-InkProof",
+            "in": "header",
+            "required": true,
+            "schema": {
+              "type": "string",
+              "const": "1"
+            },
+            "example": "1"
+          }
+        ],
+        "requestBody": {
+          "required": true,
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "./rank-request.schema.json"
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "Closed reading comparison, which can abstain.",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "./rank.schema.json"
+                }
+              }
+            }
+          },
+          "400": {
+            "description": "Malformed JSON, invalid base64 or a rejected input or option.",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/Error"
+                }
+              }
+            }
+          },
+          "403": {
+            "$ref": "#/components/responses/Forbidden"
+          },
+          "404": {
+            "$ref": "#/components/responses/UnknownRoute"
+          },
+          "413": {
+            "description": "Content-Length is missing, nonpositive or above 48 MiB.",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/Error"
+                }
+              }
+            }
+          },
+          "415": {
+            "description": "Expected application/json.",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/Error"
+                }
+              }
+            }
+          },
+          "422": {
+            "description": "The server encountered another failure reading or processing the document.",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/Error"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
     "/api/verify": {
       "post": {
         "operationId": "verifyDocument",
