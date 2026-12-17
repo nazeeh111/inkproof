@@ -1,0 +1,55 @@
+[build-system]
+requires = ["setuptools>=77"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "inkproof"
+version = "0.1.0"
+description = "Audit extracted text against the pixels of the original page"
+readme = "README.md"
+license = "Apache-2.0"
+license-files = ["LICENSE"]
+requires-python = ">=3.10"
+authors = [{name = "InkProof contributors"}]
+dependencies = [
+    "numpy>=1.26,<3",
+    "Pillow>=10.3,<14",
+    "scipy>=1.12,<2",
+    "opencv-python-headless>=4.10,<6",
+    "pypdfium2>=4.30,<6",
+]
+classifiers = [
+    "Development Status :: 3 - Alpha",
+    "Topic :: Scientific/Engineering :: Image Recognition",
+    "Programming Language :: Python :: 3",
+]
+keywords = ["ocr", "verification", "document-analysis", "pdf", "transcription"]
+
+[project.urls]
+Source = "https://github.com/nazeeh111/inkproof"
+Issues = "https://github.com/nazeeh111/inkproof/issues"
+
+[project.optional-dependencies]
+dev = ["pytest>=8", "reportlab>=4", "ruff>=0.11", "jsonschema>=4.21"]
+
+[project.scripts]
+inkproof = "inkproof.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+namespaces = false
+
+[tool.setuptools.package-data]
+inkproof = ["assets/*", "web/*", "demo/*", "py.typed"]
+
+[tool.ruff]
+line-length = 100
+target-version = "py310"
+
+[tool.ruff.lint]
+select = ["E4", "E7", "E9", "F", "I", "B", "UP"]
+
+[tool.pytest.ini_options]
+pythonpath = ["src", "."]
+testpaths = ["tests"]
+addopts = "-ra"
