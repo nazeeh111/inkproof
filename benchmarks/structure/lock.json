@@ -1,0 +1,12 @@
+{
+  "files": {
+    "PLAN.md": "95066f7d53f6e4159163db18a14510d6a283f6c85c6f642e0b0e25311be64a4b",
+    "__init__.py": "01dc44d92cdfc4080a7abcb65cce0f1d29df614367d28b5359b8e0bbf8dc26df",
+    "cases.py": "e761eb5a4f7d511ae5ef8bc48bd6f50962f72d9e72c3e49fec49e3c621baf535",
+    "eligibility.json": "a188ad715cb6589ac94bdadd7bf6eb241ec13727d10a72c9123602c219dda94e",
+    "observations.py": "c787f95b31e67d0b0185e0fb1574375567899b0533539ac56679bb32aa34df9c",
+    "run.py": "90cfc48afa4bb38824126b89d97688deed1374c41eb3196240365bf0eefaeed6",
+    "sources.json": "bbda5befef0577fdc3a28a2452cc3e346ba02053bb7be94c164a49c4091491a9"
+  },
+  "layout_sha256": "98d045235932d2d88c1bb022e755982d00adecfde076abd35fb72b83da37aa02"
+}

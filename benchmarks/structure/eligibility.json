@@ -1,0 +1,1176 @@
+{
+  "counts": {
+    "cells": 10371,
+    "eligible": 1198,
+    "eligible_excerpts": 19,
+    "eligible_regions": 37,
+    "eligible_tables": 37,
+    "excerpts": 40,
+    "invalid_region_cells": 249,
+    "invalid_regions": 2,
+    "matching_numeric": 6010,
+    "missing_numeric_neighbor": 2867,
+    "numeric": 7248,
+    "outside_numeric_grammar": 2696,
+    "pdf_text_mismatch": 1450,
+    "regions": 82,
+    "repeated_text": 67,
+    "short_center": 1666,
+    "spanning": 178,
+    "tables": 80
+  },
+  "regions": {
+    "us-001/1/1": {
+      "cells": 278,
+      "claims_sha256": "565f88959262311f444e055db1fa70480594539cb103e803377a7217e65f39df",
+      "eligible": 68,
+      "excluded": {
+        "missing_numeric_neighbor": 57,
+        "outside_numeric_grammar": 95,
+        "repeated_text": 1,
+        "short_center": 53,
+        "spanning": 4
+      },
+      "matching_numeric": 179,
+      "numeric": 179,
+      "omission_id": "0136468745e67358ec35f9af6969021ed8dab041890e81f4af63240183308c5e",
+      "page": 1
+    },
+    "us-001/2/1": {
+      "cells": 127,
+      "claims_sha256": "d49b0e90d1b006b77392ffa5949cb020628ad9760b866c843203c1dcc419a428",
+      "eligible": 15,
+      "excluded": {
+        "missing_numeric_neighbor": 24,
+        "outside_numeric_grammar": 33,
+        "repeated_text": 1,
+        "short_center": 45,
+        "spanning": 9
+      },
+      "matching_numeric": 85,
+      "numeric": 85,
+      "omission_id": "00c37a2f9044c61b3d1dfd20b7b4c67cfdedc6183883a9064cfad5efcb9157b8",
+      "page": 3
+    },
+    "us-002/1/1": {
+      "cells": 214,
+      "claims_sha256": "11d3e4ede0b2842016b9c6a1d0cf9411a2bfa0c8ae451e180a486742d60b7865",
+      "eligible": 39,
+      "excluded": {
+        "missing_numeric_neighbor": 94,
+        "outside_numeric_grammar": 35,
+        "pdf_text_mismatch": 23,
+        "repeated_text": 1,
+        "short_center": 18,
+        "spanning": 4
+      },
+      "matching_numeric": 162,
+      "numeric": 175,
+      "omission_id": "00afd7c73f324bf26745e6f8c25308b6df7230ceb2ee2e95bb68614f57fa189a",
+      "page": 1
+    },
+    "us-002/2/1": {
+      "cells": 215,
+      "claims_sha256": "5d67b787c78b31da01a31fd92c6b443013c4df448c1f563257f81c8be78db8e1",
+      "eligible": 47,
+      "excluded": {
+        "missing_numeric_neighbor": 103,
+        "outside_numeric_grammar": 58,
+        "repeated_text": 1,
+        "short_center": 3,
+        "spanning": 3
+      },
+      "matching_numeric": 154,
+      "numeric": 154,
+      "omission_id": "0849d51f16ecbdbe356786a477c43471498ad12ac95b568a66b17f1ff9ae7f04",
+      "page": 3
+    },
+    "us-003/1/1": {
+      "cells": 19,
+      "claims_sha256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570",
+      "eligible": 0,
+      "excluded": {
+        "missing_numeric_neighbor": 3,
+        "outside_numeric_grammar": 16
+      },
+      "matching_numeric": 3,
+      "numeric": 3,
+      "omission_id": null,
+      "page": 1
+    },
+    "us-004/1/1": {
+      "cells": 89,
+      "claims_sha256": "9f1844a1c2d145f4a4c3b10aecc4b80742b99041ad232fa24ea09443ab43c035",
+      "eligible": 16,
+      "excluded": {
+        "missing_numeric_neighbor": 31,
+        "outside_numeric_grammar": 19,
+        "short_center": 19,
+        "spanning": 4
+      },
+      "matching_numeric": 66,
+      "numeric": 66,
+      "omission_id": "2fa16a2859e4877322e2e98d6c2f07d5dc7c0714aaa9cd0ccdd8722c19c3f574",
+      "page": 2
+    },
+    "us-005/1/1": {
+      "cells": 10,
+      "claims_sha256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570",
+      "eligible": 0,
+      "excluded": {
+        "outside_numeric_grammar": 10
+      },
+      "matching_numeric": 0,
+      "numeric": 0,
+      "omission_id": null,
+      "page": 1
+    },
+    "us-006/1/1": {
+      "cells": 12,
+      "claims_sha256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570",
+      "eligible": 0,
+      "excluded": {
+        "missing_numeric_neighbor": 6,
+        "outside_numeric_grammar": 6
+      },
+      "matching_numeric": 6,
+      "numeric": 6,
+      "omission_id": null,
+      "page": 1
+    },
+    "us-007/1/1": {
+      "cells": 106,
+      "claims_sha256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570",
+      "eligible": 0,
+      "excluded": {
+        "missing_numeric_neighbor": 9,
+        "outside_numeric_grammar": 93,
+        "spanning": 4
+      },
+      "matching_numeric": 9,
+      "numeric": 9,
+      "omission_id": null,
+      "page": 2
+    },
+    "us-007/2/1": {
+      "cells": 129,
+      "claims_sha256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570",
+      "eligible": 0,
+      "excluded": {
+        "missing_numeric_neighbor": 14,
+        "outside_numeric_grammar": 111,
+        "spanning": 4
+      },
+      "matching_numeric": 14,
+      "numeric": 14,
+      "omission_id": null,
+      "page": 3
+    },
+    "us-008/1/1": {
+      "cells": 16,
+      "claims_sha256": "edcf0bb1b8d000469d50e90430804839525453afbc1407e5413a860185f9d5b6",
+      "eligible": 1,
+      "excluded": {
+        "missing_numeric_neighbor": 8,
+        "outside_numeric_grammar": 7
+      },
+      "matching_numeric": 9,
+      "numeric": 9,
+      "omission_id": "f2a07d8ea9da50b34245aae049407cace3eb19b025cc2989ef7bc514130eb87e",
+      "page": 1
+    },
+    "us-008/2/1": {
+      "cells": 23,
+      "claims_sha256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570",
+      "eligible": 0,
+      "excluded": {
+        "missing_numeric_neighbor": 12,
+        "outside_numeric_grammar": 11
+      },
+      "matching_numeric": 12,
+      "numeric": 12,
+      "omission_id": null,
+      "page": 3
+    },
+    "us-009/1/1": {
+      "cells": 108,
+      "claims_sha256": "439a2848841697fb8fd84e0418c823af388b5b06e282060216a7eaf6f0f2eec4",
+      "eligible": 5,
+      "excluded": {
+        "missing_numeric_neighbor": 68,
+        "outside_numeric_grammar": 35
+      },
+      "matching_numeric": 73,
+      "numeric": 73,
+      "omission_id": "702af2789cbe5f85a91b303a80c86aed4ac9081a896752b39fd8dfd328e7db32",
+      "page": 1
+    },
+    "us-010/1/1": {
+      "cells": 27,
+      "claims_sha256": "6f649b563f6cc64ccfd2b9008199c492cf078433d7c8587e9c90f3a80a903f36",
+      "eligible": 2,
+      "excluded": {
+        "missing_numeric_neighbor": 4,
+        "outside_numeric_grammar": 9,
+        "short_center": 12
+      },
+      "matching_numeric": 18,
+      "numeric": 18,
+      "omission_id": "31ca334ccf8f8b659f716068ddd9b98c058f3d529e942e7b6f57ed6346ffcc47",
+      "page": 2
+    },
+    "us-011a/1/1": {
+      "cells": 25,
+      "claims_sha256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570",
+      "eligible": 0,
+      "excluded": {
+        "outside_numeric_grammar": 23,
+        "short_center": 2
+      },
+      "matching_numeric": 2,
+      "numeric": 2,
+      "omission_id": null,
+      "page": 2
+    },
+    "us-011a/2/1": {
+      "cells": 14,
+      "claims_sha256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570",
+      "eligible": 0,
+      "excluded": {
+        "outside_numeric_grammar": 14
+      },
+      "matching_numeric": 0,
+      "numeric": 0,
+      "omission_id": null,
+      "page": 3
+    },
+    "us-012/1/1": {
+      "cells": 121,
+      "claims_sha256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570",
+      "eligible": 0,
+      "excluded": {
+        "outside_numeric_grammar": 116,
+        "short_center": 3,
+        "spanning": 2
+      },
+      "matching_numeric": 3,
+      "numeric": 3,
+      "omission_id": null,
+      "page": 1
+    },
+    "us-013/1/1": {
+      "cells": 19,
+      "claims_sha256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570",
+      "eligible": 0,
+      "excluded": {
+        "outside_numeric_grammar": 19
+      },
+      "matching_numeric": 0,
+      "numeric": 0,
+      "omission_id": null,
+      "page": 2
+    },
+    "us-014/1/1": {
+      "cells": 18,
+      "claims_sha256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570",
+      "eligible": 0,
+      "excluded": {
+        "outside_numeric_grammar": 8,
+        "short_center": 10
+      },
+      "matching_numeric": 10,
+      "numeric": 10,
+      "omission_id": null,
+      "page": 2
+    },
+    "us-014/2/1": {
+      "cells": 18,
+      "claims_sha256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570",
+      "eligible": 0,
+      "excluded": {
+        "outside_numeric_grammar": 8,
+        "short_center": 10
+      },
+      "matching_numeric": 10,
+      "numeric": 10,
+      "omission_id": null,
+      "page": 3
+    },
+    "us-015/1/1": {
+      "cells": 20,
+      "claims_sha256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570",
+      "eligible": 0,
+      "excluded": {
+        "outside_numeric_grammar": 20
+      },
+      "matching_numeric": 0,
+      "numeric": 0,
+      "omission_id": null,
+      "page": 2
+    },
+    "us-015/2/1": {
+      "cells": 24,
+      "claims_sha256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570",
+      "eligible": 0,
+      "excluded": {
+        "outside_numeric_grammar": 22,
+        "spanning": 2
+      },
+      "matching_numeric": 0,
+      "numeric": 0,
+      "omission_id": null,
+      "page": 4
+    },
+    "us-016/1/1": {
+      "cells": 16,
+      "claims_sha256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570",
+      "eligible": 0,
+      "excluded": {
+        "outside_numeric_grammar": 16
+      },
+      "matching_numeric": 0,
+      "numeric": 0,
+      "omission_id": null,
+      "page": 2
+    },
+    "us-017/1/1": {
+      "cells": 275,
+      "claims_sha256": "d5c0f345bd9b85ae7459281b47afd01d1d9ca8b78df30a91620e25680f636f84",
+      "eligible": 128,
+      "excluded": {
+        "missing_numeric_neighbor": 84,
+        "outside_numeric_grammar": 11,
+        "pdf_text_mismatch": 48,
+        "spanning": 4
+      },
+      "matching_numeric": 223,
+      "numeric": 260,
+      "omission_id": "0037a61889ef2ff8cac86e2f667109cff9bf34a35588adc48596a833243f26d5",
+      "page": 2
+    },
+    "us-017/2/1": {
+      "cells": 273,
+      "claims_sha256": "f693a3ecb43c7548ea444e62d20068e77693908776b81a2a20e8163b2cf40df2",
+      "eligible": 66,
+      "excluded": {
+        "missing_numeric_neighbor": 84,
+        "outside_numeric_grammar": 4,
+        "pdf_text_mismatch": 109,
+        "repeated_text": 1,
+        "short_center": 6,
+        "spanning": 3
+      },
+      "matching_numeric": 188,
+      "numeric": 266,
+      "omission_id": "002a951bc1bf9b6a0e6162d6f6d485a03285bf106e3ba6ecf915642199ba27af",
+      "page": 3
+    },
+    "us-017/3/1": {
+      "cells": 246,
+      "claims_sha256": "db377acb2ca1a0145566f81e0ea7bb0b6aad916ce0811cc0a9b385549469bb57",
+      "eligible": 57,
+      "excluded": {
+        "missing_numeric_neighbor": 62,
+        "outside_numeric_grammar": 2,
+        "pdf_text_mismatch": 88,
+        "short_center": 33,
+        "spanning": 4
+      },
+      "matching_numeric": 185,
+      "numeric": 240,
+      "omission_id": "050b3642dc3468999e6f6ffb8a7f789a7f2176528522e3f83da42ac41905498d",
+      "page": 4
+    },
+    "us-017/4/1": {
+      "cells": 219,
+      "claims_sha256": "d20639d776156340981bfa1c992d7718f69ac6cd2fb7d7200508f53941195148",
+      "eligible": 20,
+      "excluded": {
+        "missing_numeric_neighbor": 75,
+        "outside_numeric_grammar": 20,
+        "pdf_text_mismatch": 101,
+        "spanning": 3
+      },
+      "matching_numeric": 101,
+      "numeric": 196,
+      "omission_id": "0b81343fcc1b10de1a0cd9a25df2d8b1cedcd96a7cb3a7401240d17a6f4d6ba4",
+      "page": 5
+    },
+    "us-017/5/1": {
+      "cells": 219,
+      "claims_sha256": "fc45dd0e4c8f58df06055a96300595fdb3f10ed60ac08c84c7d4664018d29480",
+      "eligible": 20,
+      "excluded": {
+        "missing_numeric_neighbor": 75,
+        "outside_numeric_grammar": 20,
+        "pdf_text_mismatch": 101,
+        "spanning": 3
+      },
+      "matching_numeric": 101,
+      "numeric": 196,
+      "omission_id": "0a1283132531467f209c6365ec8c7850b63b121faa3ad2cea072c4f1bff0c3cf",
+      "page": 6
+    },
+    "us-017/6/1": {
+      "cells": 219,
+      "claims_sha256": "58cf3606ce26b67b4cd796f04b5ecbfe96438b2c543873e046d1f76e49e1142e",
+      "eligible": 25,
+      "excluded": {
+        "missing_numeric_neighbor": 73,
+        "outside_numeric_grammar": 20,
+        "pdf_text_mismatch": 92,
+        "repeated_text": 4,
+        "short_center": 2,
+        "spanning": 3
+      },
+      "matching_numeric": 123,
+      "numeric": 196,
+      "omission_id": "06e1ce16023634d6cf47674c9a5ecc03e40cceeaddfdcb47f81f429bb397431e",
+      "page": 7
+    },
+    "us-018/1/1": {
+      "cells": 629,
+      "claims_sha256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570",
+      "eligible": 0,
+      "excluded": {
+        "missing_numeric_neighbor": 128,
+        "outside_numeric_grammar": 66,
+        "pdf_text_mismatch": 431,
+        "repeated_text": 1,
+        "spanning": 3
+      },
+      "matching_numeric": 200,
+      "numeric": 560,
+      "omission_id": null,
+      "page": 1
+    },
+    "us-018/2/1": {
+      "cells": 571,
+      "claims_sha256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570",
+      "eligible": 0,
+      "excluded": {
+        "missing_numeric_neighbor": 126,
+        "outside_numeric_grammar": 65,
+        "pdf_text_mismatch": 375,
+        "repeated_text": 3,
+        "spanning": 2
+      },
+      "matching_numeric": 180,
+      "numeric": 504,
+      "omission_id": null,
+      "page": 2
+    },
+    "us-018/3/1": {
+      "cells": 286,
+      "claims_sha256": "0427fbb761753bfa5fe9a1775303fd5d5c0d7147a931de1bdd6456c400b2e1d8",
+      "eligible": 18,
+      "excluded": {
+        "missing_numeric_neighbor": 44,
+        "outside_numeric_grammar": 59,
+        "short_center": 162,
+        "spanning": 3
+      },
+      "matching_numeric": 224,
+      "numeric": 224,
+      "omission_id": "010d88adc2ee8280421980dcf317382bed608fb641e14e2d4f808abf5f8c8a95",
+      "page": 3
+    },
+    "us-018/4/1": {
+      "cells": 195,
+      "claims_sha256": "291867fb05b38d16f8f515a213f3cae6532a9730052a0600324eecac2acba608",
+      "eligible": 38,
+      "excluded": {
+        "missing_numeric_neighbor": 58,
+        "outside_numeric_grammar": 33,
+        "pdf_text_mismatch": 41,
+        "repeated_text": 1,
+        "short_center": 17,
+        "spanning": 7
+      },
+      "matching_numeric": 130,
+      "numeric": 155,
+      "omission_id": "000b66e9fce115be7cbcf34908335aa07b64deafe7bcc637fca68ae25a70c6fb",
+      "page": 4
+    },
+    "us-018/5/1": {
+      "cells": 110,
+      "claims_sha256": "c4bebe4b85a586635f94b824cae1f57a07d2125c9f60818e6e32721a92d3c12a",
+      "eligible": 33,
+      "excluded": {
+        "missing_numeric_neighbor": 60,
+        "outside_numeric_grammar": 6,
+        "repeated_text": 11
+      },
+      "matching_numeric": 103,
+      "numeric": 104,
+      "omission_id": "0ef49a31196bc01f4dcaa5f28ec672025af0cfd01377175dce90fe2e5eaa2e30",
+      "page": 5
+    },
+    "us-018/6/1": {
+      "cells": 167,
+      "claims_sha256": "1eae654088dd60a182bdf867aab5af40685e0ed89b8a5771edf4c8035ff61204",
+      "eligible": 20,
+      "excluded": {
+        "missing_numeric_neighbor": 63,
+        "outside_numeric_grammar": 46,
+        "pdf_text_mismatch": 33,
+        "spanning": 5
+      },
+      "matching_numeric": 80,
+      "numeric": 116,
+      "omission_id": "01a1f3980d0bb30d66923f2dbf207e0877b1daa9bd66f37b8e7d6cf3987e71d2",
+      "page": 6
+    },
+    "us-018/7/1": {
+      "cells": 167,
+      "invalid_region": "cell 5: noninteger PDF rectangle ['26\u00df', '683', '303', '703']",
+      "page": 7
+    },
+    "us-019/1/1": {
+      "cells": 34,
+      "claims_sha256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570",
+      "eligible": 0,
+      "excluded": {
+        "outside_numeric_grammar": 34
+      },
+      "matching_numeric": 0,
+      "numeric": 0,
+      "omission_id": null,
+      "page": 2
+    },
+    "us-019/2/1": {
+      "cells": 257,
+      "claims_sha256": "57d5d4474e3ba63c86c520dc6b0e4337921f19ae2a363d28c818eff40de29e55",
+      "eligible": 13,
+      "excluded": {
+        "missing_numeric_neighbor": 9,
+        "outside_numeric_grammar": 49,
+        "repeated_text": 1,
+        "short_center": 183,
+        "spanning": 2
+      },
+      "matching_numeric": 206,
+      "numeric": 206,
+      "omission_id": "08ac363842146aff61ab82ce4718b9dea0c1e9502d00bb88e0e18482142a8c34",
+      "page": 3
+    },
+    "us-019/3/1": {
+      "cells": 54,
+      "claims_sha256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570",
+      "eligible": 0,
+      "excluded": {
+        "missing_numeric_neighbor": 14,
+        "outside_numeric_grammar": 20,
+        "pdf_text_mismatch": 3,
+        "short_center": 12,
+        "spanning": 5
+      },
+      "matching_numeric": 23,
+      "numeric": 29,
+      "omission_id": null,
+      "page": 4
+    },
+    "us-019/4/1": {
+      "cells": 33,
+      "claims_sha256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570",
+      "eligible": 0,
+      "excluded": {
+        "outside_numeric_grammar": 10,
+        "short_center": 19,
+        "spanning": 4
+      },
+      "matching_numeric": 17,
+      "numeric": 19,
+      "omission_id": null,
+      "page": 4
+    },
+    "us-020/1/1": {
+      "cells": 322,
+      "claims_sha256": "df5d9ce90f9a044a7e0fa15685c1f2216406daa1c5f3ad90249647750f2746a6",
+      "eligible": 9,
+      "excluded": {
+        "missing_numeric_neighbor": 44,
+        "outside_numeric_grammar": 52,
+        "repeated_text": 20,
+        "short_center": 197
+      },
+      "matching_numeric": 270,
+      "numeric": 270,
+      "omission_id": "11445504252bf8deb2fb9efac23e0f58150f8e4f209571b9f75defe894e60813",
+      "page": 2
+    },
+    "us-020/2/1": {
+      "cells": 63,
+      "claims_sha256": "7e2d6fc0906b079c2e19e1399dbd6b0efa78413d88f78dd31835b7a3d543a0d2",
+      "eligible": 1,
+      "excluded": {
+        "missing_numeric_neighbor": 7,
+        "outside_numeric_grammar": 15,
+        "repeated_text": 1,
+        "short_center": 39
+      },
+      "matching_numeric": 48,
+      "numeric": 48,
+      "omission_id": "45462d36a36162ea489c02e6fd7e6669fc678c72c79dd309cdd722385d61d508",
+      "page": 3
+    },
+    "us-020/3/1": {
+      "cells": 368,
+      "claims_sha256": "1ea9010863b50320faee9cc3f00d9647c717b946f6188cd83f472f77ba521dad",
+      "eligible": 157,
+      "excluded": {
+        "missing_numeric_neighbor": 97,
+        "outside_numeric_grammar": 53,
+        "repeated_text": 10,
+        "short_center": 51
+      },
+      "matching_numeric": 315,
+      "numeric": 315,
+      "omission_id": "006ce2f33f9e885aa58139ecc9c65831e77b8b9d9fea6950f78633339922a8df",
+      "page": 4
+    },
+    "us-020/4/1": {
+      "cells": 72,
+      "claims_sha256": "0224072420ff97232a3890a531d6cd353b0f11b1aa26dd710f5bbb3559433af3",
+      "eligible": 21,
+      "excluded": {
+        "missing_numeric_neighbor": 19,
+        "outside_numeric_grammar": 16,
+        "short_center": 16
+      },
+      "matching_numeric": 56,
+      "numeric": 56,
+      "omission_id": "09a03301a78a8d62d29cc4b0bdee1a888020a29e9254e06013c3ce87c7d0e734",
+      "page": 5
+    },
+    "us-021/1/1": {
+      "cells": 61,
+      "claims_sha256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570",
+      "eligible": 0,
+      "excluded": {
+        "missing_numeric_neighbor": 4,
+        "outside_numeric_grammar": 15,
+        "short_center": 38,
+        "spanning": 4
+      },
+      "matching_numeric": 42,
+      "numeric": 42,
+      "omission_id": null,
+      "page": 2
+    },
+    "us-021/2/1": {
+      "cells": 12,
+      "claims_sha256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570",
+      "eligible": 0,
+      "excluded": {
+        "missing_numeric_neighbor": 2,
+        "outside_numeric_grammar": 6,
+        "short_center": 4
+      },
+      "matching_numeric": 6,
+      "numeric": 6,
+      "omission_id": null,
+      "page": 2
+    },
+    "us-022/1/1": {
+      "cells": 66,
+      "claims_sha256": "baee944afba6aa6bc31e555c20e6405915bceda7aa6e62455b59db0e2c9ea111",
+      "eligible": 12,
+      "excluded": {
+        "missing_numeric_neighbor": 13,
+        "outside_numeric_grammar": 16,
+        "short_center": 25
+      },
+      "matching_numeric": 50,
+      "numeric": 50,
+      "omission_id": "028b1914da22badf57b149036bca0451a61ff6859e7a771219b04372e02428b4",
+      "page": 2
+    },
+    "us-023/1/1": {
+      "cells": 97,
+      "claims_sha256": "a5b5d9f7f6a40b5496796c508d2a0417d7b64e3da1a497e8aee78852f818c646",
+      "eligible": 54,
+      "excluded": {
+        "missing_numeric_neighbor": 34,
+        "outside_numeric_grammar": 7,
+        "spanning": 2
+      },
+      "matching_numeric": 88,
+      "numeric": 88,
+      "omission_id": "030b0669e6957fab53fa6b87a9b63f4e26321a181891bbd9c18ba8131ebbf0e8",
+      "page": 2
+    },
+    "us-024/1/1": {
+      "cells": 364,
+      "claims_sha256": "63f0060b37faccc37baf8f2717e5d6c6decfbf0a603d39e36ff5d6d56cb43386",
+      "eligible": 27,
+      "excluded": {
+        "missing_numeric_neighbor": 88,
+        "outside_numeric_grammar": 127,
+        "short_center": 115,
+        "spanning": 7
+      },
+      "matching_numeric": 230,
+      "numeric": 230,
+      "omission_id": "037c32082be374c05d6f0a401b35ebb3b026a5f53544f78966d74c0c78c68292",
+      "page": 2
+    },
+    "us-024/2/1": {
+      "cells": 364,
+      "claims_sha256": "6b85471e3e2d0ccadf40bed292f886079eba4cc2b9ca66153334501026b249f1",
+      "eligible": 58,
+      "excluded": {
+        "missing_numeric_neighbor": 128,
+        "outside_numeric_grammar": 127,
+        "short_center": 44,
+        "spanning": 7
+      },
+      "matching_numeric": 230,
+      "numeric": 230,
+      "omission_id": "00b6131b44e6e8ad0464dea58e66125b62efd1c989f368b06e05035e76661834",
+      "page": 3
+    },
+    "us-024/3/1": {
+      "cells": 330,
+      "claims_sha256": "984fc48d99e4b5814056558a7d5027ae5dc755a67b53dcbe4a3b0d9d257e27ea",
+      "eligible": 33,
+      "excluded": {
+        "missing_numeric_neighbor": 99,
+        "outside_numeric_grammar": 126,
+        "short_center": 67,
+        "spanning": 5
+      },
+      "matching_numeric": 199,
+      "numeric": 199,
+      "omission_id": "03b8fdd14b0a4372099b1efe72f45614a92392f85cd00fb2fd8b6f19269b78b0",
+      "page": 5
+    },
+    "us-024/4/1": {
+      "cells": 298,
+      "claims_sha256": "89fcd58943978c95fea9e1d9acad27ac8634cefc20874ffbf6fc9211ffd67d2e",
+      "eligible": 3,
+      "excluded": {
+        "missing_numeric_neighbor": 56,
+        "outside_numeric_grammar": 128,
+        "short_center": 108,
+        "spanning": 3
+      },
+      "matching_numeric": 167,
+      "numeric": 167,
+      "omission_id": "0d7c7047c0017db77c7498b985818c157a88ffd958dfafb9e3b5bfb54ccdc9d4",
+      "page": 6
+    },
+    "us-025/1/1": {
+      "cells": 75,
+      "claims_sha256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570",
+      "eligible": 0,
+      "excluded": {
+        "missing_numeric_neighbor": 36,
+        "outside_numeric_grammar": 36,
+        "spanning": 3
+      },
+      "matching_numeric": 36,
+      "numeric": 36,
+      "omission_id": null,
+      "page": 2
+    },
+    "us-025/2/1": {
+      "cells": 176,
+      "claims_sha256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570",
+      "eligible": 0,
+      "excluded": {
+        "missing_numeric_neighbor": 93,
+        "outside_numeric_grammar": 74,
+        "short_center": 3,
+        "spanning": 6
+      },
+      "matching_numeric": 96,
+      "numeric": 96,
+      "omission_id": null,
+      "page": 2
+    },
+    "us-025/3/1": {
+      "cells": 97,
+      "claims_sha256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570",
+      "eligible": 0,
+      "excluded": {
+        "missing_numeric_neighbor": 48,
+        "outside_numeric_grammar": 42,
+        "spanning": 7
+      },
+      "matching_numeric": 48,
+      "numeric": 48,
+      "omission_id": null,
+      "page": 3
+    },
+    "us-025/4/1": {
+      "cells": 176,
+      "claims_sha256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570",
+      "eligible": 0,
+      "excluded": {
+        "missing_numeric_neighbor": 86,
+        "outside_numeric_grammar": 75,
+        "short_center": 9,
+        "spanning": 6
+      },
+      "matching_numeric": 95,
+      "numeric": 95,
+      "omission_id": null,
+      "page": 3
+    },
+    "us-025/5/1": {
+      "cells": 97,
+      "claims_sha256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570",
+      "eligible": 0,
+      "excluded": {
+        "missing_numeric_neighbor": 48,
+        "outside_numeric_grammar": 42,
+        "spanning": 7
+      },
+      "matching_numeric": 48,
+      "numeric": 48,
+      "omission_id": null,
+      "page": 3
+    },
+    "us-025/6/1": {
+      "cells": 366,
+      "claims_sha256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570",
+      "eligible": 0,
+      "excluded": {
+        "missing_numeric_neighbor": 204,
+        "outside_numeric_grammar": 159,
+        "spanning": 3
+      },
+      "matching_numeric": 204,
+      "numeric": 204,
+      "omission_id": null,
+      "page": 4
+    },
+    "us-026/1/1": {
+      "cells": 81,
+      "claims_sha256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570",
+      "eligible": 0,
+      "excluded": {
+        "missing_numeric_neighbor": 40,
+        "outside_numeric_grammar": 27,
+        "pdf_text_mismatch": 5,
+        "repeated_text": 7,
+        "spanning": 2
+      },
+      "matching_numeric": 14,
+      "numeric": 52,
+      "omission_id": null,
+      "page": 1
+    },
+    "us-027/1/1": {
+      "cells": 27,
+      "claims_sha256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570",
+      "eligible": 0,
+      "excluded": {
+        "missing_numeric_neighbor": 14,
+        "outside_numeric_grammar": 11,
+        "short_center": 2
+      },
+      "matching_numeric": 16,
+      "numeric": 16,
+      "omission_id": null,
+      "page": 2
+    },
+    "us-027/2/1": {
+      "cells": 59,
+      "claims_sha256": "8b7947569ec28fd7c787364ca752f1bb67838b0e3fbf813a7eaaadbbaa6a4799",
+      "eligible": 15,
+      "excluded": {
+        "missing_numeric_neighbor": 21,
+        "outside_numeric_grammar": 10,
+        "short_center": 13
+      },
+      "matching_numeric": 49,
+      "numeric": 49,
+      "omission_id": "0cc3b8dcad5af1e7f47b5599202696798cc1072f3952a25d7241de1d23c2d926",
+      "page": 3
+    },
+    "us-028/1/1": {
+      "cells": 24,
+      "claims_sha256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570",
+      "eligible": 0,
+      "excluded": {
+        "missing_numeric_neighbor": 6,
+        "outside_numeric_grammar": 10,
+        "short_center": 8
+      },
+      "matching_numeric": 14,
+      "numeric": 14,
+      "omission_id": null,
+      "page": 2
+    },
+    "us-028/2/1": {
+      "cells": 33,
+      "claims_sha256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570",
+      "eligible": 0,
+      "excluded": {
+        "missing_numeric_neighbor": 6,
+        "outside_numeric_grammar": 13,
+        "short_center": 14
+      },
+      "matching_numeric": 20,
+      "numeric": 20,
+      "omission_id": null,
+      "page": 3
+    },
+    "us-029/1/1": {
+      "cells": 36,
+      "claims_sha256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570",
+      "eligible": 0,
+      "excluded": {
+        "missing_numeric_neighbor": 6,
+        "outside_numeric_grammar": 14,
+        "short_center": 16
+      },
+      "matching_numeric": 22,
+      "numeric": 22,
+      "omission_id": null,
+      "page": 2
+    },
+    "us-030/1/1": {
+      "cells": 43,
+      "claims_sha256": "871ada9e9f7e0ac20813f4f40f77837538dee4df9143a94fd8581bbe8ffc6539",
+      "eligible": 4,
+      "excluded": {
+        "missing_numeric_neighbor": 9,
+        "outside_numeric_grammar": 9,
+        "short_center": 17,
+        "spanning": 4
+      },
+      "matching_numeric": 30,
+      "numeric": 30,
+      "omission_id": "4dec78c2fed4a3143d8c19a9563ce0c7302c3965aa65cdc49393e237a15a3f58",
+      "page": 2
+    },
+    "us-031a/1/1": {
+      "cells": 46,
+      "claims_sha256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570",
+      "eligible": 0,
+      "excluded": {
+        "outside_numeric_grammar": 13,
+        "short_center": 30,
+        "spanning": 3
+      },
+      "matching_numeric": 30,
+      "numeric": 30,
+      "omission_id": null,
+      "page": 2
+    },
+    "us-032/1/1": {
+      "cells": 17,
+      "claims_sha256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570",
+      "eligible": 0,
+      "excluded": {
+        "outside_numeric_grammar": 17
+      },
+      "matching_numeric": 0,
+      "numeric": 0,
+      "omission_id": null,
+      "page": 1
+    },
+    "us-033/1/1": {
+      "cells": 144,
+      "claims_sha256": "9bfd944b0f0555c9ba5353e4f3d36d4376fb778b6871f79d2b4c6b5bd7bd2354",
+      "eligible": 77,
+      "excluded": {
+        "missing_numeric_neighbor": 40,
+        "outside_numeric_grammar": 21,
+        "spanning": 6
+      },
+      "matching_numeric": 117,
+      "numeric": 117,
+      "omission_id": "0166188d00eb0a0819647dc70178a8d97b5ac6978ee597f7a633b7ffdefcde16",
+      "page": 1
+    },
+    "us-033/2/1": {
+      "cells": 16,
+      "claims_sha256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570",
+      "eligible": 0,
+      "excluded": {
+        "missing_numeric_neighbor": 7,
+        "outside_numeric_grammar": 9
+      },
+      "matching_numeric": 7,
+      "numeric": 7,
+      "omission_id": null,
+      "page": 2
+    },
+    "us-033/3/1": {
+      "cells": 12,
+      "claims_sha256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570",
+      "eligible": 0,
+      "excluded": {
+        "missing_numeric_neighbor": 5,
+        "outside_numeric_grammar": 7
+      },
+      "matching_numeric": 5,
+      "numeric": 5,
+      "omission_id": null,
+      "page": 2
+    },
+    "us-034/1/1": {
+      "cells": 145,
+      "claims_sha256": "32265678d60ae72331e625b0c403c9a72f39ba5f617277d3352366d78848da46",
+      "eligible": 24,
+      "excluded": {
+        "missing_numeric_neighbor": 27,
+        "outside_numeric_grammar": 2,
+        "short_center": 90,
+        "spanning": 2
+      },
+      "matching_numeric": 141,
+      "numeric": 141,
+      "omission_id": "0a2b627c029c8b1a230a00ccbb68e3a5071e79ee9c4792a7cff8e4127715761d",
+      "page": 2
+    },
+    "us-034/2/1": {
+      "cells": 145,
+      "claims_sha256": "a1f2f0494db079432a5a15a8ca7146571623c91249b0a77962539d490495e3ac",
+      "eligible": 42,
+      "excluded": {
+        "missing_numeric_neighbor": 38,
+        "outside_numeric_grammar": 2,
+        "short_center": 61,
+        "spanning": 2
+      },
+      "matching_numeric": 141,
+      "numeric": 141,
+      "omission_id": "047a91897c0a965654ba407dd5eac321d28aac4fc566db06556d818fe666d647",
+      "page": 2
+    },
+    "us-035a/1/1": {
+      "cells": 50,
+      "claims_sha256": "cdb2830a1dce3e3e8f10f2a6a63876990b1b03175c56a8a115e4dbb689d86404",
+      "eligible": 5,
+      "excluded": {
+        "missing_numeric_neighbor": 27,
+        "outside_numeric_grammar": 16,
+        "spanning": 2
+      },
+      "matching_numeric": 32,
+      "numeric": 32,
+      "omission_id": "0cd61c3bcf9c765ac30eaa760bb9b31bbbc3301a71bda27023d02e37a8a61487",
+      "page": 2
+    },
+    "us-035a/2/1": {
+      "cells": 82,
+      "invalid_region": "cell 15: invalid PDF rectangle (74, 589, 111, 498)",
+      "page": 3
+    },
+    "us-035a/2/2": {
+      "cells": 82,
+      "claims_sha256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570",
+      "eligible": 0,
+      "excluded": {
+        "missing_numeric_neighbor": 40,
+        "outside_numeric_grammar": 42
+      },
+      "matching_numeric": 40,
+      "numeric": 40,
+      "omission_id": null,
+      "page": 3
+    },
+    "us-035a/2/3": {
+      "cells": 70,
+      "claims_sha256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570",
+      "eligible": 0,
+      "excluded": {
+        "missing_numeric_neighbor": 34,
+        "outside_numeric_grammar": 36
+      },
+      "matching_numeric": 34,
+      "numeric": 34,
+      "omission_id": null,
+      "page": 3
+    },
+    "us-035a/3/1": {
+      "cells": 24,
+      "claims_sha256": "e53e38566db27d583cd494a1127c51adbc24cd16ebbb7abd5c585f7a93a66b91",
+      "eligible": 2,
+      "excluded": {
+        "missing_numeric_neighbor": 9,
+        "outside_numeric_grammar": 9,
+        "short_center": 4
+      },
+      "matching_numeric": 15,
+      "numeric": 15,
+      "omission_id": "5dc8837162ec1982e44c35a9ece373308c6db424e502e822b532272964835c51",
+      "page": 4
+    },
+    "us-036/1/1": {
+      "cells": 14,
+      "claims_sha256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570",
+      "eligible": 0,
+      "excluded": {
+        "outside_numeric_grammar": 14
+      },
+      "matching_numeric": 0,
+      "numeric": 0,
+      "omission_id": null,
+      "page": 2
+    },
+    "us-037/1/1": {
+      "cells": 166,
+      "claims_sha256": "034b3433661d90220f51bd546688b3e77b1022a6d14cd1909e09c3bd010ab274",
+      "eligible": 23,
+      "excluded": {
+        "missing_numeric_neighbor": 33,
+        "outside_numeric_grammar": 24,
+        "repeated_text": 3,
+        "short_center": 75,
+        "spanning": 8
+      },
+      "matching_numeric": 134,
+      "numeric": 134,
+      "omission_id": "0bea1fb9b35848cfabd2f61f139d3ebaa1a2aaca04a748fedbcaa57a8f5bd9b8",
+      "page": 1
+    },
+    "us-038/1/1": {
+      "cells": 16,
+      "claims_sha256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570",
+      "eligible": 0,
+      "excluded": {
+        "missing_numeric_neighbor": 1,
+        "outside_numeric_grammar": 9,
+        "short_center": 6
+      },
+      "matching_numeric": 7,
+      "numeric": 7,
+      "omission_id": null,
+      "page": 2
+    },
+    "us-039/1/1": {
+      "cells": 14,
+      "claims_sha256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570",
+      "eligible": 0,
+      "excluded": {
+        "missing_numeric_neighbor": 1,
+        "outside_numeric_grammar": 8,
+        "short_center": 5
+      },
+      "matching_numeric": 6,
+      "numeric": 6,
+      "omission_id": null,
+      "page": 2
+    },
+    "us-040/1/1": {
+      "cells": 19,
+      "claims_sha256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570",
+      "eligible": 0,
+      "excluded": {
+        "missing_numeric_neighbor": 9,
+        "outside_numeric_grammar": 8,
+        "spanning": 2
+      },
+      "matching_numeric": 9,
+      "numeric": 9,
+      "omission_id": null,
+      "page": 2
+    }
+  }
+}
