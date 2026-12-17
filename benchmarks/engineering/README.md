@@ -43,7 +43,7 @@ The coordinates come from hand-selected table regions in [regions.py](regions.py
 
 ## Reproduction
 
-Run these commands from this directory with Python 3.12 in an isolated environment. The offline audit recomputes all coordinates, the reading-sheet shuffle, screening decisions and catalog. It verifies the stored pixels and all 14 regenerated reading sheets. Use the dependency versions in [requirements.txt](requirements.txt) for byte comparisons.
+Run these commands from this directory with Python 3.12 in an isolated environment. The offline audit recomputes all coordinates, the reading-sheet shuffle, screening decisions and catalog. It checks all 14 [original blind sheets](blind/) by SHA-256 and matches the shuffled identities, slot numbers and every regenerated thumbnail pixel. Use the dependency versions in [requirements.txt](requirements.txt) for byte comparisons.
 
 ```sh
 python -m pip install -r requirements.txt
@@ -52,5 +52,7 @@ python audit.py --sources work/originals --fetch --rebuild work/replica --sheets
 ```
 
 The last command downloads approximately 22 MB of commit-pinned PDFs. Omit the fetch flag for a populated cache. Use fresh directories for replica and sheets. The source audit decodes the sole full-page image object from each PDF page and checks both pixels and encoded bytes before reproducing the catalog. Platform differences in PNG encoding or font rasterization can cause the strict checks to fail.
+
+The [first Linux replay](https://github.com/nazeeh111/inkproof/actions/runs/50042628563) stopped before inference because regenerated sheet PNGs differed from the Mac files. The originals are now distributed under their original manifest hashes. The portable check reports byte and full-pixel matches separately. It allows changes only to output compression and the slot-label gutter, 42 pixels to the left of each thumbnail. Run `python audit.py --strict-sheets` for the original byte-equality test. Neither check relaxes comparisons for the study inputs, annotations, order or catalog.
 
 To collect a fresh blind reading, provide only the generated sheet PNGs to the reader. Ask for one whitespace-separated entry per numbered slot in order, five entries per row. Keep the flag and punctuation conventions above. The sheet and slot columns in the TSV link answers back to the original fields.

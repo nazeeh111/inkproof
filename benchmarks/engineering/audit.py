@@ -61,9 +61,7 @@ def decode(pdf, index):
         (obj,) = pg.get_objects(filter=[3])
         bounds = (0.0, 0.0, *pg.get_size())
         require(
-            all(
-                abs(a - b) < 0.01 for a, b in zip(obj.get_bounds(), bounds, strict=True)
-            ),
+            all(abs(a - b) < 0.01 for a, b in zip(obj.get_bounds(), bounds, strict=True)),
             "Expected a page-filling image",
         )
         bm = obj.get_bitmap(render=False)
@@ -101,12 +99,45 @@ def serialize(pages):
     ).encode()
 
 
+def check_sheets(folder, expected, strict):
+    """Bind the actual reading sheets, then check every regenerated crop.
+
+    The 42-pixel gutter of each 330-pixel column contains only the slot
+    number, set in Pillow's default face. It never intersects a thumbnail.
+    """
+    originals = ROOT / "blind"
+    for path in (folder, originals):
+        require({f.name for f in path.glob("*.png")} == set(expected), "Sheet set changed")
+    same, pixels = 0, 0
+    for name, digest in expected.items():
+        record, replica = originals / name, folder / name
+        require(sha(record.read_bytes()) == digest, "Original sheet changed: " + name)
+        if sha(replica.read_bytes()) == digest:
+            same += 1
+            pixels += 1
+            continue
+        require(not strict, "Encoded reading sheet differs: " + name)
+        with Image.open(record) as a, Image.open(replica) as b:
+            require(a.mode == b.mode == "L" and a.size == b.size and a.width == 1650, name)
+            if a.tobytes() == b.tobytes():
+                pixels += 1
+                continue
+            for col in range(5):
+                box = (col * 330 + 42, 0, (col + 1) * 330, a.height)
+                require(
+                    a.crop(box).tobytes() == b.crop(box).tobytes(),
+                    "Changed thumbnail pixels on " + name,
+                )
+    print(
+        f"{len(expected)} original sheet hashes and thumbnail planes verified. "
+        f"Regenerated matches: {same} encoded, {pixels} full pixels including slot labels."
+    )
+
+
 def audit(args):
     m = json.loads((ROOT / "manifest.json").read_text(encoding="utf-8"))
     for filename in ("annotations.tsv", "pages.jsonl"):
-        require(
-            sha((ROOT / filename).read_bytes()) == m["checksums"][filename], filename
-        )
+        require(sha((ROOT / filename).read_bytes()) == m["checksums"][filename], filename)
     entries = read_annotations()
     refs = {}
     if args.sources:
@@ -127,9 +158,7 @@ def audit(args):
         pn = p["page"]
         require(p["id"] == pgid(pn) and p["image"] == f"images/{p['id']}.png", p["id"])
         meta = m["sources"][p["original"]]
-        require(
-            (p["source"], p["source_sha256"]) == (meta["url"], meta["sha256"]), p["id"]
-        )
+        require((p["source"], p["source_sha256"]) == (meta["url"], meta["sha256"]), p["id"])
         data = (ROOT / p["image"]).read_bytes()
         require(sha(data) == p["sha256"], p["image"])
         im = Image.open(io.BytesIO(data))
@@ -144,9 +173,7 @@ def audit(args):
             require(sha(im.tobytes()) == p["pixel_sha256"], p["image"])
             regenerated = io.BytesIO()
             im.save(regenerated, format="PNG")
-            require(
-                regenerated.getvalue() == data, f"PNG bytes differ for {p['image']}"
-            )
+            require(regenerated.getvalue() == data, f"PNG bytes differ for {p['image']}")
             if args.rebuild:
                 (args.rebuild / p["image"]).write_bytes(regenerated.getvalue())
         all_boxes = []
@@ -177,19 +204,13 @@ def audit(args):
             require(entry["status"] == status(a, c), key)
             if entry["status"] == "keep":
                 require(
-                    re.fullmatch(
-                        r"[+-]?(?:[0-9]+(?:,[0-9]{3})*(?:[.·][0-9]+)?|[.·][0-9]+)", a
-                    ),
+                    re.fullmatch(r"[+-]?(?:[0-9]+(?:,[0-9]{3})*(?:[.·][0-9]+)?|[.·][0-9]+)", a),
                     f"Invalid number at {key}",
                 )
                 words.append(dict(**word, text=a))
-        pages.append(
-            {**{k: p[k] for k in ("id", "family", "image", "sha256")}, "words": words}
-        )
+        pages.append({**{k: p[k] for k in ("id", "family", "image", "sha256")}, "words": words})
     require(seen == set(entries), "Unexpected annotations")
-    require(
-        len({p["pixel_sha256"] for p in m["pages"]}) == len(pages), "Duplicate page"
-    )
+    require(len({p["pixel_sha256"] for p in m["pages"]}) == len(pages), "Duplicate page")
     for pdf in refs.values():
         pdf.close()
     catalog = serialize(pages)
@@ -204,15 +225,10 @@ def audit(args):
         if args.sheets:
             folder.mkdir(exist_ok=False, parents=True)
         mapping = sheets(pairs, folder)
-        hashes = {f.name: sha(f.read_bytes()) for f in folder.glob("*.png")}
-        require(
-            hashes == m["blind_sheets"],
-            "The regenerated blind sheets differ from the originals",
-        )
+        check_sheets(folder, m["blind_sheets"], args.strict_sheets)
+        require(set(mapping) == set(entries), "Incomplete shuffle")
         for key, (sheet, slot) in mapping.items():
-            require(
-                (entries[key]["sheet"], int(entries[key]["slot"])) == (sheet, slot), key
-            )
+            require((entries[key]["sheet"], int(entries[key]["slot"])) == (sheet, slot), key)
     counts = Counter(r["status"] for r in entries.values())
     print(f"{len(pages)} pages, {len(entries)} candidates, {counts['keep']} retained")
     print("catalog SHA-256", sha(catalog))
@@ -239,6 +255,11 @@ if __name__ == "__main__":
         "--sheets",
         type=Path,
         help="Write new shuffled reading sheets into this new directory",
+    )
+    parser.add_argument(
+        "--strict-sheets",
+        action="store_true",
+        help="Also require byte-equal PNGs including freshly typeset slot numbers",
     )
     options = parser.parse_args()
     if (options.fetch or options.rebuild) and not options.sources:
