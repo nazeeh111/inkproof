@@ -1,0 +1,16 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it using the metadata from this file."
+title: "inkproof"
+type: software
+authors:
+  - family-names: "Abdul-Hadi"
+    given-names: "Nazeeh"
+    orcid: "https://orcid.org/0009-0002-8713-2577"
+repository-code: "https://github.com/nazeeh111/inkproof"
+url: "https://nazeeh111.github.io/inkproof/"
+license: Apache-2.0
+keywords:
+  - OCR
+  - document verification
+  - counterfactual explanations
+  - local-first software
