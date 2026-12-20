@@ -60,8 +60,9 @@ jobs:
     timeout-minutes: 150
     strategy:
       fail-fast: false
+      max-parallel: 2
       matrix:
-        start: [0, 203]
+        start: [0, 136, 272]
     env:
       JEV: benchmarks/jev
       VIEWS: benchmarks/birr-pairs
@@ -87,4 +88,4 @@ jobs:
       - name: Pass reference probes and score both proposed numbers separately
         timeout-minutes: 130
         run: |
-          python -u "$JEV/positions.py" --matched-dir "$VIEWS" score runs/views.jsonl "$RUNNER_TEMP/jev" runs/results --start "$START" --count 203 --seconds 6900
+          python -u "$JEV/positions.py" --matched-dir "$VIEWS" score runs/views.jsonl "$RUNNER_TEMP/jev" runs/results --start "$START" --count 136 --seconds 6900
