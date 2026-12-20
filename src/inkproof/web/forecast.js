@@ -1,6 +1,14 @@
 'use strict';
 // Render the observations actually saved during the withheld-cell experiment.
 // All source imagery comes from the embedded page. The reveal is a replay.
+// The comparison run was recorded separately. A validator has a different
+// role from an OCR reader and no vote changes the pixel comparison.
+function judgeFor(example,claim,alternative){
+  const j=example?.judge;
+  if(!j||j.id!==example.target||j.claim!==claim||j.alternative!==alternative||
+      ![j.score,j.other].every(v=>typeof v==='number'&&v>=0&&v<=1))return null;
+  return {original:j.score.toFixed(3),other:j.other.toFixed(3),higher:j.score>j.other};
+}
 async function showForecast({report,item,modal,close,proof,readImage,jump,icon,esc,download}){
   const $=id=>document.getElementById(id);
   const evidence=item.evidence, p=evidence.forecast;
@@ -14,6 +22,7 @@ async function showForecast({report,item,modal,close,proof,readImage,jump,icon,e
     return `<div class="model"><span>${esc(e.name)}</span><span>${esc(reading.text)}</span><span>${reading.score==null?"—":Number(reading.score).toFixed(3)}</span></div>`;
   }).join('');
   const word=evidence.comparison.labels[0], answer=evidence.comparison.labels[1];
+  const judge=isArchive?judgeFor(example,word,answer):null;
   const page=report.pages.find(r=>r.page===item.page);
   const [x,y,r,b]=item.box,cx=(x+r)/2,cy=(y+b)/2;
   const px=(p.x[0]+p.x[1])/2,py=(p.y[0]+p.y[1])/2;
@@ -156,8 +165,9 @@ async function showForecast({report,item,modal,close,proof,readImage,jump,icon,e
     $('fHeading').textContent=[heading,'A point in the gap','What the paper shows'][state];
     let content;
     if(!state){
-      content=isArchive?`<p>Three OCR engines returned the same reading for the March minimum in a pressure table. We covered that entire cell. Can the rest of the table explain what belongs there?</p>${stamp}
-        <p class="small">Scores use different scales. Apple Vision ran later. The PP-OCR score for the dash alone was 0.584.</p>`:
+      content=isArchive?`<p>Three readers agree on the March minimum. We covered the whole cell. Would you keep the dash?</p>${stamp}
+        ${judge?`<div class="jDecision"><strong>Verifier · MiniCPM-OCR Jev</strong><span>${judge.original}</span></div>`:''}
+        <p class="small">Separate runs on the same crop. Scores use different scales. The dash alone scored 0.584 in PP-OCRv6.${judge?' Jev scored consistency with the scan.':''}</p>`:
         `<p>We covered the complete field. The visible rows and columns can still help locate a mark inside it. This is a replay of that check.</p>`;
     }else if(state===1){
       content=`<p>InkProof uses ${p.row.length} marks across the row and ${p.column.length} down the column to predict where a point would land.</p>
@@ -167,6 +177,7 @@ async function showForecast({report,item,modal,close,proof,readImage,jump,icon,e
     }else{
       content=`<div class="fFinding"><del>${esc(word)}</del> ${icon('arrow',21)} <strong>${esc(answer)}</strong></div>
         <p>A compact mark is visible at the predicted position. It fits the point better than the tested alternative. The comparison concerns that mark alone.</p>
+        ${judge?`<p>Jev rated the dash <b>${judge.original}</b> and the point <b>${judge.other}</b>. Both passed its 0.5 cutoff.${judge.higher?' The dash scored higher.':''}</p>`:''}
         ${isArchive?'<p class="small">A format rule could also flag this dash. The page says to omit the first 1 in readings above 1,000 mb. Keep the printed 028·0 separate from an interpretation of 1028.0 mb.</p>':''}`;
     }
     $('fNote').innerHTML=content;

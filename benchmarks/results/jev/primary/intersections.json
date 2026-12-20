@@ -1,0 +1,4360 @@
+{
+  "groups": {
+    "ppocr+tesseract": {
+      "all": {
+        "counts": {
+          "digit": 1,
+          "exact": 735,
+          "mark": 19,
+          "space": 12
+        },
+        "discrepancies": [
+          {
+            "box": [
+              1386,
+              951,
+              1494,
+              976
+            ],
+            "claim": "5, 308, 483",
+            "grammar": false,
+            "id": "census-02-r01c01",
+            "jev": 0.8145302390777015,
+            "page": "census-02",
+            "score_reference": 0.7665391086642702,
+            "table": "abstain",
+            "table_pick": "5,308,483",
+            "truth": "5,308,483",
+            "type": "space"
+          },
+          {
+            "box": [
+              1375,
+              1101,
+              1496,
+              1126
+            ],
+            "claim": "31, 443, 321",
+            "grammar": false,
+            "id": "census-02-r07c01",
+            "jev": 0.9845652195099726,
+            "page": "census-02",
+            "score_reference": 0.9110605629317545,
+            "table": "abstain",
+            "table_pick": "31,4431321",
+            "truth": "31,443,321",
+            "type": "space"
+          },
+          {
+            "box": [
+              1375,
+              1126,
+              1495,
+              1151
+            ],
+            "claim": "38, 558, 371",
+            "grammar": false,
+            "id": "census-02-r08c01",
+            "jev": 0.9749220620652341,
+            "page": "census-02",
+            "score_reference": 0.9280614500386223,
+            "table": "abstain",
+            "table_pick": "38,558,371",
+            "truth": "38,558,371",
+            "type": "space"
+          },
+          {
+            "box": [
+              1376,
+              1151,
+              1496,
+              1176
+            ],
+            "claim": "50, 155, 783",
+            "grammar": false,
+            "id": "census-02-r09c01",
+            "jev": 0.9843561416347038,
+            "page": "census-02",
+            "score_reference": 0.8000361614873976,
+            "table": "abstain",
+            "table_pick": "50,155,783",
+            "truth": "50,155,783",
+            "type": "space"
+          },
+          {
+            "box": [
+              1648,
+              1151,
+              1772,
+              1176
+            ],
+            "claim": "11, 597, 412",
+            "grammar": false,
+            "id": "census-02-r09c03",
+            "jev": 0.9925042191948216,
+            "page": "census-02",
+            "score_reference": 0.9778270023481666,
+            "table": "abstain",
+            "table_pick": "11,597,412",
+            "truth": "11,597,412",
+            "type": "space"
+          },
+          {
+            "box": [
+              1377,
+              1201,
+              1498,
+              1225
+            ],
+            "claim": "75, 994, 575",
+            "grammar": false,
+            "id": "census-02-r11c01",
+            "jev": 0.9924655755858411,
+            "page": "census-02",
+            "score_reference": 0.7666757954404073,
+            "table": "abstain",
+            "table_pick": "75,994,575",
+            "truth": "75,994,575",
+            "type": "space"
+          },
+          {
+            "box": [
+              1554,
+              1201,
+              1604,
+              1224
+            ],
+            "claim": "25,6",
+            "grammar": true,
+            "id": "census-02-r11c02",
+            "jev": 0.9084458905298489,
+            "page": "census-02",
+            "score_reference": 0.9544661113352931,
+            "table": "supported",
+            "table_pick": "25,6",
+            "truth": "25.6",
+            "type": "mark"
+          },
+          {
+            "box": [
+              1366,
+              1251,
+              1498,
+              1276
+            ],
+            "claim": "105, 710, 620",
+            "grammar": false,
+            "id": "census-02-r13c01",
+            "jev": 0.9908357327779096,
+            "page": "census-02",
+            "score_reference": 0.962148130773797,
+            "table": "abstain",
+            "table_pick": "105,7104620",
+            "truth": "105,710,620",
+            "type": "space"
+          },
+          {
+            "box": [
+              1366,
+              1276,
+              1498,
+              1301
+            ],
+            "claim": "122, 775, 046",
+            "grammar": false,
+            "id": "census-02-r14c01",
+            "jev": 0.9925284891879724,
+            "page": "census-02",
+            "score_reference": 0.9379518828874436,
+            "table": "abstain",
+            "table_pick": "12227754046",
+            "truth": "122,775,046",
+            "type": "space"
+          },
+          {
+            "box": [
+              1270,
+              1178,
+              1322,
+              1200
+            ],
+            "claim": "81. 4",
+            "grammar": false,
+            "id": "census-06-r10c03",
+            "jev": 0.9779054491606152,
+            "page": "census-06",
+            "score_reference": 0.9784840348015567,
+            "table": "abstain",
+            "table_pick": "81,4",
+            "truth": "81.4",
+            "type": "space"
+          },
+          {
+            "box": [
+              1262,
+              1229,
+              1299,
+              1252
+            ],
+            "claim": "087",
+            "grammar": true,
+            "id": "census-10-r06c03",
+            "jev": 0.8953478291843923,
+            "page": "census-10",
+            "score_reference": 1.3633782745063335e-05,
+            "table": "abstain",
+            "table_pick": "687",
+            "truth": "687",
+            "type": "digit"
+          },
+          {
+            "box": [
+              1015,
+              1319,
+              1088,
+              1343
+            ],
+            "claim": "12, 212",
+            "grammar": false,
+            "id": "census-10-r09c01",
+            "jev": 0.9861580028746424,
+            "page": "census-10",
+            "score_reference": 0.7962396934571672,
+            "table": "abstain",
+            "table_pick": "121212",
+            "truth": "12,212",
+            "type": "space"
+          },
+          {
+            "box": [
+              1120,
+              1317,
+              1194,
+              1343
+            ],
+            "claim": "12, 427",
+            "grammar": false,
+            "id": "census-10-r09c02",
+            "jev": 0.9885593815631687,
+            "page": "census-10",
+            "score_reference": 0.9405956160308249,
+            "table": "abstain",
+            "table_pick": "12,427",
+            "truth": "12,427",
+            "type": "space"
+          },
+          {
+            "box": [
+              1885,
+              1341,
+              1949,
+              1366
+            ],
+            "claim": "4, 328",
+            "grammar": false,
+            "id": "census-10-r10c09",
+            "jev": 0.9243293305095482,
+            "page": "census-10",
+            "score_reference": 0.7656980048196469,
+            "table": "abstain",
+            "table_pick": "4,328",
+            "truth": "4,328",
+            "type": "space"
+          },
+          {
+            "box": [
+              974,
+              2368,
+              1054,
+              2393
+            ],
+            "claim": "000-8",
+            "grammar": false,
+            "id": "observatory-25-r10c08",
+            "jev": 0.004459805974405242,
+            "page": "observatory-25",
+            "score_reference": 0.8375855462112143,
+            "table": "flag",
+            "table_pick": "000·8",
+            "truth": "000·8",
+            "type": "mark"
+          },
+          {
+            "box": [
+              755,
+              2499,
+              836,
+              2525
+            ],
+            "claim": "028-0",
+            "grammar": false,
+            "id": "observatory-25-r13c06",
+            "jev": 0.9706883729945412,
+            "page": "observatory-25",
+            "score_reference": 0.9331819211753863,
+            "table": "flag",
+            "table_pick": "028·0",
+            "truth": "028·0",
+            "type": "mark"
+          },
+          {
+            "box": [
+              868,
+              908,
+              922,
+              934
+            ],
+            "claim": "37°8",
+            "grammar": false,
+            "id": "quarter-18-r01c01",
+            "jev": 0.24712117777347029,
+            "page": "quarter-18",
+            "score_reference": 0.012476896955827446,
+            "table": "abstain",
+            "table_pick": "37°8",
+            "truth": "37·8",
+            "type": "mark"
+          },
+          {
+            "box": [
+              1364,
+              994,
+              1414,
+              1020
+            ],
+            "claim": "197",
+            "grammar": true,
+            "id": "quarter-18-r03c08",
+            "jev": 0.014885325160881632,
+            "page": "quarter-18",
+            "score_reference": 0.0032772047244072644,
+            "table": "flag",
+            "table_pick": "·197",
+            "truth": "·197",
+            "type": "mark"
+          },
+          {
+            "box": [
+              866,
+              1100,
+              922,
+              1126
+            ],
+            "claim": "479",
+            "grammar": true,
+            "id": "quarter-18-r06c01",
+            "jev": 0.005221427074994721,
+            "page": "quarter-18",
+            "score_reference": 0.004964517692025753,
+            "table": "abstain",
+            "table_pick": null,
+            "truth": "47·9",
+            "type": "mark"
+          },
+          {
+            "box": [
+              1290,
+              1332,
+              1340,
+              1358
+            ],
+            "claim": "371",
+            "grammar": true,
+            "id": "quarter-18-r12c07",
+            "jev": 0.004363599053668679,
+            "page": "quarter-18",
+            "score_reference": 0.0032698977201303025,
+            "table": "flag",
+            "table_pick": "·371",
+            "truth": "·371",
+            "type": "mark"
+          },
+          {
+            "box": [
+              1004,
+              1404,
+              1058,
+              1430
+            ],
+            "claim": "347",
+            "grammar": true,
+            "id": "quarter-18-r14c03",
+            "jev": 0.009231874204366915,
+            "page": "quarter-18",
+            "score_reference": 0.0033131357730525526,
+            "table": "flag",
+            "table_pick": "34·7",
+            "truth": "34·7",
+            "type": "mark"
+          },
+          {
+            "box": [
+              1288,
+              1520,
+              1339,
+              1542
+            ],
+            "claim": "286",
+            "grammar": true,
+            "id": "quarter-18-r17c07",
+            "jev": 0.0051677126967064725,
+            "page": "quarter-18",
+            "score_reference": 0.009432399469325834,
+            "table": "flag",
+            "table_pick": "·286",
+            "truth": "·286",
+            "type": "mark"
+          },
+          {
+            "box": [
+              1104,
+              770,
+              1156,
+              796
+            ],
+            "claim": "\"198",
+            "grammar": false,
+            "id": "quarter-19-r01c06",
+            "jev": 0.0035005763521475147,
+            "page": "quarter-19",
+            "score_reference": 0.0030656887508185185,
+            "table": "abstain",
+            "table_pick": "\"198",
+            "truth": "·198",
+            "type": "mark"
+          },
+          {
+            "box": [
+              1246,
+              774,
+              1296,
+              800
+            ],
+            "claim": "272",
+            "grammar": true,
+            "id": "quarter-19-r01c08",
+            "jev": 0.00935536218280641,
+            "page": "quarter-19",
+            "score_reference": 0.004699883203302971,
+            "table": "flag",
+            "table_pick": "·272",
+            "truth": "·272",
+            "type": "mark"
+          },
+          {
+            "box": [
+              888,
+              804,
+              942,
+              830
+            ],
+            "claim": "48°6",
+            "grammar": false,
+            "id": "quarter-19-r02c03",
+            "jev": 0.5312968688053255,
+            "page": "quarter-19",
+            "score_reference": 0.16608933244979493,
+            "table": "abstain",
+            "table_pick": "48°6",
+            "truth": "48·6",
+            "type": "mark"
+          },
+          {
+            "box": [
+              958,
+              804,
+              1012,
+              832
+            ],
+            "claim": "36°8",
+            "grammar": false,
+            "id": "quarter-19-r02c04",
+            "jev": 0.07329709025185764,
+            "page": "quarter-19",
+            "score_reference": 0.546787756088533,
+            "table": "abstain",
+            "table_pick": "36°8",
+            "truth": "36·8",
+            "type": "mark"
+          },
+          {
+            "box": [
+              1242,
+              924,
+              1294,
+              952
+            ],
+            "claim": "236",
+            "grammar": true,
+            "id": "quarter-19-r05c08",
+            "jev": 0.005470596242406636,
+            "page": "quarter-19",
+            "score_reference": 0.009858565899711357,
+            "table": "flag",
+            "table_pick": "·236",
+            "truth": "·236",
+            "type": "mark"
+          },
+          {
+            "box": [
+              746,
+              1068,
+              796,
+              1094
+            ],
+            "claim": "331",
+            "grammar": true,
+            "id": "quarter-19-r09c01",
+            "jev": 0.002837820872667653,
+            "page": "quarter-19",
+            "score_reference": 0.005864507077660773,
+            "table": "flag",
+            "table_pick": "33·1",
+            "truth": "33·1",
+            "type": "mark"
+          },
+          {
+            "box": [
+              1170,
+              1076,
+              1220,
+              1102
+            ],
+            "claim": "193",
+            "grammar": true,
+            "id": "quarter-19-r09c07",
+            "jev": 0.02207855379383407,
+            "page": "quarter-19",
+            "score_reference": 0.007987720710174577,
+            "table": "flag",
+            "table_pick": "·193",
+            "truth": "·193",
+            "type": "mark"
+          },
+          {
+            "box": [
+              954,
+              1148,
+              1008,
+              1170
+            ],
+            "claim": "28°6",
+            "grammar": false,
+            "id": "quarter-19-r11c04",
+            "jev": 0.5002429261612482,
+            "page": "quarter-19",
+            "score_reference": 0.008301249440576594,
+            "table": "abstain",
+            "table_pick": "28°6",
+            "truth": "28·6",
+            "type": "mark"
+          },
+          {
+            "box": [
+              1094,
+              1298,
+              1146,
+              1326
+            ],
+            "claim": "176",
+            "grammar": true,
+            "id": "quarter-19-r15c06",
+            "jev": 0.004532573719223698,
+            "page": "quarter-19",
+            "score_reference": 0.0028999592850604185,
+            "table": "flag",
+            "table_pick": "·176",
+            "truth": "·176",
+            "type": "mark"
+          },
+          {
+            "box": [
+              1164,
+              1340,
+              1216,
+              1362
+            ],
+            "claim": "206",
+            "grammar": true,
+            "id": "quarter-19-r16c07",
+            "jev": 0.005272601024844925,
+            "page": "quarter-19",
+            "score_reference": 0.006307123885210924,
+            "table": "abstain",
+            "table_pick": null,
+            "truth": "·206",
+            "type": "mark"
+          }
+        ],
+        "grammar_flags": {
+          "mark": 7,
+          "space": 12
+        },
+        "jev_below_half": {
+          "exact": 12,
+          "mark": 15
+        },
+        "jev_below_half_or_table": {
+          "exact": 12,
+          "mark": 16
+        },
+        "jev_passes_both": {
+          "mark": 2,
+          "space": 12
+        },
+        "jev_prefers_claim": {
+          "digit": 1,
+          "mark": 12,
+          "space": 11
+        },
+        "n": 767,
+        "table_flags": {
+          "mark": 11
+        }
+      },
+      "high": {
+        "counts": {
+          "digit": 1,
+          "exact": 646,
+          "mark": 1,
+          "space": 10
+        },
+        "discrepancies": [
+          {
+            "box": [
+              1386,
+              951,
+              1494,
+              976
+            ],
+            "claim": "5, 308, 483",
+            "grammar": false,
+            "id": "census-02-r01c01",
+            "jev": 0.8145302390777015,
+            "page": "census-02",
+            "score_reference": 0.7665391086642702,
+            "table": "abstain",
+            "table_pick": "5,308,483",
+            "truth": "5,308,483",
+            "type": "space"
+          },
+          {
+            "box": [
+              1375,
+              1101,
+              1496,
+              1126
+            ],
+            "claim": "31, 443, 321",
+            "grammar": false,
+            "id": "census-02-r07c01",
+            "jev": 0.9845652195099726,
+            "page": "census-02",
+            "score_reference": 0.9110605629317545,
+            "table": "abstain",
+            "table_pick": "31,4431321",
+            "truth": "31,443,321",
+            "type": "space"
+          },
+          {
+            "box": [
+              1375,
+              1126,
+              1495,
+              1151
+            ],
+            "claim": "38, 558, 371",
+            "grammar": false,
+            "id": "census-02-r08c01",
+            "jev": 0.9749220620652341,
+            "page": "census-02",
+            "score_reference": 0.9280614500386223,
+            "table": "abstain",
+            "table_pick": "38,558,371",
+            "truth": "38,558,371",
+            "type": "space"
+          },
+          {
+            "box": [
+              1376,
+              1151,
+              1496,
+              1176
+            ],
+            "claim": "50, 155, 783",
+            "grammar": false,
+            "id": "census-02-r09c01",
+            "jev": 0.9843561416347038,
+            "page": "census-02",
+            "score_reference": 0.8000361614873976,
+            "table": "abstain",
+            "table_pick": "50,155,783",
+            "truth": "50,155,783",
+            "type": "space"
+          },
+          {
+            "box": [
+              1648,
+              1151,
+              1772,
+              1176
+            ],
+            "claim": "11, 597, 412",
+            "grammar": false,
+            "id": "census-02-r09c03",
+            "jev": 0.9925042191948216,
+            "page": "census-02",
+            "score_reference": 0.9778270023481666,
+            "table": "abstain",
+            "table_pick": "11,597,412",
+            "truth": "11,597,412",
+            "type": "space"
+          },
+          {
+            "box": [
+              1377,
+              1201,
+              1498,
+              1225
+            ],
+            "claim": "75, 994, 575",
+            "grammar": false,
+            "id": "census-02-r11c01",
+            "jev": 0.9924655755858411,
+            "page": "census-02",
+            "score_reference": 0.7666757954404073,
+            "table": "abstain",
+            "table_pick": "75,994,575",
+            "truth": "75,994,575",
+            "type": "space"
+          },
+          {
+            "box": [
+              1366,
+              1251,
+              1498,
+              1276
+            ],
+            "claim": "105, 710, 620",
+            "grammar": false,
+            "id": "census-02-r13c01",
+            "jev": 0.9908357327779096,
+            "page": "census-02",
+            "score_reference": 0.962148130773797,
+            "table": "abstain",
+            "table_pick": "105,7104620",
+            "truth": "105,710,620",
+            "type": "space"
+          },
+          {
+            "box": [
+              1366,
+              1276,
+              1498,
+              1301
+            ],
+            "claim": "122, 775, 046",
+            "grammar": false,
+            "id": "census-02-r14c01",
+            "jev": 0.9925284891879724,
+            "page": "census-02",
+            "score_reference": 0.9379518828874436,
+            "table": "abstain",
+            "table_pick": "12227754046",
+            "truth": "122,775,046",
+            "type": "space"
+          },
+          {
+            "box": [
+              1262,
+              1229,
+              1299,
+              1252
+            ],
+            "claim": "087",
+            "grammar": true,
+            "id": "census-10-r06c03",
+            "jev": 0.8953478291843923,
+            "page": "census-10",
+            "score_reference": 1.3633782745063335e-05,
+            "table": "abstain",
+            "table_pick": "687",
+            "truth": "687",
+            "type": "digit"
+          },
+          {
+            "box": [
+              1120,
+              1317,
+              1194,
+              1343
+            ],
+            "claim": "12, 427",
+            "grammar": false,
+            "id": "census-10-r09c02",
+            "jev": 0.9885593815631687,
+            "page": "census-10",
+            "score_reference": 0.9405956160308249,
+            "table": "abstain",
+            "table_pick": "12,427",
+            "truth": "12,427",
+            "type": "space"
+          },
+          {
+            "box": [
+              1885,
+              1341,
+              1949,
+              1366
+            ],
+            "claim": "4, 328",
+            "grammar": false,
+            "id": "census-10-r10c09",
+            "jev": 0.9243293305095482,
+            "page": "census-10",
+            "score_reference": 0.7656980048196469,
+            "table": "abstain",
+            "table_pick": "4,328",
+            "truth": "4,328",
+            "type": "space"
+          },
+          {
+            "box": [
+              755,
+              2499,
+              836,
+              2525
+            ],
+            "claim": "028-0",
+            "grammar": false,
+            "id": "observatory-25-r13c06",
+            "jev": 0.9706883729945412,
+            "page": "observatory-25",
+            "score_reference": 0.9331819211753863,
+            "table": "flag",
+            "table_pick": "028·0",
+            "truth": "028·0",
+            "type": "mark"
+          }
+        ],
+        "grammar_flags": {
+          "mark": 1,
+          "space": 10
+        },
+        "jev_below_half": {
+          "exact": 2
+        },
+        "jev_below_half_or_table": {
+          "exact": 2,
+          "mark": 1
+        },
+        "jev_passes_both": {
+          "mark": 1,
+          "space": 10
+        },
+        "jev_prefers_claim": {
+          "digit": 1,
+          "mark": 1,
+          "space": 10
+        },
+        "n": 658,
+        "table_flags": {
+          "mark": 1
+        }
+      }
+    },
+    "ppocr+tesseract+vision": {
+      "all": {
+        "counts": {
+          "digit": 1,
+          "exact": 690,
+          "mark": 6,
+          "space": 8
+        },
+        "discrepancies": [
+          {
+            "box": [
+              1386,
+              951,
+              1494,
+              976
+            ],
+            "claim": "5, 308, 483",
+            "grammar": false,
+            "id": "census-02-r01c01",
+            "jev": 0.8145302390777015,
+            "page": "census-02",
+            "score_reference": 0.7665391086642702,
+            "table": "abstain",
+            "table_pick": "5,308,483",
+            "truth": "5,308,483",
+            "type": "space"
+          },
+          {
+            "box": [
+              1375,
+              1126,
+              1495,
+              1151
+            ],
+            "claim": "38, 558, 371",
+            "grammar": false,
+            "id": "census-02-r08c01",
+            "jev": 0.9749220620652341,
+            "page": "census-02",
+            "score_reference": 0.9280614500386223,
+            "table": "abstain",
+            "table_pick": "38,558,371",
+            "truth": "38,558,371",
+            "type": "space"
+          },
+          {
+            "box": [
+              1376,
+              1151,
+              1496,
+              1176
+            ],
+            "claim": "50, 155, 783",
+            "grammar": false,
+            "id": "census-02-r09c01",
+            "jev": 0.9843561416347038,
+            "page": "census-02",
+            "score_reference": 0.8000361614873976,
+            "table": "abstain",
+            "table_pick": "50,155,783",
+            "truth": "50,155,783",
+            "type": "space"
+          },
+          {
+            "box": [
+              1648,
+              1151,
+              1772,
+              1176
+            ],
+            "claim": "11, 597, 412",
+            "grammar": false,
+            "id": "census-02-r09c03",
+            "jev": 0.9925042191948216,
+            "page": "census-02",
+            "score_reference": 0.9778270023481666,
+            "table": "abstain",
+            "table_pick": "11,597,412",
+            "truth": "11,597,412",
+            "type": "space"
+          },
+          {
+            "box": [
+              1377,
+              1201,
+              1498,
+              1225
+            ],
+            "claim": "75, 994, 575",
+            "grammar": false,
+            "id": "census-02-r11c01",
+            "jev": 0.9924655755858411,
+            "page": "census-02",
+            "score_reference": 0.7666757954404073,
+            "table": "abstain",
+            "table_pick": "75,994,575",
+            "truth": "75,994,575",
+            "type": "space"
+          },
+          {
+            "box": [
+              1554,
+              1201,
+              1604,
+              1224
+            ],
+            "claim": "25,6",
+            "grammar": true,
+            "id": "census-02-r11c02",
+            "jev": 0.9084458905298489,
+            "page": "census-02",
+            "score_reference": 0.9544661113352931,
+            "table": "supported",
+            "table_pick": "25,6",
+            "truth": "25.6",
+            "type": "mark"
+          },
+          {
+            "box": [
+              1366,
+              1251,
+              1498,
+              1276
+            ],
+            "claim": "105, 710, 620",
+            "grammar": false,
+            "id": "census-02-r13c01",
+            "jev": 0.9908357327779096,
+            "page": "census-02",
+            "score_reference": 0.962148130773797,
+            "table": "abstain",
+            "table_pick": "105,7104620",
+            "truth": "105,710,620",
+            "type": "space"
+          },
+          {
+            "box": [
+              1262,
+              1229,
+              1299,
+              1252
+            ],
+            "claim": "087",
+            "grammar": true,
+            "id": "census-10-r06c03",
+            "jev": 0.8953478291843923,
+            "page": "census-10",
+            "score_reference": 1.3633782745063335e-05,
+            "table": "abstain",
+            "table_pick": "687",
+            "truth": "687",
+            "type": "digit"
+          },
+          {
+            "box": [
+              1015,
+              1319,
+              1088,
+              1343
+            ],
+            "claim": "12, 212",
+            "grammar": false,
+            "id": "census-10-r09c01",
+            "jev": 0.9861580028746424,
+            "page": "census-10",
+            "score_reference": 0.7962396934571672,
+            "table": "abstain",
+            "table_pick": "121212",
+            "truth": "12,212",
+            "type": "space"
+          },
+          {
+            "box": [
+              1120,
+              1317,
+              1194,
+              1343
+            ],
+            "claim": "12, 427",
+            "grammar": false,
+            "id": "census-10-r09c02",
+            "jev": 0.9885593815631687,
+            "page": "census-10",
+            "score_reference": 0.9405956160308249,
+            "table": "abstain",
+            "table_pick": "12,427",
+            "truth": "12,427",
+            "type": "space"
+          },
+          {
+            "box": [
+              755,
+              2499,
+              836,
+              2525
+            ],
+            "claim": "028-0",
+            "grammar": false,
+            "id": "observatory-25-r13c06",
+            "jev": 0.9706883729945412,
+            "page": "observatory-25",
+            "score_reference": 0.9331819211753863,
+            "table": "flag",
+            "table_pick": "028·0",
+            "truth": "028·0",
+            "type": "mark"
+          },
+          {
+            "box": [
+              1364,
+              994,
+              1414,
+              1020
+            ],
+            "claim": "197",
+            "grammar": true,
+            "id": "quarter-18-r03c08",
+            "jev": 0.014885325160881632,
+            "page": "quarter-18",
+            "score_reference": 0.0032772047244072644,
+            "table": "flag",
+            "table_pick": "·197",
+            "truth": "·197",
+            "type": "mark"
+          },
+          {
+            "box": [
+              1290,
+              1332,
+              1340,
+              1358
+            ],
+            "claim": "371",
+            "grammar": true,
+            "id": "quarter-18-r12c07",
+            "jev": 0.004363599053668679,
+            "page": "quarter-18",
+            "score_reference": 0.0032698977201303025,
+            "table": "flag",
+            "table_pick": "·371",
+            "truth": "·371",
+            "type": "mark"
+          },
+          {
+            "box": [
+              1246,
+              774,
+              1296,
+              800
+            ],
+            "claim": "272",
+            "grammar": true,
+            "id": "quarter-19-r01c08",
+            "jev": 0.00935536218280641,
+            "page": "quarter-19",
+            "score_reference": 0.004699883203302971,
+            "table": "flag",
+            "table_pick": "·272",
+            "truth": "·272",
+            "type": "mark"
+          },
+          {
+            "box": [
+              1242,
+              924,
+              1294,
+              952
+            ],
+            "claim": "236",
+            "grammar": true,
+            "id": "quarter-19-r05c08",
+            "jev": 0.005470596242406636,
+            "page": "quarter-19",
+            "score_reference": 0.009858565899711357,
+            "table": "flag",
+            "table_pick": "·236",
+            "truth": "·236",
+            "type": "mark"
+          }
+        ],
+        "grammar_flags": {
+          "mark": 1,
+          "space": 8
+        },
+        "jev_below_half": {
+          "exact": 2,
+          "mark": 4
+        },
+        "jev_below_half_or_table": {
+          "exact": 2,
+          "mark": 5
+        },
+        "jev_passes_both": {
+          "mark": 2,
+          "space": 8
+        },
+        "jev_prefers_claim": {
+          "digit": 1,
+          "mark": 4,
+          "space": 8
+        },
+        "n": 705,
+        "table_flags": {
+          "mark": 5
+        }
+      },
+      "high": {
+        "counts": {
+          "digit": 1,
+          "exact": 588,
+          "mark": 1,
+          "space": 2
+        },
+        "discrepancies": [
+          {
+            "box": [
+              1375,
+              1126,
+              1495,
+              1151
+            ],
+            "claim": "38, 558, 371",
+            "grammar": false,
+            "id": "census-02-r08c01",
+            "jev": 0.9749220620652341,
+            "page": "census-02",
+            "score_reference": 0.9280614500386223,
+            "table": "abstain",
+            "table_pick": "38,558,371",
+            "truth": "38,558,371",
+            "type": "space"
+          },
+          {
+            "box": [
+              1262,
+              1229,
+              1299,
+              1252
+            ],
+            "claim": "087",
+            "grammar": true,
+            "id": "census-10-r06c03",
+            "jev": 0.8953478291843923,
+            "page": "census-10",
+            "score_reference": 1.3633782745063335e-05,
+            "table": "abstain",
+            "table_pick": "687",
+            "truth": "687",
+            "type": "digit"
+          },
+          {
+            "box": [
+              1120,
+              1317,
+              1194,
+              1343
+            ],
+            "claim": "12, 427",
+            "grammar": false,
+            "id": "census-10-r09c02",
+            "jev": 0.9885593815631687,
+            "page": "census-10",
+            "score_reference": 0.9405956160308249,
+            "table": "abstain",
+            "table_pick": "12,427",
+            "truth": "12,427",
+            "type": "space"
+          },
+          {
+            "box": [
+              755,
+              2499,
+              836,
+              2525
+            ],
+            "claim": "028-0",
+            "grammar": false,
+            "id": "observatory-25-r13c06",
+            "jev": 0.9706883729945412,
+            "page": "observatory-25",
+            "score_reference": 0.9331819211753863,
+            "table": "flag",
+            "table_pick": "028·0",
+            "truth": "028·0",
+            "type": "mark"
+          }
+        ],
+        "grammar_flags": {
+          "mark": 1,
+          "space": 2
+        },
+        "jev_below_half": {
+          "exact": 1
+        },
+        "jev_below_half_or_table": {
+          "exact": 1,
+          "mark": 1
+        },
+        "jev_passes_both": {
+          "mark": 1,
+          "space": 2
+        },
+        "jev_prefers_claim": {
+          "digit": 1,
+          "mark": 1,
+          "space": 2
+        },
+        "n": 592,
+        "table_flags": {
+          "mark": 1
+        }
+      }
+    },
+    "ppocr+vision": {
+      "all": {
+        "counts": {
+          "digit": 4,
+          "exact": 785,
+          "height": 6,
+          "mark": 32,
+          "space": 14
+        },
+        "discrepancies": [
+          {
+            "box": [
+              1386,
+              951,
+              1494,
+              976
+            ],
+            "claim": "5, 308, 483",
+            "grammar": false,
+            "id": "census-02-r01c01",
+            "jev": 0.8145302390777015,
+            "page": "census-02",
+            "score_reference": 0.7665391086642702,
+            "table": "abstain",
+            "table_pick": "5,308,483",
+            "truth": "5,308,483",
+            "type": "space"
+          },
+          {
+            "box": [
+              1658,
+              1001,
+              1771,
+              1026
+            ],
+            "claim": "2, 398, 572",
+            "grammar": false,
+            "id": "census-02-r03c03",
+            "jev": 0.979998334269413,
+            "page": "census-02",
+            "score_reference": 0.9130393393522639,
+            "table": "abstain",
+            "table_pick": "29398,572",
+            "truth": "2,398,572",
+            "type": "space"
+          },
+          {
+            "box": [
+              1658,
+              1026,
+              1771,
+              1051
+            ],
+            "claim": "3, 227, 567",
+            "grammar": false,
+            "id": "census-02-r04c03",
+            "jev": 0.9848033976045579,
+            "page": "census-02",
+            "score_reference": 0.9554697984297968,
+            "table": "abstain",
+            "table_pick": "3,2271567",
+            "truth": "3,227,567",
+            "type": "space"
+          },
+          {
+            "box": [
+              1657,
+              1051,
+              1770,
+              1076
+            ],
+            "claim": "4, 203, 433",
+            "grammar": false,
+            "id": "census-02-r05c03",
+            "jev": 0.9915258260299813,
+            "page": "census-02",
+            "score_reference": 0.9416845222360425,
+            "table": "abstain",
+            "table_pick": "4,203,433",
+            "truth": "4,203,433",
+            "type": "space"
+          },
+          {
+            "box": [
+              1375,
+              1126,
+              1495,
+              1151
+            ],
+            "claim": "38, 558, 371",
+            "grammar": false,
+            "id": "census-02-r08c01",
+            "jev": 0.9749220620652341,
+            "page": "census-02",
+            "score_reference": 0.9280614500386223,
+            "table": "abstain",
+            "table_pick": "38,558,371",
+            "truth": "38,558,371",
+            "type": "space"
+          },
+          {
+            "box": [
+              1376,
+              1151,
+              1496,
+              1176
+            ],
+            "claim": "50, 155, 783",
+            "grammar": false,
+            "id": "census-02-r09c01",
+            "jev": 0.9843561416347038,
+            "page": "census-02",
+            "score_reference": 0.8000361614873976,
+            "table": "abstain",
+            "table_pick": "50,155,783",
+            "truth": "50,155,783",
+            "type": "space"
+          },
+          {
+            "box": [
+              1648,
+              1151,
+              1772,
+              1176
+            ],
+            "claim": "11, 597, 412",
+            "grammar": false,
+            "id": "census-02-r09c03",
+            "jev": 0.9925042191948216,
+            "page": "census-02",
+            "score_reference": 0.9778270023481666,
+            "table": "abstain",
+            "table_pick": "11,597,412",
+            "truth": "11,597,412",
+            "type": "space"
+          },
+          {
+            "box": [
+              1377,
+              1201,
+              1498,
+              1225
+            ],
+            "claim": "75, 994, 575",
+            "grammar": false,
+            "id": "census-02-r11c01",
+            "jev": 0.9924655755858411,
+            "page": "census-02",
+            "score_reference": 0.7666757954404073,
+            "table": "abstain",
+            "table_pick": "75,994,575",
+            "truth": "75,994,575",
+            "type": "space"
+          },
+          {
+            "box": [
+              1554,
+              1201,
+              1604,
+              1224
+            ],
+            "claim": "25,6",
+            "grammar": true,
+            "id": "census-02-r11c02",
+            "jev": 0.9084458905298489,
+            "page": "census-02",
+            "score_reference": 0.9544661113352931,
+            "table": "supported",
+            "table_pick": "25,6",
+            "truth": "25.6",
+            "type": "mark"
+          },
+          {
+            "box": [
+              1366,
+              1251,
+              1498,
+              1276
+            ],
+            "claim": "105, 710, 620",
+            "grammar": false,
+            "id": "census-02-r13c01",
+            "jev": 0.9908357327779096,
+            "page": "census-02",
+            "score_reference": 0.962148130773797,
+            "table": "abstain",
+            "table_pick": "105,7104620",
+            "truth": "105,710,620",
+            "type": "space"
+          },
+          {
+            "box": [
+              1649,
+              1251,
+              1773,
+              1276
+            ],
+            "claim": "13, 738, 354",
+            "grammar": false,
+            "id": "census-02-r13c03",
+            "jev": 0.9757693393068826,
+            "page": "census-02",
+            "score_reference": 0.9332839722110498,
+            "table": "abstain",
+            "table_pick": "13,738,354",
+            "truth": "13,738,354",
+            "type": "space"
+          },
+          {
+            "box": [
+              1341,
+              1204,
+              1403,
+              1229
+            ],
+            "claim": "4, 279",
+            "grammar": false,
+            "id": "census-10-r05c04",
+            "jev": 0.9402478474299949,
+            "page": "census-10",
+            "score_reference": 0.8562527659745637,
+            "table": "abstain",
+            "table_pick": "4,279",
+            "truth": "4,279",
+            "type": "space"
+          },
+          {
+            "box": [
+              1262,
+              1229,
+              1299,
+              1252
+            ],
+            "claim": "087",
+            "grammar": true,
+            "id": "census-10-r06c03",
+            "jev": 0.8953478291843923,
+            "page": "census-10",
+            "score_reference": 1.3633782745063335e-05,
+            "table": "abstain",
+            "table_pick": "687",
+            "truth": "687",
+            "type": "digit"
+          },
+          {
+            "box": [
+              1015,
+              1319,
+              1088,
+              1343
+            ],
+            "claim": "12, 212",
+            "grammar": false,
+            "id": "census-10-r09c01",
+            "jev": 0.9861580028746424,
+            "page": "census-10",
+            "score_reference": 0.7962396934571672,
+            "table": "abstain",
+            "table_pick": "121212",
+            "truth": "12,212",
+            "type": "space"
+          },
+          {
+            "box": [
+              1120,
+              1317,
+              1194,
+              1343
+            ],
+            "claim": "12, 427",
+            "grammar": false,
+            "id": "census-10-r09c02",
+            "jev": 0.9885593815631687,
+            "page": "census-10",
+            "score_reference": 0.9405956160308249,
+            "table": "abstain",
+            "table_pick": "12,427",
+            "truth": "12,427",
+            "type": "space"
+          },
+          {
+            "box": [
+              1546,
+              1316,
+              1619,
+              1342
+            ],
+            "claim": "12, 791",
+            "grammar": false,
+            "id": "census-10-r09c06",
+            "jev": 0.9749828489349581,
+            "page": "census-10",
+            "score_reference": 0.760860309569732,
+            "table": "abstain",
+            "table_pick": "12,791",
+            "truth": "12,791",
+            "type": "space"
+          },
+          {
+            "box": [
+              974,
+              2035,
+              1053,
+              2060
+            ],
+            "claim": "006.2",
+            "grammar": true,
+            "id": "observatory-25-r01c08",
+            "jev": 0.7566029488768428,
+            "page": "observatory-25",
+            "score_reference": 0.9520337638858386,
+            "table": "flag",
+            "table_pick": "006·2",
+            "truth": "006·2",
+            "type": "height"
+          },
+          {
+            "box": [
+              1412,
+              2068,
+              1493,
+              2093
+            ],
+            "claim": "006.2",
+            "grammar": true,
+            "id": "observatory-25-r02c12",
+            "jev": 0.7339827978267432,
+            "page": "observatory-25",
+            "score_reference": 0.959721939777553,
+            "table": "flag",
+            "table_pick": "006·2",
+            "truth": "006·2",
+            "type": "height"
+          },
+          {
+            "box": [
+              307,
+              2132,
+              388,
+              2158
+            ],
+            "claim": "008.2",
+            "grammar": true,
+            "id": "observatory-25-r04c02",
+            "jev": 0.787901046139091,
+            "page": "observatory-25",
+            "score_reference": 0.9591823947206523,
+            "table": "flag",
+            "table_pick": "008·2",
+            "truth": "008·2",
+            "type": "height"
+          },
+          {
+            "box": [
+              1192,
+              2133,
+              1274,
+              2162
+            ],
+            "claim": "988.4",
+            "grammar": true,
+            "id": "observatory-25-r04c10",
+            "jev": 0.8495161113937391,
+            "page": "observatory-25",
+            "score_reference": 0.9327724606014957,
+            "table": "abstain",
+            "table_pick": "88·4",
+            "truth": "988·4",
+            "type": "height"
+          },
+          {
+            "box": [
+              865,
+              2169,
+              945,
+              2201
+            ],
+            "claim": "006.7",
+            "grammar": true,
+            "id": "observatory-25-r05c07",
+            "jev": 0.8575589537824215,
+            "page": "observatory-25",
+            "score_reference": 0.9532962334791601,
+            "table": "abstain",
+            "table_pick": "06·7",
+            "truth": "006·7",
+            "type": "height"
+          },
+          {
+            "box": [
+              1084,
+              2334,
+              1165,
+              2363
+            ],
+            "claim": "027.5",
+            "grammar": true,
+            "id": "observatory-25-r09c09",
+            "jev": 0.6529612339983966,
+            "page": "observatory-25",
+            "score_reference": 0.9035909400080455,
+            "table": "abstain",
+            "table_pick": "87·6",
+            "truth": "027·5",
+            "type": "height"
+          },
+          {
+            "box": [
+              755,
+              2499,
+              836,
+              2525
+            ],
+            "claim": "028-0",
+            "grammar": false,
+            "id": "observatory-25-r13c06",
+            "jev": 0.9706883729945412,
+            "page": "observatory-25",
+            "score_reference": 0.9331819211753863,
+            "table": "flag",
+            "table_pick": "028·0",
+            "truth": "028·0",
+            "type": "mark"
+          },
+          {
+            "box": [
+              1083,
+              2507,
+              1164,
+              2534
+            ],
+            "claim": "014'0",
+            "grammar": false,
+            "id": "observatory-25-r13c09",
+            "jev": 0.004240741372949174,
+            "page": "observatory-25",
+            "score_reference": 0.01093138173808014,
+            "table": "abstain",
+            "table_pick": "0l4'0",
+            "truth": "014·0",
+            "type": "mark"
+          },
+          {
+            "box": [
+              520,
+              999,
+              552,
+              1025
+            ],
+            "claim": "8I",
+            "grammar": false,
+            "id": "observatory-37-r16c01",
+            "jev": 0.9610499709774406,
+            "page": "observatory-37",
+            "score_reference": 0.0020939220933498203,
+            "table": "abstain",
+            "table_pick": "8I",
+            "truth": "81",
+            "type": "digit"
+          },
+          {
+            "box": [
+              1224,
+              912,
+              1276,
+              936
+            ],
+            "claim": "208",
+            "grammar": true,
+            "id": "quarter-18-r01c06",
+            "jev": 0.008563664922164815,
+            "page": "quarter-18",
+            "score_reference": 0.01389157903014001,
+            "table": "abstain",
+            "table_pick": null,
+            "truth": "·208",
+            "type": "mark"
+          },
+          {
+            "box": [
+              1294,
+              916,
+              1344,
+              942
+            ],
+            "claim": "194",
+            "grammar": true,
+            "id": "quarter-18-r01c07",
+            "jev": 0.006725427084270375,
+            "page": "quarter-18",
+            "score_reference": 0.0011847769775278636,
+            "table": "flag",
+            "table_pick": "·194",
+            "truth": "·194",
+            "type": "mark"
+          },
+          {
+            "box": [
+              1078,
+              948,
+              1132,
+              976
+            ],
+            "claim": "36*7",
+            "grammar": false,
+            "id": "quarter-18-r02c04",
+            "jev": 0.11582210480243135,
+            "page": "quarter-18",
+            "score_reference": 0.2693841250826178,
+            "table": "abstain",
+            "table_pick": "36*7",
+            "truth": "36·7",
+            "type": "mark"
+          },
+          {
+            "box": [
+              1364,
+              954,
+              1416,
+              982
+            ],
+            "claim": "189",
+            "grammar": true,
+            "id": "quarter-18-r02c08",
+            "jev": 0.014703419679940457,
+            "page": "quarter-18",
+            "score_reference": 0.011655647065639218,
+            "table": "flag",
+            "table_pick": "·189",
+            "truth": "·189",
+            "type": "mark"
+          },
+          {
+            "box": [
+              1224,
+              992,
+              1276,
+              1016
+            ],
+            "claim": "274",
+            "grammar": true,
+            "id": "quarter-18-r03c06",
+            "jev": 0.01900975826312545,
+            "page": "quarter-18",
+            "score_reference": 0.0037881144625197143,
+            "table": "flag",
+            "table_pick": "·274",
+            "truth": "·274",
+            "type": "mark"
+          },
+          {
+            "box": [
+              1364,
+              994,
+              1414,
+              1020
+            ],
+            "claim": "197",
+            "grammar": true,
+            "id": "quarter-18-r03c08",
+            "jev": 0.014885325160881632,
+            "page": "quarter-18",
+            "score_reference": 0.0032772047244072644,
+            "table": "flag",
+            "table_pick": "·197",
+            "truth": "·197",
+            "type": "mark"
+          },
+          {
+            "box": [
+              1362,
+              1068,
+              1414,
+              1094
+            ],
+            "claim": "318",
+            "grammar": true,
+            "id": "quarter-18-r05c08",
+            "jev": 0.002633962224394935,
+            "page": "quarter-18",
+            "score_reference": 0.003331939786899528,
+            "table": "flag",
+            "table_pick": "·318",
+            "truth": "·318",
+            "type": "mark"
+          },
+          {
+            "box": [
+              1362,
+              1220,
+              1412,
+              1246
+            ],
+            "claim": "247",
+            "grammar": true,
+            "id": "quarter-18-r09c08",
+            "jev": 0.011720530432158647,
+            "page": "quarter-18",
+            "score_reference": 0.004337062165392624,
+            "table": "abstain",
+            "table_pick": null,
+            "truth": "·247",
+            "type": "mark"
+          },
+          {
+            "box": [
+              1008,
+              1248,
+              1062,
+              1276
+            ],
+            "claim": "43°6",
+            "grammar": false,
+            "id": "quarter-18-r10c03",
+            "jev": 0.4722834557243737,
+            "page": "quarter-18",
+            "score_reference": 0.012761878876472798,
+            "table": "abstain",
+            "table_pick": "43°6",
+            "truth": "43·6",
+            "type": "mark"
+          },
+          {
+            "box": [
+              1078,
+              1254,
+              1130,
+              1278
+            ],
+            "claim": "39-7",
+            "grammar": false,
+            "id": "quarter-18-r10c04",
+            "jev": 0.0027377393243474056,
+            "page": "quarter-18",
+            "score_reference": 0.8977823341736995,
+            "table": "abstain",
+            "table_pick": "39·7",
+            "truth": "39.7",
+            "type": "mark"
+          },
+          {
+            "box": [
+              1360,
+              1294,
+              1412,
+              1322
+            ],
+            "claim": "276",
+            "grammar": true,
+            "id": "quarter-18-r11c08",
+            "jev": 0.022223212841240007,
+            "page": "quarter-18",
+            "score_reference": 0.014325854004478916,
+            "table": "flag",
+            "table_pick": "-276",
+            "truth": "·276",
+            "type": "mark"
+          },
+          {
+            "box": [
+              1211,
+              1326,
+              1272,
+              1356
+            ],
+            "claim": "359",
+            "grammar": true,
+            "id": "quarter-18-r12c06",
+            "jev": 0.0017433695237689232,
+            "page": "quarter-18",
+            "score_reference": 0.004276902655643428,
+            "table": "abstain",
+            "table_pick": null,
+            "truth": "·359",
+            "type": "mark"
+          },
+          {
+            "box": [
+              1290,
+              1332,
+              1340,
+              1358
+            ],
+            "claim": "371",
+            "grammar": true,
+            "id": "quarter-18-r12c07",
+            "jev": 0.004363599053668679,
+            "page": "quarter-18",
+            "score_reference": 0.0032698977201303025,
+            "table": "flag",
+            "table_pick": "·371",
+            "truth": "·371",
+            "type": "mark"
+          },
+          {
+            "box": [
+              1290,
+              1370,
+              1340,
+              1396
+            ],
+            "claim": "323",
+            "grammar": true,
+            "id": "quarter-18-r13c07",
+            "jev": 0.016849226338468686,
+            "page": "quarter-18",
+            "score_reference": 0.008180847854720726,
+            "table": "flag",
+            "table_pick": "·323",
+            "truth": "·323",
+            "type": "mark"
+          },
+          {
+            "box": [
+              1358,
+              1448,
+              1410,
+              1474
+            ],
+            "claim": "179",
+            "grammar": true,
+            "id": "quarter-18-r15c08",
+            "jev": 0.027854815660590542,
+            "page": "quarter-18",
+            "score_reference": 0.006703212234398834,
+            "table": "flag",
+            "table_pick": "·179",
+            "truth": "·179",
+            "type": "mark"
+          },
+          {
+            "box": [
+              862,
+              1518,
+              918,
+              1542
+            ],
+            "claim": "41'9",
+            "grammar": false,
+            "id": "quarter-18-r17c01",
+            "jev": 0.7965919471027388,
+            "page": "quarter-18",
+            "score_reference": 0.03361308387109225,
+            "table": "abstain",
+            "table_pick": "41'9",
+            "truth": "41·9",
+            "type": "mark"
+          },
+          {
+            "box": [
+              862,
+              1554,
+              916,
+              1582
+            ],
+            "claim": "35'9",
+            "grammar": false,
+            "id": "quarter-18-r18c01",
+            "jev": 0.410729727056677,
+            "page": "quarter-18",
+            "score_reference": 0.006216689268722857,
+            "table": "abstain",
+            "table_pick": "3S'9",
+            "truth": "35·9",
+            "type": "mark"
+          },
+          {
+            "box": [
+              1218,
+              1558,
+              1270,
+              1582
+            ],
+            "claim": "188",
+            "grammar": true,
+            "id": "quarter-18-r18c06",
+            "jev": 0.008928679788126566,
+            "page": "quarter-18",
+            "score_reference": 0.008569298227457299,
+            "table": "flag",
+            "table_pick": "·188",
+            "truth": "·188",
+            "type": "mark"
+          },
+          {
+            "box": [
+              1356,
+              1562,
+              1412,
+              1592
+            ],
+            "claim": "134",
+            "grammar": true,
+            "id": "quarter-18-r18c08",
+            "jev": 0.000632088094891127,
+            "page": "quarter-18",
+            "score_reference": 0.0007196747577243646,
+            "table": "flag",
+            "table_pick": "·134",
+            "truth": "·134",
+            "type": "mark"
+          },
+          {
+            "box": [
+              1246,
+              774,
+              1296,
+              800
+            ],
+            "claim": "272",
+            "grammar": true,
+            "id": "quarter-19-r01c08",
+            "jev": 0.00935536218280641,
+            "page": "quarter-19",
+            "score_reference": 0.004699883203302971,
+            "table": "flag",
+            "table_pick": "·272",
+            "truth": "·272",
+            "type": "mark"
+          },
+          {
+            "box": [
+              1246,
+              812,
+              1294,
+              838
+            ],
+            "claim": "333",
+            "grammar": true,
+            "id": "quarter-19-r02c08",
+            "jev": 0.015196429343914157,
+            "page": "quarter-19",
+            "score_reference": 0.003969859458953854,
+            "table": "flag",
+            "table_pick": "·333",
+            "truth": "·333",
+            "type": "mark"
+          },
+          {
+            "box": [
+              1174,
+              848,
+              1224,
+              876
+            ],
+            "claim": "28g",
+            "grammar": false,
+            "id": "quarter-19-r03c07",
+            "jev": 0.004080658443981032,
+            "page": "quarter-19",
+            "score_reference": 0.002688951948964445,
+            "table": "abstain",
+            "table_pick": "2Bg",
+            "truth": "·289",
+            "type": "digit"
+          },
+          {
+            "box": [
+              1030,
+              884,
+              1082,
+              910
+            ],
+            "claim": "54*3",
+            "grammar": false,
+            "id": "quarter-19-r04c05",
+            "jev": 0.01826661692963021,
+            "page": "quarter-19",
+            "score_reference": 0.003855144750411434,
+            "table": "abstain",
+            "table_pick": "54*3",
+            "truth": "54·3",
+            "type": "mark"
+          },
+          {
+            "box": [
+              1242,
+              924,
+              1294,
+              952
+            ],
+            "claim": "236",
+            "grammar": true,
+            "id": "quarter-19-r05c08",
+            "jev": 0.005470596242406636,
+            "page": "quarter-19",
+            "score_reference": 0.009858565899711357,
+            "table": "flag",
+            "table_pick": "·236",
+            "truth": "·236",
+            "type": "mark"
+          },
+          {
+            "box": [
+              1100,
+              960,
+              1152,
+              982
+            ],
+            "claim": "206",
+            "grammar": true,
+            "id": "quarter-19-r06c06",
+            "jev": 0.011779369027253584,
+            "page": "quarter-19",
+            "score_reference": 0.006408518145746138,
+            "table": "abstain",
+            "table_pick": null,
+            "truth": "·206",
+            "type": "mark"
+          },
+          {
+            "box": [
+              1238,
+              1152,
+              1288,
+              1178
+            ],
+            "claim": "135",
+            "grammar": true,
+            "id": "quarter-19-r11c08",
+            "jev": 0.00691536037512421,
+            "page": "quarter-19",
+            "score_reference": 0.003152905351371048,
+            "table": "flag",
+            "table_pick": "·135",
+            "truth": "·135",
+            "type": "mark"
+          },
+          {
+            "box": [
+              1098,
+              1186,
+              1148,
+              1210
+            ],
+            "claim": "188",
+            "grammar": true,
+            "id": "quarter-19-r12c06",
+            "jev": 0.010798015620013163,
+            "page": "quarter-19",
+            "score_reference": 0.007370301802054406,
+            "table": "flag",
+            "table_pick": "·188",
+            "truth": "·188",
+            "type": "mark"
+          },
+          {
+            "box": [
+              1166,
+              1228,
+              1216,
+              1254
+            ],
+            "claim": "IST",
+            "grammar": false,
+            "id": "quarter-19-r13c07",
+            "jev": 0.009525337467912282,
+            "page": "quarter-19",
+            "score_reference": 0.0006777388343425393,
+            "table": "abstain",
+            "table_pick": "lST",
+            "truth": "·151",
+            "type": "digit"
+          },
+          {
+            "box": [
+              812,
+              1334,
+              864,
+              1360
+            ],
+            "claim": "39'3",
+            "grammar": false,
+            "id": "quarter-19-r16c02",
+            "jev": 0.026192700619979335,
+            "page": "quarter-19",
+            "score_reference": 0.002803345306590171,
+            "table": "abstain",
+            "table_pick": null,
+            "truth": "39·3",
+            "type": "mark"
+          },
+          {
+            "box": [
+              1164,
+              1378,
+              1214,
+              1404
+            ],
+            "claim": "203",
+            "grammar": true,
+            "id": "quarter-19-r17c07",
+            "jev": 0.005276585229942089,
+            "page": "quarter-19",
+            "score_reference": 0.007309224268578018,
+            "table": "flag",
+            "table_pick": "·203",
+            "truth": "·203",
+            "type": "mark"
+          },
+          {
+            "box": [
+              1164,
+              1416,
+              1214,
+              1444
+            ],
+            "claim": "213",
+            "grammar": true,
+            "id": "quarter-19-r18c07",
+            "jev": 0.007241746817711077,
+            "page": "quarter-19",
+            "score_reference": 0.003762964020935051,
+            "table": "flag",
+            "table_pick": "·213",
+            "truth": "·213",
+            "type": "mark"
+          }
+        ],
+        "grammar_flags": {
+          "digit": 3,
+          "mark": 9,
+          "space": 14
+        },
+        "jev_below_half": {
+          "digit": 2,
+          "exact": 6,
+          "mark": 29
+        },
+        "jev_below_half_or_table": {
+          "digit": 2,
+          "exact": 6,
+          "height": 3,
+          "mark": 30
+        },
+        "jev_passes_both": {
+          "height": 6,
+          "mark": 2,
+          "space": 14
+        },
+        "jev_prefers_claim": {
+          "digit": 4,
+          "mark": 22,
+          "space": 14
+        },
+        "n": 841,
+        "table_flags": {
+          "height": 3,
+          "mark": 19
+        }
+      },
+      "high": {
+        "counts": {
+          "digit": 1,
+          "exact": 669,
+          "height": 1,
+          "mark": 17,
+          "space": 3
+        },
+        "discrepancies": [
+          {
+            "box": [
+              1658,
+              1026,
+              1771,
+              1051
+            ],
+            "claim": "3, 227, 567",
+            "grammar": false,
+            "id": "census-02-r04c03",
+            "jev": 0.9848033976045579,
+            "page": "census-02",
+            "score_reference": 0.9554697984297968,
+            "table": "abstain",
+            "table_pick": "3,2271567",
+            "truth": "3,227,567",
+            "type": "space"
+          },
+          {
+            "box": [
+              1375,
+              1126,
+              1495,
+              1151
+            ],
+            "claim": "38, 558, 371",
+            "grammar": false,
+            "id": "census-02-r08c01",
+            "jev": 0.9749220620652341,
+            "page": "census-02",
+            "score_reference": 0.9280614500386223,
+            "table": "abstain",
+            "table_pick": "38,558,371",
+            "truth": "38,558,371",
+            "type": "space"
+          },
+          {
+            "box": [
+              1262,
+              1229,
+              1299,
+              1252
+            ],
+            "claim": "087",
+            "grammar": true,
+            "id": "census-10-r06c03",
+            "jev": 0.8953478291843923,
+            "page": "census-10",
+            "score_reference": 1.3633782745063335e-05,
+            "table": "abstain",
+            "table_pick": "687",
+            "truth": "687",
+            "type": "digit"
+          },
+          {
+            "box": [
+              1120,
+              1317,
+              1194,
+              1343
+            ],
+            "claim": "12, 427",
+            "grammar": false,
+            "id": "census-10-r09c02",
+            "jev": 0.9885593815631687,
+            "page": "census-10",
+            "score_reference": 0.9405956160308249,
+            "table": "abstain",
+            "table_pick": "12,427",
+            "truth": "12,427",
+            "type": "space"
+          },
+          {
+            "box": [
+              1192,
+              2133,
+              1274,
+              2162
+            ],
+            "claim": "988.4",
+            "grammar": true,
+            "id": "observatory-25-r04c10",
+            "jev": 0.8495161113937391,
+            "page": "observatory-25",
+            "score_reference": 0.9327724606014957,
+            "table": "abstain",
+            "table_pick": "88·4",
+            "truth": "988·4",
+            "type": "height"
+          },
+          {
+            "box": [
+              755,
+              2499,
+              836,
+              2525
+            ],
+            "claim": "028-0",
+            "grammar": false,
+            "id": "observatory-25-r13c06",
+            "jev": 0.9706883729945412,
+            "page": "observatory-25",
+            "score_reference": 0.9331819211753863,
+            "table": "flag",
+            "table_pick": "028·0",
+            "truth": "028·0",
+            "type": "mark"
+          },
+          {
+            "box": [
+              1224,
+              912,
+              1276,
+              936
+            ],
+            "claim": "208",
+            "grammar": true,
+            "id": "quarter-18-r01c06",
+            "jev": 0.008563664922164815,
+            "page": "quarter-18",
+            "score_reference": 0.01389157903014001,
+            "table": "abstain",
+            "table_pick": null,
+            "truth": "·208",
+            "type": "mark"
+          },
+          {
+            "box": [
+              1294,
+              916,
+              1344,
+              942
+            ],
+            "claim": "194",
+            "grammar": true,
+            "id": "quarter-18-r01c07",
+            "jev": 0.006725427084270375,
+            "page": "quarter-18",
+            "score_reference": 0.0011847769775278636,
+            "table": "flag",
+            "table_pick": "·194",
+            "truth": "·194",
+            "type": "mark"
+          },
+          {
+            "box": [
+              1224,
+              992,
+              1276,
+              1016
+            ],
+            "claim": "274",
+            "grammar": true,
+            "id": "quarter-18-r03c06",
+            "jev": 0.01900975826312545,
+            "page": "quarter-18",
+            "score_reference": 0.0037881144625197143,
+            "table": "flag",
+            "table_pick": "·274",
+            "truth": "·274",
+            "type": "mark"
+          },
+          {
+            "box": [
+              1364,
+              994,
+              1414,
+              1020
+            ],
+            "claim": "197",
+            "grammar": true,
+            "id": "quarter-18-r03c08",
+            "jev": 0.014885325160881632,
+            "page": "quarter-18",
+            "score_reference": 0.0032772047244072644,
+            "table": "flag",
+            "table_pick": "·197",
+            "truth": "·197",
+            "type": "mark"
+          },
+          {
+            "box": [
+              1362,
+              1220,
+              1412,
+              1246
+            ],
+            "claim": "247",
+            "grammar": true,
+            "id": "quarter-18-r09c08",
+            "jev": 0.011720530432158647,
+            "page": "quarter-18",
+            "score_reference": 0.004337062165392624,
+            "table": "abstain",
+            "table_pick": null,
+            "truth": "·247",
+            "type": "mark"
+          },
+          {
+            "box": [
+              1360,
+              1294,
+              1412,
+              1322
+            ],
+            "claim": "276",
+            "grammar": true,
+            "id": "quarter-18-r11c08",
+            "jev": 0.022223212841240007,
+            "page": "quarter-18",
+            "score_reference": 0.014325854004478916,
+            "table": "flag",
+            "table_pick": "-276",
+            "truth": "·276",
+            "type": "mark"
+          },
+          {
+            "box": [
+              1211,
+              1326,
+              1272,
+              1356
+            ],
+            "claim": "359",
+            "grammar": true,
+            "id": "quarter-18-r12c06",
+            "jev": 0.0017433695237689232,
+            "page": "quarter-18",
+            "score_reference": 0.004276902655643428,
+            "table": "abstain",
+            "table_pick": null,
+            "truth": "·359",
+            "type": "mark"
+          },
+          {
+            "box": [
+              1290,
+              1332,
+              1340,
+              1358
+            ],
+            "claim": "371",
+            "grammar": true,
+            "id": "quarter-18-r12c07",
+            "jev": 0.004363599053668679,
+            "page": "quarter-18",
+            "score_reference": 0.0032698977201303025,
+            "table": "flag",
+            "table_pick": "·371",
+            "truth": "·371",
+            "type": "mark"
+          },
+          {
+            "box": [
+              1290,
+              1370,
+              1340,
+              1396
+            ],
+            "claim": "323",
+            "grammar": true,
+            "id": "quarter-18-r13c07",
+            "jev": 0.016849226338468686,
+            "page": "quarter-18",
+            "score_reference": 0.008180847854720726,
+            "table": "flag",
+            "table_pick": "·323",
+            "truth": "·323",
+            "type": "mark"
+          },
+          {
+            "box": [
+              1358,
+              1448,
+              1410,
+              1474
+            ],
+            "claim": "179",
+            "grammar": true,
+            "id": "quarter-18-r15c08",
+            "jev": 0.027854815660590542,
+            "page": "quarter-18",
+            "score_reference": 0.006703212234398834,
+            "table": "flag",
+            "table_pick": "·179",
+            "truth": "·179",
+            "type": "mark"
+          },
+          {
+            "box": [
+              1356,
+              1562,
+              1412,
+              1592
+            ],
+            "claim": "134",
+            "grammar": true,
+            "id": "quarter-18-r18c08",
+            "jev": 0.000632088094891127,
+            "page": "quarter-18",
+            "score_reference": 0.0007196747577243646,
+            "table": "flag",
+            "table_pick": "·134",
+            "truth": "·134",
+            "type": "mark"
+          },
+          {
+            "box": [
+              1246,
+              812,
+              1294,
+              838
+            ],
+            "claim": "333",
+            "grammar": true,
+            "id": "quarter-19-r02c08",
+            "jev": 0.015196429343914157,
+            "page": "quarter-19",
+            "score_reference": 0.003969859458953854,
+            "table": "flag",
+            "table_pick": "·333",
+            "truth": "·333",
+            "type": "mark"
+          },
+          {
+            "box": [
+              1100,
+              960,
+              1152,
+              982
+            ],
+            "claim": "206",
+            "grammar": true,
+            "id": "quarter-19-r06c06",
+            "jev": 0.011779369027253584,
+            "page": "quarter-19",
+            "score_reference": 0.006408518145746138,
+            "table": "abstain",
+            "table_pick": null,
+            "truth": "·206",
+            "type": "mark"
+          },
+          {
+            "box": [
+              1098,
+              1186,
+              1148,
+              1210
+            ],
+            "claim": "188",
+            "grammar": true,
+            "id": "quarter-19-r12c06",
+            "jev": 0.010798015620013163,
+            "page": "quarter-19",
+            "score_reference": 0.007370301802054406,
+            "table": "flag",
+            "table_pick": "·188",
+            "truth": "·188",
+            "type": "mark"
+          },
+          {
+            "box": [
+              1164,
+              1378,
+              1214,
+              1404
+            ],
+            "claim": "203",
+            "grammar": true,
+            "id": "quarter-19-r17c07",
+            "jev": 0.005276585229942089,
+            "page": "quarter-19",
+            "score_reference": 0.007309224268578018,
+            "table": "flag",
+            "table_pick": "·203",
+            "truth": "·203",
+            "type": "mark"
+          },
+          {
+            "box": [
+              1164,
+              1416,
+              1214,
+              1444
+            ],
+            "claim": "213",
+            "grammar": true,
+            "id": "quarter-19-r18c07",
+            "jev": 0.007241746817711077,
+            "page": "quarter-19",
+            "score_reference": 0.003762964020935051,
+            "table": "flag",
+            "table_pick": "·213",
+            "truth": "·213",
+            "type": "mark"
+          }
+        ],
+        "grammar_flags": {
+          "mark": 1,
+          "space": 3
+        },
+        "jev_below_half": {
+          "exact": 4,
+          "mark": 16
+        },
+        "jev_below_half_or_table": {
+          "exact": 4,
+          "mark": 17
+        },
+        "jev_passes_both": {
+          "height": 1,
+          "mark": 1,
+          "space": 3
+        },
+        "jev_prefers_claim": {
+          "digit": 1,
+          "mark": 13,
+          "space": 3
+        },
+        "n": 691,
+        "table_flags": {
+          "mark": 13
+        }
+      }
+    },
+    "tesseract+vision": {
+      "all": {
+        "counts": {
+          "digit": 2,
+          "exact": 693,
+          "mark": 25,
+          "space": 26
+        },
+        "discrepancies": [
+          {
+            "box": [
+              1386,
+              951,
+              1494,
+              976
+            ],
+            "claim": "5, 308, 483",
+            "grammar": false,
+            "id": "census-02-r01c01",
+            "jev": 0.8145302390777015,
+            "page": "census-02",
+            "score_reference": 0.7665391086642702,
+            "table": "abstain",
+            "table_pick": "5,308,483",
+            "truth": "5,308,483",
+            "type": "space"
+          },
+          {
+            "box": [
+              1375,
+              1026,
+              1495,
+              1051
+            ],
+            "claim": "12, 866, 020",
+            "grammar": false,
+            "id": "census-02-r04c01",
+            "jev": 0.9830599684470516,
+            "page": "census-02",
+            "score_reference": 0.9215404728952387,
+            "table": "abstain",
+            "table_pick": "12,866,020",
+            "truth": "12,866,020",
+            "type": "space"
+          },
+          {
+            "box": [
+              1375,
+              1126,
+              1495,
+              1151
+            ],
+            "claim": "38, 558, 371",
+            "grammar": false,
+            "id": "census-02-r08c01",
+            "jev": 0.9749220620652341,
+            "page": "census-02",
+            "score_reference": 0.9280614500386223,
+            "table": "abstain",
+            "table_pick": "38,558,371",
+            "truth": "38,558,371",
+            "type": "space"
+          },
+          {
+            "box": [
+              1659,
+              1126,
+              1772,
+              1151
+            ],
+            "claim": "7,115, 050",
+            "grammar": false,
+            "id": "census-02-r08c03",
+            "jev": 0.9741754890108082,
+            "page": "census-02",
+            "score_reference": 0.9748701453259387,
+            "table": "abstain",
+            "table_pick": "7,115,050",
+            "truth": "7,115,050",
+            "type": "space"
+          },
+          {
+            "box": [
+              1376,
+              1151,
+              1496,
+              1176
+            ],
+            "claim": "50, 155, 783",
+            "grammar": false,
+            "id": "census-02-r09c01",
+            "jev": 0.9843561416347038,
+            "page": "census-02",
+            "score_reference": 0.8000361614873976,
+            "table": "abstain",
+            "table_pick": "50,155,783",
+            "truth": "50,155,783",
+            "type": "space"
+          },
+          {
+            "box": [
+              1648,
+              1151,
+              1772,
+              1176
+            ],
+            "claim": "11, 597, 412",
+            "grammar": false,
+            "id": "census-02-r09c03",
+            "jev": 0.9925042191948216,
+            "page": "census-02",
+            "score_reference": 0.9778270023481666,
+            "table": "abstain",
+            "table_pick": "11,597,412",
+            "truth": "11,597,412",
+            "type": "space"
+          },
+          {
+            "box": [
+              1377,
+              1201,
+              1498,
+              1225
+            ],
+            "claim": "75, 994, 575",
+            "grammar": false,
+            "id": "census-02-r11c01",
+            "jev": 0.9924655755858411,
+            "page": "census-02",
+            "score_reference": 0.7666757954404073,
+            "table": "abstain",
+            "table_pick": "75,994,575",
+            "truth": "75,994,575",
+            "type": "space"
+          },
+          {
+            "box": [
+              1554,
+              1201,
+              1604,
+              1224
+            ],
+            "claim": "25,6",
+            "grammar": true,
+            "id": "census-02-r11c02",
+            "jev": 0.9084458905298489,
+            "page": "census-02",
+            "score_reference": 0.9544661113352931,
+            "table": "supported",
+            "table_pick": "25,6",
+            "truth": "25.6",
+            "type": "mark"
+          },
+          {
+            "box": [
+              1366,
+              1251,
+              1498,
+              1276
+            ],
+            "claim": "105, 710, 620",
+            "grammar": false,
+            "id": "census-02-r13c01",
+            "jev": 0.9908357327779096,
+            "page": "census-02",
+            "score_reference": 0.962148130773797,
+            "table": "abstain",
+            "table_pick": "105,7104620",
+            "truth": "105,710,620",
+            "type": "space"
+          },
+          {
+            "box": [
+              1650,
+              1276,
+              1773,
+              1301
+            ],
+            "claim": "17, 064, 426",
+            "grammar": false,
+            "id": "census-02-r14c03",
+            "jev": 0.9907805520285438,
+            "page": "census-02",
+            "score_reference": 0.9796665923420385,
+            "table": "abstain",
+            "table_pick": "1710644426",
+            "truth": "17,064,426",
+            "type": "space"
+          },
+          {
+            "box": [
+              1480,
+              993,
+              1529,
+              1015
+            ],
+            "claim": "21,7",
+            "grammar": true,
+            "id": "census-06-r03c05",
+            "jev": 0.15905293188897035,
+            "page": "census-06",
+            "score_reference": 0.9694763091455021,
+            "table": "abstain",
+            "table_pick": "21.7",
+            "truth": "21.7",
+            "type": "mark"
+          },
+          {
+            "box": [
+              1583,
+              994,
+              1633,
+              1016
+            ],
+            "claim": "22, 1",
+            "grammar": false,
+            "id": "census-06-r03c06",
+            "jev": 0.9353874610641899,
+            "page": "census-06",
+            "score_reference": 0.9165181054844265,
+            "table": "abstain",
+            "table_pick": "22,1",
+            "truth": "22.1",
+            "type": "mark"
+          },
+          {
+            "box": [
+              1688,
+              993,
+              1738,
+              1016
+            ],
+            "claim": "23. 2",
+            "grammar": false,
+            "id": "census-06-r03c07",
+            "jev": 0.9270009120185079,
+            "page": "census-06",
+            "score_reference": 0.9371340939967474,
+            "table": "abstain",
+            "table_pick": "28.2",
+            "truth": "23.2",
+            "type": "space"
+          },
+          {
+            "box": [
+              1259,
+              1067,
+              1321,
+              1089
+            ],
+            "claim": "163. 1",
+            "grammar": false,
+            "id": "census-06-r06c03",
+            "jev": 5.5630336236762775e-06,
+            "page": "census-06",
+            "score_reference": 0.9669480378110851,
+            "table": "abstain",
+            "table_pick": "153,1",
+            "truth": "153.1",
+            "type": "digit"
+          },
+          {
+            "box": [
+              1778,
+              1067,
+              1845,
+              1089
+            ],
+            "claim": "418. 8",
+            "grammar": false,
+            "id": "census-06-r06c08",
+            "jev": 0.9737852914385141,
+            "page": "census-06",
+            "score_reference": 0.9768506085945753,
+            "table": "abstain",
+            "table_pick": "418.8",
+            "truth": "418.8",
+            "type": "space"
+          },
+          {
+            "box": [
+              1258,
+              1092,
+              1322,
+              1113
+            ],
+            "claim": "163. 7",
+            "grammar": false,
+            "id": "census-06-r07c03",
+            "jev": 0.963487681256576,
+            "page": "census-06",
+            "score_reference": 0.9682465457791561,
+            "table": "abstain",
+            "table_pick": "163,7",
+            "truth": "163.7",
+            "type": "space"
+          },
+          {
+            "box": [
+              1466,
+              1092,
+              1529,
+              1114
+            ],
+            "claim": "259, 2",
+            "grammar": false,
+            "id": "census-06-r07c05",
+            "jev": 0.057055136974290294,
+            "page": "census-06",
+            "score_reference": 0.9698834267133557,
+            "table": "abstain",
+            "table_pick": "259.2",
+            "truth": "259.2",
+            "type": "mark"
+          },
+          {
+            "box": [
+              1168,
+              1116,
+              1217,
+              1139
+            ],
+            "claim": "76,9",
+            "grammar": true,
+            "id": "census-06-r08c02",
+            "jev": 0.930245942437283,
+            "page": "census-06",
+            "score_reference": 0.9384968023967136,
+            "table": "abstain",
+            "table_pick": "76,0",
+            "truth": "76.9",
+            "type": "mark"
+          },
+          {
+            "box": [
+              1376,
+              1153,
+              1425,
+              1176
+            ],
+            "claim": "88,1",
+            "grammar": true,
+            "id": "census-06-r09c04",
+            "jev": 0.0698646683516739,
+            "page": "census-06",
+            "score_reference": 0.9548156621704889,
+            "table": "abstain",
+            "table_pick": "88.1",
+            "truth": "88.1",
+            "type": "mark"
+          },
+          {
+            "box": [
+              1676,
+              1153,
+              1737,
+              1177
+            ],
+            "claim": "154. 5",
+            "grammar": false,
+            "id": "census-06-r09c07",
+            "jev": 0.9320645468325226,
+            "page": "census-06",
+            "score_reference": 0.9363000377578292,
+            "table": "abstain",
+            "table_pick": "154.5",
+            "truth": "154.5",
+            "type": "space"
+          },
+          {
+            "box": [
+              1068,
+              1178,
+              1117,
+              1201
+            ],
+            "claim": "12, 4",
+            "grammar": false,
+            "id": "census-06-r10c01",
+            "jev": 0.9836128926556539,
+            "page": "census-06",
+            "score_reference": 0.9707483042088028,
+            "table": "abstain",
+            "table_pick": "12.4",
+            "truth": "12.4",
+            "type": "mark"
+          },
+          {
+            "box": [
+              1363,
+              1203,
+              1425,
+              1226
+            ],
+            "claim": "120. 6",
+            "grammar": false,
+            "id": "census-06-r11c04",
+            "jev": 0.7601929977014814,
+            "page": "census-06",
+            "score_reference": 0.7582891421167445,
+            "table": "abstain",
+            "table_pick": "12026",
+            "truth": "120.6",
+            "type": "space"
+          },
+          {
+            "box": [
+              1128,
+              1104,
+              1190,
+              1130
+            ],
+            "claim": "8, 110",
+            "grammar": false,
+            "id": "census-10-r01c02",
+            "jev": 0.9277686461259362,
+            "page": "census-10",
+            "score_reference": 0.9084909287752022,
+            "table": "abstain",
+            "table_pick": "8,110",
+            "truth": "8,110",
+            "type": "space"
+          },
+          {
+            "box": [
+              1340,
+              1103,
+              1401,
+              1129
+            ],
+            "claim": "8, 252",
+            "grammar": false,
+            "id": "census-10-r01c04",
+            "jev": 0.960712890170476,
+            "page": "census-10",
+            "score_reference": 0.9274120287610551,
+            "table": "abstain",
+            "table_pick": "8,252",
+            "truth": "8,252",
+            "type": "space"
+          },
+          {
+            "box": [
+              1446,
+              1103,
+              1508,
+              1129
+            ],
+            "claim": "8, 308",
+            "grammar": false,
+            "id": "census-10-r01c05",
+            "jev": 0.9587237196473392,
+            "page": "census-10",
+            "score_reference": 0.8161579008927373,
+            "table": "abstain",
+            "table_pick": "8,308",
+            "truth": "8,308",
+            "type": "space"
+          },
+          {
+            "box": [
+              1554,
+              1102,
+              1617,
+              1128
+            ],
+            "claim": "8, 360",
+            "grammar": false,
+            "id": "census-10-r01c06",
+            "jev": 0.9480065087962487,
+            "page": "census-10",
+            "score_reference": 0.8862177427282456,
+            "table": "abstain",
+            "table_pick": "8,360",
+            "truth": "8,360",
+            "type": "space"
+          },
+          {
+            "box": [
+              1262,
+              1229,
+              1299,
+              1252
+            ],
+            "claim": "087",
+            "grammar": true,
+            "id": "census-10-r06c03",
+            "jev": 0.8953478291843923,
+            "page": "census-10",
+            "score_reference": 1.3633782745063335e-05,
+            "table": "abstain",
+            "table_pick": "687",
+            "truth": "687",
+            "type": "digit"
+          },
+          {
+            "box": [
+              1015,
+              1319,
+              1088,
+              1343
+            ],
+            "claim": "12, 212",
+            "grammar": false,
+            "id": "census-10-r09c01",
+            "jev": 0.9861580028746424,
+            "page": "census-10",
+            "score_reference": 0.7962396934571672,
+            "table": "abstain",
+            "table_pick": "121212",
+            "truth": "12,212",
+            "type": "space"
+          },
+          {
+            "box": [
+              1120,
+              1317,
+              1194,
+              1343
+            ],
+            "claim": "12, 427",
+            "grammar": false,
+            "id": "census-10-r09c02",
+            "jev": 0.9885593815631687,
+            "page": "census-10",
+            "score_reference": 0.9405956160308249,
+            "table": "abstain",
+            "table_pick": "12,427",
+            "truth": "12,427",
+            "type": "space"
+          },
+          {
+            "box": [
+              1225,
+              1317,
+              1300,
+              1342
+            ],
+            "claim": "12, 615",
+            "grammar": false,
+            "id": "census-10-r09c03",
+            "jev": 0.9824224332981347,
+            "page": "census-10",
+            "score_reference": 0.9430673707015991,
+            "table": "abstain",
+            "table_pick": "12,615",
+            "truth": "12,615",
+            "type": "space"
+          },
+          {
+            "box": [
+              1332,
+              1317,
+              1405,
+              1341
+            ],
+            "claim": "12, 690",
+            "grammar": false,
+            "id": "census-10-r09c04",
+            "jev": 0.9897736718754457,
+            "page": "census-10",
+            "score_reference": 0.9233032998564523,
+            "table": "abstain",
+            "table_pick": "12,690",
+            "truth": "12,690",
+            "type": "space"
+          },
+          {
+            "box": [
+              1665,
+              1341,
+              1730,
+              1367
+            ],
+            "claim": "4, 249",
+            "grammar": false,
+            "id": "census-10-r10c07",
+            "jev": 0.9420857696001346,
+            "page": "census-10",
+            "score_reference": 0.9143718925764439,
+            "table": "abstain",
+            "table_pick": "4,249",
+            "truth": "4,249",
+            "type": "space"
+          },
+          {
+            "box": [
+              1776,
+              1341,
+              1839,
+              1366
+            ],
+            "claim": "4, 288",
+            "grammar": false,
+            "id": "census-10-r10c08",
+            "jev": 0.9794173789126523,
+            "page": "census-10",
+            "score_reference": 0.9007224162968495,
+            "table": "abstain",
+            "table_pick": "4,288",
+            "truth": "4,288",
+            "type": "space"
+          },
+          {
+            "box": [
+              1130,
+              1368,
+              1194,
+              1394
+            ],
+            "claim": "9, 565",
+            "grammar": false,
+            "id": "census-10-r11c02",
+            "jev": 0.9420757655152081,
+            "page": "census-10",
+            "score_reference": 0.9186580991872587,
+            "table": "abstain",
+            "table_pick": "9,565",
+            "truth": "9,565",
+            "type": "space"
+          },
+          {
+            "box": [
+              1236,
+              1368,
+              1300,
+              1393
+            ],
+            "claim": "9, 662",
+            "grammar": false,
+            "id": "census-10-r11c03",
+            "jev": 0.9471291483416102,
+            "page": "census-10",
+            "score_reference": 0.9243219259900011,
+            "table": "abstain",
+            "table_pick": "9,662",
+            "truth": "9,662",
+            "type": "space"
+          },
+          {
+            "box": [
+              1083,
+              2034,
+              1163,
+              2067
+            ],
+            "claim": "008-7",
+            "grammar": false,
+            "id": "observatory-25-r01c09",
+            "jev": 0.0011930159617548587,
+            "page": "observatory-25",
+            "score_reference": 0.954610548673765,
+            "table": "flag",
+            "table_pick": "008·7",
+            "truth": "008·7",
+            "type": "mark"
+          },
+          {
+            "box": [
+              195,
+              2066,
+              278,
+              2091
+            ],
+            "claim": "002-6",
+            "grammar": false,
+            "id": "observatory-25-r02c01",
+            "jev": 0.0011442207252440214,
+            "page": "observatory-25",
+            "score_reference": 0.966519490898199,
+            "table": "flag",
+            "table_pick": "002·6",
+            "truth": "002·6",
+            "type": "mark"
+          },
+          {
+            "box": [
+              756,
+              2073,
+              836,
+              2100
+            ],
+            "claim": "994-7",
+            "grammar": false,
+            "id": "observatory-25-r02c06",
+            "jev": 0.0004778824443539038,
+            "page": "observatory-25",
+            "score_reference": 0.8591327759593842,
+            "table": "flag",
+            "table_pick": "994·7",
+            "truth": "994·7",
+            "type": "mark"
+          },
+          {
+            "box": [
+              642,
+              2168,
+              726,
+              2193
+            ],
+            "claim": "002-6",
+            "grammar": false,
+            "id": "observatory-25-r05c05",
+            "jev": 0.0010741535208101931,
+            "page": "observatory-25",
+            "score_reference": 0.9632279499169376,
+            "table": "abstain",
+            "table_pick": "4332·6",
+            "truth": "002·6",
+            "type": "mark"
+          },
+          {
+            "box": [
+              643,
+              2233,
+              725,
+              2266
+            ],
+            "claim": "987-7",
+            "grammar": false,
+            "id": "observatory-25-r06c05",
+            "jev": 0.0038962658650523283,
+            "page": "observatory-25",
+            "score_reference": 0.967740191712591,
+            "table": "flag",
+            "table_pick": "987·7",
+            "truth": "987·7",
+            "type": "mark"
+          },
+          {
+            "box": [
+              975,
+              2274,
+              1053,
+              2300
+            ],
+            "claim": "002-3",
+            "grammar": false,
+            "id": "observatory-25-r07c08",
+            "jev": 0.0001202456998172454,
+            "page": "observatory-25",
+            "score_reference": 0.9331910187236527,
+            "table": "flag",
+            "table_pick": "002·3",
+            "truth": "002·3",
+            "type": "mark"
+          },
+          {
+            "box": [
+              308,
+              2331,
+              389,
+              2365
+            ],
+            "claim": "988-9",
+            "grammar": false,
+            "id": "observatory-25-r09c02",
+            "jev": 0.008636066448792746,
+            "page": "observatory-25",
+            "score_reference": 0.6361967034813687,
+            "table": "flag",
+            "table_pick": "988·9",
+            "truth": "988·9",
+            "type": "mark"
+          },
+          {
+            "box": [
+              419,
+              2364,
+              502,
+              2393
+            ],
+            "claim": "026-1",
+            "grammar": false,
+            "id": "observatory-25-r10c03",
+            "jev": 0.06228767857563569,
+            "page": "observatory-25",
+            "score_reference": 0.9547055306250926,
+            "table": "flag",
+            "table_pick": "026·1",
+            "truth": "026·1",
+            "type": "mark"
+          },
+          {
+            "box": [
+              195,
+              2464,
+              278,
+              2494
+            ],
+            "claim": "026-9",
+            "grammar": false,
+            "id": "observatory-25-r12c01",
+            "jev": 0.0035206344913328424,
+            "page": "observatory-25",
+            "score_reference": 0.9593404924562452,
+            "table": "flag",
+            "table_pick": "026·9",
+            "truth": "026·9",
+            "type": "mark"
+          },
+          {
+            "box": [
+              975,
+              2467,
+              1055,
+              2499
+            ],
+            "claim": "984-6",
+            "grammar": false,
+            "id": "observatory-25-r12c08",
+            "jev": 0.0015675655778693604,
+            "page": "observatory-25",
+            "score_reference": 0.955757980742543,
+            "table": "flag",
+            "table_pick": "984·6",
+            "truth": "984·6",
+            "type": "mark"
+          },
+          {
+            "box": [
+              755,
+              2499,
+              836,
+              2525
+            ],
+            "claim": "028-0",
+            "grammar": false,
+            "id": "observatory-25-r13c06",
+            "jev": 0.9706883729945412,
+            "page": "observatory-25",
+            "score_reference": 0.9331819211753863,
+            "table": "flag",
+            "table_pick": "028·0",
+            "truth": "028·0",
+            "type": "mark"
+          },
+          {
+            "box": [
+              308,
+              2563,
+              389,
+              2597
+            ],
+            "claim": "980-7",
+            "grammar": false,
+            "id": "observatory-25-r15c02",
+            "jev": 0.00014436733657205252,
+            "page": "observatory-25",
+            "score_reference": 0.9621843352282492,
+            "table": "flag",
+            "table_pick": "980·7",
+            "truth": "980·7",
+            "type": "mark"
+          },
+          {
+            "box": [
+              1364,
+              994,
+              1414,
+              1020
+            ],
+            "claim": "197",
+            "grammar": true,
+            "id": "quarter-18-r03c08",
+            "jev": 0.014885325160881632,
+            "page": "quarter-18",
+            "score_reference": 0.0032772047244072644,
+            "table": "flag",
+            "table_pick": "·197",
+            "truth": "·197",
+            "type": "mark"
+          },
+          {
+            "box": [
+              1290,
+              1332,
+              1340,
+              1358
+            ],
+            "claim": "371",
+            "grammar": true,
+            "id": "quarter-18-r12c07",
+            "jev": 0.004363599053668679,
+            "page": "quarter-18",
+            "score_reference": 0.0032698977201303025,
+            "table": "flag",
+            "table_pick": "·371",
+            "truth": "·371",
+            "type": "mark"
+          },
+          {
+            "box": [
+              1246,
+              774,
+              1296,
+              800
+            ],
+            "claim": "272",
+            "grammar": true,
+            "id": "quarter-19-r01c08",
+            "jev": 0.00935536218280641,
+            "page": "quarter-19",
+            "score_reference": 0.004699883203302971,
+            "table": "flag",
+            "table_pick": "·272",
+            "truth": "·272",
+            "type": "mark"
+          },
+          {
+            "box": [
+              1242,
+              924,
+              1294,
+              952
+            ],
+            "claim": "236",
+            "grammar": true,
+            "id": "quarter-19-r05c08",
+            "jev": 0.005470596242406636,
+            "page": "quarter-19",
+            "score_reference": 0.009858565899711357,
+            "table": "flag",
+            "table_pick": "·236",
+            "truth": "·236",
+            "type": "mark"
+          },
+          {
+            "box": [
+              1168,
+              1152,
+              1218,
+              1178
+            ],
+            "claim": "158",
+            "grammar": true,
+            "id": "quarter-19-r11c07",
+            "jev": 0.01245172032495001,
+            "page": "quarter-19",
+            "score_reference": 0.00465424073189196,
+            "table": "flag",
+            "table_pick": "·158",
+            "truth": "·158",
+            "type": "mark"
+          },
+          {
+            "box": [
+              1094,
+              1338,
+              1144,
+              1364
+            ],
+            "claim": "192",
+            "grammar": true,
+            "id": "quarter-19-r16c06",
+            "jev": 0.00720398124847171,
+            "page": "quarter-19",
+            "score_reference": 0.0016037360977764416,
+            "table": "abstain",
+            "table_pick": null,
+            "truth": "·192",
+            "type": "mark"
+          }
+        ],
+        "grammar_flags": {
+          "digit": 1,
+          "mark": 15,
+          "space": 26
+        },
+        "jev_below_half": {
+          "digit": 1,
+          "exact": 3,
+          "mark": 20
+        },
+        "jev_below_half_or_table": {
+          "digit": 1,
+          "exact": 3,
+          "mark": 21
+        },
+        "jev_passes_both": {
+          "mark": 5,
+          "space": 26
+        },
+        "jev_prefers_claim": {
+          "digit": 1,
+          "mark": 8,
+          "space": 21
+        },
+        "n": 746,
+        "table_flags": {
+          "mark": 16
+        }
+      },
+      "high": {
+        "counts": {
+          "digit": 1,
+          "exact": 588,
+          "mark": 2,
+          "space": 5
+        },
+        "discrepancies": [
+          {
+            "box": [
+              1375,
+              1126,
+              1495,
+              1151
+            ],
+            "claim": "38, 558, 371",
+            "grammar": false,
+            "id": "census-02-r08c01",
+            "jev": 0.9749220620652341,
+            "page": "census-02",
+            "score_reference": 0.9280614500386223,
+            "table": "abstain",
+            "table_pick": "38,558,371",
+            "truth": "38,558,371",
+            "type": "space"
+          },
+          {
+            "box": [
+              1650,
+              1276,
+              1773,
+              1301
+            ],
+            "claim": "17, 064, 426",
+            "grammar": false,
+            "id": "census-02-r14c03",
+            "jev": 0.9907805520285438,
+            "page": "census-02",
+            "score_reference": 0.9796665923420385,
+            "table": "abstain",
+            "table_pick": "1710644426",
+            "truth": "17,064,426",
+            "type": "space"
+          },
+          {
+            "box": [
+              1446,
+              1103,
+              1508,
+              1129
+            ],
+            "claim": "8, 308",
+            "grammar": false,
+            "id": "census-10-r01c05",
+            "jev": 0.9587237196473392,
+            "page": "census-10",
+            "score_reference": 0.8161579008927373,
+            "table": "abstain",
+            "table_pick": "8,308",
+            "truth": "8,308",
+            "type": "space"
+          },
+          {
+            "box": [
+              1262,
+              1229,
+              1299,
+              1252
+            ],
+            "claim": "087",
+            "grammar": true,
+            "id": "census-10-r06c03",
+            "jev": 0.8953478291843923,
+            "page": "census-10",
+            "score_reference": 1.3633782745063335e-05,
+            "table": "abstain",
+            "table_pick": "687",
+            "truth": "687",
+            "type": "digit"
+          },
+          {
+            "box": [
+              1120,
+              1317,
+              1194,
+              1343
+            ],
+            "claim": "12, 427",
+            "grammar": false,
+            "id": "census-10-r09c02",
+            "jev": 0.9885593815631687,
+            "page": "census-10",
+            "score_reference": 0.9405956160308249,
+            "table": "abstain",
+            "table_pick": "12,427",
+            "truth": "12,427",
+            "type": "space"
+          },
+          {
+            "box": [
+              1332,
+              1317,
+              1405,
+              1341
+            ],
+            "claim": "12, 690",
+            "grammar": false,
+            "id": "census-10-r09c04",
+            "jev": 0.9897736718754457,
+            "page": "census-10",
+            "score_reference": 0.9233032998564523,
+            "table": "abstain",
+            "table_pick": "12,690",
+            "truth": "12,690",
+            "type": "space"
+          },
+          {
+            "box": [
+              642,
+              2168,
+              726,
+              2193
+            ],
+            "claim": "002-6",
+            "grammar": false,
+            "id": "observatory-25-r05c05",
+            "jev": 0.0010741535208101931,
+            "page": "observatory-25",
+            "score_reference": 0.9632279499169376,
+            "table": "abstain",
+            "table_pick": "4332·6",
+            "truth": "002·6",
+            "type": "mark"
+          },
+          {
+            "box": [
+              755,
+              2499,
+              836,
+              2525
+            ],
+            "claim": "028-0",
+            "grammar": false,
+            "id": "observatory-25-r13c06",
+            "jev": 0.9706883729945412,
+            "page": "observatory-25",
+            "score_reference": 0.9331819211753863,
+            "table": "flag",
+            "table_pick": "028·0",
+            "truth": "028·0",
+            "type": "mark"
+          }
+        ],
+        "grammar_flags": {
+          "mark": 2,
+          "space": 5
+        },
+        "jev_below_half": {
+          "exact": 1,
+          "mark": 1
+        },
+        "jev_below_half_or_table": {
+          "exact": 1,
+          "mark": 2
+        },
+        "jev_passes_both": {
+          "mark": 1,
+          "space": 5
+        },
+        "jev_prefers_claim": {
+          "digit": 1,
+          "mark": 1,
+          "space": 5
+        },
+        "n": 596,
+        "table_flags": {
+          "mark": 1
+        }
+      }
+    }
+  },
+  "timing": {
+    "blocks": [
+      {
+        "calls": 184,
+        "first": 702,
+        "job": "156147777314",
+        "probes": [
+          0.0022826614248935796,
+          0.9664408890341727,
+          0.0009688379379877307
+        ],
+        "run": "50604827762",
+        "seconds": 2892.355234,
+        "stop": 750
+      },
+      {
+        "calls": 180,
+        "first": 750,
+        "job": "156147777314",
+        "probes": [
+          0.0022826614248935796,
+          0.9664408890341727,
+          0.0009688379379877307
+        ],
+        "run": "50604827762",
+        "seconds": 2827.653842,
+        "stop": 798
+      },
+      {
+        "calls": 69,
+        "first": 798,
+        "job": "156147777314",
+        "probes": [
+          0.0022826614248935796,
+          0.9664408890341727,
+          0.0009688379379877307
+        ],
+        "run": "50604827762",
+        "seconds": 1077.939933,
+        "stop": 816
+      },
+      {
+        "calls": 96,
+        "first": 1170,
+        "job": "156147777324",
+        "probes": [
+          0.0022096589510699513,
+          0.9665014212358513,
+          0.0009706703270736462
+        ],
+        "run": "50604827762",
+        "seconds": 481.658135,
+        "stop": 1218
+      },
+      {
+        "calls": 96,
+        "first": 1218,
+        "job": "156147777324",
+        "probes": [
+          0.0022096589510699513,
+          0.9665014212358513,
+          0.0009706703270736462
+        ],
+        "run": "50604827762",
+        "seconds": 476.541942,
+        "stop": 1266
+      },
+      {
+        "calls": 98,
+        "first": 1266,
+        "job": "156147777324",
+        "probes": [
+          0.0022096589510699513,
+          0.9665014212358513,
+          0.0009706703270736462
+        ],
+        "run": "50604827762",
+        "seconds": 490.004158,
+        "stop": 1314
+      },
+      {
+        "calls": 107,
+        "first": 1314,
+        "job": "156147777324",
+        "probes": [
+          0.0022096589510699513,
+          0.9665014212358513,
+          0.0009706703270736462
+        ],
+        "run": "50604827762",
+        "seconds": 540.742564,
+        "stop": 1362
+      },
+      {
+        "calls": 81,
+        "first": 1362,
+        "job": "156147777324",
+        "probes": [
+          0.0022096589510699513,
+          0.9665014212358513,
+          0.0009706703270736462
+        ],
+        "run": "50604827762",
+        "seconds": 419.105538,
+        "stop": 1402
+      },
+      {
+        "calls": 144,
+        "first": 0,
+        "job": "156147777364",
+        "probes": [
+          0.0022096589510699513,
+          0.9665014212358513,
+          0.0009706703270736462
+        ],
+        "run": "50604827762",
+        "seconds": 808.069816,
+        "stop": 48
+      },
+      {
+        "calls": 134,
+        "first": 48,
+        "job": "156147777364",
+        "probes": [
+          0.0022096589510699513,
+          0.9665014212358513,
+          0.0009706703270736462
+        ],
+        "run": "50604827762",
+        "seconds": 732.132732,
+        "stop": 96
+      },
+      {
+        "calls": 132,
+        "first": 96,
+        "job": "156147777364",
+        "probes": [
+          0.0022096589510699513,
+          0.9665014212358513,
+          0.0009706703270736462
+        ],
+        "run": "50604827762",
+        "seconds": 715.947848,
+        "stop": 144
+      },
+      {
+        "calls": 115,
+        "first": 144,
+        "job": "156147777364",
+        "probes": [
+          0.0022096589510699513,
+          0.9665014212358513,
+          0.0009706703270736462
+        ],
+        "run": "50604827762",
+        "seconds": 631.286158,
+        "stop": 192
+      },
+      {
+        "calls": 123,
+        "first": 192,
+        "job": "156147777364",
+        "probes": [
+          0.0022096589510699513,
+          0.9665014212358513,
+          0.0009706703270736462
+        ],
+        "run": "50604827762",
+        "seconds": 676.611867,
+        "stop": 234
+      },
+      {
+        "calls": 96,
+        "first": 936,
+        "job": "156147777388",
+        "probes": [
+          0.0022096589510699513,
+          0.9665014212358513,
+          0.0009706703270736462
+        ],
+        "run": "50604827762",
+        "seconds": 534.367217,
+        "stop": 984
+      },
+      {
+        "calls": 96,
+        "first": 984,
+        "job": "156147777388",
+        "probes": [
+          0.0022096589510699513,
+          0.9665014212358513,
+          0.0009706703270736462
+        ],
+        "run": "50604827762",
+        "seconds": 536.457296,
+        "stop": 1032
+      },
+      {
+        "calls": 96,
+        "first": 1032,
+        "job": "156147777388",
+        "probes": [
+          0.0022096589510699513,
+          0.9665014212358513,
+          0.0009706703270736462
+        ],
+        "run": "50604827762",
+        "seconds": 528.741894,
+        "stop": 1080
+      },
+      {
+        "calls": 96,
+        "first": 1080,
+        "job": "156147777388",
+        "probes": [
+          0.0022096589510699513,
+          0.9665014212358513,
+          0.0009706703270736462
+        ],
+        "run": "50604827762",
+        "seconds": 525.580552,
+        "stop": 1128
+      },
+      {
+        "calls": 84,
+        "first": 1128,
+        "job": "156147777388",
+        "probes": [
+          0.0022096589510699513,
+          0.9665014212358513,
+          0.0009706703270736462
+        ],
+        "run": "50604827762",
+        "seconds": 463.106822,
+        "stop": 1170
+      },
+      {
+        "calls": 103,
+        "first": 468,
+        "job": "156147777391",
+        "probes": [
+          0.0022826614248935796,
+          0.9664408890341727,
+          0.0009688379379877307
+        ],
+        "run": "50604827762",
+        "seconds": 1568.46478,
+        "stop": 516
+      },
+      {
+        "calls": 105,
+        "first": 516,
+        "job": "156147777391",
+        "probes": [
+          0.0022826614248935796,
+          0.9664408890341727,
+          0.0009688379379877307
+        ],
+        "run": "50604827762",
+        "seconds": 1605.251404,
+        "stop": 564
+      },
+      {
+        "calls": 106,
+        "first": 564,
+        "job": "156147777391",
+        "probes": [
+          0.0022826614248935796,
+          0.9664408890341727,
+          0.0009688379379877307
+        ],
+        "run": "50604827762",
+        "seconds": 1620.634971,
+        "stop": 612
+      },
+      {
+        "calls": 130,
+        "first": 612,
+        "job": "156147777391",
+        "probes": [
+          0.0022826614248935796,
+          0.9664408890341727,
+          0.0009688379379877307
+        ],
+        "run": "50604827762",
+        "seconds": 2013.481773,
+        "stop": 660
+      },
+      {
+        "calls": 160,
+        "first": 234,
+        "job": "156147777394",
+        "probes": [
+          0.0022096589510699513,
+          0.9665014212358513,
+          0.0009706703270736462
+        ],
+        "run": "50604827762",
+        "seconds": 900.924236,
+        "stop": 282
+      },
+      {
+        "calls": 155,
+        "first": 282,
+        "job": "156147777394",
+        "probes": [
+          0.0022096589510699513,
+          0.9665014212358513,
+          0.0009706703270736462
+        ],
+        "run": "50604827762",
+        "seconds": 859.380024,
+        "stop": 330
+      },
+      {
+        "calls": 159,
+        "first": 330,
+        "job": "156147777394",
+        "probes": [
+          0.0022096589510699513,
+          0.9665014212358513,
+          0.0009706703270736462
+        ],
+        "run": "50604827762",
+        "seconds": 892.066053,
+        "stop": 378
+      },
+      {
+        "calls": 136,
+        "first": 378,
+        "job": "156147777394",
+        "probes": [
+          0.0022096589510699513,
+          0.9665014212358513,
+          0.0009706703270736462
+        ],
+        "run": "50604827762",
+        "seconds": 743.107957,
+        "stop": 426
+      },
+      {
+        "calls": 97,
+        "first": 426,
+        "job": "156147777394",
+        "probes": [
+          0.0022096589510699513,
+          0.9665014212358513,
+          0.0009706703270736462
+        ],
+        "run": "50604827762",
+        "seconds": 525.835342,
+        "stop": 468
+      },
+      {
+        "calls": 163,
+        "first": 660,
+        "job": "156235555214",
+        "probes": [
+          0.0022096589510699513,
+          0.9665014212358513,
+          0.0009706703270736462
+        ],
+        "run": "50632878824",
+        "seconds": 1780.575068,
+        "stop": 702
+      },
+      {
+        "calls": 186,
+        "first": 816,
+        "job": "156235555220",
+        "probes": [
+          0.0022096589510699513,
+          0.9665014212358513,
+          0.0009706703270736462
+        ],
+        "run": "50632883014",
+        "seconds": 1148.867758,
+        "stop": 864
+      },
+      {
+        "calls": 47,
+        "first": 864,
+        "job": "156235555220",
+        "probes": [
+          0.0022096589510699513,
+          0.9665014212358513,
+          0.0009706703270736462
+        ],
+        "run": "50632883014",
+        "seconds": 295.001224,
+        "stop": 876
+      },
+      {
+        "calls": 174,
+        "first": 876,
+        "job": "156235555272",
+        "probes": [
+          0.0022096589510699513,
+          0.9665014212358513,
+          0.0009706703270736462
+        ],
+        "run": "50632883014",
+        "seconds": 947.449285,
+        "stop": 924
+      },
+      {
+        "calls": 24,
+        "first": 924,
+        "job": "156235555272",
+        "probes": [
+          0.0022096589510699513,
+          0.9665014212358513,
+          0.0009706703270736462
+        ],
+        "run": "50632883014",
+        "seconds": 132.244136,
+        "stop": 936
+      }
+    ],
+    "calls": 3772,
+    "seconds": 30391.587558999996
+  }
+}

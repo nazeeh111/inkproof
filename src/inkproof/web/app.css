@@ -646,3 +646,6 @@ button.ptRow[aria-pressed=true]{background:#f0f6ff;border-color:#4379b8;color:#1
   #ptControls{grid-template-columns:repeat(2,minmax(0,1fr))}
   #modal.placement{max-width:calc(100vw - 12px)}
 }
+.jDecision{display:flex;align-items:baseline;justify-content:space-between;line-height:1.35;gap:12px;padding:10px 0;margin:3px 0 9px;border-block:1px solid #dfe3ea;color:#28384d}
+.jDecision strong{font-size:13px}
+.jDecision span{font:14px var(--mono)}

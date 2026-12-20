@@ -56,8 +56,17 @@ def archive_demo(*, validate=False, birr=False):
             "paper": sample_bounds(comparison, page=field, limits=(paper, paper)),
             "pixel": sample_bounds(comparison),
         }
+    # Supplemental measurements from a later model comparison never reach audit().
+    judge = json.loads((FOLDER / "judge.json").read_bytes())[name]
+    report["example"]["judge"] = judge
     if validate:
         pair = ["197", "·197"] if birr else ["028-0", "028·0"]
+        if (
+            judge["id"] != target
+            or judge["box"] != item["box"]
+            or [judge["claim"], judge["alternative"]] != pair
+        ):
+            raise ValueError("The supplemental judge used a different crop or reading")
         engines = report["example"]["engines"]
         if len(engines) != 3 or any(o["predictions"][target]["text"] != pair[0] for o in engines):
             raise ValueError("This release no longer has the captured agreement")

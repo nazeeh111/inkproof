@@ -1,0 +1,1142 @@
+{
+  "agreement": {
+    "by_series": {
+      "ap": {
+        "inkproof": {
+          "draws": 4000,
+          "high": 1.0,
+          "low": 0.2116286522256343,
+          "valid": 3942
+        },
+        "jev": {
+          "draws": 4000,
+          "high": 1.0,
+          "low": 0.061966886983449265,
+          "valid": 3942
+        },
+        "pooled_uncertainty": {
+          "draws": 4000,
+          "high": 0.989537925021796,
+          "low": 0.027472527472527472,
+          "valid": 3942
+        }
+      },
+      "clusters": [
+        "census",
+        "irs",
+        "joss",
+        "observatory",
+        "quarter",
+        "usda"
+      ],
+      "inkproof_minus_jev_ap": {
+        "draws": 4000,
+        "high": 0.8262910798122066,
+        "low": -0.31059360606603065,
+        "valid": 3942
+      }
+    },
+    "inkproof_flags": {
+      "false_alerts": 3,
+      "precision": 0.5,
+      "recall": 0.09375,
+      "true_alerts": 3,
+      "unflagged_errors": 29
+    },
+    "jev_below_half": {
+      "false_alerts": 12,
+      "precision": 0.5555555555555556,
+      "recall": 0.46875,
+      "true_alerts": 15,
+      "unflagged_errors": 17
+    },
+    "leave_one_out_ap": {
+      "census": {
+        "inkproof": 0.6915572452318279,
+        "jev": 0.6175854657579803,
+        "pooled_uncertainty": 0.5783213920394367
+      },
+      "irs": {
+        "inkproof": 0.3790919469944838,
+        "jev": 0.4203752104669499,
+        "pooled_uncertainty": 0.35759666607279217
+      },
+      "joss": {
+        "inkproof": 0.3790919469944838,
+        "jev": 0.41418337446612896,
+        "pooled_uncertainty": 0.3650540094787351
+      },
+      "observatory": {
+        "inkproof": 0.3725910931400525,
+        "jev": 0.6523283687368674,
+        "pooled_uncertainty": 0.5291366753058606
+      },
+      "quarter": {
+        "inkproof": 0.266812019314143,
+        "jev": 0.06369871707549841,
+        "pooled_uncertainty": 0.07205640987937313
+      },
+      "usda": {
+        "inkproof": 0.3835828309777064,
+        "jev": 0.41513743634101974,
+        "pooled_uncertainty": 0.35699216226863095
+      }
+    },
+    "methods": {
+      "inkproof": {
+        "ap": 0.3790919469944838,
+        "effort_at_80": 0.10117340286831812,
+        "prevalence": 0.041720990873533245,
+        "recall_at_10": 0.78125
+      },
+      "jev": {
+        "ap": 0.41370467613268747,
+        "effort_at_80": 0.5353324641460235,
+        "prevalence": 0.041720990873533245,
+        "recall_at_10": 0.65625
+      },
+      "pooled_uncertainty": {
+        "ap": 0.35683168473692994,
+        "effort_at_80": 0.17640156453715777,
+        "prevalence": 0.041720990873533245,
+        "recall_at_10": 0.5625
+      }
+    },
+    "n": 767,
+    "weather_merged": {
+      "ap": {
+        "inkproof": {
+          "draws": 4000,
+          "high": 0.7003093626795978,
+          "low": 0.209030561027331,
+          "valid": 3665
+        },
+        "jev": {
+          "draws": 4000,
+          "high": 0.6178197276201494,
+          "low": 0.09326268037190828,
+          "valid": 3665
+        },
+        "pooled_uncertainty": {
+          "draws": 4000,
+          "high": 0.5850983648142649,
+          "low": 0.09743125576512142,
+          "valid": 3665
+        }
+      },
+      "clusters": [
+        "census",
+        "irs",
+        "joss",
+        "usda",
+        "weather"
+      ],
+      "inkproof_minus_jev_ap": {
+        "draws": 4000,
+        "high": 0.12158177649489806,
+        "low": -0.0415210592639878,
+        "valid": 3665
+      }
+    },
+    "wrong": 32
+  },
+  "analysis_sha256": "12c2bb27f91540c603b852e9d92041f8e54539697e6cefa3854e47d4a0a31e0c",
+  "closed": {
+    "jev_minus_other": {
+      "adjusted": {
+        "accuracy_difference": 0.014978601997146932,
+        "jev_only": 24,
+        "other_only": 3
+      },
+      "inkproof": {
+        "accuracy_difference": 0.05706134094151213,
+        "jev_only": 82,
+        "other_only": 2
+      },
+      "raw": {
+        "accuracy_difference": 0.015691868758915834,
+        "jev_only": 25,
+        "other_only": 3
+      }
+    },
+    "jev_minus_other_intervals": {
+      "adjusted": [
+        -0.0019138755980861245,
+        0.04444945997683954
+      ],
+      "inkproof": [
+        0.0055762081784386614,
+        0.11554921540656206
+      ],
+      "raw": [
+        -0.0018975332068311196,
+        0.045455651927303845
+      ]
+    },
+    "jev_ties": 0,
+    "leave_one_out": {
+      "census": {
+        "jev_minus_other": {
+          "adjusted": {
+            "accuracy_difference": 0.01872340425531915,
+            "jev_only": 24,
+            "other_only": 2
+          },
+          "inkproof": {
+            "accuracy_difference": 0.06297872340425532,
+            "jev_only": 76,
+            "other_only": 2
+          },
+          "raw": {
+            "accuracy_difference": 0.01957446808510638,
+            "jev_only": 25,
+            "other_only": 2
+          }
+        },
+        "jev_ties": 0,
+        "n": 1175,
+        "strict_correct": {
+          "adjusted": 1097,
+          "inkproof": 1045,
+          "jev": 1119,
+          "raw": 1096
+        }
+      },
+      "irs": {
+        "jev_minus_other": {
+          "adjusted": {
+            "accuracy_difference": 0.018072289156626505,
+            "jev_only": 24,
+            "other_only": 3
+          },
+          "inkproof": {
+            "accuracy_difference": 0.06884681583476764,
+            "jev_only": 82,
+            "other_only": 2
+          },
+          "raw": {
+            "accuracy_difference": 0.0189328743545611,
+            "jev_only": 25,
+            "other_only": 3
+          }
+        },
+        "jev_ties": 0,
+        "n": 1162,
+        "strict_correct": {
+          "adjusted": 1084,
+          "inkproof": 1025,
+          "jev": 1105,
+          "raw": 1083
+        }
+      },
+      "joss": {
+        "jev_minus_other": {
+          "adjusted": {
+            "accuracy_difference": 0.016457680250783698,
+            "jev_only": 24,
+            "other_only": 3
+          },
+          "inkproof": {
+            "accuracy_difference": 0.06269592476489028,
+            "jev_only": 82,
+            "other_only": 2
+          },
+          "raw": {
+            "accuracy_difference": 0.017241379310344827,
+            "jev_only": 25,
+            "other_only": 3
+          }
+        },
+        "jev_ties": 0,
+        "n": 1276,
+        "strict_correct": {
+          "adjusted": 1198,
+          "inkproof": 1139,
+          "jev": 1219,
+          "raw": 1197
+        }
+      },
+      "observatory": {
+        "jev_minus_other": {
+          "adjusted": {
+            "accuracy_difference": 0.020263424518743668,
+            "jev_only": 23,
+            "other_only": 3
+          },
+          "inkproof": {
+            "accuracy_difference": 0.05673758865248227,
+            "jev_only": 58,
+            "other_only": 2
+          },
+          "raw": {
+            "accuracy_difference": 0.020263424518743668,
+            "jev_only": 23,
+            "other_only": 3
+          }
+        },
+        "jev_ties": 0,
+        "n": 987,
+        "strict_correct": {
+          "adjusted": 910,
+          "inkproof": 874,
+          "jev": 930,
+          "raw": 910
+        }
+      },
+      "quarter": {
+        "jev_minus_other": {
+          "adjusted": {
+            "accuracy_difference": 0.0,
+            "jev_only": 1,
+            "other_only": 1
+          },
+          "inkproof": {
+            "accuracy_difference": 0.02666666666666667,
+            "jev_only": 30,
+            "other_only": 0
+          },
+          "raw": {
+            "accuracy_difference": 0.0008888888888888889,
+            "jev_only": 2,
+            "other_only": 1
+          }
+        },
+        "jev_ties": 0,
+        "n": 1125,
+        "strict_correct": {
+          "adjusted": 1124,
+          "inkproof": 1094,
+          "jev": 1124,
+          "raw": 1123
+        }
+      },
+      "usda": {
+        "jev_minus_other": {
+          "adjusted": {
+            "accuracy_difference": 0.01634241245136187,
+            "jev_only": 24,
+            "other_only": 3
+          },
+          "inkproof": {
+            "accuracy_difference": 0.0622568093385214,
+            "jev_only": 82,
+            "other_only": 2
+          },
+          "raw": {
+            "accuracy_difference": 0.017120622568093387,
+            "jev_only": 25,
+            "other_only": 3
+          }
+        },
+        "jev_ties": 0,
+        "n": 1285,
+        "strict_correct": {
+          "adjusted": 1207,
+          "inkproof": 1148,
+          "jev": 1228,
+          "raw": 1206
+        }
+      }
+    },
+    "n": 1402,
+    "strict_correct": {
+      "adjusted": 1324,
+      "inkproof": 1265,
+      "jev": 1345,
+      "raw": 1323
+    },
+    "weather_merged_intervals": {
+      "adjusted": [
+        -0.0028653295128939827,
+        0.027127003699136867
+      ],
+      "inkproof": [
+        0.0,
+        0.09421487603305785
+      ],
+      "raw": [
+        -0.0028653295128939827,
+        0.02836004932182491
+      ]
+    }
+  },
+  "code_sha256": "4a5942dc821cb185ad82c2041750145998ecf163164979da2a4f5006bf64a74a",
+  "controlled": {
+    "by_series": {
+      "ap": {
+        "inkproof": {
+          "draws": 4000,
+          "high": 0.9906367537321499,
+          "low": 0.6384466481583024,
+          "valid": 4000
+        },
+        "jev": {
+          "draws": 4000,
+          "high": 0.9943973317560773,
+          "low": 0.8450332729610304,
+          "valid": 4000
+        },
+        "ocr_sum": {
+          "draws": 4000,
+          "high": 0.9884435580351564,
+          "low": 0.5721491974490339,
+          "valid": 4000
+        },
+        "ppocr": {
+          "draws": 4000,
+          "high": 0.9957671654875729,
+          "low": 0.5681273214595259,
+          "valid": 4000
+        },
+        "tesseract": {
+          "draws": 4000,
+          "high": 0.9479963575523752,
+          "low": 0.45999114020857246,
+          "valid": 4000
+        }
+      },
+      "clusters": [
+        "census",
+        "irs",
+        "joss",
+        "observatory",
+        "quarter",
+        "usda"
+      ],
+      "inkproof_minus_jev_ap": {
+        "draws": 4000,
+        "high": -0.003481778198258789,
+        "low": -0.20488925045363504,
+        "valid": 4000
+      }
+    },
+    "inkproof_flags": {
+      "false_alerts": 38,
+      "precision": 0.834061135371179,
+      "recall": 0.6845878136200717,
+      "true_alerts": 191,
+      "unflagged_errors": 88
+    },
+    "jev_below_half": {
+      "false_alerts": 279,
+      "precision": 0.5,
+      "recall": 1.0,
+      "true_alerts": 279,
+      "unflagged_errors": 0
+    },
+    "leave_one_out_ap": {
+      "census": {
+        "inkproof": 0.8594006899562171,
+        "jev": 0.9343769973015531,
+        "ocr_sum": 0.844770757052389,
+        "ppocr": 0.8402441166885289,
+        "tesseract": 0.7711872761600967
+      },
+      "irs": {
+        "inkproof": 0.8156894766057902,
+        "jev": 0.9242077617272615,
+        "ocr_sum": 0.7838661555117808,
+        "ppocr": 0.7918313007852308,
+        "tesseract": 0.6235500830376641
+      },
+      "joss": {
+        "inkproof": 0.8326740645634143,
+        "jev": 0.928393538140275,
+        "ocr_sum": 0.8179588023204734,
+        "ppocr": 0.8236469498750424,
+        "tesseract": 0.69951440591472
+      },
+      "observatory": {
+        "inkproof": 0.8169375175459039,
+        "jev": 0.9201180423096248,
+        "ocr_sum": 0.8487367894297435,
+        "ppocr": 0.8574092306704778,
+        "tesseract": 0.7523661037978311
+      },
+      "quarter": {
+        "inkproof": 0.9610250332998395,
+        "jev": 0.9849870074119426,
+        "ocr_sum": 0.9417136270856842,
+        "ppocr": 0.9584732392587095,
+        "tesseract": 0.8147095226638497
+      },
+      "usda": {
+        "inkproof": 0.836737851654006,
+        "jev": 0.9314126536326175,
+        "ocr_sum": 0.8197867134305774,
+        "ppocr": 0.8259440908183073,
+        "tesseract": 0.6820251146734128
+      }
+    },
+    "methods": {
+      "inkproof": {
+        "ap": 0.8535447841718526,
+        "effort_at_80": 0.19343794579172613,
+        "prevalence": 0.19900142653352354,
+        "recall_at_10": 0.45191731722885065
+      },
+      "jev": {
+        "ap": 0.9370063148249168,
+        "effort_at_80": 0.16704707560627677,
+        "prevalence": 0.19900142653352354,
+        "recall_at_10": 0.49534050179211475
+      },
+      "ocr_sum": {
+        "ap": 0.8452528007977397,
+        "effort_at_80": 0.25192582025677607,
+        "prevalence": 0.19900142653352354,
+        "recall_at_10": 0.48817204301075273
+      },
+      "ppocr": {
+        "ap": 0.8506635528702294,
+        "effort_at_80": 0.24764621968616266,
+        "prevalence": 0.19900142653352354,
+        "recall_at_10": 0.49534050179211475
+      },
+      "tesseract": {
+        "ap": 0.7247701219251313,
+        "effort_at_80": 0.38078934854969093,
+        "prevalence": 0.19900142653352354,
+        "recall_at_10": 0.4501493428912784
+      }
+    },
+    "n": 1402,
+    "weather_merged": {
+      "ap": {
+        "inkproof": {
+          "draws": 4000,
+          "high": 1.0,
+          "low": 0.7573210378349173,
+          "valid": 4000
+        },
+        "jev": {
+          "draws": 4000,
+          "high": 1.0,
+          "low": 0.8993192984270061,
+          "valid": 4000
+        },
+        "ocr_sum": {
+          "draws": 4000,
+          "high": 1.0,
+          "low": 0.6821851406698465,
+          "valid": 4000
+        },
+        "ppocr": {
+          "draws": 4000,
+          "high": 1.0,
+          "low": 0.6658113975734302,
+          "valid": 4000
+        },
+        "tesseract": {
+          "draws": 4000,
+          "high": 0.9912062165632614,
+          "low": 0.515086794419263,
+          "valid": 4000
+        }
+      },
+      "clusters": [
+        "census",
+        "irs",
+        "joss",
+        "usda",
+        "weather"
+      ],
+      "inkproof_minus_jev_ap": {
+        "draws": 4000,
+        "high": 0.0,
+        "low": -0.14199826059208875,
+        "valid": 4000
+      }
+    },
+    "wrong": 279
+  },
+  "high_agreement": {
+    "by_series": {
+      "ap": {
+        "inkproof": {
+          "draws": 4000,
+          "high": 1.0,
+          "low": 0.24967702655013746,
+          "valid": 3709
+        },
+        "jev": {
+          "draws": 4000,
+          "high": 0.22706224455926655,
+          "low": 0.009009009009009009,
+          "valid": 3709
+        },
+        "pooled_uncertainty": {
+          "draws": 4000,
+          "high": 0.28963791936633015,
+          "low": 0.15376085505723797,
+          "valid": 3709
+        }
+      },
+      "clusters": [
+        "census",
+        "irs",
+        "joss",
+        "observatory",
+        "usda"
+      ],
+      "inkproof_minus_jev_ap": {
+        "draws": 4000,
+        "high": 0.990990990990991,
+        "low": 0.033440161983801286,
+        "valid": 3709
+      }
+    },
+    "inkproof_flags": {
+      "false_alerts": 3,
+      "precision": 0.0,
+      "recall": 0.0,
+      "true_alerts": 0,
+      "unflagged_errors": 12
+    },
+    "jev_below_half": {
+      "false_alerts": 2,
+      "precision": 0.0,
+      "recall": 0.0,
+      "true_alerts": 0,
+      "unflagged_errors": 12
+    },
+    "leave_one_out_ap": {
+      "census": {
+        "inkproof": 1.0,
+        "jev": 0.009433962264150943,
+        "pooled_uncertainty": 0.25
+      },
+      "irs": {
+        "inkproof": 0.2557913030525791,
+        "jev": 0.06913772940661303,
+        "pooled_uncertainty": 0.17865874574101345
+      },
+      "joss": {
+        "inkproof": 0.2557913030525791,
+        "jev": 0.06135743872698593,
+        "pooled_uncertainty": 0.19706093688852308
+      },
+      "observatory": {
+        "inkproof": 0.255870150918186,
+        "jev": 0.18306656055826587,
+        "pooled_uncertainty": 0.23701244092716633
+      },
+      "usda": {
+        "inkproof": 0.2625667455304552,
+        "jev": 0.0624325082890261,
+        "pooled_uncertainty": 0.1782252668691877
+      }
+    },
+    "methods": {
+      "inkproof": {
+        "ap": 0.2557913030525791,
+        "effort_at_80": 0.07537993920972645,
+        "prevalence": 0.0182370820668693,
+        "recall_at_10": 0.9166666666666666
+      },
+      "jev": {
+        "ap": 0.06085132494435331,
+        "effort_at_80": 0.7759878419452888,
+        "prevalence": 0.0182370820668693,
+        "recall_at_10": 0.25
+      },
+      "pooled_uncertainty": {
+        "ap": 0.17738951538041758,
+        "effort_at_80": 0.09103343465045596,
+        "prevalence": 0.0182370820668693,
+        "recall_at_10": 0.8297979797979798
+      }
+    },
+    "n": 658,
+    "weather_merged": {
+      "ap": {
+        "inkproof": {
+          "draws": 4000,
+          "high": 1.0,
+          "low": 0.24967702655013746,
+          "valid": 3665
+        },
+        "jev": {
+          "draws": 4000,
+          "high": 0.22706224455926655,
+          "low": 0.009009009009009009,
+          "valid": 3665
+        },
+        "pooled_uncertainty": {
+          "draws": 4000,
+          "high": 0.28963791936633015,
+          "low": 0.150702796869034,
+          "valid": 3665
+        }
+      },
+      "clusters": [
+        "census",
+        "irs",
+        "joss",
+        "usda",
+        "weather"
+      ],
+      "inkproof_minus_jev_ap": {
+        "draws": 4000,
+        "high": 0.990990990990991,
+        "low": 0.033440161983801286,
+        "valid": 3665
+      }
+    },
+    "wrong": 12
+  },
+  "inputs_sha256": {
+    "results/ctc/scores.jsonl": "05cc80eaa7c41cbf35480053d72e1220b3f0211cf46124eb3e751c3520bc8108",
+    "results/primary/fields.jsonl": "acb2fee0359c2717b3e500218b48ecd102515c6ef41e488ef8c4fd676a48ecbd",
+    "study/metrics.py": "91b2531515a93e55f4d29472daf8523ec34129921572dd0fc3c567009ef64527"
+  },
+  "natural_disagreements": {
+    "n": 635,
+    "neither_candidate_correct": 347,
+    "ppocr_correct": 282,
+    "ppocr_harmed": 46,
+    "ppocr_rescued": 2,
+    "strict_correct": 238,
+    "strict_wrong": 397,
+    "tesseract_correct": 6,
+    "tesseract_harmed": 4,
+    "tesseract_rescued": 236,
+    "ties": 0
+  },
+  "ppocr": {
+    "by_series": {
+      "ap": {
+        "disagreement": {
+          "draws": 4000,
+          "high": 0.9497072295646058,
+          "low": 0.11350430857209685,
+          "valid": 3942
+        },
+        "inkproof": {
+          "draws": 4000,
+          "high": 0.9819960991620444,
+          "low": 0.19578713216427843,
+          "valid": 3942
+        },
+        "jev": {
+          "draws": 4000,
+          "high": 1.0,
+          "low": 0.18083520092886327,
+          "valid": 3942
+        },
+        "other_reader": {
+          "draws": 4000,
+          "high": 0.9147331307994674,
+          "low": 0.14889803468906293,
+          "valid": 3942
+        },
+        "pooled_uncertainty": {
+          "draws": 4000,
+          "high": 0.9992000076950325,
+          "low": 0.13304897151459788,
+          "valid": 3942
+        },
+        "uncertainty": {
+          "draws": 4000,
+          "high": 0.9952251277946121,
+          "low": 0.42937272273663174,
+          "valid": 3942
+        }
+      },
+      "clusters": [
+        "census",
+        "irs",
+        "joss",
+        "observatory",
+        "quarter",
+        "usda"
+      ],
+      "inkproof_minus_jev_ap": {
+        "draws": 4000,
+        "high": 0.22988897668858888,
+        "low": -0.3674024953905431,
+        "valid": 3942
+      }
+    },
+    "inkproof_flags": {
+      "false_alerts": 9,
+      "precision": 0.5714285714285714,
+      "recall": 0.03116883116883117,
+      "true_alerts": 12,
+      "unflagged_errors": 373
+    },
+    "jev_below_half": {
+      "false_alerts": 51,
+      "precision": 0.8530259365994236,
+      "recall": 0.7688311688311689,
+      "true_alerts": 296,
+      "unflagged_errors": 89
+    },
+    "leave_one_out_ap": {
+      "census": {
+        "disagreement": 0.6416920758021355,
+        "inkproof": 0.8148282070723075,
+        "jev": 0.8835551513762463,
+        "other_reader": 0.5755470757164997,
+        "pooled_uncertainty": 0.6843976110858058,
+        "uncertainty": 0.826814149944912
+      },
+      "irs": {
+        "disagreement": 0.5372391046957028,
+        "inkproof": 0.6249793522189909,
+        "jev": 0.8308446968196922,
+        "other_reader": 0.43935361375312604,
+        "pooled_uncertainty": 0.6422648438228814,
+        "uncertainty": 0.8100349273883263
+      },
+      "joss": {
+        "disagreement": 0.546269578053686,
+        "inkproof": 0.6234651428634155,
+        "jev": 0.8290722350508675,
+        "other_reader": 0.4579630842467105,
+        "pooled_uncertainty": 0.643656619802158,
+        "uncertainty": 0.8081544796202347
+      },
+      "observatory": {
+        "disagreement": 0.6562619883731226,
+        "inkproof": 0.6260691163257475,
+        "jev": 0.931529214793197,
+        "other_reader": 0.5188528828335807,
+        "pooled_uncertainty": 0.8964958311653495,
+        "uncertainty": 0.9536443110801786
+      },
+      "quarter": {
+        "disagreement": 0.22376866706278473,
+        "inkproof": 0.4605913229071636,
+        "jev": 0.3742403483463591,
+        "other_reader": 0.21618851280971757,
+        "pooled_uncertainty": 0.2446485205327578,
+        "uncertainty": 0.4304065280609273
+      },
+      "usda": {
+        "disagreement": 0.5346031020972043,
+        "inkproof": 0.625929363545801,
+        "jev": 0.8293681881993559,
+        "other_reader": 0.43933791173484354,
+        "pooled_uncertainty": 0.6422196078173995,
+        "uncertainty": 0.8086719723864066
+      }
+    },
+    "methods": {
+      "disagreement": {
+        "ap": 0.5325249147384006,
+        "effort_at_80": 0.3951861565630645,
+        "prevalence": 0.2746077032810271,
+        "recall_at_10": 0.20243624092442994
+      },
+      "inkproof": {
+        "ap": 0.6228635627616091,
+        "effort_at_80": 0.3459343794579173,
+        "prevalence": 0.2746077032810271,
+        "recall_at_10": 0.2077922077922078
+      },
+      "jev": {
+        "ap": 0.8288823832564669,
+        "effort_at_80": 0.25677603423680456,
+        "prevalence": 0.2746077032810271,
+        "recall_at_10": 0.32519480519480526
+      },
+      "other_reader": {
+        "ap": 0.4393103484817315,
+        "effort_at_80": 0.40228245363766046,
+        "prevalence": 0.2746077032810271,
+        "recall_at_10": 0.09662337662337665
+      },
+      "pooled_uncertainty": {
+        "ap": 0.6421906671805666,
+        "effort_at_80": 0.34450784593437944,
+        "prevalence": 0.2746077032810271,
+        "recall_at_10": 0.23620379620379625
+      },
+      "uncertainty": {
+        "ap": 0.808141385555881,
+        "effort_at_80": 0.3309557774607703,
+        "prevalence": 0.2746077032810271,
+        "recall_at_10": 0.33298701298701305
+      }
+    },
+    "n": 1402,
+    "weather_merged": {
+      "ap": {
+        "disagreement": {
+          "draws": 4000,
+          "high": 0.6638668247896607,
+          "low": 0.10646456885411937,
+          "valid": 3665
+        },
+        "inkproof": {
+          "draws": 4000,
+          "high": 0.8235666161989518,
+          "low": 0.1950642263780815,
+          "valid": 3665
+        },
+        "jev": {
+          "draws": 4000,
+          "high": 0.883574985941455,
+          "low": 0.1776474660739486,
+          "valid": 3665
+        },
+        "other_reader": {
+          "draws": 4000,
+          "high": 0.6186283816644335,
+          "low": 0.1312516418316808,
+          "valid": 3665
+        },
+        "pooled_uncertainty": {
+          "draws": 4000,
+          "high": 0.6853218096986525,
+          "low": 0.12466982262135096,
+          "valid": 3665
+        },
+        "uncertainty": {
+          "draws": 4000,
+          "high": 0.8291769039100934,
+          "low": 0.5666096237128537,
+          "valid": 3665
+        }
+      },
+      "clusters": [
+        "census",
+        "irs",
+        "joss",
+        "usda",
+        "weather"
+      ],
+      "inkproof_minus_jev_ap": {
+        "draws": 4000,
+        "high": 0.017850503775851092,
+        "low": -0.25884868773110103,
+        "valid": 3665
+      }
+    },
+    "wrong": 385
+  },
+  "queries_sha256": "139b2f60429f488afbba9d4542e2ce9b40192765c290eee15f29266b282c92e3",
+  "score_vector_sha256": "5d365b712ba46759245d176bd9a8a1f6de17a87e1ee68b95c006a48ee60c4535",
+  "series_bootstrap": {
+    "draws": 4000,
+    "percentiles": [
+      2.5,
+      97.5
+    ],
+    "seed": 19387
+  },
+  "tesseract": {
+    "by_series": {
+      "ap": {
+        "disagreement": {
+          "draws": 4000,
+          "high": 0.9866926115418355,
+          "low": 0.9076276786557161,
+          "valid": 3992
+        },
+        "inkproof": {
+          "draws": 4000,
+          "high": 0.9861140504314395,
+          "low": 0.8090812746728804,
+          "valid": 3992
+        },
+        "jev": {
+          "draws": 4000,
+          "high": 1.0,
+          "low": 0.8126681405917846,
+          "valid": 3992
+        },
+        "other_reader": {
+          "draws": 4000,
+          "high": 0.9997023506533798,
+          "low": 0.9901382101609881,
+          "valid": 3992
+        },
+        "pooled_uncertainty": {
+          "draws": 4000,
+          "high": 0.9971917389692256,
+          "low": 0.6442220609128423,
+          "valid": 3992
+        },
+        "uncertainty": {
+          "draws": 4000,
+          "high": 0.9969146008353313,
+          "low": 0.6451951709630652,
+          "valid": 3992
+        }
+      },
+      "clusters": [
+        "census",
+        "irs",
+        "joss",
+        "observatory",
+        "quarter",
+        "usda"
+      ],
+      "inkproof_minus_jev_ap": {
+        "draws": 4000,
+        "high": 0.002043723272943554,
+        "low": -0.10302824424030177,
+        "valid": 3992
+      }
+    },
+    "inkproof_flags": {
+      "false_alerts": 3,
+      "precision": 0.9769230769230769,
+      "recall": 0.19213313161875945,
+      "true_alerts": 127,
+      "unflagged_errors": 534
+    },
+    "jev_below_half": {
+      "false_alerts": 14,
+      "precision": 0.9759036144578314,
+      "recall": 0.8577912254160364,
+      "true_alerts": 567,
+      "unflagged_errors": 94
+    },
+    "leave_one_out_ap": {
+      "census": {
+        "disagreement": 0.9764242698087656,
+        "inkproof": 0.9428856052029795,
+        "jev": 0.9953080135503948,
+        "other_reader": 0.9976634782409606,
+        "pooled_uncertainty": 0.973590331430333,
+        "uncertainty": 0.9731988064240218
+      },
+      "irs": {
+        "disagreement": 0.9701358411801791,
+        "inkproof": 0.922125920840322,
+        "jev": 0.9716933995652839,
+        "other_reader": 0.9928723533387287,
+        "pooled_uncertainty": 0.9445987201671849,
+        "uncertainty": 0.9448329846961131
+      },
+      "joss": {
+        "disagreement": 0.9664353575635956,
+        "inkproof": 0.9127910369632085,
+        "jev": 0.9683161266472774,
+        "other_reader": 0.9922800511961283,
+        "pooled_uncertainty": 0.949509263592711,
+        "uncertainty": 0.9499130184658652
+      },
+      "observatory": {
+        "disagreement": 0.9528582302745912,
+        "inkproof": 0.9023512241051966,
+        "jev": 0.9694459731074664,
+        "other_reader": 0.9914872147213185,
+        "pooled_uncertainty": 0.9492046963002704,
+        "uncertainty": 0.9484456491172976
+      },
+      "quarter": {
+        "disagreement": 0.9571812240047536,
+        "inkproof": 0.8782804790581983,
+        "jev": 0.9249925130272653,
+        "other_reader": 0.9922181612771727,
+        "pooled_uncertainty": 0.8606661458434471,
+        "uncertainty": 0.8627846805738991
+      },
+      "usda": {
+        "disagreement": 0.9674998385816808,
+        "inkproof": 0.9210768150375245,
+        "jev": 0.9699899288602964,
+        "other_reader": 0.9927266490748137,
+        "pooled_uncertainty": 0.9442251927669252,
+        "uncertainty": 0.9444789526614366
+      }
+    },
+    "methods": {
+      "disagreement": {
+        "ap": 0.965421651222877,
+        "effort_at_80": 0.38077332178196494,
+        "prevalence": 0.4714693295292439,
+        "recall_at_10": 0.21009875278449497
+      },
+      "inkproof": {
+        "ap": 0.9144648038629426,
+        "effort_at_80": 0.4185449358059915,
+        "prevalence": 0.4714693295292439,
+        "recall_at_10": 0.21059001512859307
+      },
+      "jev": {
+        "ap": 0.9693480931243132,
+        "effort_at_80": 0.38288159771754643,
+        "prevalence": 0.4714693295292439,
+        "recall_at_10": 0.21210287443267778
+      },
+      "other_reader": {
+        "ap": 0.9926667966015711,
+        "effort_at_80": 0.3807417974322397,
+        "prevalence": 0.4714693295292439,
+        "recall_at_10": 0.21210287443267778
+      },
+      "pooled_uncertainty": {
+        "ap": 0.9438439092591179,
+        "effort_at_80": 0.4195910603899192,
+        "prevalence": 0.4714693295292439,
+        "recall_at_10": 0.2101012451995811
+      },
+      "uncertainty": {
+        "ap": 0.9440488395043868,
+        "effort_at_80": 0.41840228245363775,
+        "prevalence": 0.4714693295292439,
+        "recall_at_10": 0.2101012451995811
+      }
+    },
+    "n": 1402,
+    "weather_merged": {
+      "ap": {
+        "disagreement": {
+          "draws": 4000,
+          "high": 1.0,
+          "low": 0.9019044263441931,
+          "valid": 3954
+        },
+        "inkproof": {
+          "draws": 4000,
+          "high": 1.0,
+          "low": 0.7815847619189945,
+          "valid": 3954
+        },
+        "jev": {
+          "draws": 4000,
+          "high": 1.0,
+          "low": 0.7937176730602796,
+          "valid": 3954
+        },
+        "other_reader": {
+          "draws": 4000,
+          "high": 1.0,
+          "low": 0.9903816143057637,
+          "valid": 3954
+        },
+        "pooled_uncertainty": {
+          "draws": 4000,
+          "high": 0.9793495385395433,
+          "low": 0.3333650246693725,
+          "valid": 3954
+        },
+        "uncertainty": {
+          "draws": 4000,
+          "high": 0.9792668439269899,
+          "low": 0.33388368005528457,
+          "valid": 3954
+        }
+      },
+      "clusters": [
+        "census",
+        "irs",
+        "joss",
+        "usda",
+        "weather"
+      ],
+      "inkproof_minus_jev_ap": {
+        "draws": 4000,
+        "high": 0.010905712467697226,
+        "low": -0.06477516906192671,
+        "valid": 3954
+      }
+    },
+    "wrong": 661
+  }
+}

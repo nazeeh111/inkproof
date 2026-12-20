@@ -10,6 +10,8 @@ On page 25 of *The Observatories’ Year Book, 1922*, Table 15 gives Aberdeen's 
 | Tesseract | 028-0 | 0.94 | [Original capture](../../benchmarks/results/captures/primary/tesseract.jsonl) |
 | Apple Vision (later) | 028-0 | 1.00 | [Retrospective capture](../../benchmarks/results/vision/) |
 
+A later [independent consistency check](../../benchmarks/results/jev/) also favored the dash. MiniCPM-OCR Jev scored `028-0` **0.97069** and `028·0` **0.93318** on this crop with a Tinos rendering of each string. Both passed the 0.5 cutoff. These two outputs are separate classifier scores. They need not sum to one. See [candidate row 375](../../benchmarks/results/jev/primary/scores.jsonl#L375) and [the extraction from the raw scores](../../benchmarks/jev/intersections.py). This was the single high-scoring PP–Tesseract punctuation discrepancy beyond spacing or mark height, out of 658 high agreements. The original verifier abstained. The table method was developed with this case.
+
 The PP-OCR score for the dash alone was **0.58436**. The word average hides that weakness. A regular expression for unsigned decimals can flag the dash too. See [the comparison with format and confidence checks](../../benchmarks/results/alternatives.md). The verification question is what the source supports at that position.
 
 ## Remove the target before estimating the mark

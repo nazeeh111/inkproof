@@ -238,6 +238,7 @@ def exercise(browser, url, directory, screenshots=None):
     page.goto(archive_page + "#challenge")
     expect(el("fHeading")).to_have_text("Three readers, one dash")
     expect(el("fNote")).to_contain_text("0.584")
+    expect(el("fNote")).to_contain_text("0.971")
     record_view("before")
     click("fAdvance")
     expect(el("fHeading")).to_have_text("A point in the gap")
@@ -248,6 +249,7 @@ def exercise(browser, url, directory, screenshots=None):
     assert prediction == reference
     click("fAdvance")
     expect(el("fNote")).to_contain_text("028·0")
+    expect(el("fNote")).to_contain_text("0.933")
     record_view("unmasked")
     page.set_viewport_size({"width": 390, "height": 844})
     expect(el("fRight")).to_be_visible()

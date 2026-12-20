@@ -32,3 +32,8 @@ One comes from page 82 of *U.S. Standard Atmosphere, 1976* by NOAA, NASA
 and the U.S. Air Force. [Original source and orientation](https://github.com/nazeeh111/inkproof/tree/main/benchmarks/atmosphere)
 The second comes from page 18 of the 1873 Birr Castle table credited above.
 Coordinates, grayscale bytes and source hashes travel with each window.
+
+Supplemental consistency scores in judge.json were measured after the
+original evaluation. They use OpenBMB MiniCPM-OCR Jev, F16 GGUF, with
+Tinos 48 and the original cropped scans. InkProof does not load model
+weights. [Scores, controls and runtime](https://github.com/nazeeh111/inkproof/tree/main/benchmarks/results/jev)

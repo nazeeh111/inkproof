@@ -69,6 +69,7 @@ jobs:
           python -m benchmarks.scripts.analyze benchmarks/scripts-panel/sealed runs/script-replay --replica
           python -m benchmarks.scripts.perturb
           python benchmarks/jev/test_panel.py
+          python benchmarks/jev/intersections.py
           python -m unittest benchmarks.scribe.test_scribe
           python -B benchmarks/review/coupling_check.py
           (cd benchmarks/extractors/vision && python -B -S -m unittest test_evaluate)

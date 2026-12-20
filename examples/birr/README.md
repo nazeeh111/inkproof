@@ -48,3 +48,7 @@ python -I -S tools/check_window.py examples/birr/window.json --witness examples/
 The last two commands use the Python standard library. The full replay verifies correspondence to the scan. `python tools/archive.py --case birr` rebuilds the example from the archived captures.
 
 **Selection matters.** We chose this field after seeing all results. The original visual verifier abstained. The table profile flagged 37 of 135 submissions and abstained on the other 98. All 135 PP submissions differ literally from the scored labels on this particularly difficult page. Thirty-three point-only flags show the exact alternative. This gives no estimate of false alarms on clean fields. In a nearby field, `quarter-18-r11c08`, the two high-scoring readers omitted a point and the profile proposed a minus sign instead. See [all intersections, misses and disputed cases](../../benchmarks/results/vision/).
+
+## A separate consistency test
+
+The later [MiniCPM-OCR Jev comparison](../../benchmarks/results/jev/) gave 0.01489 to `197` and 0.00328 to `·197`. At the 0.5 cutoff both would go to review. Ranking only the two would favor `197`. These independent classifier outputs serve different purposes from OCR word scores. [Measured scores for this crop](../../benchmarks/results/jev/primary/scores.jsonl#L666)

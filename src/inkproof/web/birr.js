@@ -70,6 +70,7 @@ async function showBirr({report,initial,modal,proof,readImage,open,icon,esc,down
   }
   function reveal(){
     head.textContent='The mark before the 1';
+    const judge=judgeFor(ex,'197','·197');
     picture.innerHTML=canvas('birrPage','The uncovered original table. A small spot precedes 197.')+
       caption('Scan · selected entry in red','x 1364, y 994')+
       `<div class="birrDetails">${canvas('birrNumber','The complete 50 by 26 crop with the raised point outlined')}${canvas('birrRefs','A grid of sixteen source marks used to estimate the point')}</div>`+
@@ -87,6 +88,7 @@ async function showBirr({report,initial,modal,proof,readImage,open,icon,esc,down
     story.innerHTML=`<div class="fFinding"><del>197</del> ${icon('arrow',21)} <strong>·197</strong></div>
       <p>The small mark fits a raised point better than blank paper. Reading it as a decimal makes the value <b>0.197 inches</b>, a factor of 1,000 smaller.</p>
       <p>The digits locate a gap. Sixteen marks elsewhere on this page supply its shape. Only that gap is tested.</p>
+      ${judge?`<p class="small">A separate verifier, Jev, rejected both readings at 0.5. It scored 197 at ${judge.original} and ·197 at ${judge.other}.</p>`:''}
       <p class="small">Selected after scoring. Both blind visual checks saw the point, one with uncertainty. A column rule could also flag this entry.</p>`;
     action('How fragile is the evidence?',()=>scene(2));
     action('Test a smaller crop',()=>proof(f),false);

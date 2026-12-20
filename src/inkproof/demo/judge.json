@@ -1,0 +1,36 @@
+{
+  "observatory-25": {
+    "alternative": "028·0",
+    "box": [
+      755,
+      2499,
+      836,
+      2525
+    ],
+    "claim": "028-0",
+    "engine": "MiniCPM-OCR Jev",
+    "id": "observatory-25-r13c06",
+    "index": 374,
+    "model": "F16 GGUF, Tinos 48",
+    "other": 0.9331819211753863,
+    "score": 0.9706883729945412,
+    "scores_sha256": "b0077fb4212ce5066abb34bc63e4372ba968048ddd75d48e8541c0e2baf011f4"
+  },
+  "quarter-18": {
+    "alternative": "·197",
+    "box": [
+      1364,
+      994,
+      1414,
+      1020
+    ],
+    "claim": "197",
+    "engine": "MiniCPM-OCR Jev",
+    "id": "quarter-18-r03c08",
+    "index": 665,
+    "model": "F16 GGUF, Tinos 48",
+    "other": 0.0032772047244072644,
+    "score": 0.014885325160881632,
+    "scores_sha256": "b0077fb4212ce5066abb34bc63e4372ba968048ddd75d48e8541c0e2baf011f4"
+  }
+}
