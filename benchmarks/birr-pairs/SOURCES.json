@@ -1,0 +1,16 @@
+[
+  {
+    "name": "1873-002.png",
+    "source": "https://raw.githubusercontent.com/floriancochard/extract-data-from-paper/e7d866a9be8002a814dfe1586601a2a3d2873634/src/data/input/1873/1873-002.png",
+    "git_blob": "3019beea2618abec30df41d3769e279da4efc065",
+    "bytes": 8542543,
+    "sha256": "3bf0393edf3e7e8041e258845b6bea61984a94ef24e3766479243259e5d1c988"
+  },
+  {
+    "name": "1873-003.png",
+    "source": "https://raw.githubusercontent.com/floriancochard/extract-data-from-paper/e7d866a9be8002a814dfe1586601a2a3d2873634/src/data/input/1873/1873-003.png",
+    "git_blob": "bb258c7c8e472bdf05f6b023f090f08455de28f5",
+    "bytes": 8371151,
+    "sha256": "4fedc53c43507e112d6d4cf34b359e917f2ed1bfa9a7507f5f57689a52738cd4"
+  }
+]

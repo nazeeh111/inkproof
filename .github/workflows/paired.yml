@@ -1,0 +1,90 @@
+name: Matched natural point readers
+on:
+  workflow_dispatch:
+    inputs:
+      engine:
+        type: choice
+        options:
+          - vision
+          - jev
+        required: true
+        description: Reader for the public 406-crop panel
+
+permissions:
+  contents: read
+
+jobs:
+  vision:
+    if: inputs.engine == 'vision' && github.event.repository.visibility == 'public'
+    runs-on: macos-15
+    timeout-minutes: 25
+    steps:
+      - uses: actions/checkout@fbc6f3992d24b796d5a048ff273f7fcc4a7b6c09 # v5
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@ece7cb06caefa5fff74198d8649806c4678c61a1 # v6
+        with:
+          python-version: '3.12'
+      - name: Require the original Vision development checks
+        run: |
+          python -m pip install Pillow==13.0.0
+          (cd benchmarks/extractors/vision && python -B -m unittest test_vision)
+          python -B benchmarks/extractors/vision/run.py
+      - name: Read the inner and outer apertures
+        run: |
+          mkdir -p runs/vision
+          cp -R benchmarks/birr-pairs/views runs/vision/
+          cp benchmarks/results/matched/coordinates.jsonl runs/vision/
+          python -B benchmarks/extractors/vision/reader.py runs/vision/coordinates.jsonl > runs/vision/vision.jsonl
+      - uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
+        if: always()
+        with:
+          name: matched-vision
+          path: runs/vision/vision.jsonl
+          if-no-files-found: warn
+          retention-days: 7
+      - name: Checksum and publish observations 1 of 5
+        run: python -B benchmarks/matched/platform_capture.py runs/vision/vision.jsonl --group 0
+      - name: Checksum and publish observations 2 of 5
+        run: python -B benchmarks/matched/platform_capture.py runs/vision/vision.jsonl --group 1
+      - name: Checksum and publish observations 3 of 5
+        run: python -B benchmarks/matched/platform_capture.py runs/vision/vision.jsonl --group 2
+      - name: Checksum and publish observations 4 of 5
+        run: python -B benchmarks/matched/platform_capture.py runs/vision/vision.jsonl --group 3
+      - name: Checksum and publish observations 5 of 5
+        run: python -B benchmarks/matched/platform_capture.py runs/vision/vision.jsonl --group 4
+
+  jev:
+    if: inputs.engine == 'jev' && github.event.repository.visibility == 'public'
+    runs-on: ubuntu-24.04
+    timeout-minutes: 150
+    strategy:
+      fail-fast: false
+      matrix:
+        start: [0, 203]
+    env:
+      JEV: benchmarks/jev
+      VIEWS: benchmarks/birr-pairs
+      START: ${{ matrix.start }}
+      PYTHONDONTWRITEBYTECODE: '1'
+    steps:
+      - uses: actions/checkout@fbc6f3992d24b796d5a048ff273f7fcc4a7b6c09 # v5
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@ece7cb06caefa5fff74198d8649806c4678c61a1 # v6
+        with:
+          python-version: '3.12'
+      - name: Require the registered two-position projection
+        run: |
+          python -m pip install --no-cache-dir --only-binary=:all: --no-deps --require-hashes -r "$JEV/requirements-linux.txt"
+          mkdir -p runs
+          python "$JEV/positions.py" --matched-dir "$VIEWS" project runs/views.jsonl
+          echo '7af549e63eabfba088a92befe1455ed5306734820bdfa7aba945f4b02faa0e09  runs/views.jsonl' | sha256sum -c -
+          python "$JEV/test_jev.py" -v
+      - name: Verify exact assets
+        timeout-minutes: 15
+        run: python -u "$JEV/assets.py" --download "$RUNNER_TEMP/jev"
+      - name: Pass reference probes and score both proposed numbers separately
+        timeout-minutes: 130
+        run: |
+          python -u "$JEV/positions.py" --matched-dir "$VIEWS" score runs/views.jsonl "$RUNNER_TEMP/jev" runs/results --start "$START" --count 203 --seconds 6900
