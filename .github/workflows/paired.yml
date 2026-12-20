@@ -7,8 +7,9 @@ on:
         options:
           - vision
           - jev
+          - gazette
         required: true
-        description: Reader for the public 406-crop panel
+        description: Birr reader or Gazette Vision supplement
 
 permissions:
   contents: read
@@ -53,6 +54,38 @@ jobs:
         run: python -B benchmarks/matched/platform_capture.py runs/vision/vision.jsonl --group 3
       - name: Checksum and publish observations 5 of 5
         run: python -B benchmarks/matched/platform_capture.py runs/vision/vision.jsonl --group 4
+
+  gazette:
+    if: inputs.engine == 'gazette' && github.event.repository.visibility == 'public'
+    runs-on: macos-15
+    timeout-minutes: 25
+    steps:
+      - uses: actions/checkout@fbc6f3992d24b796d5a048ff273f7fcc4a7b6c09 # v5
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@ece7cb06caefa5fff74198d8649806c4678c61a1 # v6
+        with:
+          python-version: '3.12'
+      - name: Require the original Vision development checks
+        run: |
+          python -m pip install Pillow==13.0.0
+          (cd benchmarks/extractors/vision && python -B -m unittest test_vision)
+          python -B benchmarks/extractors/vision/run.py
+      - name: Read only the registered public apertures
+        run: |
+          mkdir -p runs/vision
+          cp -R benchmarks/gazette/blind/images runs/vision/
+          cp benchmarks/results/separator/coordinates.jsonl runs/vision/
+          python -B benchmarks/extractors/vision/reader.py runs/vision/coordinates.jsonl > runs/vision/gazette.jsonl
+          shasum -a 256 runs/vision/gazette.jsonl
+          test "$(wc -l < runs/vision/gazette.jsonl)" -eq 504
+      - uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
+        if: always()
+        with:
+          name: gazette-vision
+          path: runs/vision/gazette.jsonl
+          if-no-files-found: error
+          retention-days: 7
 
   jev:
     if: inputs.engine == 'jev' && github.event.repository.visibility == 'public'
