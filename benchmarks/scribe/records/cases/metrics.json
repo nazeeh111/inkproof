@@ -1,0 +1,972 @@
+{
+  "cases": {
+    "census-02-r01c01": {
+      "box": [
+        1386,
+        951,
+        1494,
+        976
+      ],
+      "foil": "5, 308, 483",
+      "high": true,
+      "id": "census-02-r01c01",
+      "offered": [
+        "5, 308, 483",
+        "5,308,483"
+      ],
+      "page_font": "Century",
+      "picks": {
+        "fit": "5, 308, 483",
+        "font_only": "5, 308, 483",
+        "full_width": "5, 308, 483",
+        "page_font": "5, 308, 483",
+        "scribe": "5, 308, 483"
+      },
+      "truth": "5,308,483"
+    },
+    "census-02-r07c01": {
+      "box": [
+        1375,
+        1101,
+        1496,
+        1126
+      ],
+      "foil": "31, 443, 321",
+      "high": true,
+      "id": "census-02-r07c01",
+      "offered": [
+        "31, 443, 321",
+        "31,443,321"
+      ],
+      "page_font": "Century",
+      "picks": {
+        "fit": "31, 443, 321",
+        "font_only": "31, 443, 321",
+        "full_width": "31, 443, 321",
+        "page_font": "31, 443, 321",
+        "scribe": "31, 443, 321"
+      },
+      "truth": "31,443,321"
+    },
+    "census-02-r08c01": {
+      "box": [
+        1375,
+        1126,
+        1495,
+        1151
+      ],
+      "foil": "38, 558, 371",
+      "high": true,
+      "id": "census-02-r08c01",
+      "offered": [
+        "38,558,371",
+        "38, 558, 371"
+      ],
+      "page_font": "Century",
+      "picks": {
+        "fit": "38, 558, 371",
+        "font_only": "38, 558, 371",
+        "full_width": "38, 558, 371",
+        "page_font": "38, 558, 371",
+        "scribe": "38, 558, 371"
+      },
+      "truth": "38,558,371"
+    },
+    "census-02-r09c01": {
+      "box": [
+        1376,
+        1151,
+        1496,
+        1176
+      ],
+      "foil": "50, 155, 783",
+      "high": true,
+      "id": "census-02-r09c01",
+      "offered": [
+        "50, 155, 783",
+        "50,155,783"
+      ],
+      "page_font": "Century",
+      "picks": {
+        "fit": "50, 155, 783",
+        "font_only": "50, 155, 783",
+        "full_width": "50, 155, 783",
+        "page_font": "50, 155, 783",
+        "scribe": "50, 155, 783"
+      },
+      "truth": "50,155,783"
+    },
+    "census-02-r09c03": {
+      "box": [
+        1648,
+        1151,
+        1772,
+        1176
+      ],
+      "foil": "11, 597, 412",
+      "high": true,
+      "id": "census-02-r09c03",
+      "offered": [
+        "11, 597, 412",
+        "11,597,412"
+      ],
+      "page_font": "Century",
+      "picks": {
+        "fit": "11, 597, 412",
+        "font_only": "11, 597, 412",
+        "full_width": "11, 597, 412",
+        "page_font": "11, 597, 412",
+        "scribe": "11, 597, 412"
+      },
+      "truth": "11,597,412"
+    },
+    "census-02-r11c01": {
+      "box": [
+        1377,
+        1201,
+        1498,
+        1225
+      ],
+      "foil": "75, 994, 575",
+      "high": true,
+      "id": "census-02-r11c01",
+      "offered": [
+        "75,994,575",
+        "75, 994, 575"
+      ],
+      "page_font": "Century",
+      "picks": {
+        "fit": "75, 994, 575",
+        "font_only": "75, 994, 575",
+        "full_width": "75, 994, 575",
+        "page_font": "75, 994, 575",
+        "scribe": "75, 994, 575"
+      },
+      "truth": "75,994,575"
+    },
+    "census-02-r11c02": {
+      "box": [
+        1554,
+        1201,
+        1604,
+        1224
+      ],
+      "foil": "25,6",
+      "high": false,
+      "id": "census-02-r11c02",
+      "offered": [
+        "25,6",
+        "25.6"
+      ],
+      "page_font": "Century",
+      "picks": {
+        "fit": "25.6",
+        "font_only": "25.6",
+        "full_width": "25.6",
+        "page_font": "25.6",
+        "scribe": "25.6"
+      },
+      "truth": "25.6"
+    },
+    "census-02-r13c01": {
+      "box": [
+        1366,
+        1251,
+        1498,
+        1276
+      ],
+      "foil": "105, 710, 620",
+      "high": true,
+      "id": "census-02-r13c01",
+      "offered": [
+        "105,710,620",
+        "105, 710, 620"
+      ],
+      "page_font": "Century",
+      "picks": {
+        "fit": "105, 710, 620",
+        "font_only": "105, 710, 620",
+        "full_width": "105, 710, 620",
+        "page_font": "105, 710, 620",
+        "scribe": "105, 710, 620"
+      },
+      "truth": "105,710,620"
+    },
+    "census-02-r14c01": {
+      "box": [
+        1366,
+        1276,
+        1498,
+        1301
+      ],
+      "foil": "122, 775, 046",
+      "high": true,
+      "id": "census-02-r14c01",
+      "offered": [
+        "122, 775, 046",
+        "122,775,046"
+      ],
+      "page_font": "Century",
+      "picks": {
+        "fit": "122, 775, 046",
+        "font_only": "122, 775, 046",
+        "full_width": "122, 775, 046",
+        "page_font": "122, 775, 046",
+        "scribe": "122, 775, 046"
+      },
+      "truth": "122,775,046"
+    },
+    "census-06-r10c03": {
+      "box": [
+        1270,
+        1178,
+        1322,
+        1200
+      ],
+      "foil": "81. 4",
+      "high": false,
+      "id": "census-06-r10c03",
+      "offered": [
+        "81.4",
+        "81. 4"
+      ],
+      "page_font": "Palatino",
+      "picks": {
+        "fit": "81. 4",
+        "font_only": "81. 4",
+        "full_width": "81. 4",
+        "page_font": "81. 4",
+        "scribe": "81. 4"
+      },
+      "truth": "81.4"
+    },
+    "census-10-r06c03": {
+      "box": [
+        1262,
+        1229,
+        1299,
+        1252
+      ],
+      "foil": "087",
+      "high": true,
+      "id": "census-10-r06c03",
+      "offered": [
+        "687",
+        "087"
+      ],
+      "page_font": "Century",
+      "picks": {
+        "fit": "087",
+        "font_only": "087",
+        "full_width": "687",
+        "page_font": "087",
+        "scribe": "687"
+      },
+      "truth": "687"
+    },
+    "census-10-r09c01": {
+      "box": [
+        1015,
+        1319,
+        1088,
+        1343
+      ],
+      "foil": "12, 212",
+      "high": false,
+      "id": "census-10-r09c01",
+      "offered": [
+        "12,212",
+        "12, 212"
+      ],
+      "page_font": "Century",
+      "picks": {
+        "fit": "12, 212",
+        "font_only": "12, 212",
+        "full_width": "12, 212",
+        "page_font": "12, 212",
+        "scribe": "12, 212"
+      },
+      "truth": "12,212"
+    },
+    "census-10-r09c02": {
+      "box": [
+        1120,
+        1317,
+        1194,
+        1343
+      ],
+      "foil": "12, 427",
+      "high": true,
+      "id": "census-10-r09c02",
+      "offered": [
+        "12, 427",
+        "12,427"
+      ],
+      "page_font": "Century",
+      "picks": {
+        "fit": "12, 427",
+        "font_only": "12, 427",
+        "full_width": "12, 427",
+        "page_font": "12, 427",
+        "scribe": "12, 427"
+      },
+      "truth": "12,427"
+    },
+    "census-10-r10c09": {
+      "box": [
+        1885,
+        1341,
+        1949,
+        1366
+      ],
+      "foil": "4, 328",
+      "high": true,
+      "id": "census-10-r10c09",
+      "offered": [
+        "4,328",
+        "4, 328"
+      ],
+      "page_font": "Century",
+      "picks": {
+        "fit": "4, 328",
+        "font_only": "4, 328",
+        "full_width": "4, 328",
+        "page_font": "4, 328",
+        "scribe": "4, 328"
+      },
+      "truth": "4,328"
+    },
+    "observatory-25-r10c08": {
+      "box": [
+        974,
+        2368,
+        1054,
+        2393
+      ],
+      "foil": "000-8",
+      "high": false,
+      "id": "observatory-25-r10c08",
+      "offered": [
+        "000·8",
+        "000-8"
+      ],
+      "page_font": "Carlito",
+      "picks": {
+        "fit": "000-8",
+        "font_only": "000·8",
+        "full_width": "000·8",
+        "page_font": "000·8",
+        "scribe": "000·8"
+      },
+      "truth": "000·8"
+    },
+    "observatory-25-r13c06": {
+      "box": [
+        755,
+        2499,
+        836,
+        2525
+      ],
+      "foil": "028-0",
+      "high": true,
+      "id": "observatory-25-r13c06",
+      "offered": [
+        "028-0",
+        "028·0"
+      ],
+      "page_font": "Carlito",
+      "picks": {
+        "fit": "028·0",
+        "font_only": "028·0",
+        "full_width": "028·0",
+        "page_font": "028·0",
+        "scribe": "028·0"
+      },
+      "truth": "028·0"
+    },
+    "quarter-18-r01c01": {
+      "box": [
+        868,
+        908,
+        922,
+        934
+      ],
+      "foil": "37°8",
+      "high": false,
+      "id": "quarter-18-r01c01",
+      "offered": [
+        "37°8",
+        "37·8"
+      ],
+      "page_font": "Century",
+      "picks": {
+        "fit": "37°8",
+        "font_only": "37°8",
+        "full_width": "37°8",
+        "page_font": "37°8",
+        "scribe": "37°8"
+      },
+      "truth": "37·8"
+    },
+    "quarter-18-r03c08": {
+      "box": [
+        1364,
+        994,
+        1414,
+        1020
+      ],
+      "foil": "197",
+      "high": false,
+      "id": "quarter-18-r03c08",
+      "offered": [
+        "197",
+        "·197"
+      ],
+      "page_font": "Century",
+      "picks": {
+        "fit": "·197",
+        "font_only": "·197",
+        "full_width": "·197",
+        "page_font": "·197",
+        "scribe": "·197"
+      },
+      "truth": "·197"
+    },
+    "quarter-18-r06c01": {
+      "box": [
+        866,
+        1100,
+        922,
+        1126
+      ],
+      "foil": "479",
+      "high": false,
+      "id": "quarter-18-r06c01",
+      "offered": [
+        "47·9",
+        "479"
+      ],
+      "page_font": "Century",
+      "picks": {
+        "fit": "47·9",
+        "font_only": "47·9",
+        "full_width": "47·9",
+        "page_font": "47·9",
+        "scribe": "47·9"
+      },
+      "truth": "47·9"
+    },
+    "quarter-18-r12c07": {
+      "box": [
+        1290,
+        1332,
+        1340,
+        1358
+      ],
+      "foil": "371",
+      "high": false,
+      "id": "quarter-18-r12c07",
+      "offered": [
+        "·371",
+        "371"
+      ],
+      "page_font": "Century",
+      "picks": {
+        "fit": "·371",
+        "font_only": "·371",
+        "full_width": "·371",
+        "page_font": "·371",
+        "scribe": "·371"
+      },
+      "truth": "·371"
+    },
+    "quarter-18-r14c03": {
+      "box": [
+        1004,
+        1404,
+        1058,
+        1430
+      ],
+      "foil": "347",
+      "high": false,
+      "id": "quarter-18-r14c03",
+      "offered": [
+        "34·7",
+        "347"
+      ],
+      "page_font": "Century",
+      "picks": {
+        "fit": "34·7",
+        "font_only": "34·7",
+        "full_width": "34·7",
+        "page_font": "34·7",
+        "scribe": "34·7"
+      },
+      "truth": "34·7"
+    },
+    "quarter-18-r17c07": {
+      "box": [
+        1288,
+        1520,
+        1339,
+        1542
+      ],
+      "foil": "286",
+      "high": false,
+      "id": "quarter-18-r17c07",
+      "offered": [
+        "286",
+        "·286"
+      ],
+      "page_font": "Century",
+      "picks": {
+        "fit": "·286",
+        "font_only": "·286",
+        "full_width": "·286",
+        "page_font": "·286",
+        "scribe": "·286"
+      },
+      "truth": "·286"
+    },
+    "quarter-19-r01c06": {
+      "box": [
+        1104,
+        770,
+        1156,
+        796
+      ],
+      "foil": "\"198",
+      "high": false,
+      "id": "quarter-19-r01c06",
+      "offered": [
+        "·198",
+        "\"198"
+      ],
+      "page_font": "Century",
+      "picks": {
+        "fit": "\"198",
+        "font_only": "\"198",
+        "full_width": "\"198",
+        "page_font": "\"198",
+        "scribe": "\"198"
+      },
+      "truth": "·198"
+    },
+    "quarter-19-r01c08": {
+      "box": [
+        1246,
+        774,
+        1296,
+        800
+      ],
+      "foil": "272",
+      "high": false,
+      "id": "quarter-19-r01c08",
+      "offered": [
+        "·272",
+        "272"
+      ],
+      "page_font": "Century",
+      "picks": {
+        "fit": "·272",
+        "font_only": "·272",
+        "full_width": "·272",
+        "page_font": "·272",
+        "scribe": "·272"
+      },
+      "truth": "·272"
+    },
+    "quarter-19-r02c03": {
+      "box": [
+        888,
+        804,
+        942,
+        830
+      ],
+      "foil": "48°6",
+      "high": false,
+      "id": "quarter-19-r02c03",
+      "offered": [
+        "48·6",
+        "48°6"
+      ],
+      "page_font": "Century",
+      "picks": {
+        "fit": "48°6",
+        "font_only": "48°6",
+        "full_width": "48°6",
+        "page_font": "48°6",
+        "scribe": "48°6"
+      },
+      "truth": "48·6"
+    },
+    "quarter-19-r02c04": {
+      "box": [
+        958,
+        804,
+        1012,
+        832
+      ],
+      "foil": "36°8",
+      "high": false,
+      "id": "quarter-19-r02c04",
+      "offered": [
+        "36°8",
+        "36·8"
+      ],
+      "page_font": "Century",
+      "picks": {
+        "fit": "36°8",
+        "font_only": "36°8",
+        "full_width": "36°8",
+        "page_font": "36°8",
+        "scribe": "36°8"
+      },
+      "truth": "36·8"
+    },
+    "quarter-19-r05c08": {
+      "box": [
+        1242,
+        924,
+        1294,
+        952
+      ],
+      "foil": "236",
+      "high": false,
+      "id": "quarter-19-r05c08",
+      "offered": [
+        "·236",
+        "236"
+      ],
+      "page_font": "Century",
+      "picks": {
+        "fit": "·236",
+        "font_only": "·236",
+        "full_width": "·236",
+        "page_font": "·236",
+        "scribe": "·236"
+      },
+      "truth": "·236"
+    },
+    "quarter-19-r09c01": {
+      "box": [
+        746,
+        1068,
+        796,
+        1094
+      ],
+      "foil": "331",
+      "high": false,
+      "id": "quarter-19-r09c01",
+      "offered": [
+        "331",
+        "33·1"
+      ],
+      "page_font": "Century",
+      "picks": {
+        "fit": "33·1",
+        "font_only": "33·1",
+        "full_width": "33·1",
+        "page_font": "33·1",
+        "scribe": "33·1"
+      },
+      "truth": "33·1"
+    },
+    "quarter-19-r09c07": {
+      "box": [
+        1170,
+        1076,
+        1220,
+        1102
+      ],
+      "foil": "193",
+      "high": false,
+      "id": "quarter-19-r09c07",
+      "offered": [
+        "·193",
+        "193"
+      ],
+      "page_font": "Century",
+      "picks": {
+        "fit": "·193",
+        "font_only": "·193",
+        "full_width": "·193",
+        "page_font": "·193",
+        "scribe": "·193"
+      },
+      "truth": "·193"
+    },
+    "quarter-19-r11c04": {
+      "box": [
+        954,
+        1148,
+        1008,
+        1170
+      ],
+      "foil": "28°6",
+      "high": false,
+      "id": "quarter-19-r11c04",
+      "offered": [
+        "28°6",
+        "28·6"
+      ],
+      "page_font": "Century",
+      "picks": {
+        "fit": "28°6",
+        "font_only": "28°6",
+        "full_width": "28°6",
+        "page_font": "28°6",
+        "scribe": "28°6"
+      },
+      "truth": "28·6"
+    },
+    "quarter-19-r15c06": {
+      "box": [
+        1094,
+        1298,
+        1146,
+        1326
+      ],
+      "foil": "176",
+      "high": false,
+      "id": "quarter-19-r15c06",
+      "offered": [
+        "·176",
+        "176"
+      ],
+      "page_font": "Century",
+      "picks": {
+        "fit": "176",
+        "font_only": "176",
+        "full_width": "176",
+        "page_font": "176",
+        "scribe": "176"
+      },
+      "truth": "·176"
+    },
+    "quarter-19-r16c07": {
+      "box": [
+        1164,
+        1340,
+        1216,
+        1362
+      ],
+      "foil": "206",
+      "high": false,
+      "id": "quarter-19-r16c07",
+      "offered": [
+        "206",
+        "·206"
+      ],
+      "page_font": "Century",
+      "picks": {
+        "fit": "·206",
+        "font_only": "·206",
+        "full_width": "·206",
+        "page_font": "·206",
+        "scribe": "·206"
+      },
+      "truth": "·206"
+    },
+    "wsp887-120-r11c03": {
+      "box": [
+        1529,
+        1031,
+        1559,
+        1055
+      ],
+      "foil": "4",
+      "id": "wsp887-120-r11c03",
+      "offered": [
+        ".4",
+        "4"
+      ],
+      "page_font": "Garamond",
+      "picks": {
+        "fit": ".4",
+        "font_only": ".4",
+        "full_width": ".4",
+        "page_font": ".4",
+        "scribe": ".4"
+      },
+      "truth": ".4"
+    },
+    "wsp887-144-r14c04": {
+      "box": [
+        1740,
+        1619,
+        1805,
+        1645
+      ],
+      "foil": "5.87",
+      "id": "wsp887-144-r14c04",
+      "offered": [
+        "5.87",
+        "5.37"
+      ],
+      "page_font": "Century",
+      "picks": {
+        "fit": "5.87",
+        "font_only": "5.87",
+        "full_width": "5.87",
+        "page_font": "5.87",
+        "scribe": "5.87"
+      },
+      "truth": "5.37"
+    }
+  },
+  "high_shared": {
+    "fit": {
+      "correct": 1,
+      "strict_accuracy": 0.08333333333333333,
+      "ties": 0,
+      "unavailable": 0,
+      "wrong": 11
+    },
+    "font_only": {
+      "correct": 1,
+      "strict_accuracy": 0.08333333333333333,
+      "ties": 0,
+      "unavailable": 0,
+      "wrong": 11
+    },
+    "full_width": {
+      "correct": 2,
+      "strict_accuracy": 0.16666666666666666,
+      "ties": 0,
+      "unavailable": 0,
+      "wrong": 10
+    },
+    "n": 12,
+    "page_font": {
+      "correct": 1,
+      "strict_accuracy": 0.08333333333333333,
+      "ties": 0,
+      "unavailable": 0,
+      "wrong": 11
+    },
+    "scribe": {
+      "correct": 2,
+      "strict_accuracy": 0.16666666666666666,
+      "ties": 0,
+      "unavailable": 0,
+      "wrong": 10
+    }
+  },
+  "other": {
+    "fit": {
+      "correct": 12,
+      "strict_accuracy": 0.6,
+      "ties": 0,
+      "unavailable": 0,
+      "wrong": 8
+    },
+    "font_only": {
+      "correct": 13,
+      "strict_accuracy": 0.65,
+      "ties": 0,
+      "unavailable": 0,
+      "wrong": 7
+    },
+    "full_width": {
+      "correct": 14,
+      "strict_accuracy": 0.7,
+      "ties": 0,
+      "unavailable": 0,
+      "wrong": 6
+    },
+    "n": 20,
+    "page_font": {
+      "correct": 13,
+      "strict_accuracy": 0.65,
+      "ties": 0,
+      "unavailable": 0,
+      "wrong": 7
+    },
+    "scribe": {
+      "correct": 14,
+      "strict_accuracy": 0.7,
+      "ties": 0,
+      "unavailable": 0,
+      "wrong": 6
+    }
+  },
+  "scope": "32 shared literal discrepancies plus two separate, selected well measurements",
+  "scores_sha256": "658a3c6b36cf7544d475e4c94f673d4dacd47ff3d2a0caa4a442416b94dd2781",
+  "shared": {
+    "fit": {
+      "correct": 12,
+      "strict_accuracy": 0.375,
+      "ties": 0,
+      "unavailable": 0,
+      "wrong": 20
+    },
+    "font_only": {
+      "correct": 13,
+      "strict_accuracy": 0.40625,
+      "ties": 0,
+      "unavailable": 0,
+      "wrong": 19
+    },
+    "full_width": {
+      "correct": 14,
+      "strict_accuracy": 0.4375,
+      "ties": 0,
+      "unavailable": 0,
+      "wrong": 18
+    },
+    "n": 32,
+    "page_font": {
+      "correct": 13,
+      "strict_accuracy": 0.40625,
+      "ties": 0,
+      "unavailable": 0,
+      "wrong": 19
+    },
+    "scribe": {
+      "correct": 14,
+      "strict_accuracy": 0.4375,
+      "ties": 0,
+      "unavailable": 0,
+      "wrong": 18
+    }
+  },
+  "spacing_only": {
+    "fit": {
+      "correct": 0,
+      "strict_accuracy": 0.0,
+      "ties": 0,
+      "unavailable": 0,
+      "wrong": 12
+    },
+    "font_only": {
+      "correct": 0,
+      "strict_accuracy": 0.0,
+      "ties": 0,
+      "unavailable": 0,
+      "wrong": 12
+    },
+    "full_width": {
+      "correct": 0,
+      "strict_accuracy": 0.0,
+      "ties": 0,
+      "unavailable": 0,
+      "wrong": 12
+    },
+    "n": 12,
+    "page_font": {
+      "correct": 0,
+      "strict_accuracy": 0.0,
+      "ties": 0,
+      "unavailable": 0,
+      "wrong": 12
+    },
+    "scribe": {
+      "correct": 0,
+      "strict_accuracy": 0.0,
+      "ties": 0,
+      "unavailable": 0,
+      "wrong": 12
+    }
+  }
+}

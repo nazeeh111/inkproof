@@ -1,0 +1,122 @@
+{
+  "changed_pixels": 46,
+  "darkest_changed_pixel": 181,
+  "rows": {
+    "128": {
+      "equal_binary": true,
+      "predictions": [
+        {
+          "fit": "147",
+          "font_only": "147",
+          "full_width": ".147",
+          "page_font": "147",
+          "scribe": "147"
+        },
+        {
+          "fit": "147",
+          "font_only": "147",
+          "full_width": ".147",
+          "page_font": "147",
+          "scribe": "147"
+        }
+      ]
+    },
+    "160": {
+      "equal_binary": true,
+      "predictions": [
+        {
+          "fit": "147",
+          "font_only": "147",
+          "full_width": ".147",
+          "page_font": "147",
+          "scribe": "147"
+        },
+        {
+          "fit": "147",
+          "font_only": "147",
+          "full_width": ".147",
+          "page_font": "147",
+          "scribe": "147"
+        }
+      ]
+    },
+    "192": {
+      "equal_binary": false,
+      "predictions": [
+        {
+          "fit": ".147",
+          "font_only": ".147",
+          "full_width": ".147",
+          "page_font": ".147",
+          "scribe": ".147"
+        },
+        {
+          "fit": "147",
+          "font_only": "147",
+          "full_width": ".147",
+          "page_font": "147",
+          "scribe": "147"
+        }
+      ]
+    },
+    "224": {
+      "equal_binary": false,
+      "predictions": [
+        {
+          "fit": ".147",
+          "font_only": ".147",
+          "full_width": ".147",
+          "page_font": ".147",
+          "scribe": ".147"
+        },
+        {
+          "fit": "147",
+          "font_only": "147",
+          "full_width": ".147",
+          "page_font": "147",
+          "scribe": "147"
+        }
+      ]
+    },
+    "240": {
+      "equal_binary": false,
+      "predictions": [
+        {
+          "fit": ".147",
+          "font_only": ".147",
+          "full_width": ".147",
+          "page_font": ".147",
+          "scribe": ".147"
+        },
+        {
+          "fit": "147",
+          "font_only": "147",
+          "full_width": ".147",
+          "page_font": "147",
+          "scribe": "147"
+        }
+      ]
+    },
+    "upstream": {
+      "equal_binary": true,
+      "predictions": [
+        {
+          "fit": "147",
+          "font_only": "147",
+          "full_width": ".147",
+          "page_font": "147",
+          "scribe": "147"
+        },
+        {
+          "fit": "147",
+          "font_only": "147",
+          "full_width": ".147",
+          "page_font": "147",
+          "scribe": "147"
+        }
+      ]
+    }
+  },
+  "scope": "Selected relay A3 and B1, in that order",
+  "scores_sha256": "5db2440263fe0a03620f5dea968928be0f3cd880c466e79dda4cd3d0ef43a9bf"
+}

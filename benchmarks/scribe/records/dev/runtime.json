@@ -1,0 +1,26 @@
+{
+  "node": "v24.14.0",
+  "platform": "darwin",
+  "arch": "arm64",
+  "canvas_asset": "skia.darwin-arm64.node",
+  "fonts": [
+    "NimbusRoman",
+    "NimbusSans",
+    "Century",
+    "Garamond",
+    "Palatino",
+    "Carlito",
+    "Gothic",
+    "NimbusMono"
+  ],
+  "thresholds": [],
+  "source_sha256": {
+    "adapter.mjs": "d251aaa72c1b86c3dd55fe5bcdd140f70445d26773c8b6bf0f4c2e5a3c5a10d8",
+    "score.mjs": "015aa640c81a46ab57da4b4f6fd1c57d46201c7c8068043202d98a84ff12ead3",
+    "pins.json": "5443428a0c6663b412062781dd14b7174e52fbd674f807876d22d181e028c3b3"
+  },
+  "queries_sha256": "f51371450dd0b5ed1c15c81056cd98c0d81a60ca2146fc65dd4e396513cae08c",
+  "tesseract": "5.1.0-375-g6750",
+  "fields": 6,
+  "scores_sha256": "519b264dfc729e3637a938dd90269cd6014635af04fe37d3b1c426e58f8dafe5"
+}

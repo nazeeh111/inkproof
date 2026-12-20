@@ -1,0 +1,1631 @@
+{
+  "by_edit": {
+    "digit": {
+      "adjusted": {
+        "correct": 780,
+        "strict_accuracy": 1.0,
+        "ties": 0,
+        "unavailable": 0,
+        "wrong": 0
+      },
+      "fit": {
+        "correct": 657,
+        "strict_accuracy": 0.8423076923076923,
+        "ties": 0,
+        "unavailable": 0,
+        "wrong": 123
+      },
+      "font_only": {
+        "correct": 642,
+        "strict_accuracy": 0.823076923076923,
+        "ties": 0,
+        "unavailable": 0,
+        "wrong": 138
+      },
+      "full_width": {
+        "correct": 584,
+        "strict_accuracy": 0.7487179487179487,
+        "ties": 0,
+        "unavailable": 0,
+        "wrong": 196
+      },
+      "inkproof": {
+        "correct": 735,
+        "strict_accuracy": 0.9423076923076923,
+        "ties": 0,
+        "unavailable": 0,
+        "wrong": 45
+      },
+      "n": 780,
+      "page_font": {
+        "correct": 657,
+        "strict_accuracy": 0.8423076923076923,
+        "ties": 0,
+        "unavailable": 0,
+        "wrong": 123
+      },
+      "raw": {
+        "correct": 780,
+        "strict_accuracy": 1.0,
+        "ties": 0,
+        "unavailable": 0,
+        "wrong": 0
+      },
+      "scribe": {
+        "correct": 631,
+        "strict_accuracy": 0.808974358974359,
+        "ties": 0,
+        "unavailable": 0,
+        "wrong": 149
+      }
+    },
+    "extra_mark": {
+      "adjusted": {
+        "correct": 79,
+        "strict_accuracy": 1.0,
+        "ties": 0,
+        "unavailable": 0,
+        "wrong": 0
+      },
+      "fit": {
+        "correct": 73,
+        "strict_accuracy": 0.9240506329113924,
+        "ties": 0,
+        "unavailable": 0,
+        "wrong": 6
+      },
+      "font_only": {
+        "correct": 74,
+        "strict_accuracy": 0.9367088607594937,
+        "ties": 0,
+        "unavailable": 0,
+        "wrong": 5
+      },
+      "full_width": {
+        "correct": 70,
+        "strict_accuracy": 0.8860759493670886,
+        "ties": 0,
+        "unavailable": 0,
+        "wrong": 9
+      },
+      "inkproof": {
+        "correct": 79,
+        "strict_accuracy": 1.0,
+        "ties": 0,
+        "unavailable": 0,
+        "wrong": 0
+      },
+      "n": 79,
+      "page_font": {
+        "correct": 75,
+        "strict_accuracy": 0.9493670886075949,
+        "ties": 0,
+        "unavailable": 0,
+        "wrong": 4
+      },
+      "raw": {
+        "correct": 79,
+        "strict_accuracy": 1.0,
+        "ties": 0,
+        "unavailable": 0,
+        "wrong": 0
+      },
+      "scribe": {
+        "correct": 76,
+        "strict_accuracy": 0.9620253164556962,
+        "ties": 0,
+        "unavailable": 0,
+        "wrong": 3
+      }
+    },
+    "omitted_mark": {
+      "adjusted": {
+        "correct": 216,
+        "strict_accuracy": 0.7346938775510204,
+        "ties": 0,
+        "unavailable": 0,
+        "wrong": 78
+      },
+      "fit": {
+        "correct": 282,
+        "strict_accuracy": 0.9591836734693877,
+        "ties": 0,
+        "unavailable": 0,
+        "wrong": 12
+      },
+      "font_only": {
+        "correct": 278,
+        "strict_accuracy": 0.9455782312925171,
+        "ties": 0,
+        "unavailable": 0,
+        "wrong": 16
+      },
+      "full_width": {
+        "correct": 277,
+        "strict_accuracy": 0.9421768707482994,
+        "ties": 0,
+        "unavailable": 0,
+        "wrong": 17
+      },
+      "inkproof": {
+        "correct": 202,
+        "strict_accuracy": 0.6870748299319728,
+        "ties": 0,
+        "unavailable": 0,
+        "wrong": 92
+      },
+      "n": 294,
+      "page_font": {
+        "correct": 275,
+        "strict_accuracy": 0.935374149659864,
+        "ties": 0,
+        "unavailable": 0,
+        "wrong": 19
+      },
+      "raw": {
+        "correct": 215,
+        "strict_accuracy": 0.7312925170068028,
+        "ties": 0,
+        "unavailable": 0,
+        "wrong": 79
+      },
+      "scribe": {
+        "correct": 281,
+        "strict_accuracy": 0.95578231292517,
+        "ties": 0,
+        "unavailable": 0,
+        "wrong": 13
+      }
+    },
+    "transpose": {
+      "adjusted": {
+        "correct": 249,
+        "strict_accuracy": 1.0,
+        "ties": 0,
+        "unavailable": 0,
+        "wrong": 0
+      },
+      "fit": {
+        "correct": 232,
+        "strict_accuracy": 0.9317269076305221,
+        "ties": 0,
+        "unavailable": 0,
+        "wrong": 17
+      },
+      "font_only": {
+        "correct": 234,
+        "strict_accuracy": 0.9397590361445783,
+        "ties": 0,
+        "unavailable": 0,
+        "wrong": 15
+      },
+      "full_width": {
+        "correct": 223,
+        "strict_accuracy": 0.8955823293172691,
+        "ties": 0,
+        "unavailable": 0,
+        "wrong": 26
+      },
+      "inkproof": {
+        "correct": 249,
+        "strict_accuracy": 1.0,
+        "ties": 0,
+        "unavailable": 0,
+        "wrong": 0
+      },
+      "n": 249,
+      "page_font": {
+        "correct": 229,
+        "strict_accuracy": 0.9196787148594378,
+        "ties": 0,
+        "unavailable": 0,
+        "wrong": 20
+      },
+      "raw": {
+        "correct": 249,
+        "strict_accuracy": 1.0,
+        "ties": 0,
+        "unavailable": 0,
+        "wrong": 0
+      },
+      "scribe": {
+        "correct": 229,
+        "strict_accuracy": 0.9196787148594378,
+        "ties": 0,
+        "unavailable": 0,
+        "wrong": 20
+      }
+    }
+  },
+  "by_series": {
+    "census": {
+      "adjusted": {
+        "correct": 227,
+        "strict_accuracy": 1.0,
+        "ties": 0,
+        "unavailable": 0,
+        "wrong": 0
+      },
+      "fit": {
+        "correct": 190,
+        "strict_accuracy": 0.8370044052863436,
+        "ties": 0,
+        "unavailable": 0,
+        "wrong": 37
+      },
+      "font_only": {
+        "correct": 185,
+        "strict_accuracy": 0.8149779735682819,
+        "ties": 0,
+        "unavailable": 0,
+        "wrong": 42
+      },
+      "full_width": {
+        "correct": 188,
+        "strict_accuracy": 0.8281938325991189,
+        "ties": 0,
+        "unavailable": 0,
+        "wrong": 39
+      },
+      "inkproof": {
+        "correct": 220,
+        "strict_accuracy": 0.9691629955947136,
+        "ties": 0,
+        "unavailable": 0,
+        "wrong": 7
+      },
+      "n": 227,
+      "page_font": {
+        "correct": 185,
+        "strict_accuracy": 0.8149779735682819,
+        "ties": 0,
+        "unavailable": 0,
+        "wrong": 42
+      },
+      "raw": {
+        "correct": 227,
+        "strict_accuracy": 1.0,
+        "ties": 0,
+        "unavailable": 0,
+        "wrong": 0
+      },
+      "scribe": {
+        "correct": 188,
+        "strict_accuracy": 0.8281938325991189,
+        "ties": 0,
+        "unavailable": 0,
+        "wrong": 39
+      }
+    },
+    "irs": {
+      "adjusted": {
+        "correct": 240,
+        "strict_accuracy": 1.0,
+        "ties": 0,
+        "unavailable": 0,
+        "wrong": 0
+      },
+      "fit": {
+        "correct": 240,
+        "strict_accuracy": 1.0,
+        "ties": 0,
+        "unavailable": 0,
+        "wrong": 0
+      },
+      "font_only": {
+        "correct": 240,
+        "strict_accuracy": 1.0,
+        "ties": 0,
+        "unavailable": 0,
+        "wrong": 0
+      },
+      "full_width": {
+        "correct": 224,
+        "strict_accuracy": 0.9333333333333333,
+        "ties": 0,
+        "unavailable": 0,
+        "wrong": 16
+      },
+      "inkproof": {
+        "correct": 240,
+        "strict_accuracy": 1.0,
+        "ties": 0,
+        "unavailable": 0,
+        "wrong": 0
+      },
+      "n": 240,
+      "page_font": {
+        "correct": 240,
+        "strict_accuracy": 1.0,
+        "ties": 0,
+        "unavailable": 0,
+        "wrong": 0
+      },
+      "raw": {
+        "correct": 240,
+        "strict_accuracy": 1.0,
+        "ties": 0,
+        "unavailable": 0,
+        "wrong": 0
+      },
+      "scribe": {
+        "correct": 228,
+        "strict_accuracy": 0.95,
+        "ties": 0,
+        "unavailable": 0,
+        "wrong": 12
+      }
+    },
+    "joss": {
+      "adjusted": {
+        "correct": 126,
+        "strict_accuracy": 1.0,
+        "ties": 0,
+        "unavailable": 0,
+        "wrong": 0
+      },
+      "fit": {
+        "correct": 126,
+        "strict_accuracy": 1.0,
+        "ties": 0,
+        "unavailable": 0,
+        "wrong": 0
+      },
+      "font_only": {
+        "correct": 123,
+        "strict_accuracy": 0.9761904761904762,
+        "ties": 0,
+        "unavailable": 0,
+        "wrong": 3
+      },
+      "full_width": {
+        "correct": 119,
+        "strict_accuracy": 0.9444444444444444,
+        "ties": 0,
+        "unavailable": 0,
+        "wrong": 7
+      },
+      "inkproof": {
+        "correct": 126,
+        "strict_accuracy": 1.0,
+        "ties": 0,
+        "unavailable": 0,
+        "wrong": 0
+      },
+      "n": 126,
+      "page_font": {
+        "correct": 125,
+        "strict_accuracy": 0.9920634920634921,
+        "ties": 0,
+        "unavailable": 0,
+        "wrong": 1
+      },
+      "raw": {
+        "correct": 126,
+        "strict_accuracy": 1.0,
+        "ties": 0,
+        "unavailable": 0,
+        "wrong": 0
+      },
+      "scribe": {
+        "correct": 126,
+        "strict_accuracy": 1.0,
+        "ties": 0,
+        "unavailable": 0,
+        "wrong": 0
+      }
+    },
+    "observatory": {
+      "adjusted": {
+        "correct": 414,
+        "strict_accuracy": 0.9975903614457832,
+        "ties": 0,
+        "unavailable": 0,
+        "wrong": 1
+      },
+      "fit": {
+        "correct": 341,
+        "strict_accuracy": 0.8216867469879519,
+        "ties": 0,
+        "unavailable": 0,
+        "wrong": 74
+      },
+      "font_only": {
+        "correct": 346,
+        "strict_accuracy": 0.8337349397590361,
+        "ties": 0,
+        "unavailable": 0,
+        "wrong": 69
+      },
+      "full_width": {
+        "correct": 307,
+        "strict_accuracy": 0.7397590361445783,
+        "ties": 0,
+        "unavailable": 0,
+        "wrong": 108
+      },
+      "inkproof": {
+        "correct": 391,
+        "strict_accuracy": 0.9421686746987952,
+        "ties": 0,
+        "unavailable": 0,
+        "wrong": 24
+      },
+      "n": 415,
+      "page_font": {
+        "correct": 358,
+        "strict_accuracy": 0.8626506024096385,
+        "ties": 0,
+        "unavailable": 0,
+        "wrong": 57
+      },
+      "raw": {
+        "correct": 413,
+        "strict_accuracy": 0.9951807228915662,
+        "ties": 0,
+        "unavailable": 0,
+        "wrong": 2
+      },
+      "scribe": {
+        "correct": 343,
+        "strict_accuracy": 0.8265060240963855,
+        "ties": 0,
+        "unavailable": 0,
+        "wrong": 72
+      }
+    },
+    "quarter": {
+      "adjusted": {
+        "correct": 200,
+        "strict_accuracy": 0.7220216606498195,
+        "ties": 0,
+        "unavailable": 0,
+        "wrong": 77
+      },
+      "fit": {
+        "correct": 230,
+        "strict_accuracy": 0.8303249097472925,
+        "ties": 0,
+        "unavailable": 0,
+        "wrong": 47
+      },
+      "font_only": {
+        "correct": 217,
+        "strict_accuracy": 0.7833935018050542,
+        "ties": 0,
+        "unavailable": 0,
+        "wrong": 60
+      },
+      "full_width": {
+        "correct": 199,
+        "strict_accuracy": 0.7184115523465704,
+        "ties": 0,
+        "unavailable": 0,
+        "wrong": 78
+      },
+      "inkproof": {
+        "correct": 171,
+        "strict_accuracy": 0.6173285198555957,
+        "ties": 0,
+        "unavailable": 0,
+        "wrong": 106
+      },
+      "n": 277,
+      "page_font": {
+        "correct": 211,
+        "strict_accuracy": 0.7617328519855595,
+        "ties": 0,
+        "unavailable": 0,
+        "wrong": 66
+      },
+      "raw": {
+        "correct": 200,
+        "strict_accuracy": 0.7220216606498195,
+        "ties": 0,
+        "unavailable": 0,
+        "wrong": 77
+      },
+      "scribe": {
+        "correct": 215,
+        "strict_accuracy": 0.776173285198556,
+        "ties": 0,
+        "unavailable": 0,
+        "wrong": 62
+      }
+    },
+    "usda": {
+      "adjusted": {
+        "correct": 117,
+        "strict_accuracy": 1.0,
+        "ties": 0,
+        "unavailable": 0,
+        "wrong": 0
+      },
+      "fit": {
+        "correct": 117,
+        "strict_accuracy": 1.0,
+        "ties": 0,
+        "unavailable": 0,
+        "wrong": 0
+      },
+      "font_only": {
+        "correct": 117,
+        "strict_accuracy": 1.0,
+        "ties": 0,
+        "unavailable": 0,
+        "wrong": 0
+      },
+      "full_width": {
+        "correct": 117,
+        "strict_accuracy": 1.0,
+        "ties": 0,
+        "unavailable": 0,
+        "wrong": 0
+      },
+      "inkproof": {
+        "correct": 117,
+        "strict_accuracy": 1.0,
+        "ties": 0,
+        "unavailable": 0,
+        "wrong": 0
+      },
+      "n": 117,
+      "page_font": {
+        "correct": 117,
+        "strict_accuracy": 1.0,
+        "ties": 0,
+        "unavailable": 0,
+        "wrong": 0
+      },
+      "raw": {
+        "correct": 117,
+        "strict_accuracy": 1.0,
+        "ties": 0,
+        "unavailable": 0,
+        "wrong": 0
+      },
+      "scribe": {
+        "correct": 117,
+        "strict_accuracy": 1.0,
+        "ties": 0,
+        "unavailable": 0,
+        "wrong": 0
+      }
+    }
+  },
+  "catalog_sha256": "0fb04909e46d97b859d0e1048af1a73f1e08786160dea27a4bfd6974ceb8d056",
+  "ctc_sha256": "05cc80eaa7c41cbf35480053d72e1220b3f0211cf46124eb3e751c3520bc8108",
+  "leave_one_out": {
+    "census": {
+      "adjusted": {
+        "correct": 1097,
+        "strict_accuracy": 0.9336170212765957,
+        "ties": 0,
+        "unavailable": 0,
+        "wrong": 78
+      },
+      "fit": {
+        "correct": 1054,
+        "strict_accuracy": 0.8970212765957447,
+        "ties": 0,
+        "unavailable": 0,
+        "wrong": 121
+      },
+      "font_only": {
+        "correct": 1043,
+        "strict_accuracy": 0.8876595744680851,
+        "ties": 0,
+        "unavailable": 0,
+        "wrong": 132
+      },
+      "full_width": {
+        "correct": 966,
+        "strict_accuracy": 0.8221276595744681,
+        "ties": 0,
+        "unavailable": 0,
+        "wrong": 209
+      },
+      "inkproof": {
+        "correct": 1045,
+        "strict_accuracy": 0.8893617021276595,
+        "ties": 0,
+        "unavailable": 0,
+        "wrong": 130
+      },
+      "n": 1175,
+      "page_font": {
+        "correct": 1051,
+        "strict_accuracy": 0.894468085106383,
+        "ties": 0,
+        "unavailable": 0,
+        "wrong": 124
+      },
+      "raw": {
+        "correct": 1096,
+        "strict_accuracy": 0.9327659574468085,
+        "ties": 0,
+        "unavailable": 0,
+        "wrong": 79
+      },
+      "scribe": {
+        "correct": 1029,
+        "strict_accuracy": 0.8757446808510638,
+        "ties": 0,
+        "unavailable": 0,
+        "wrong": 146
+      }
+    },
+    "irs": {
+      "adjusted": {
+        "correct": 1084,
+        "strict_accuracy": 0.9328743545611016,
+        "ties": 0,
+        "unavailable": 0,
+        "wrong": 78
+      },
+      "fit": {
+        "correct": 1004,
+        "strict_accuracy": 0.8640275387263339,
+        "ties": 0,
+        "unavailable": 0,
+        "wrong": 158
+      },
+      "font_only": {
+        "correct": 988,
+        "strict_accuracy": 0.8502581755593803,
+        "ties": 0,
+        "unavailable": 0,
+        "wrong": 174
+      },
+      "full_width": {
+        "correct": 930,
+        "strict_accuracy": 0.8003442340791739,
+        "ties": 0,
+        "unavailable": 0,
+        "wrong": 232
+      },
+      "inkproof": {
+        "correct": 1025,
+        "strict_accuracy": 0.8820998278829604,
+        "ties": 0,
+        "unavailable": 0,
+        "wrong": 137
+      },
+      "n": 1162,
+      "page_font": {
+        "correct": 996,
+        "strict_accuracy": 0.8571428571428571,
+        "ties": 0,
+        "unavailable": 0,
+        "wrong": 166
+      },
+      "raw": {
+        "correct": 1083,
+        "strict_accuracy": 0.9320137693631669,
+        "ties": 0,
+        "unavailable": 0,
+        "wrong": 79
+      },
+      "scribe": {
+        "correct": 989,
+        "strict_accuracy": 0.851118760757315,
+        "ties": 0,
+        "unavailable": 0,
+        "wrong": 173
+      }
+    },
+    "joss": {
+      "adjusted": {
+        "correct": 1198,
+        "strict_accuracy": 0.9388714733542319,
+        "ties": 0,
+        "unavailable": 0,
+        "wrong": 78
+      },
+      "fit": {
+        "correct": 1118,
+        "strict_accuracy": 0.8761755485893417,
+        "ties": 0,
+        "unavailable": 0,
+        "wrong": 158
+      },
+      "font_only": {
+        "correct": 1105,
+        "strict_accuracy": 0.8659874608150471,
+        "ties": 0,
+        "unavailable": 0,
+        "wrong": 171
+      },
+      "full_width": {
+        "correct": 1035,
+        "strict_accuracy": 0.8111285266457681,
+        "ties": 0,
+        "unavailable": 0,
+        "wrong": 241
+      },
+      "inkproof": {
+        "correct": 1139,
+        "strict_accuracy": 0.8926332288401254,
+        "ties": 0,
+        "unavailable": 0,
+        "wrong": 137
+      },
+      "n": 1276,
+      "page_font": {
+        "correct": 1111,
+        "strict_accuracy": 0.8706896551724138,
+        "ties": 0,
+        "unavailable": 0,
+        "wrong": 165
+      },
+      "raw": {
+        "correct": 1197,
+        "strict_accuracy": 0.9380877742946708,
+        "ties": 0,
+        "unavailable": 0,
+        "wrong": 79
+      },
+      "scribe": {
+        "correct": 1091,
+        "strict_accuracy": 0.8550156739811913,
+        "ties": 0,
+        "unavailable": 0,
+        "wrong": 185
+      }
+    },
+    "observatory": {
+      "adjusted": {
+        "correct": 910,
+        "strict_accuracy": 0.9219858156028369,
+        "ties": 0,
+        "unavailable": 0,
+        "wrong": 77
+      },
+      "fit": {
+        "correct": 903,
+        "strict_accuracy": 0.9148936170212766,
+        "ties": 0,
+        "unavailable": 0,
+        "wrong": 84
+      },
+      "font_only": {
+        "correct": 882,
+        "strict_accuracy": 0.8936170212765957,
+        "ties": 0,
+        "unavailable": 0,
+        "wrong": 105
+      },
+      "full_width": {
+        "correct": 847,
+        "strict_accuracy": 0.8581560283687943,
+        "ties": 0,
+        "unavailable": 0,
+        "wrong": 140
+      },
+      "inkproof": {
+        "correct": 874,
+        "strict_accuracy": 0.8855116514690983,
+        "ties": 0,
+        "unavailable": 0,
+        "wrong": 113
+      },
+      "n": 987,
+      "page_font": {
+        "correct": 878,
+        "strict_accuracy": 0.889564336372847,
+        "ties": 0,
+        "unavailable": 0,
+        "wrong": 109
+      },
+      "raw": {
+        "correct": 910,
+        "strict_accuracy": 0.9219858156028369,
+        "ties": 0,
+        "unavailable": 0,
+        "wrong": 77
+      },
+      "scribe": {
+        "correct": 874,
+        "strict_accuracy": 0.8855116514690983,
+        "ties": 0,
+        "unavailable": 0,
+        "wrong": 113
+      }
+    },
+    "quarter": {
+      "adjusted": {
+        "correct": 1124,
+        "strict_accuracy": 0.9991111111111111,
+        "ties": 0,
+        "unavailable": 0,
+        "wrong": 1
+      },
+      "fit": {
+        "correct": 1014,
+        "strict_accuracy": 0.9013333333333333,
+        "ties": 0,
+        "unavailable": 0,
+        "wrong": 111
+      },
+      "font_only": {
+        "correct": 1011,
+        "strict_accuracy": 0.8986666666666666,
+        "ties": 0,
+        "unavailable": 0,
+        "wrong": 114
+      },
+      "full_width": {
+        "correct": 955,
+        "strict_accuracy": 0.8488888888888889,
+        "ties": 0,
+        "unavailable": 0,
+        "wrong": 170
+      },
+      "inkproof": {
+        "correct": 1094,
+        "strict_accuracy": 0.9724444444444444,
+        "ties": 0,
+        "unavailable": 0,
+        "wrong": 31
+      },
+      "n": 1125,
+      "page_font": {
+        "correct": 1025,
+        "strict_accuracy": 0.9111111111111111,
+        "ties": 0,
+        "unavailable": 0,
+        "wrong": 100
+      },
+      "raw": {
+        "correct": 1123,
+        "strict_accuracy": 0.9982222222222222,
+        "ties": 0,
+        "unavailable": 0,
+        "wrong": 2
+      },
+      "scribe": {
+        "correct": 1002,
+        "strict_accuracy": 0.8906666666666667,
+        "ties": 0,
+        "unavailable": 0,
+        "wrong": 123
+      }
+    },
+    "usda": {
+      "adjusted": {
+        "correct": 1207,
+        "strict_accuracy": 0.9392996108949416,
+        "ties": 0,
+        "unavailable": 0,
+        "wrong": 78
+      },
+      "fit": {
+        "correct": 1127,
+        "strict_accuracy": 0.8770428015564202,
+        "ties": 0,
+        "unavailable": 0,
+        "wrong": 158
+      },
+      "font_only": {
+        "correct": 1111,
+        "strict_accuracy": 0.864591439688716,
+        "ties": 0,
+        "unavailable": 0,
+        "wrong": 174
+      },
+      "full_width": {
+        "correct": 1037,
+        "strict_accuracy": 0.8070038910505837,
+        "ties": 0,
+        "unavailable": 0,
+        "wrong": 248
+      },
+      "inkproof": {
+        "correct": 1148,
+        "strict_accuracy": 0.8933852140077821,
+        "ties": 0,
+        "unavailable": 0,
+        "wrong": 137
+      },
+      "n": 1285,
+      "page_font": {
+        "correct": 1119,
+        "strict_accuracy": 0.8708171206225681,
+        "ties": 0,
+        "unavailable": 0,
+        "wrong": 166
+      },
+      "raw": {
+        "correct": 1206,
+        "strict_accuracy": 0.9385214007782101,
+        "ties": 0,
+        "unavailable": 0,
+        "wrong": 79
+      },
+      "scribe": {
+        "correct": 1100,
+        "strict_accuracy": 0.8560311284046692,
+        "ties": 0,
+        "unavailable": 0,
+        "wrong": 185
+      }
+    }
+  },
+  "merged_weather_intervals": {
+    "clusters": [
+      "census",
+      "irs",
+      "joss",
+      "usda",
+      "weather"
+    ],
+    "draws": 4000,
+    "paired": {
+      "adjusted_minus_fit": [
+        0.0,
+        0.10601719197707736
+      ],
+      "fit_minus_scribe": [
+        0.002805049088359046,
+        0.03571428571428571
+      ],
+      "inkproof_minus_fit": [
+        -0.011056511056511056,
+        0.08595988538681948
+      ],
+      "inkproof_minus_font_only": [
+        -0.001076426264800861,
+        0.10115606936416185
+      ],
+      "inkproof_minus_full_width": [
+        0.04132231404958678,
+        0.10789980732177264
+      ],
+      "inkproof_minus_page_font": [
+        -0.00819000819000819,
+        0.10115606936416185
+      ],
+      "inkproof_minus_scribe": [
+        0.003395585738539898,
+        0.10315186246418338
+      ],
+      "raw_minus_fit": [
+        0.0,
+        0.10601719197707736
+      ]
+    },
+    "seed": 19387
+  },
+  "overall": {
+    "adjusted": {
+      "correct": 1324,
+      "strict_accuracy": 0.9443651925820257,
+      "ties": 0,
+      "unavailable": 0,
+      "wrong": 78
+    },
+    "fit": {
+      "correct": 1244,
+      "strict_accuracy": 0.8873038516405135,
+      "ties": 0,
+      "unavailable": 0,
+      "wrong": 158
+    },
+    "font_only": {
+      "correct": 1228,
+      "strict_accuracy": 0.8758915834522111,
+      "ties": 0,
+      "unavailable": 0,
+      "wrong": 174
+    },
+    "full_width": {
+      "correct": 1154,
+      "strict_accuracy": 0.8231098430813124,
+      "ties": 0,
+      "unavailable": 0,
+      "wrong": 248
+    },
+    "inkproof": {
+      "correct": 1265,
+      "strict_accuracy": 0.9022824536376605,
+      "ties": 0,
+      "unavailable": 0,
+      "wrong": 137
+    },
+    "n": 1402,
+    "page_font": {
+      "correct": 1236,
+      "strict_accuracy": 0.8815977175463623,
+      "ties": 0,
+      "unavailable": 0,
+      "wrong": 166
+    },
+    "paired": {
+      "adjusted_minus_fit": {
+        "both": 1171,
+        "left_only": 153,
+        "neither": 5,
+        "right_only": 73,
+        "strict_difference": 0.05706134094151213
+      },
+      "fit_minus_scribe": {
+        "both": 1164,
+        "left_only": 80,
+        "neither": 105,
+        "right_only": 53,
+        "strict_difference": 0.01925820256776034
+      },
+      "inkproof_minus_fit": {
+        "both": 1129,
+        "left_only": 136,
+        "neither": 22,
+        "right_only": 115,
+        "strict_difference": 0.014978601997146932
+      },
+      "inkproof_minus_font_only": {
+        "both": 1116,
+        "left_only": 149,
+        "neither": 25,
+        "right_only": 112,
+        "strict_difference": 0.026390870185449358
+      },
+      "inkproof_minus_full_width": {
+        "both": 1043,
+        "left_only": 222,
+        "neither": 26,
+        "right_only": 111,
+        "strict_difference": 0.07917261055634807
+      },
+      "inkproof_minus_page_font": {
+        "both": 1124,
+        "left_only": 141,
+        "neither": 25,
+        "right_only": 112,
+        "strict_difference": 0.020684736091298145
+      },
+      "inkproof_minus_scribe": {
+        "both": 1101,
+        "left_only": 164,
+        "neither": 21,
+        "right_only": 116,
+        "strict_difference": 0.034236804564907276
+      },
+      "raw_minus_fit": {
+        "both": 1170,
+        "left_only": 153,
+        "neither": 5,
+        "right_only": 74,
+        "strict_difference": 0.056348074179743225
+      }
+    },
+    "raw": {
+      "correct": 1323,
+      "strict_accuracy": 0.9436519258202568,
+      "ties": 0,
+      "unavailable": 0,
+      "wrong": 79
+    },
+    "scribe": {
+      "correct": 1217,
+      "strict_accuracy": 0.8680456490727532,
+      "ties": 0,
+      "unavailable": 0,
+      "wrong": 185
+    }
+  },
+  "page_fonts": {
+    "census-02": "Century",
+    "census-06": "Century",
+    "census-10": "Century",
+    "irs-69": "NimbusSans",
+    "irs-75": "NimbusSans",
+    "joss-03": "Palatino",
+    "joss-04": "Palatino",
+    "observatory-25": "Carlito",
+    "observatory-37": "Century",
+    "quarter-18": "Century",
+    "quarter-19": "Century",
+    "usda-01": "NimbusRoman"
+  },
+  "paired_intervals": {
+    "clusters": [
+      "census",
+      "irs",
+      "joss",
+      "observatory",
+      "quarter",
+      "usda"
+    ],
+    "draws": 4000,
+    "paired": {
+      "adjusted_minus_fit": [
+        -0.05240916337422887,
+        0.14322916666666666
+      ],
+      "fit_minus_scribe": [
+        -0.0014114326040931546,
+        0.042286609240407204
+      ],
+      "inkproof_minus_fit": [
+        -0.11346942724458205,
+        0.10455563853622106
+      ],
+      "inkproof_minus_font_only": [
+        -0.08269230769230769,
+        0.10674525212835625
+      ],
+      "inkproof_minus_full_width": [
+        -0.03651039363113664,
+        0.16189216880815246
+      ],
+      "inkproof_minus_page_font": [
+        -0.075,
+        0.09315068493150686
+      ],
+      "inkproof_minus_scribe": [
+        -0.07739938080495357,
+        0.106703146374829
+      ],
+      "raw_minus_fit": [
+        -0.05240916337422887,
+        0.14192708333333334
+      ]
+    },
+    "seed": 19387
+  },
+  "posthoc": {
+    "other": {
+      "adjusted": {
+        "correct": 1029,
+        "strict_accuracy": 1.0,
+        "ties": 0,
+        "unavailable": 0,
+        "wrong": 0
+      },
+      "fit": {
+        "correct": 889,
+        "strict_accuracy": 0.8639455782312925,
+        "ties": 0,
+        "unavailable": 0,
+        "wrong": 140
+      },
+      "font_only": {
+        "correct": 876,
+        "strict_accuracy": 0.8513119533527697,
+        "ties": 0,
+        "unavailable": 0,
+        "wrong": 153
+      },
+      "full_width": {
+        "correct": 807,
+        "strict_accuracy": 0.7842565597667639,
+        "ties": 0,
+        "unavailable": 0,
+        "wrong": 222
+      },
+      "inkproof": {
+        "correct": 984,
+        "strict_accuracy": 0.956268221574344,
+        "ties": 0,
+        "unavailable": 0,
+        "wrong": 45
+      },
+      "n": 1029,
+      "page_font": {
+        "correct": 886,
+        "strict_accuracy": 0.8610301263362488,
+        "ties": 0,
+        "unavailable": 0,
+        "wrong": 143
+      },
+      "raw": {
+        "correct": 1029,
+        "strict_accuracy": 1.0,
+        "ties": 0,
+        "unavailable": 0,
+        "wrong": 0
+      },
+      "scribe": {
+        "correct": 860,
+        "strict_accuracy": 0.8357628765792031,
+        "ties": 0,
+        "unavailable": 0,
+        "wrong": 169
+      }
+    },
+    "scope": "Selected after viewing these outcomes. Use raw PP CTC unless the pair differs by a single mark.",
+    "single_mark": {
+      "adjusted": {
+        "correct": 295,
+        "strict_accuracy": 0.7908847184986595,
+        "ties": 0,
+        "unavailable": 0,
+        "wrong": 78
+      },
+      "fit": {
+        "correct": 355,
+        "strict_accuracy": 0.9517426273458445,
+        "ties": 0,
+        "unavailable": 0,
+        "wrong": 18
+      },
+      "font_only": {
+        "correct": 352,
+        "strict_accuracy": 0.9436997319034852,
+        "ties": 0,
+        "unavailable": 0,
+        "wrong": 21
+      },
+      "full_width": {
+        "correct": 347,
+        "strict_accuracy": 0.9302949061662198,
+        "ties": 0,
+        "unavailable": 0,
+        "wrong": 26
+      },
+      "inkproof": {
+        "correct": 281,
+        "strict_accuracy": 0.7533512064343163,
+        "ties": 0,
+        "unavailable": 0,
+        "wrong": 92
+      },
+      "longer": {
+        "correct": 294,
+        "strict_accuracy": 0.7882037533512064,
+        "ties": 0,
+        "unavailable": 0,
+        "wrong": 79
+      },
+      "n": 373,
+      "page_font": {
+        "correct": 350,
+        "strict_accuracy": 0.938337801608579,
+        "ties": 0,
+        "unavailable": 0,
+        "wrong": 23
+      },
+      "raw": {
+        "correct": 294,
+        "strict_accuracy": 0.7882037533512064,
+        "ties": 0,
+        "unavailable": 0,
+        "wrong": 79
+      },
+      "scribe": {
+        "correct": 357,
+        "strict_accuracy": 0.9571045576407506,
+        "ties": 0,
+        "unavailable": 0,
+        "wrong": 16
+      }
+    },
+    "using_on_marks": {
+      "fit": {
+        "by_series": {
+          "census": {
+            "correct": 219,
+            "gains": 0,
+            "losses": 8,
+            "n": 227
+          },
+          "irs": {
+            "correct": 240,
+            "gains": 0,
+            "losses": 0,
+            "n": 240
+          },
+          "joss": {
+            "correct": 126,
+            "gains": 0,
+            "losses": 0,
+            "n": 126
+          },
+          "observatory": {
+            "correct": 410,
+            "gains": 2,
+            "losses": 5,
+            "n": 415
+          },
+          "quarter": {
+            "correct": 272,
+            "gains": 72,
+            "losses": 0,
+            "n": 277
+          },
+          "usda": {
+            "correct": 117,
+            "gains": 0,
+            "losses": 0,
+            "n": 117
+          }
+        },
+        "overall": {
+          "correct": 1384,
+          "gains": 74,
+          "losses": 13,
+          "n": 1402
+        }
+      },
+      "font_only": {
+        "by_series": {
+          "census": {
+            "correct": 216,
+            "gains": 0,
+            "losses": 11,
+            "n": 227
+          },
+          "irs": {
+            "correct": 240,
+            "gains": 0,
+            "losses": 0,
+            "n": 240
+          },
+          "joss": {
+            "correct": 126,
+            "gains": 0,
+            "losses": 0,
+            "n": 126
+          },
+          "observatory": {
+            "correct": 411,
+            "gains": 2,
+            "losses": 4,
+            "n": 415
+          },
+          "quarter": {
+            "correct": 271,
+            "gains": 71,
+            "losses": 0,
+            "n": 277
+          },
+          "usda": {
+            "correct": 117,
+            "gains": 0,
+            "losses": 0,
+            "n": 117
+          }
+        },
+        "overall": {
+          "correct": 1381,
+          "gains": 73,
+          "losses": 15,
+          "n": 1402
+        }
+      },
+      "full_width": {
+        "by_series": {
+          "census": {
+            "correct": 217,
+            "gains": 0,
+            "losses": 10,
+            "n": 227
+          },
+          "irs": {
+            "correct": 240,
+            "gains": 0,
+            "losses": 0,
+            "n": 240
+          },
+          "joss": {
+            "correct": 125,
+            "gains": 0,
+            "losses": 1,
+            "n": 126
+          },
+          "observatory": {
+            "correct": 407,
+            "gains": 2,
+            "losses": 8,
+            "n": 415
+          },
+          "quarter": {
+            "correct": 270,
+            "gains": 70,
+            "losses": 0,
+            "n": 277
+          },
+          "usda": {
+            "correct": 117,
+            "gains": 0,
+            "losses": 0,
+            "n": 117
+          }
+        },
+        "overall": {
+          "correct": 1376,
+          "gains": 72,
+          "losses": 19,
+          "n": 1402
+        }
+      },
+      "inkproof": {
+        "by_series": {
+          "census": {
+            "correct": 226,
+            "gains": 0,
+            "losses": 1,
+            "n": 227
+          },
+          "irs": {
+            "correct": 240,
+            "gains": 0,
+            "losses": 0,
+            "n": 240
+          },
+          "joss": {
+            "correct": 126,
+            "gains": 0,
+            "losses": 0,
+            "n": 126
+          },
+          "observatory": {
+            "correct": 399,
+            "gains": 0,
+            "losses": 14,
+            "n": 415
+          },
+          "quarter": {
+            "correct": 202,
+            "gains": 2,
+            "losses": 0,
+            "n": 277
+          },
+          "usda": {
+            "correct": 117,
+            "gains": 0,
+            "losses": 0,
+            "n": 117
+          }
+        },
+        "overall": {
+          "correct": 1310,
+          "gains": 2,
+          "losses": 15,
+          "n": 1402
+        }
+      },
+      "longer": {
+        "by_series": {
+          "census": {
+            "correct": 221,
+            "gains": 0,
+            "losses": 6,
+            "n": 227
+          },
+          "irs": {
+            "correct": 240,
+            "gains": 0,
+            "losses": 0,
+            "n": 240
+          },
+          "joss": {
+            "correct": 125,
+            "gains": 0,
+            "losses": 1,
+            "n": 126
+          },
+          "observatory": {
+            "correct": 343,
+            "gains": 2,
+            "losses": 72,
+            "n": 415
+          },
+          "quarter": {
+            "correct": 277,
+            "gains": 77,
+            "losses": 0,
+            "n": 277
+          },
+          "usda": {
+            "correct": 117,
+            "gains": 0,
+            "losses": 0,
+            "n": 117
+          }
+        },
+        "overall": {
+          "correct": 1323,
+          "gains": 79,
+          "losses": 79,
+          "n": 1402
+        }
+      },
+      "page_font": {
+        "by_series": {
+          "census": {
+            "correct": 216,
+            "gains": 0,
+            "losses": 11,
+            "n": 227
+          },
+          "irs": {
+            "correct": 240,
+            "gains": 0,
+            "losses": 0,
+            "n": 240
+          },
+          "joss": {
+            "correct": 126,
+            "gains": 0,
+            "losses": 0,
+            "n": 126
+          },
+          "observatory": {
+            "correct": 412,
+            "gains": 2,
+            "losses": 3,
+            "n": 415
+          },
+          "quarter": {
+            "correct": 268,
+            "gains": 68,
+            "losses": 0,
+            "n": 277
+          },
+          "usda": {
+            "correct": 117,
+            "gains": 0,
+            "losses": 0,
+            "n": 117
+          }
+        },
+        "overall": {
+          "correct": 1379,
+          "gains": 70,
+          "losses": 14,
+          "n": 1402
+        }
+      },
+      "scribe": {
+        "by_series": {
+          "census": {
+            "correct": 219,
+            "gains": 0,
+            "losses": 8,
+            "n": 227
+          },
+          "irs": {
+            "correct": 240,
+            "gains": 0,
+            "losses": 0,
+            "n": 240
+          },
+          "joss": {
+            "correct": 126,
+            "gains": 0,
+            "losses": 0,
+            "n": 126
+          },
+          "observatory": {
+            "correct": 412,
+            "gains": 2,
+            "losses": 3,
+            "n": 415
+          },
+          "quarter": {
+            "correct": 272,
+            "gains": 72,
+            "losses": 0,
+            "n": 277
+          },
+          "usda": {
+            "correct": 117,
+            "gains": 0,
+            "losses": 0,
+            "n": 117
+          }
+        },
+        "overall": {
+          "correct": 1386,
+          "gains": 74,
+          "losses": 11,
+          "n": 1402
+        }
+      }
+    }
+  },
+  "scope": "Exploratory controlled forced choice after inspecting InkProof results",
+  "scores_sha256": "5fcf7b8f685668c6f9f339e77264d9814370c7b7f683ae5aa6227b3ad8ce3580",
+  "study_sha256": "acb2fee0359c2717b3e500218b48ecd102515c6ef41e488ef8c4fd676a48ecbd"
+}

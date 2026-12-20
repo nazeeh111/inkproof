@@ -1,0 +1,115 @@
+{
+  "run": "https://github.com/nazeeh111/inkproof/actions/runs/50602949578",
+  "commit": "3892e5ebf6e25c66d9363158d0cbbd3dd5ea9970",
+  "job": 156141798323,
+  "panels": {
+    "profile-sheets": {
+      "architecture": "x86_64",
+      "comparisons": 30240,
+      "criteria": {
+        "agreement": null,
+        "alert": false,
+        "punctuation": false,
+        "ranking": false,
+        "selective": false
+      },
+      "differences": {
+        "score": 3294
+      },
+      "discrete_changes": 0,
+      "fields": 2160,
+      "first_20": [],
+      "max_abs_score_difference": 0.000004000000000004,
+      "reference": "95bec1d1b837e8f1b89b433addd4dd96796261dd2daca4e06b7cb9acdd552b55",
+      "replica": "7c6a1b746e5f1afd853fe21d05cb80a14ae1ca1176767b608ef9bdcb94dc59f2",
+      "system": "Linux",
+      "table_ap": 0.8275358868131016,
+      "timing": {
+        "cpu_s": 13.707534374999993,
+        "fields": 2160,
+        "wall_s": 13.708617752999714
+      }
+    },
+    "profile-receipts": {
+      "architecture": "x86_64",
+      "comparisons": 12936,
+      "criteria": {
+        "agreement": null,
+        "alert": false,
+        "punctuation": false,
+        "ranking": false,
+        "selective": false
+      },
+      "differences": {
+        "score": 2078
+      },
+      "discrete_changes": 0,
+      "fields": 924,
+      "first_20": [],
+      "max_abs_score_difference": 0.000005000000000032756,
+      "reference": "5a4d6ca62dd1e5323972c89636e543fb8888427d1dce8c7a7dd3804f7494b9a0",
+      "replica": "84826659b3b6019545412bc771bd67578ed78db5785bc3cc7363d0da41a2e95b",
+      "system": "Linux",
+      "table_ap": 0.7764856284743167,
+      "timing": {
+        "cpu_s": 4.540074357999993,
+        "fields": 924,
+        "wall_s": 4.540664879999952
+      }
+    },
+    "profile-primary": {
+      "architecture": "x86_64",
+      "comparisons": 19628,
+      "criteria": {
+        "agreement": false,
+        "alert": true,
+        "punctuation": true,
+        "ranking": false,
+        "selective": true
+      },
+      "differences": {
+        "score": 3211
+      },
+      "discrete_changes": 0,
+      "fields": 1402,
+      "first_20": [],
+      "max_abs_score_difference": 0.000004000000000004,
+      "reference": "587478eae1182cb6934fd78e3230ee323b3c84e3896e334bf284188ff11b6e73",
+      "replica": "64ced1f856fc33be0b68fdf6bd6ca910a5a325bcaaf12f605a7957c1a8dfd276",
+      "system": "Linux",
+      "table_ap": 0.9636035585482522,
+      "timing": {
+        "cpu_s": 6.376434386999985,
+        "fields": 1402,
+        "wall_s": 6.377324911000073
+      }
+    },
+    "engineering": {
+      "architecture": "x86_64",
+      "comparisons": 10374,
+      "criteria": {
+        "agreement": null,
+        "alert": false,
+        "punctuation": true,
+        "ranking": false,
+        "selective": false
+      },
+      "differences": {
+        "score": 2544
+      },
+      "discrete_changes": 0,
+      "fields": 741,
+      "first_20": [],
+      "max_abs_score_difference": 0.000004999999999921734,
+      "reference": "c90147574771452f913ed97c67b7348a9c53a9627639eb50bec17db9f70721b9",
+      "replica": "3e0c6c5cd2c3c7fb35cf3efc80b0d5ff624f1d4de94eeabfe40a4ceb5d9dd705",
+      "system": "Linux",
+      "table_ap": 0.9272554962980027,
+      "timing": {
+        "cpu_s": 3.3364811149999936,
+        "fields": 741,
+        "wall_s": 3.3368892900000446
+      }
+    }
+  }
+}

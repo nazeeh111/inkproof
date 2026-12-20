@@ -1,0 +1,91 @@
+{
+  "boundary": {
+    "gates": {
+      "inside narrow hit": 85,
+      "outside narrow other": 409
+    },
+    "heights": [
+      0.42857142857142855,
+      0.5961538461538461,
+      0.6153846153846154,
+      0.64,
+      0.9444444444444444
+    ],
+    "punctuation_equivalence": {
+      "ppocr": {
+        "ap_on_original_claims": 1.0,
+        "literal": 28,
+        "mismatches": 109,
+        "normalized": 548,
+        "wrong_without_mark": 0
+      },
+      "tesseract": {
+        "ap_on_original_claims": 0.19774131192974398,
+        "literal": 0,
+        "mismatches": 532,
+        "normalized": 0,
+        "wrong_without_mark": 214
+      }
+    }
+  },
+  "decimal": {
+    "group_counts": {
+      "+ abstain unresolved withhold": 1,
+      "+ flag plus suggest": 103,
+      "+ flag plus withhold": 29,
+      ", abstain unresolved withhold": 9,
+      ". supported exact withhold": 7,
+      "? abstain unresolved withhold": 41
+    },
+    "suggestions": [
+      [
+        "ussa-097",
+        "r01c3",
+        "9.7727",
+        "9+7727",
+        [
+          741,
+          448,
+          849,
+          473
+        ]
+      ],
+      [
+        "ussa-097",
+        "r01c4",
+        "6363.6",
+        "6363+6",
+        [
+          895,
+          450,
+          1003,
+          475
+        ]
+      ],
+      [
+        "ussa-097",
+        "r02c3",
+        "9.7724",
+        "9+7724",
+        [
+          741,
+          476,
+          849,
+          501
+        ]
+      ],
+      [
+        "ussa-097",
+        "r02c4",
+        "6363.8",
+        "6363+8",
+        [
+          895,
+          478,
+          1003,
+          503
+        ]
+      ]
+    ]
+  }
+}

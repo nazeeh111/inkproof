@@ -1,0 +1,29 @@
+{
+  "scribe_commit": "f231536f1b83502b7665f6cd91c353de9ba2f359",
+  "scribe_archive": "e7a97770b68cd8d3d22a30305d082784a25c46e523c3e6bbf322bcdd829aa27d",
+  "scribe_tree": "e299b640e3fff5a853aec4eecb10865ea5edfc1a2990499d743f5a509d344865",
+  "canvas_tag": "v0.1.97-scribe.9",
+  "canvas_archive": "de3c0761527d48a4f3f8f72fe3786655cd46e13912c9f28a3b5aeaca6ace752b",
+  "canvas_tree": "737e8142b3e68a2399a07a6ccccab777bf01b598d7ba885676df9cba99b3963a",
+  "canvas_files": [
+    "package.json",
+    "geometry.js",
+    "index.js",
+    "js-binding.js",
+    "load-image.js",
+    "node-canvas.js"
+  ],
+  "english": "8280aed0782fe27257a68ea10fe7ef324ca0f8d85bd2fd145d1c2b560bcb66ba",
+  "assets": {
+    "skia.darwin-arm64.node": "2fcd5f48542c601cc551a1a0579797c0b7c4486e0b0d448c4da4dd0269fc0142",
+    "skia.darwin-x64.node": "fd4d23c396d571a12767d85a1236b843c94e46767becb823eb2ad2a1e8b3a927",
+    "skia.linux-arm-gnueabihf.node": "89b394f2065a94d6b2a603ec8e92c46693676706dd0d9d5393dcbd30549bd76f",
+    "skia.linux-arm64-gnu.node": "88fba332f769e244cf8cabde2298b573fd4fbf271bc2ba4edaa01db077b8bd2c",
+    "skia.linux-arm64-musl.node": "c9e92e430bb4dfec0a5ceeae65856699164221c5af029b46c28df06820076166",
+    "skia.linux-riscv64-gnu.node": "2d312f12979e2d8590041cbcec32bf38ad610c3efcec3a275fdfcbef35b49fc5",
+    "skia.linux-x64-gnu.node": "e45718bdff1515b6db008d0b2d12e336ee2f16c0023b465596b44310eaa44050",
+    "skia.linux-x64-musl.node": "d581e812aa6dc2be92c1494ba128657dbf053079f140f0184d1adc24c6bb1c36",
+    "skia.win32-arm64-msvc.node": "0e1809d65aadb75dde39ae41fd0bb59893e551c181b9ec565ebe9ecd76fe415c",
+    "skia.win32-x64-msvc.node": "9921dec2606a58bd61bb2f9fca65b0caa68cc73a6cf833b6f674d6220c51b7e1"
+  }
+}
