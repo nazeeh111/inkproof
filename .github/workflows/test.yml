@@ -110,6 +110,16 @@ jobs:
           python -m benchmarks.separator.stress
           python -m benchmarks.separator.agreements
           python tools/paired_demo.py --check
+          (cd benchmarks/gazette-confirm && sha256sum -c INVENTORY.sha256 --quiet && python -B methods/audit.py && python -B methods/controls.py)
+          python -m benchmarks.attribution.predict benchmarks/gazette-confirm/blind/inputs.jsonl runs/confirm 03eafd365459d8e8646507ca8a0161062895934096a023d249ff8bc24c8ec614
+          python -m benchmarks.attribution.evaluate --geometry runs/confirm/geometry.jsonl
+          python -m unittest benchmarks.attribution.test_evaluate
+          python -B -S benchmarks/attribution/recheck/score.py .
+          python -B benchmarks/attribution/recheck/independent.py .
+          python -B benchmarks/attribution/recheck/cases.py . > "$RUNNER_TEMP/intervals.log"
+          diff benchmarks/attribution/recheck/cases.log "$RUNNER_TEMP/intervals.log"
+          python -B benchmarks/attribution/recheck/cross.py .
+          python -m benchmarks.attribution.widen
       - name: Test edits and offline reports in Chromium
         if: matrix.python-version == '3.12'
         run: |
@@ -137,3 +147,31 @@ jobs:
         run: |
           python -m benchmarks.reproduce runs/inference
           cat runs/inference/replay.json
+
+  reader:
+    if: github.event_name == 'workflow_dispatch' && github.event.repository.visibility == 'public'
+    runs-on: ubuntu-24.04
+    timeout-minutes: 18
+    env:
+      OPENBLAS_NUM_THREADS: 1
+      OMP_NUM_THREADS: 1
+    steps:
+      - uses: actions/checkout@fbc6f3992d24b796d5a048ff273f7fcc4a7b6c09 # v5
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@ece7cb06caefa5fff74198d8649806c4678c61a1 # v6
+        with:
+          python-version: '3.12'
+      - name: Load the independently pinned PP-OCRv6 weights
+        run: |
+          python -m pip install '.[reader]'
+          python benchmarks/extractors/fetch_models.py runs/weights --engine ppocr
+      - name: Re-infer all 1,104 original Gazette crops on CPU
+        run: python -m benchmarks.attribution.replay_reader runs/weights runs/reader
+      - uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
+        if: always()
+        with:
+          name: pp-reader-replay
+          path: runs/reader
+          if-no-files-found: warn
+          retention-days: 7

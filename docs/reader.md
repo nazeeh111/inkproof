@@ -5,7 +5,7 @@ know the digit count independently. It locates at most one internal comma,
 period or middle dot. It makes no claim about the digits, the type of
 separator or its numerical meaning.
 
-Install ONNX Runtime separately. Supply the local PP-OCRv6 small model from
+Install the optional reader with `python -m pip install '.[reader]'`. Supply the local PP-OCRv6 small model from
 the [extractor manifest](../benchmarks/extractors/fetch_models.py). The
 constructor accepts its directory or the file `PP-OCRv6_rec_small.onnx`.
 It verifies the pinned SHA-256 and never fetches a model.

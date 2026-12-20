@@ -759,3 +759,22 @@ button.ptRow[aria-pressed=true]{background:#f0f6ff;border-color:#4379b8;color:#1
   .twMarks{height:35px}
   #twOwnerText{min-height:0}
 }
+
+.twReading{grid-template-columns:minmax(0,1fr);grid-template-rows:minmax(0,1fr)}
+#twMain .twReading canvas{min-height:0;min-width:0}
+.twTitle h2[tabindex="-1"]:focus-visible{outline:0}
+#twVerdict small{margin-left:.11em}
+#ptAudit{border-top:1px solid var(--edge);padding:12px 0}
+#ptAudit summary{font-size:14px}
+#ptSummary{font-size:13px;font-weight:400;color:var(--muted);margin-left:12px}
+#ptAudit.ptCaution #ptSummary{color:var(--issue);font-weight:600}
+.ptExtra{display:grid;grid-template-columns:1fr 1fr;gap:24px;margin-top:14px;padding-bottom:6px}
+.ptExtra>section{min-width:0}
+.ptExtra .ptViewport{height:clamp(100px,17vh,210px)}
+#modalContent .ptExtra p{font-size:13px;color:var(--muted);margin:8px 0;overflow-wrap:anywhere}
+#modalContent #ptStartNote,#modalContent #ptOwnerNote{color:var(--ink)}
+#ptStartExport{font-size:13px;white-space:normal}
+@media(max-width:710px){
+ .ptExtra{grid-template-columns:1fr}
+ #ptSummary{display:block;margin:3px 0 0 14px}
+}

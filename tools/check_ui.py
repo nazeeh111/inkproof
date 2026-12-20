@@ -78,6 +78,9 @@ def exercise(browser, url, directory, screenshots=None):
     page.get_by_role("button", name="Reopen B").click()
     expect(el("twMain")).to_contain_text("B has a leading point")
     expect(el("twMain")).to_contain_text("4 conflicts")
+    assert page.locator(".twReading canvas").evaluate_all(
+        "(els)=>els.length===2 && els.every(c=> c.clientHeight<=c.parentElement.clientHeight+1 && c.clientWidth<=c.parentElement.clientWidth+1)"
+    )
     record_view("twins-fields")
     click("twNext")
     expect(el("twVerdict")).to_contain_text("126")
@@ -110,6 +113,17 @@ def exercise(browser, url, directory, screenshots=None):
     expect(el("ptStatus")).to_contain_text("·487")
     export = json.loads(download("ptSave").read_text())
     assert export["origin"]["box"] == [799, 848, 855, 880] and export["position"] == 0
+    el("ptAudit").locator("summary").click()
+    expect(el("ptStartNote")).to_contain_text("126 of 1792 pixels")
+    stroke = json.loads(download("ptStartExport").read_text())
+    assert stroke == first
+    el("ptCase").select_option("pair-rule")
+    expect(el("ptStatus")).to_contain_text("Check the border")
+    expect(el("ptOwnerNote")).to_contain_text("115 certain ink pixels")
+    page.set_viewport_size({"width": 390, "height": 844})
+    assert el("modal").evaluate("d=>d.scrollWidth<=d.clientWidth+1")
+    record_view("challenge-mobile")
+    page.set_viewport_size({"width": 1440, "height": 930})
     page.get_by_role("button", name="Back to 487").click()
     expect(el("twMain")).to_contain_text("Which 487")
     click("closeModal")

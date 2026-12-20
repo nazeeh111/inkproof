@@ -1,0 +1,64 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://nazeeh111.github.io/inkproof/api/evidence-request.schema.json",
+  "title": "Ask a geometric question about one source crop",
+  "description": "The server checks pixel dimensions, box and band order, and containment on the selected upright page. Send integer options as decimal integers without fractional or exponent notation.",
+  "type": "object",
+  "required": ["source"],
+  "properties": {
+    "source": {
+      "$ref": "types.schema.json#/$defs/base64",
+      "description": "Original image or PDF in standard base64. The entire JSON body must fit in 48 MiB.",
+      "maxLength": 50331648
+    },
+    "kind": {"enum": ["leading", "runs", "pattern", "ownership"], "default": "leading"},
+    "page": {"$ref": "types.schema.json#/$defs/positive", "default": 1},
+    "dpi": {"$ref": "types.schema.json#/$defs/dpi"},
+    "box": {
+      "description": "Page coordinates. Omit or supply null for the whole page. The selected crop can be at most 512 pixels wide and 160 high with at most 32,768 samples.",
+      "anyOf": [{"$ref": "types.schema.json#/$defs/box"}, {"type": "null"}]
+    },
+    "levels": {
+      "description": "Last certain ink value and first certain paper value. Automatic when null or omitted.",
+      "anyOf": [{"$ref": "positions-request.schema.json#/$defs/band"}, {"type": "null"}]
+    },
+    "pale": {"type": "boolean", "default": false},
+    "style": {"enum": ["baseline", "raised"], "default": "baseline"},
+    "budget": {"$ref": "positions.schema.json#/$defs/count", "default": 1},
+    "body": {
+      "description": "Crop-relative half-open row band for leading. Omit or supply null to estimate the band.",
+      "anyOf": [{"$ref": "positions.schema.json#/$defs/rows", "uniqueItems": true}, {"type": "null"}]
+    },
+    "digits": {"type": ["integer", "null"], "minimum": 1, "maximum": 20},
+    "runs": {"type": ["integer", "null"], "minimum": 1, "maximum": 32768},
+    "rim": {
+      "description": "Width in pixels of the border admitting possible foreign ink. Only ownership allows a nondefault value.",
+      "type": "integer", "minimum": 0, "maximum": 512, "default": 1
+    }
+  },
+  "allOf": [
+    {
+      "if": {"required": ["pale"], "properties": {"pale": {"const": true}}},
+      "then": {"properties": {"levels": {"type": "null"}}}
+    },
+    {
+      "if": {"required": ["kind"], "properties": {"kind": {"enum": ["pattern", "ownership"]}}},
+      "then": {"required": ["digits"], "properties": {"digits": {"type": "integer"}}},
+      "else": {"properties": {"digits": {"type": "null"}}}
+    },
+    {
+      "if": {"required": ["kind"], "properties": {"kind": {"const": "runs"}}},
+      "then": {"required": ["runs"], "properties": {"runs": {"type": "integer"}}},
+      "else": {"properties": {"runs": {"type": "null"}}}
+    },
+    {
+      "if": {"required": ["kind"], "properties": {"kind": {"const": "ownership"}}},
+      "else": {"properties": {"rim": {"const": 1}}}
+    },
+    {
+      "if": {"properties": {"kind": {"const": "leading"}}},
+      "else": {"properties": {"body": {"type": "null"}}}
+    }
+  ],
+  "additionalProperties": false
+}

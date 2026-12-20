@@ -236,6 +236,98 @@
         }
       }
     },
+    "/api/evidence": {
+      "post": {
+        "operationId": "inspectEvidence",
+        "summary": "Test a first stroke, run count, ordered pattern or possible border attribution",
+        "description": "Supply base64 image or PDF bytes in UTF-8 JSON. The entire body must be 1 to 50331648 bytes. The optional box selects a crop of at most 512 by 160 pixels and at most 32768 samples. The runs receipt embeds that full crop. A completed request can abstain.",
+        "parameters": [
+          {
+            "name": "X-InkProof",
+            "in": "header",
+            "required": true,
+            "schema": {"type": "string", "const": "1"},
+            "example": "1"
+          }
+        ],
+        "requestBody": {
+          "required": true,
+          "content": {
+            "application/json": {
+              "schema": {"$ref": "./evidence-request.schema.json"},
+              "examples": {
+                "leading": {
+                  "summary": "Challenge a full-height first stroke",
+                  "description": "The full 56 by 32 Birr crop from examples/434/crop.gray, encoded as a lossless PNG. At two conflicts the result forces a short start with 126 visible sites.",
+                  "value": {
+                    "source": "iVBORw0KGgoAAAANSUhEUgAAADgAAAAgCAAAAABiaOQ0AAACAklEQVR42qXVTW8cRRDG8V+/zM6yu6yjKIqIAaEAdi5JhBBJ+OyckVAkuAAKHEA2thJBXsEOsb0z081hB38AT1361PWvqucpVXjS20YVRRVZMCgYZFVnJjuTNBgUQZ8RzfTONJJBUJXxe1ZESRTM9QZVh0aIrhg5BFWvyqoNgiyrY7FFEFFVRREkQZ1CLMGpnyV3x662MYy5z5H0qopGRUW5OrFG73xrbl8QNAZn8qUo/Tj+qoiiIqNwdWKu1h6YaTSSXvbUgft2bLzwWOeRDyVR9dIbezBlqqm45msJUZW89oN/3LfxtyM3/eFHN2RzJx5b+kgrTtKxF7WG0RvV7w58olU1btmVJa3owpFD98xEZQqx7xC80wqy3zQ+FXVa0cpTJ/Zx4S9Lu4JW0YkTnFNUAfzrmWN3PFfVcQOP/Wlu5dQrexZ449o0HWu99OHGE8ee6Z3JHlgJvrT2q88deO7EW0c2HlpqJhBJ45YvfeGehe/s+MzCqdbCddGOfXuCb6x9bKYaJu1jEiWDmdsYnLvhA4Pvdb5y6KaVtehCsOu2ZJiyjyGMKgZJdu6t69aKhZVDv1jaN0g6rwxmkjiJGH4ql5/D+J7IslZxIY/uDHqd11rvicIUr8YgKIJwSXwf/u9FHk9RMHfLYDxSE4jbbGFMEQVRta1jezU6EUkVRFlR+Q+dS75s6NiwBgAAAABJRU5ErkJggg==",
+                    "kind": "leading",
+                    "budget": 2,
+                    "pale": true
+                  }
+                },
+                "runs": {
+                  "summary": "Force at least two occupied runs with one conflict allowed",
+                  "description": "Three ink sites in a synthetic two-row image. The two barriers each cost the full height. Seven disclosed sites suffice.",
+                  "value": {
+                    "source": "iVBORw0KGgoAAAANSUhEUgAAAAUAAAACCAAAAAC1AUmBAAAAFElEQVR42mNg+M/wn4HxPwMDAwMAFvsC/7XFneYAAAAASUVORK5CYII=",
+                    "kind": "runs",
+                    "runs": 2
+                  }
+                },
+                "pattern": {
+                  "summary": "Check the location of a separate raised point",
+                  "description": "The same Birr crop. The three digits are an assumption. At one conflict the full fit selects slot zero and the ordered proof uses 200 pixels. At two conflicts the fit remains unique but the ordered proof is insufficient.",
+                  "value": {
+                    "source": "iVBORw0KGgoAAAANSUhEUgAAADgAAAAgCAAAAABiaOQ0AAACAklEQVR42qXVTW8cRRDG8V+/zM6yu6yjKIqIAaEAdi5JhBBJ+OyckVAkuAAKHEA2thJBXsEOsb0z081hB38AT1361PWvqucpVXjS20YVRRVZMCgYZFVnJjuTNBgUQZ8RzfTONJJBUJXxe1ZESRTM9QZVh0aIrhg5BFWvyqoNgiyrY7FFEFFVRREkQZ1CLMGpnyV3x662MYy5z5H0qopGRUW5OrFG73xrbl8QNAZn8qUo/Tj+qoiiIqNwdWKu1h6YaTSSXvbUgft2bLzwWOeRDyVR9dIbezBlqqm45msJUZW89oN/3LfxtyM3/eFHN2RzJx5b+kgrTtKxF7WG0RvV7w58olU1btmVJa3owpFD98xEZQqx7xC80wqy3zQ+FXVa0cpTJ/Zx4S9Lu4JW0YkTnFNUAfzrmWN3PFfVcQOP/Wlu5dQrexZ449o0HWu99OHGE8ee6Z3JHlgJvrT2q88deO7EW0c2HlpqJhBJ45YvfeGehe/s+MzCqdbCddGOfXuCb6x9bKYaJu1jEiWDmdsYnLvhA4Pvdb5y6KaVtehCsOu2ZJiyjyGMKgZJdu6t69aKhZVDv1jaN0g6rwxmkjiJGH4ql5/D+J7IslZxIY/uDHqd11rvicIUr8YgKIJwSXwf/u9FHk9RMHfLYDxSE4jbbGFMEQVRta1jezU6EUkVRFlR+Q+dS75s6NiwBgAAAABJRU5ErkJggg==",
+                    "kind": "pattern",
+                    "digits": 3,
+                    "style": "raised",
+                    "budget": 1,
+                    "pale": true
+                  }
+                },
+                "ownership": {
+                  "summary": "Withhold a position when edge ink may belong elsewhere",
+                  "description": "A synthetic leading spot touches the left border beside two tall strokes. Assigning every suspect site away makes an unmarked placement possible. The response abstains.",
+                  "value": {
+                    "source": "iVBORw0KGgoAAAANSUhEUgAAABAAAAAMCAAAAABOjGJdAAAAJklEQVR42mP8z4AKGBkY/sMpRgaG/0xoChgwBFj+E1JBEwFGdGsBfrkGFJCAVJ8AAAAASUVORK5CYII=",
+                    "kind": "ownership",
+                    "digits": 2,
+                    "style": "raised",
+                    "rim": 1
+                  }
+                }
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "Source-bound evidence. Inspect status and reason before using a result. A geometric conclusion cannot identify the printed digits.",
+            "content": {"application/json": {"schema": {"$ref": "./evidence.schema.json"}}}
+          },
+          "400": {
+            "description": "Malformed JSON, invalid base64 or a rejected source, box or inspection option.",
+            "content": {"application/json": {"schema": {"$ref": "#/components/schemas/Error"}}}
+          },
+          "403": {"$ref": "#/components/responses/Forbidden"},
+          "404": {"$ref": "#/components/responses/UnknownRoute"},
+          "413": {
+            "description": "Content-Length is missing, nonpositive or above 48 MiB.",
+            "content": {"application/json": {"schema": {"$ref": "#/components/schemas/Error"}}}
+          },
+          "415": {
+            "description": "Expected application/json.",
+            "content": {"application/json": {"schema": {"$ref": "#/components/schemas/Error"}}}
+          },
+          "422": {
+            "description": "Another failure occurred while reading or processing the document.",
+            "content": {"application/json": {"schema": {"$ref": "#/components/schemas/Error"}}}
+          }
+        }
+      }
+    },
     "/api/script": {
       "post": {
         "operationId": "inspectScript",

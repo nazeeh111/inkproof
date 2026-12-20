@@ -161,7 +161,7 @@ function openPair({dialog,icon,download,tryField,esc}) {
         <p>${forced?'No minimum is shown at this setting.':'The closest rival needs '+distance+' conflicts. There is no exclusion at this allowance.'}</p>`;
       $('twExplanation').innerHTML=`<p>${isRival?
           'Red shows paid changes. Faint pixels may also change for free. The rival need only reach the required rows.':
-          'The first digit would need ink in rows '+body[0]+'–'+(body[1]-1)+'. Removing the short stroke or reaching all rows would cost at least '+distance+' conflicts.'}</p>
+          'The first digit would need ink in rows '+body[0]+'–'+(body[1]-1)+'. The blue samples force ink. White rows limit its height, and white columns separate it from any later strokes.'}</p>
           <p class="mono">Ink ≤ ${levels[0]} · Paper ≥ ${levels[1]}</p>`;
       $('twExport').disabled=!proof.receipt;
       $('twExport').onclick=async()=>{

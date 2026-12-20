@@ -1,0 +1,17 @@
+{
+  "allocation": {
+    "new": 0,
+    "seen": 600
+  },
+  "dispositions": {
+    "earlier_draw": 600,
+    "earlier_intersection": 321,
+    "not_drawn": 1673,
+    "sample": 600,
+    "scan_unavailable": 3360
+  },
+  "population": {
+    "new": 0,
+    "seen": 2273
+  }
+}

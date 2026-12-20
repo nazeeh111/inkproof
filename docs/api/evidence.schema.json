@@ -1,0 +1,465 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://nazeeh111.github.io/inkproof/api/evidence.schema.json",
+  "title": "Source-bound geometric evidence",
+  "description": "A complete inspect_evidence result. Check the budget, source hashes, coordinates and mathematical witnesses separately. An abstention may still include a counterexample.",
+  "type": "object",
+  "required": ["schema", "kind", "origin", "status", "budget", "evidence"],
+  "properties": {
+    "schema": {"const": "inkproof.evidence/1"},
+    "kind": {"enum": ["leading", "runs", "pattern", "ownership"]},
+    "status": {"enum": ["forced", "unique", "abstain"]},
+    "budget": {"$ref": "#/$defs/count"},
+    "origin": {
+      "type": "object",
+      "required": ["page", "dpi", "box", "file_sha256", "page_sha256", "crop_sha256"],
+      "properties": {
+        "page": {"$ref": "types.schema.json#/$defs/positive"},
+        "dpi": {"$ref": "types.schema.json#/$defs/dpi"},
+        "box": {"$ref": "types.schema.json#/$defs/box"},
+        "file_sha256": {"$ref": "types.schema.json#/$defs/sha256"},
+        "page_sha256": {"$ref": "types.schema.json#/$defs/sha256"},
+        "crop_sha256": {"$ref": "types.schema.json#/$defs/sha256"}
+      },
+      "additionalProperties": false
+    }
+  },
+  "oneOf": [
+    {
+      "required": ["reason"],
+      "properties": {
+        "reason": {"const": "low_contrast"},
+        "status": {"const": "abstain"},
+        "evidence": {"type": "null"}
+      }
+    },
+    {
+      "required": ["reason"],
+      "properties": {
+        "kind": {"const": "leading"},
+        "reason": {"const": "short"},
+        "status": {"const": "abstain"},
+        "evidence": {"type": "null"}
+      }
+    },
+    {
+      "$ref": "#/$defs/proofStatus",
+      "properties": {"kind": {"const": "leading"}, "evidence": {"$ref": "#/$defs/leading"}}
+    },
+    {
+      "$ref": "#/$defs/proofStatus",
+      "properties": {"kind": {"const": "runs"}, "evidence": {"$ref": "#/$defs/runs"}}
+    },
+    {
+      "required": ["fit"],
+      "properties": {"kind": {"const": "pattern"}, "fit": {"$ref": "#/$defs/fit"}},
+      "oneOf": [
+        {
+          "required": ["reason"],
+          "properties": {
+            "status": {"const": "abstain"},
+            "reason": {"enum": ["short", "outside_model", "ambiguous", "no_mark"]},
+            "evidence": {"type": "null"}
+          },
+          "oneOf": [
+            {"properties": {"reason": {"const": "short"}, "fit": {"properties": {"reason": {"const": "short"}}}}},
+            {"properties": {"reason": {"const": "outside_model"}, "fit": {"properties": {"reason": {"const": "outside_model"}}}}},
+            {"properties": {"reason": {"const": "ambiguous"}, "fit": {"properties": {"reason": {"const": "ambiguous"}}}}},
+            {"properties": {"reason": {"const": "no_mark"}, "fit": {"properties": {"position": {"const": -1}}}}}
+          ]
+        },
+        {
+          "$ref": "#/$defs/proofStatus",
+          "properties": {
+            "fit": {"properties": {"position": {"$ref": "#/$defs/mark"}}},
+            "evidence": {"$ref": "#/$defs/pattern"}
+          }
+        }
+      ]
+    },
+    {
+      "properties": {
+        "kind": {"const": "ownership"},
+        "evidence": {"$ref": "#/$defs/ownership"}
+      },
+      "if": {"properties": {"status": {"const": "unique"}}},
+      "then": {"properties": {"evidence": {"properties": {"status": {"const": "unique"}}}}},
+      "else": {
+        "required": ["reason"],
+        "properties": {"status": {"const": "abstain"}},
+        "oneOf": [
+          {"properties": {"reason": {"const": "height"}, "evidence": {"properties": {"reason": {"const": "height"}}}}},
+          {"properties": {"reason": {"const": "original_outside"}, "evidence": {"properties": {"reason": {"const": "original_outside"}}}}},
+          {"properties": {"reason": {"const": "ambiguous"}, "evidence": {"properties": {"reason": {"const": "ambiguous"}}}}},
+          {"properties": {"reason": {"const": "depends_on_ownership"}, "evidence": {"properties": {"reason": {"const": "depends_on_ownership"}}}}},
+          {"properties": {"reason": {"const": "removal_outside"}, "evidence": {"properties": {"reason": {"const": "removal_outside"}}}}}
+        ]
+      }
+    }
+  ],
+  "unevaluatedProperties": false,
+  "$defs": {
+    "proofStatus": {
+      "oneOf": [
+        {
+          "properties": {
+            "status": {"const": "forced"},
+            "evidence": {"properties": {"status": {"const": "forced"}}}
+          }
+        },
+        {
+          "required": ["reason"],
+          "properties": {
+            "status": {"const": "abstain"},
+            "reason": {"const": "insufficient"},
+            "evidence": {"properties": {"status": {"const": "insufficient"}}}
+          }
+        }
+      ]
+    },
+    "count": {"$ref": "positions.schema.json#/$defs/count"},
+    "positive": {"type": "integer", "minimum": 1, "maximum": 32768},
+    "slot": {"$ref": "positions.schema.json#/$defs/slot"},
+    "mark": {"$ref": "#/$defs/slot", "minimum": 0},
+    "x": {"type": "integer", "minimum": 0, "maximum": 511},
+    "y": {"type": "integer", "minimum": 0, "maximum": 159},
+    "site": {
+      "type": "array", "minItems": 2, "maxItems": 2,
+      "prefixItems": [{"$ref": "#/$defs/x"}, {"$ref": "#/$defs/y"}]
+    },
+    "sample": {
+      "description": "[x, y, grayscale byte] in crop coordinates.",
+      "type": "array", "minItems": 3, "maxItems": 3,
+      "prefixItems": [{"$ref": "#/$defs/x"}, {"$ref": "#/$defs/y"}, {"$ref": "types.schema.json#/$defs/byte"}]
+    },
+    "span": {
+      "description": "A half-open column interval in crop coordinates.",
+      "type": "array", "minItems": 2, "maxItems": 2, "uniqueItems": true,
+      "prefixItems": [{"$ref": "#/$defs/x"}, {"type": "integer", "minimum": 1, "maximum": 512}]
+    },
+    "common": {
+      "type": "object",
+      "required": ["schema", "status", "size", "levels", "budget", "sha256"],
+      "properties": {
+        "size": {"$ref": "positions.schema.json#/properties/size"},
+        "levels": {"$ref": "positions-request.schema.json#/$defs/band"},
+        "budget": {"$ref": "#/$defs/count"},
+        "sha256": {"$ref": "types.schema.json#/$defs/sha256"}
+      }
+    },
+    "placement": {
+      "$ref": "#/$defs/common",
+      "required": ["digits", "style", "reason", "position"],
+      "properties": {
+        "digits": {"$ref": "positions.schema.json#/properties/digits"},
+        "style": {"$ref": "positions.schema.json#/properties/style"}
+      }
+    },
+    "leading": {
+      "$ref": "#/$defs/common",
+      "required": ["body", "interval", "distance", "edits"],
+      "properties": {
+        "schema": {"const": "inkproof.leading/1"},
+        "body": {"$ref": "positions.schema.json#/$defs/rows", "uniqueItems": true},
+        "interval": {"anyOf": [{"$ref": "#/$defs/span"}, {"type": "null"}]},
+        "distance": {"$ref": "#/$defs/count"},
+        "edits": {
+          "description": "Paid changes [x, y, ink bit] for one closest rival.",
+          "type": "array", "maxItems": 32768,
+          "items": {
+            "type": "array", "minItems": 3, "maxItems": 3,
+            "prefixItems": [{"$ref": "#/$defs/x"}, {"$ref": "#/$defs/y"}, {"enum": [0, 1]}]
+          }
+        }
+      },
+      "oneOf": [
+        {"properties": {"status": {"const": "insufficient"}}},
+        {
+          "required": ["observations", "lower_bound", "minimum_proved", "samples"],
+          "properties": {
+            "status": {"const": "forced"},
+            "distance": {"minimum": 1},
+            "edits": {"minItems": 1},
+            "observations": {"$ref": "#/$defs/positive"},
+            "lower_bound": {"$ref": "#/$defs/positive"},
+            "minimum_proved": {"type": "boolean"},
+            "samples": {"type": "array", "minItems": 1, "maxItems": 32768, "items": {"$ref": "#/$defs/sample"}}
+          }
+        }
+      ],
+      "unevaluatedProperties": false
+    },
+    "occupancy": {
+      "type": "object",
+      "required": ["spans", "distance"],
+      "properties": {
+        "spans": {"type": "array", "maxItems": 256, "items": {"$ref": "#/$defs/span"}},
+        "distance": {"$ref": "#/$defs/count"}
+      },
+      "additionalProperties": false
+    },
+    "runs": {
+      "$ref": "#/$defs/common",
+      "required": ["runs", "source", "observations", "capacity", "ink_count", "paper_count"],
+      "properties": {
+        "schema": {"const": "inkproof.runs/1"},
+        "runs": {"$ref": "#/$defs/positive"},
+        "source": {"$ref": "positions.schema.json#/properties/source"}
+      },
+      "oneOf": [
+        {
+          "required": ["counterexample"],
+          "properties": {
+            "status": {"const": "insufficient"},
+            "observations": {"type": "null"},
+            "capacity": {"type": "null"},
+            "ink_count": {"type": "null"},
+            "paper_count": {"type": "null"},
+            "counterexample": {"$ref": "#/$defs/occupancy"}
+          }
+        },
+        {
+          "required": ["ink", "barriers"],
+          "properties": {
+            "status": {"const": "forced"},
+            "runs": {"maximum": 256},
+            "observations": {"$ref": "#/$defs/positive"},
+            "capacity": {"$ref": "#/$defs/positive"},
+            "ink_count": {"$ref": "#/$defs/positive"},
+            "paper_count": {"$ref": "#/$defs/count", "maximum": 512},
+            "ink": {"type": "array", "minItems": 1, "maxItems": 32768, "items": {"$ref": "#/$defs/site"}},
+            "barriers": {"type": "array", "maxItems": 512, "uniqueItems": true, "items": {"$ref": "#/$defs/x"}}
+          },
+          "if": {"properties": {"runs": {"const": 1}}},
+          "then": {"properties": {"paper_count": {"const": 0}, "barriers": {"maxItems": 0}}},
+          "else": {
+            "required": ["lower_bound"],
+            "properties": {
+              "lower_bound": {"$ref": "#/$defs/occupancy"},
+              "paper_count": {"minimum": 1},
+              "barriers": {"minItems": 1}
+            }
+          }
+        }
+      ],
+      "unevaluatedProperties": false
+    },
+    "pattern": {
+      "$ref": "#/$defs/common",
+      "required": ["digits", "slot", "zone", "pattern", "observations"],
+      "properties": {
+        "schema": {"const": "inkproof.disclosure/1"},
+        "digits": {"$ref": "positions.schema.json#/properties/digits"},
+        "slot": {"$ref": "#/$defs/mark"},
+        "zone": {"$ref": "positions.schema.json#/$defs/rows", "uniqueItems": true},
+        "pattern": {
+          "description": "A needs any ink, T needs ink outside the point zone, P needs a complete paper column.",
+          "type": "string", "pattern": "^(TP)*AP(TP)*A$", "maxLength": 41
+        }
+      },
+      "oneOf": [
+        {"properties": {"status": {"const": "insufficient"}, "observations": {"type": "null"}}},
+        {
+          "required": ["ink", "paper"],
+          "properties": {
+            "status": {"const": "forced"},
+            "observations": {"$ref": "#/$defs/positive"},
+            "ink": {"type": "array", "minItems": 2, "maxItems": 32768, "items": {"$ref": "#/$defs/sample"}},
+            "paper": {
+              "description": "Pairs of a column index and all grayscale bytes in that column, top to bottom.",
+              "type": "array", "minItems": 1, "maxItems": 512,
+              "items": {
+                "type": "array", "minItems": 2, "maxItems": 2,
+                "prefixItems": [
+                  {"$ref": "#/$defs/x"},
+                  {"type": "array", "minItems": 1, "maxItems": 160, "items": {"$ref": "types.schema.json#/$defs/byte"}}
+                ]
+              }
+            }
+          }
+        }
+      ],
+      "unevaluatedProperties": false
+    },
+    "trial": {
+      "type": "object",
+      "required": ["position", "distance", "spans"],
+      "properties": {
+        "position": {"$ref": "#/$defs/slot"},
+        "distance": {"type": ["integer", "null"], "minimum": 0, "maximum": 32768},
+        "spans": {"type": "array", "maxItems": 21, "items": {"$ref": "#/$defs/span"}}
+      },
+      "if": {"properties": {"distance": {"type": "null"}}},
+      "then": {"properties": {"spans": {"maxItems": 0}}},
+      "else": {"properties": {"spans": {"minItems": 1}}}
+    },
+    "trials": {
+      "$ref": "positions.schema.json#/properties/trials",
+      "minItems": 2,
+      "allOf": [{"items": {"$ref": "#/$defs/trial", "unevaluatedProperties": false}}]
+    },
+    "compatible": {"$ref": "positions.schema.json#/properties/compatible"},
+    "single": {"minItems": 1, "maxItems": 1},
+    "fit": {
+      "description": "The full-crop fit preceding ordered disclosure, without the source or packed masks.",
+      "$ref": "#/$defs/placement",
+      "required": ["compatible", "trials"],
+      "properties": {
+        "schema": {"const": "inkproof.positions/1"},
+        "compatible": {"$ref": "#/$defs/compatible"}
+      },
+      "if": {"properties": {"reason": {"const": "short"}}},
+      "then": {
+        "properties": {
+          "reason": {"const": "short"},
+          "status": {"const": "abstain"},
+          "position": {"type": "null"},
+          "trials": {"const": []},
+          "compatible": {"const": []}
+        }
+      },
+      "else": {
+        "required": ["zones", "uncertain"],
+        "properties": {
+          "trials": {"$ref": "#/$defs/trials"},
+          "zones": {"$ref": "positions.schema.json#/$defs/zones"},
+          "uncertain": {"$ref": "#/$defs/count"}
+        },
+        "oneOf": [
+          {
+            "properties": {
+              "status": {"const": "unique"},
+              "position": {"$ref": "#/$defs/slot"},
+              "reason": {"const": "only_compatible_position"},
+              "compatible": {"$ref": "#/$defs/single"}
+            }
+          },
+          {
+            "properties": {"status": {"const": "abstain"}, "position": {"type": "null"}},
+            "oneOf": [
+              {"properties": {"reason": {"const": "outside_model"}, "compatible": {"const": []}}},
+              {"properties": {"reason": {"const": "ambiguous"}, "compatible": {"minItems": 2}}}
+            ]
+          }
+        ]
+      },
+      "unevaluatedProperties": false
+    },
+    "endpoint": {
+      "type": "object",
+      "required": ["compatible", "trials"],
+      "properties": {
+        "compatible": {"$ref": "#/$defs/compatible"},
+        "trials": {"$ref": "#/$defs/trials"}
+      },
+      "additionalProperties": false
+    },
+    "envelope": {
+      "type": "object",
+      "required": ["compatible", "trials"],
+      "properties": {
+        "compatible": {"$ref": "#/$defs/compatible"},
+        "trials": {
+          "$ref": "positions.schema.json#/properties/trials",
+          "minItems": 2,
+          "allOf": [
+            {
+              "items": {
+                "$ref": "#/$defs/trial",
+                "if": {"properties": {"distance": {"type": "integer"}}},
+                "then": {
+                  "required": ["released"],
+                  "properties": {
+                    "released": {
+                      "description": "Certain dark sites attributed elsewhere by one attaining layout.",
+                      "type": "array", "maxItems": 32768, "items": {"$ref": "#/$defs/site"}
+                    }
+                  }
+                },
+                "unevaluatedProperties": false
+              }
+            }
+          ]
+        }
+      },
+      "additionalProperties": false
+    },
+    "oneFit": {"properties": {"compatible": {"$ref": "#/$defs/single"}}},
+    "manyFits": {"properties": {"compatible": {"minItems": 2}}},
+    "noFit": {"properties": {"compatible": {"const": []}}},
+    "ownership": {
+      "$ref": "#/$defs/placement",
+      "required": ["rim"],
+      "properties": {
+        "schema": {"const": "inkproof.ownership-envelope/1"},
+        "rim": {"type": "integer", "minimum": 0, "maximum": 512}
+      },
+      "if": {"properties": {"reason": {"const": "height"}}},
+      "then": {
+        "properties": {"reason": {"const": "height"}, "status": {"const": "abstain"}, "position": {"type": "null"}}
+      },
+      "else": {
+        "required": ["zones", "affected_ink", "affected_possible", "full", "envelope", "removed", "first"],
+        "properties": {
+          "zones": {"$ref": "positions.schema.json#/$defs/zones"},
+          "affected_ink": {"$ref": "#/$defs/count"},
+          "affected_possible": {"$ref": "#/$defs/count"},
+          "full": {"$ref": "#/$defs/endpoint"},
+          "envelope": {"$ref": "#/$defs/envelope"},
+          "removed": {"$ref": "#/$defs/endpoint"},
+          "first": {
+            "type": "object",
+            "required": ["full", "envelope", "removed"],
+            "properties": {
+              "full": {"$ref": "#/$defs/count"},
+              "envelope": {"$ref": "#/$defs/count"},
+              "removed": {"$ref": "#/$defs/count"}
+            },
+            "additionalProperties": false
+          }
+        },
+        "oneOf": [
+          {
+            "properties": {
+              "status": {"const": "unique"},
+              "reason": {"const": "same_position_whenever_feasible"},
+              "position": {"$ref": "#/$defs/slot"},
+              "full": {"$ref": "#/$defs/oneFit"},
+              "envelope": {"$ref": "#/$defs/oneFit"},
+              "removed": {"$ref": "#/$defs/oneFit"}
+            }
+          },
+          {
+            "properties": {"status": {"const": "abstain"}, "position": {"type": "null"}},
+            "oneOf": [
+              {"properties": {"reason": {"const": "original_outside"}, "full": {"$ref": "#/$defs/noFit"}}},
+              {
+                "properties": {
+                  "reason": {"const": "ambiguous"},
+                  "full": {"$ref": "#/$defs/manyFits"},
+                  "envelope": {"$ref": "#/$defs/manyFits"}
+                }
+              },
+              {
+                "properties": {
+                  "reason": {"const": "depends_on_ownership"},
+                  "full": {"$ref": "#/$defs/oneFit"},
+                  "envelope": {"$ref": "#/$defs/manyFits"}
+                }
+              },
+              {
+                "properties": {
+                  "reason": {"const": "removal_outside"},
+                  "full": {"$ref": "#/$defs/oneFit"},
+                  "envelope": {"$ref": "#/$defs/oneFit"},
+                  "removed": {"$ref": "#/$defs/noFit"}
+                }
+              }
+            ]
+          }
+        ]
+      },
+      "unevaluatedProperties": false
+    }
+  }
+}

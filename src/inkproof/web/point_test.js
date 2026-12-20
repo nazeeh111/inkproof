@@ -81,6 +81,24 @@ async function makePointTest({focused, getPage, dialog, download, icon, back}) {
           <input type="range" min="0" max="16" step="1" value="2" id="ptBudget" aria-label="Allowed pixel conflicts">
         </label>
       </div>
+      <details id="ptAudit" hidden>
+        <summary>Challenge the crop <span id="ptSummary"></span></summary>
+        <div class="ptExtra">
+          <section>
+            <h3>Could the border belong elsewhere?</h3>
+            <div class="ptViewport"><canvas id="ptOwner" aria-label="Source with edge-connected ink in red"></canvas></div>
+            <p id="ptOwnerNote"></p>
+            <p>Red marks possible ink linked to the outermost pixels. Test all ways to assign that ink to this field or to a neighbor. The table above uses the full crop.</p>
+          </section>
+          <section>
+            <h3>Can the field begin with a full digit?</h3>
+            <div class="ptViewport"><canvas id="ptStart" aria-label="First-stroke evidence"></canvas></div>
+            <p id="ptStartNote"></p>
+            <p id="ptStartKey"></p>
+            <button class="outline" id="ptStartExport">Export first-stroke evidence</button>
+          </section>
+        </div>
+      </details>
       <div id="ptFoot">
         <p id="ptNote"></p>
         <details><summary>How to interpret this test</summary>
@@ -102,6 +120,16 @@ async function makePointTest({focused, getPage, dialog, download, icon, back}) {
   const fields=['ptDigits','ptStyle','ptTone','ptMethod','ptBudget'];
   const options=$('ptCase');
   const cases=PointExamples.map(d=>({...d,gray:Uint8Array.from(atob(d.gray),c=>c.charCodeAt(0))}));
+  for(const item of TwinCases){
+    const id=item.letter;
+    const title=id==='rule'?'A line beside 750,7':'The 487 test · '+id;
+    const {source_sha256,page_sha256,box}=item.origin;
+    cases.push({key:'pair-'+id,title,credit:item.credit,style:item.style,labels:item.digits,
+      gray:Uint8Array.from(atob(item.gray),c=>c.charCodeAt(0)),box,tone:'auto',budget:2,
+      origin:{file_sha256:source_sha256,page_sha256,box,page:1,dpi:180},
+      note:id==='rule'?'The printed field reads 750,7. Open Challenge the crop to see why the apparent fit is unsafe.':
+        'Change the assumed style or the allowed conflicts to test the reading. The 487 challenge asks a separate question about the first stroke.'});
+  }
   const option=(id,title)=>options.add(new Option(title,id));
   if(positioned)option('selected','Selected field');
   for(const rec of cases)option(rec.key,rec.title);
@@ -200,6 +228,54 @@ async function makePointTest({focused, getPage, dialog, download, icon, back}) {
     $('ptSave').disabled=!result.levels;
     draw();
   }
+  function challengeEdges(){
+    const details=$('ptAudit');
+    details.hidden=true;
+    $('ptStartExport').onclick=null;
+    if(!result?.zones||result.schema!=='inkproof.positions/1')return;
+    const {flexible,removed,mask,affected,position}=PositionEngine.ownership(result);
+    const start=FirstStroke.compute(input.gray,width,height,result.budget,result.levels,result.zones.body);
+    const caution=result.status==='unique'&&position===null;
+    details.hidden=false;
+    details.classList.toggle('ptCaution',caution);
+    $('ptSummary').textContent=caution?'Placement depends on edge ink':
+      position!==null?'Same placement whenever a fit exists':'Border and first-stroke tests';
+    if(caution){
+      $('ptStatus').querySelector('h3').textContent='Check the border';
+      $('ptStatus').querySelector('p').textContent='The full crop favors '+literal(result.position)+
+        ', but letting edge ink belong elsewhere loses the unique fit. Abstain and inspect the boundary.';
+    }
+    colorImage($('ptOwner'),width,height,i=>{
+      const v=input.gray[i];
+      return mask[i]?[233,Math.min(228,Math.round(45+.75*v)),Math.min(232,Math.round(55+.74*v))]:v;
+    });
+    const readings=ids=>ids.length?ids.map(literal).join(' · '):'none';
+    $('ptOwnerNote').textContent=affected+' certain ink pixels at risk. Possible readings across assignments include '+
+       readings(flexible.compatible)+'. After releasing all edge ink, the fits are '+readings(removed.compatible)+'.';
+    if(!start)return;
+    const keep=new Set((start.optimal?.samples||[]).map(([x,y])=>x+y*width));
+    const changes=new Set(start.edits.map(([x,y])=>x+y*width));
+    colorImage($('ptStart'),width,height,i=>{
+      const v=input.gray[i];
+      if(start.optimal){
+        if(keep.has(i))return v<=result.levels[0]?[15,65,142]:[255,255,251];
+        return ((i%width+Math.floor(i/width))%2)?[170,181,195]:[179,190,203];
+      }
+      return changes.has(i)?[216,46,53]:start.mask[i]?[27,31,37]:[248,248,248];
+    });
+    const count=start.distance;
+    $('ptStartNote').textContent=(start.forced?'A blank or full-height start is excluded. ':'A blank or full-height start can fit. ')+
+      'The closest rival needs '+count+' conflict'+(count===1?'':'s')+'. '+(start.optimal?keep.size+' of '+(width*height)+' pixels suffice.':'');
+    $('ptStartKey').textContent=(start.optimal?'Blue is ink, white is paper and gray stays hidden. ':'Red shows changes in one rival. Faint pixels may change for free. ')+
+      'A short stroke can be a broken digit, stain or fragment.';
+    $('ptStartExport').hidden=!start.receipt;
+    $('ptStartExport').onclick=async()=>{
+      try{
+        const r=await start.export();
+        if(r&&root.isConnected)download(JSON.stringify(r,null,2),'application/json','inkproof-first-run.json');
+      }catch(e){error('Could not export the first-run test. '+e.message);}
+    };
+  }
   function measure(){
     if(!input)return;
     const budget=Number($('ptBudget').value),digits=Number($('ptDigits').value);
@@ -217,7 +293,9 @@ async function makePointTest({focused, getPage, dialog, download, icon, back}) {
         picked=ranked[0]?.position??null;
       }
       update();
+      challengeEdges();
     }catch(e){
+      $('ptAudit').hidden=true;
       result=null;picked=null;error(e.message);
       $('ptRows').replaceChildren();$('ptSave').disabled=true;
       $('ptStatus').textContent='Cannot run this comparison. Try a smaller crop or independent thresholds.';

@@ -18,3 +18,4 @@ docs/birr.html -diff linguist-generated=true
 *.gray binary
 benchmarks/gazette/** -text
 benchmarks/gazette/pilot/*.xml -diff
+benchmarks/gazette-confirm/** -text

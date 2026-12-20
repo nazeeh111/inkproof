@@ -1,0 +1,10 @@
+{
+  "custody/CATALOG.sha256": "d43a1d25acfd5d5e459e9eb1f764a6c1aea915cb4110f3054445a15fafaf73ff",
+  "methods/screen.py": "aea1b57c4d270d7d88de8985658f2f00ea645bcd269e061e039a452bdd879927",
+  "methods/selection.py": "a4c80fc48e7063a66150438a0897c564932b4145d39c3a464d1814e2fda937e6",
+  "source_audit/cells.jsonl": "2609bb84b287416e5675f2bf2b95f7dd68f2ac2e5d5443bd0b4be745c8e9531f",
+  "source_audit/draw.jsonl": "d906430f93ef1e6f9f45ee9d9010b7f54e392c74238a5d9321c6624c5985f2ec",
+  "source_audit/images.jsonl": "21c7cdd786a89d0a03ddd9cfc05dd3900ba6abd4e784a37d29f3bb6ad11955d2",
+  "source_audit/pixels.jsonl": "13ecc1042c4926408b270b4c96a88358decf8daf685c98740c9f706616cecd77",
+  "source_audit/scans.jsonl": "152c33a9dde347505d8f4d450e11633b2ea8f024cbb89db5b7647c4bd3d9847b"
+}
