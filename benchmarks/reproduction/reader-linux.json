@@ -1,0 +1,60 @@
+{
+  "cpu": 15.684232398,
+  "elapsed": 15.704342027999985,
+  "load_seconds": 0.08218337700000689,
+  "platform": [
+    "Linux",
+    "x86_64"
+  ],
+  "settings": {
+    "decoder": "float64 log CTC, integer recheck for close scores, all frames, blank 0, ASCII digits, zero or one internal mark, strict argmax, entropy in nats",
+    "execution": "CPU, one thread, batch 1",
+    "greedy": "all classes, merge repeats then remove blanks, 5-decimal scores",
+    "marks": ",.\u00b7",
+    "model": "PP-OCRv6_rec_small.onnx",
+    "model_sha256": "6f327246b50388f3c176ae304bd95767ea6dc0c9ae92153ef8cbe210b3c14884",
+    "numpy": "2.5.5",
+    "opencv": "5.1.0",
+    "pillow": "13.0.0",
+    "preprocess": "RGB on white, BGR linear resize to 48 high, float32 [-1,1], zero pad right to at least 320 wide",
+    "providers": [
+      "CPUExecutionProvider"
+    ],
+    "python": "3.12.16",
+    "version": "PP-OCRv6 small (RapidAI v3.10.0), ONNX Runtime 1.32.0"
+  },
+  "studies": {
+    "disjoint": {
+      "changed_greedy": [
+        "8a2d95948503faf7901f0e937a48ccd8"
+      ],
+      "changed_log_zero": 0,
+      "changed_winner": [],
+      "count": 600,
+      "fresh_sha256": "b6987fbb5c960c791d2984779e3bf90e6a3830ad1c57982848574a01e4fdd4bc",
+      "greedy_examples": [
+        [
+          "8a2d95948503faf7901f0e937a48ccd8",
+          "1.7",
+          "1.8"
+        ]
+      ],
+      "max_log_mass_delta": 4.874403792403278,
+      "max_top_delta": 0.05225364709656022,
+      "original_sha256": "8ffc042f4161e32a60f9ef18fee9afa85f312e50347eb747130fcb117a285392",
+      "sdk_withheld": []
+    },
+    "first": {
+      "changed_greedy": [],
+      "changed_log_zero": 0,
+      "changed_winner": [],
+      "count": 504,
+      "fresh_sha256": "5698a4eacc4a227bbcacc1b127a198f50193cbaa799e584c4da565fe66ef3b58",
+      "greedy_examples": [],
+      "max_log_mass_delta": 1.5057734541095211,
+      "max_top_delta": 0.0055761847230186845,
+      "original_sha256": "d722fb9651b154410103ecabdc1a89d3b18c1f7f2b6105ae9905a166398c2f51",
+      "sdk_withheld": []
+    }
+  }
+}

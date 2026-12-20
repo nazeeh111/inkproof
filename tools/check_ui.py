@@ -128,6 +128,50 @@ def exercise(browser, url, directory, screenshots=None):
     expect(el("twMain")).to_contain_text("Which 487")
     click("closeModal")
 
+    # Keep the narrow center fixed. Recompute and export the solver output
+    # using each active source rectangle, never the recorded OCR string.
+    from inkproof.inspection import inspect_point
+
+    page.goto(url + "#aperture")
+    expect(el("ptContextTitle")).to_have_text("Original crop · PP-OCRv6 reads 7,1 · 0.99231")
+    expect(el("ptContextNote")).not_to_contain_text("7,18")
+    record_view("aperture-original")
+    case = "f069ac074d9b533d7b520eaa1b251640.png"
+    original = json.loads(download("ptSave").read_bytes())
+    original_crop = ROOT / "benchmarks/gazette-confirm/blind/images" / case
+    assert original["origin"]["box"] == [2620, 5388, 2746, 5443]
+    assert (
+        original["sha256"] == inspect_point(original_crop, [0, 0, 126, 55], 3, budget=2)["sha256"]
+    )
+    initial_width = el("ptSource").get_attribute("width")
+    click("ptWiden")
+    expect(el("ptWiden")).to_have_attribute("aria-pressed", "true")
+    expect(el("ptContextTitle")).to_contain_text("7,18 · 0.99566")
+    expect(el("ptContextNote")).to_contain_text("Original 7,1")
+    assert el("ptSource").get_attribute("width") == initial_width == "180"
+    record_view("aperture-revealed")
+    expanded = json.loads(download("ptSave").read_bytes())
+    assert expanded["origin"] == {**original["origin"], "box": [2593, 5388, 2773, 5443]}
+    expanded_crop = ROOT / "benchmarks/results/attribution/context/images" / case
+    match = inspect_point(expanded_crop, [0, 0, 180, 55], 3, budget=2)
+    assert expanded == {**match, "origin": expanded["origin"]}
+    click("ptWiden")
+    assert json.loads(download("ptSave").read_bytes()) == original
+    click("ptNext")
+    expect(el("ptContextTitle")).to_contain_text("745,1 · 0.95875")
+    click("ptWiden")
+    expect(el("ptContextTitle")).to_contain_text("7451 · 0.99984")
+    expect(el("ptContextNote")).to_contain_text("Reference 745,1")
+    page.set_viewport_size({"width": 360, "height": 780})
+    assert el("modal").evaluate("d=>d.scrollWidth<=d.clientWidth+1")
+    click("ptNext")
+    expect(el("ptContextTitle")).to_contain_text("4,2 · 0.90531")
+    click("ptWiden")
+    expect(el("ptContextTitle")).to_contain_text("4,28 · 0.98648")
+    expect(el("ptError")).to_be_empty()
+    click("closeModal")
+    page.set_viewport_size({"width": 1440, "height": 930})
+
     page.goto(url + "#challenge")
     expect(el("modal")).to_be_visible()
     expect(el("modalContent")).to_contain_text("Apple Vision")
@@ -253,8 +297,6 @@ def exercise(browser, url, directory, screenshots=None):
     el("ptRows").get_by_role("button", name="No point", exact=False).click()
     expect(el("ptDetail")).to_contain_text("Remove 0 · Add 4 · No separate point")
     low = json.loads(download("ptSave").read_bytes())
-    from inkproof.inspection import inspect_point
-
     source = ROOT / "benchmarks/atmosphere/images/ussa-097.png"
     assert low == inspect_point(source, [741, 448, 849, 473], 5)
     el("ptBudget").fill("4")
@@ -285,6 +327,12 @@ def exercise(browser, url, directory, screenshots=None):
     el("ptDigits").select_option("5")
     assert json.loads(download("ptSave").read_bytes()) == low
     expect(el("ptError")).to_be_empty()
+    click("ptWiden")
+    assert json.loads(download("ptSave").read_bytes()) == inspect_point(
+        source, [729, 448, 861, 473], 5
+    )
+    click("ptWiden")
+    assert json.loads(download("ptSave").read_bytes()) == low
     click("closeModal")
     assert [r for r in requests if not r.startswith(("blob:", "data:"))] == [preview], requests
     # Check the published historical source, including the masked prediction.

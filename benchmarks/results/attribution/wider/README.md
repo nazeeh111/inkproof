@@ -1,5 +1,7 @@
 # The price of a wider view
 
+[Reveal the clipped edge interactively](https://nazeeh111.github.io/inkproof/#aperture). The third view to inspect is a counterexample. The original crop reads `745,1`. The wider crop loses the comma, and the greedy score rises from .95875 to .99984. Only the displayed pixels enter the geometric test. Recorded OCR scores stay separate.
+
 A model can read the visible pixels correctly and still fail on the full field. On two of the 600 newly drawn positions the external transcription includes a final digit missing from the original aperture. We noticed this after scoring. This is an exploratory diagnostic, separate from the [registered results](../).
 
 For **all 600** positions add `floor(height / 2)` columns to each side, stopping at a source boundary. Change no vertical bounds or center samples. Rerun the same methods with the same digit counts. The extra pixels come from original source JPEGs whose SHA-256 and grayscale digests were verified. The [coordinate ledger](../context/coordinates.jsonl) identifies both the expanded rectangle on the full scan and the original rectangle inside it.

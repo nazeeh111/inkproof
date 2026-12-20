@@ -1,7 +1,7 @@
 'use strict';
 // In-browser inspection uses only the displayed gray samples. A digit count
 // is supplied as a condition. Characters are placeholders for the slot labels.
-async function makePointTest({focused, getPage, dialog, download, icon, back}) {
+async function makePointTest({focused, getPage, dialog, download, icon, back, initial}) {
   const $=id=>document.getElementById(id);
   const plane=(w,h)=>{
     const c=document.createElement('canvas');
@@ -33,6 +33,16 @@ async function makePointTest({focused, getPage, dialog, download, icon, back}) {
     <div id="ptError" role="alert"></div>
     <div id="ptPicker" hidden></div>
     <div id="ptResults">
+      <div id="ptContext" hidden>
+        <div class="ptStory" aria-live="polite">
+          <h3 id="ptContextTitle"></h3>
+          <p id="ptContextNote"></p>
+        </div>
+        <div class="ptActions">
+          <button id="ptWiden" class="dark" aria-pressed="false"></button>
+          <button id="ptNext" class="outline" hidden>Next case ${icon('right',16)}</button>
+        </div>
+      </div>
       <div class="ptGrid">
         <section class="ptVisual">
           <div class="ptLabel"><h3>Source</h3><span id="ptCredit"></span></div>
@@ -130,21 +140,42 @@ async function makePointTest({focused, getPage, dialog, download, icon, back}) {
       note:id==='rule'?'The printed field reads 750,7. Open Challenge the crop to see why the apparent fit is unsafe.':
         'Change the assumed style or the allowed conflicts to test the reading. The 487 challenge asks a separate question about the first stroke.'});
   }
+  // The embedded cases have no PDF text layer or recognition model.
+  // Only the reading for the current aperture is shown. Pixel comparisons
+  // always recompute locally using the controls below.
+  for(const rec of ApertureCases){
+    const {key,origin,count,extended,reads,scan,label}=rec;
+    const x=origin.box[0]-extended[0],w=origin.box[2]-origin.box[0];
+    const sw=extended[2]-extended[0],h=extended[3]-extended[1];
+    const pixels=Uint8Array.from(atob(rec.gray),c=>c.charCodeAt(0));
+    const gray=new Uint8Array(w*h);
+    for(let i=0;i<h;i++)gray.set(pixels.subarray(i*sw+x,i*sw+x+w),i*w);
+    cases.push({key,origin,box:origin.box,gray,style:'baseline',budget:2,
+      count,reads,label,credit:'German Imperial Gazette · '+scan.slice(0,4),
+      title:'Around '+reads[0].text+' · '+scan.slice(0,4),
+      wider:{box:extended,gray:pixels},
+      note:'These are recorded PP-OCRv6 readings. Scores are mean greedy glyph scores, not probabilities of correctness. The visual test assumes the published digit count and does not read the digits. On 600 fields, widening the crop reduced exact readings from 570 to 522.'});
+  }
   const option=(id,title)=>options.add(new Option(title,id));
   if(positioned)option('selected','Selected field');
   for(const rec of cases)option(rec.key,rec.title);
   let input=null, result=null, picked=null,changes=true, local=null,job=0;
-  let width,height;
+  let width,height,original=null,wide=false;
   const error=t=>{$('ptError').textContent=t;};
   const current=()=>result?.trials?.find(row=>row.position===picked);
   function colorImage(canvas,w,h,samples){
-    canvas.width=w;canvas.height=h;
+    // Use the same display scale for both apertures. The gray curtains
+    // sit outside the arrays passed to the solver and receipt generator.
+    const frame=(canvas.id==='ptSource'||canvas.id==='ptFit')&&original?.wider;
+    const pad=frame?input.box[0]-frame.box[0]:0;
+    canvas.width=frame?frame.box[2]-frame.box[0]:w;canvas.height=h;
     const ctx=canvas.getContext('2d'),data=ctx.createImageData(w,h);
     for(let j=0;j<w*h;j++){
       const v=samples(j);
       data.data.set(typeof v==='number'?[v,v,v,255]:[v[0],v[1],v[2],255],4*j);
     }
-    ctx.putImageData(data,0,0);
+    if(frame){ctx.fillStyle='#d5dce4';ctx.fillRect(0,0,canvas.width,h);}
+    ctx.putImageData(data,pad,0);
   }
   function literal(slot){
     const n=Number($('ptDigits').value);
@@ -302,7 +333,26 @@ async function makePointTest({focused, getPage, dialog, download, icon, back}) {
       $('ptLevels').textContent='';draw();
     }
   }
+  function addContext(rec,image){
+    const [x,y,r,b]=rec.box;
+    const step=Math.min(Math.floor((b-y)/2),Math.floor((256-(r-x))/2));
+    const x0=Math.max(0,x-step),x1=Math.min(image.naturalWidth||image.width,r+step);
+    if(step<1||(x0===x&&x1===r))return rec;
+    const pixels=read(image,x0,y,x1-x0,b-y);
+    for(let i=0;i<rec.gray.length;i++){
+      if(pixels[Math.floor(i/(r-x))*(x1-x0)+x-x0+i%(r-x)]!==rec.gray[i])
+        throw new Error('The center of the wider crop changed. Choose the source again.');
+    }
+    return {...rec,wider:{box:[x0,y,x1,b],gray:pixels}};
+  }
   function show(rec){
+    original=rec;
+    display(false,true);
+  }
+  function display(useWide,reset=false){
+    wide=Boolean(useWide&&original.wider);
+    const rec=wide?{...original,...original.wider,
+      origin:{...original.origin,box:original.wider.box}}:original;
     picked=null;input=rec;
     options.value=rec.key;
     $('ptPicker').replaceChildren();$('ptPicker').hidden=true;
@@ -311,15 +361,45 @@ async function makePointTest({focused, getPage, dialog, download, icon, back}) {
     width=r-x;height=b-y;
     $('ptCredit').textContent=rec.credit;
     $('ptNote').textContent=rec.note;
-    $('ptDigits').value=String(rec.labels?.length||3);
-    $('ptStyle').value=rec.style;
-    $('ptMethod').value=rec.key==='quarter'?'soft':'free';
-    $('ptTone').value=rec.tone||(rec.style==='raised'?'pale':'auto');
-    $('ptBudget').value=String(rec.budget);
+    if(reset){
+      $('ptDigits').value=String(rec.count||rec.labels?.length||3);
+      $('ptStyle').value=rec.style;
+      $('ptMethod').value=rec.key==='quarter'?'soft':'free';
+      $('ptTone').value=rec.tone||(rec.style==='raised'?'pale':'auto');
+      $('ptBudget').value=String(rec.budget);
+    }
+    $('modalTitle').textContent=rec.reads?'What’s outside the crop?':'Where can the point go?';
+    $('ptContext').hidden=!rec.wider;
+    if(rec.wider){
+      const [a,,c]=rec.wider.box,[l,,r0]=original.box;
+      const info=wide?'Added '+(l-a)+' px left and '+(c-r0)+' px right.':'Gray bands are outside the test.';
+      const next=$('ptNext');
+      next.hidden=!rec.reads;
+      if(rec.reads){
+        const currentRead=rec.reads[wide?1:0];
+        $('ptContextTitle').textContent=(wide?'Wider crop':'Original crop')+' · PP-OCRv6 reads '+currentRead.text+
+          ' · '+currentRead.confidence.toFixed(5);
+        const outcome=rec.reads[1].text===rec.label?'The final 8 comes into view.':'The comma vanishes from the reading even though the score goes up.';
+        $('ptContextNote').textContent=wide?
+          'Original '+rec.reads[0].text+' · Reference '+rec.label+'. '+outcome:
+          'Is the whole number here? '+info;
+      }else{
+        $('ptCredit').textContent='Page '+rec.origin.page+' · '+rec.box.join(', ');
+        $('ptContextTitle').textContent=wide?'Wider crop':'Original crop';
+        $('ptContextNote').textContent=info+' Exports use the active crop. Your review stays unchanged.';
+      }
+      $('ptWiden').textContent=wide?'Restore original':'Widen crop';
+      $('ptWiden').setAttribute('aria-pressed',String(wide));
+    }
     const measureAt=e=>{
       const rect=e.target.getBoundingClientRect();
-      const col=Math.floor(width*(e.clientX-rect.x)/rect.width);
-      const line=Math.floor(height*(e.clientY-rect.y)/rect.height);
+      const displayWidth=e.target.width;
+      const scale=Math.min(rect.width/displayWidth,rect.height/height);
+      const left=rect.left+(rect.width-displayWidth*scale)/2;
+      const top=rect.top+(rect.height-height*scale)/2;
+      const col=Math.floor((e.clientX-left)/scale)-(rec.wider?x-rec.wider.box[0]:0);
+      const line=Math.floor((e.clientY-top)/scale);
+      restore();
       if(col>=0&&line>=0&&col<width&&line<height)
         $('ptReadout').textContent=`(${x+col}, ${y+line}) · Gray ${rec.gray[line*width+col]}`;
     };
@@ -342,10 +422,15 @@ async function makePointTest({focused, getPage, dialog, download, icon, back}) {
       const im=await getPage();
       if(!root.isConnected||currentJob!==job)return;
       const [x,y,r,b]=focused.box;
-      show({...focused,key,gray:read(im,x,y,r-x,b-y)});
+      show(addContext({...focused,key,gray:read(im,x,y,r-x,b-y)},im));
     }catch(e){error(e.message);}
   }
   options.onchange=()=>select(options.value);
+  $('ptWiden').onclick=()=>display(!wide);
+  $('ptNext').onclick=()=>{
+    const n=ApertureCases.findIndex(d=>d.key===original.key);
+    select(ApertureCases[(n+1)%ApertureCases.length].key);
+  };
   for(const id of fields)$(id).onchange=()=>{if(id!=='ptBudget')picked=null;measure();};
   $('ptBudget').oninput=measure;
   $('ptDelta').onclick=()=>{changes=true;draw();};
@@ -424,9 +509,9 @@ async function makePointTest({focused, getPage, dialog, download, icon, back}) {
           file_sha256:await hash(await file.arrayBuffer()),
           page_sha256:await hash(read(c,0,0,w,h))};
         if(job!==token||!root.isConnected||!note.isConnected)return;
-        local={key:'local',title:'Your image',credit:'Crop · '+box.join(', '),origin,
+        local=addContext({key:'local',title:'Your image',credit:'Crop · '+box.join(', '),origin,
           gray,box,style:'baseline',budget:1,labels:'',
-          note:'Choose the number of printed digits. The squares stand for any digit. This crop stays in the browser. Export a test to retain it.'};
+          note:'Choose the number of printed digits. The squares stand for any digit. This crop stays in the browser. Export a test to retain it.'},c);
         if(!options.querySelector('option[value="local"]'))option('local','Your image');
         show(local);
       }catch(e){
@@ -454,5 +539,6 @@ async function makePointTest({focused, getPage, dialog, download, icon, back}) {
     }catch(e){error('Could not read this image. '+e.message);}
     finally{image?.close();}
   };
+  if(initial&&cases.some(c=>c.key===initial))options.value=initial;
   await select(options.value);
 }

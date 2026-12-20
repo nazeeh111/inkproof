@@ -51,3 +51,9 @@ colored highlights are computed separately. Source credits, crop boxes and
 changes are documented in the [two-field example](https://github.com/nazeeh111/inkproof/tree/main/examples/487)
 and [German sample notice](https://github.com/nazeeh111/inkproof/blob/main/benchmarks/gazette/NOTICE.md).
 No institution named here endorses this work.
+
+Wider views of the 1918 and 1906 Mannheim scans above use the same
+grayscale grid. InkProof adds half the crop height on each horizontal
+side. The PP-OCRv6 readings are stored observations, without model
+weights. See [the complete comparison](https://github.com/nazeeh111/inkproof/tree/main/benchmarks/results/attribution/wider)
+and [source credits](https://github.com/nazeeh111/inkproof/blob/main/benchmarks/gazette-confirm/NOTICE.md).

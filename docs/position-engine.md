@@ -87,3 +87,11 @@ The comparison executes the inline script in a Node VM with browser APIs.
 python -m tools.check_position_web
 python -m pytest tests/test_position_engine.py
 ```
+
+## The edge of the crop
+
+[Compare original and wider crops](https://nazeeh111.github.io/inkproof/#aperture). Select **Widen crop** to include up to half the crop height on each side, limited by the page and the 256-pixel test width. The gray bands outside the original view hold its display scale fixed. Neither band enters the original calculation. The browser verifies the center samples before using more of a local image. It recomputes every placement from the active rectangle. Restore the original to return to the initial pixels without discarding your chosen settings.
+
+The three historical examples compare recorded PP-OCRv6 greedy readings and mean glyph scores from the [600-field investigation](../benchmarks/results/attribution/wider/). The letters in the reader output have no effect on the placement test. For these examples the initial digit count comes from the external reference. Squares stand for unverified digits. The cases were chosen after seeing results. The browser never runs a recognition model on a private image.
+
+The **Export test** button records only the active rectangle, its source coordinates and the current assumptions. Export each view separately to compare them later. On user images the crop and file stay in the browser.

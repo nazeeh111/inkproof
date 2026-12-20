@@ -859,7 +859,7 @@ async function recheck(){
 }
 
 
-function pointTest(fromField=true){
+function pointTest(fromField=true,initial){
   const here=page,box=focus?.box,labels=String(focus?.text||'').replace(/[^0-9]/g,'');
   const style=['birr','archive'].includes(report.example?.kind)||String(focus?.text||'').includes('·')?'raised':'baseline';
   const focused=fromField&&here&&box?{
@@ -868,7 +868,7 @@ function pointTest(fromField=true){
     origin:{box,page:here.page,dpi:report.source.dpi,page_sha256:here.sha256,file_sha256:report.source.sha256},
     note:'The digit count comes from the submitted field. Confirm it independently. This test does not identify the digits and makes no change to the review.'
   }:null;
-  makePointTest({focused,getPage:()=>pages.get(here)||getImage(here.image),
+  makePointTest({focused,initial,getPage:()=>pages.get(here)||getImage(here.image),
     dialog:modal,download,icon}).catch(fail);
 }
 function comparePair(){
@@ -886,6 +886,7 @@ function route(){
   if(location.hash==='#challenge')challenge();
   else if(location.hash==='#positions')pointTest(false);
   else if(location.hash==='#field')pointTest(true);
+  else if(location.hash==='#aperture')pointTest(false,'crop-1');
 }
 
 function openDialog(){
@@ -899,6 +900,8 @@ function openDialog(){
   $('ptQuick').onclick=()=>pointTest(false);
   $('ptQuick').parentElement.insertAdjacentHTML('beforeend','<button id="twQuick" class="option">Compare two readings of 487 '+icon('right')+'</button>');
   $('twQuick').onclick=comparePair;
+  $('twQuick').insertAdjacentHTML('afterend','<button id="ptMargins" class="option">Look beyond a cropped number '+icon('right')+'</button>');
+  $('ptMargins').onclick=()=>pointTest(false,'crop-1');
   if(location.origin==='https://nazeeh111.github.io' && !live){
     $('modalContent').insertAdjacentHTML('beforeend','<div class="group"><h3>Try another example</h3><p><a href="./birr.html#challenge">Three readers and one raised point</a> · <a href="./wells.html#challenge">A tenfold error in a well record</a> · <a href="./aberdeen.html#challenge">A masked cell from 1922</a> · <a href="./#challenge">The missing decimal</a> · <a href="./science.html">Scientific notation and layout</a></p><p class="small"><a href="https://github.com/nazeeh111/inkproof">Get the local workbench</a> to verify your own scans.</p></div>');
   }
