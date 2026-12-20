@@ -440,7 +440,12 @@ async function makePointTest({focused, getPage, dialog, download, icon, back, in
     const selected=result,origin=input.origin;
     try{
       const proof=await PositionEngine.receipt(selected);
-      if(origin)proof.origin=origin;
+      if(origin){
+        // The same crop may come from a bundled case, a report or a local file.
+        // Use the same field order so identical receipts have identical bytes.
+        const {box,page,dpi,file_sha256,page_sha256}=origin;
+        proof.origin={box,page,dpi,file_sha256,page_sha256};
+      }
       if(root.isConnected)download(JSON.stringify(proof,null,2),'application/json','inkproof-position.json');
     }catch(e){error('Could not build the crop receipt. '+e.message);}
   };

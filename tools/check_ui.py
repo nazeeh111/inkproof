@@ -335,7 +335,7 @@ def exercise(browser, url, directory, screenshots=None):
         source, [729, 448, 861, 473], 5
     )
     click("ptWiden")
-    assert json.loads(download("ptSave").read_bytes()) == low
+    assert download("ptSave").read_bytes() == low_bytes
     click("closeModal")
     assert [r for r in requests if not r.startswith(("blob:", "data:"))] == [preview], requests
     # Check the published historical source, including the masked prediction.

@@ -29,3 +29,22 @@ The [German source credits](../gazette-confirm/NOTICE.md) also apply to these de
 | Linux with Mac resize | 1.7 | 0.38843 | 0.99629486 |
 
 This comparison changes only the model input on the second Linux host. The reversal there is direct evidence that the input difference is sufficient in this case. It cannot establish which implementation agrees better with the model's original training pipeline.
+
+## Integer resampling on both hosts
+
+An [optional deterministic resizer](../../src/inkproof/portable.py) maps output centers to the input as rational numbers, clamps to the input edge and rounds once per channel. With input width $W$, resized width $w$ and output column $j$, the unclipped horizontal coordinate is $((2j+1)W-w)/(2w)$. The same formula uses height and row indices. Interpolation uses integer products. [Independent rational tests](../../tests/test_portable.py) cover borders, half values and unequal color channels.
+
+We reran all 1,104 cases with this option and the original model and decoder. The [Mac report](portable-mac.json) came first. The [Linux reader job](https://github.com/nazeeh111/inkproof/actions/runs/50662958089/job/156329620340) then checked hashes of the actual ONNX inputs, greedy strings and selected slots against that record. [All matched](portable-linux.json). An unrelated byte comparison in the browser job found different JSON field order for a bundled and a local copy of the same image. That comparison is now part of the UI test.
+
+| Panel | Identical tensor sequence | Identical greedy strings and slots | Largest change in top mass between CPUs |
+|---|---|---:|---:|
+| First | Yes | 504/504 | 0.000001197 |
+| Disjoint | Yes | 600/600 | 0.000004627 |
+
+Against the original Mac native run, the portable mode changed one reading from `60,150` to the external reference `60.150`. Every selected slot stayed the same. This test concerns reproducibility on two machines. It does not establish greater transcription accuracy or bit-identical floating-point outputs.
+
+```sh
+python -m benchmarks.attribution.replay_portable runs/weights runs/portable --match benchmarks/reproduction/portable-mac.json
+```
+
+Each panel digest covers the shapes and little-endian float32 input bytes captured at the model call, in roster order. A separate digest covers ordered triples of ID, unmodified greedy text and selected slot. Runtime, model scores and host metadata do not enter either equality test.
