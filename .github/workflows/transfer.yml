@@ -30,6 +30,7 @@ jobs:
           python benchmarks/atmosphere/audit.py
           python -c "from benchmarks.decimal.run import check; check()"
           python -BS -m unittest benchmarks.reproduction.test_boundary
+          python -B -m unittest benchmarks.reproduction.test_bound_images
       - name: Refit and remeasure using the registered reader captures
         run: python -u -m benchmarks.reproduction.transfer ${{ matrix.study }} runs/transfer
       - name: Independently check the reconstructed Fort William images and decisions

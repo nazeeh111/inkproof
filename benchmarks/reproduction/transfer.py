@@ -9,6 +9,7 @@ from __future__ import annotations
 
 import argparse
 import json
+import os
 import platform
 import resource
 import subprocess
@@ -79,7 +80,7 @@ def run(name, out):
     work = out / name
     if name == "boundary":
         command(
-            "benchmarks.boundary.collect",
+            "benchmarks.reproduction.bound_images",
             b / "pressure/pages.jsonl",
             out / "sheets",
             captures,
@@ -104,6 +105,11 @@ def run(name, out):
         **counts,
     )
     ref = b / "results" / name
+    if name == "boundary":
+        encoding = json.loads((out / "sheets/encoding.json").read_bytes())
+        record["encoder"] = encoding["encoder"]
+        record["same_pixels_reencoded"] = len(encoding["changed"])
+        record["checked_sheets"] = len(encoding["pixel_sha256"])
     if (ref / "metrics.json").is_file():
         expected = fingerprints(ref, name)
         record["agreement"] = {
@@ -114,6 +120,10 @@ def run(name, out):
         json.dumps(record, allow_nan=False, sort_keys=True, indent=2) + "\n"
     )
     print("INKPROOF_REPLAY", name, json.dumps(record, allow_nan=False, sort_keys=True), flush=True)
+    if os.environ.get("GITHUB_ACTIONS") == "true":
+        print(
+            "::notice title=InkProof replay::" + json.dumps(record, allow_nan=False, sort_keys=True)
+        )
     if record.get("agreement", {}).get("except_review_scores") is False:
         raise SystemExit("Decision or other non-score difference. Compare the two ledgers.")
 
