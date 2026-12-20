@@ -239,7 +239,12 @@ def uncertainty(data, weighted):
     # original design weight in weighted replicates. This is a dependence
     # sensitivity analysis, distinct from design-based population intervals.
     clusters = by(data, lambda r: r["scan"])
-    profiles = [summarize(g, weighted) for g in clusters.values()]
+    # A common multiplier cancels in every ratio, including differences
+    # of proportions. Keep counts integral here so BLAS reduction order
+    # cannot change the least significant bits. Population totals above
+    # still retain all inverse sampling weights.
+    constant = len({Fraction(*r["weight"]) for r in data}) == 1
+    profiles = [summarize(g, weighted and not constant) for g in clusters.values()]
     n = len(clusters)
     draw = np.random.default_rng(5781).integers(n, size=(4000, n))
     W = np.stack([(draw == i).sum(1) for i in range(n)], axis=1)

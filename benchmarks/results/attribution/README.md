@@ -62,6 +62,10 @@ The [evaluator](../../attribution/evaluate.py) retains integer values of M whose
 
 For sensitivity to scan composition, 4,000 paired resamples of whole scans gave central 95% ranges of 63.64–94.81% for retaining correct proposals and 90.48–100% for suppressing wrong ones. The latter has 3,999 defined draws. The remaining draw had zero raw errors. Ownership coverage ranged from 8.48% to 30.04% and selective accuracy from 91.49% to 100%. Thin-filter improvement over the original margin ranged from 3.90 to 33.26 percentage points. Its difference from conditional PP ranged from −17.67 to −1.30 points. Omitting one scan at a time gave 11.36–16.74% coverage for ownership and 9.47–24.69 points of improvement for the thin filter. Three scans contribute only one field each. These sensitivities do not provide independent replications.
 
+### Reproduction correction
+
+The [first Linux run](https://github.com/nazeeh111/inkproof/actions/runs/50657380962) regenerated the exact geometry digest and every field decision, then stopped on a byte difference in the derived statistics. The original reducer multiplied each scan by the same fractional sampling weight before floating-point matrix products. Canceling the common factor makes that product integral and the normalized bootstrap and omission ratios identical in both records. The [previous file](https://github.com/nazeeh111/inkproof/blob/dd960eec273221731f2a5f79d5943bb1410ec33e/benchmarks/results/attribution/metrics.json) differs in 487 weighted sensitivity values, at most 3.34 × 10⁻¹⁶ on the original Mac. No other value, threshold, record, numerator or denominator changed. The original prediction digests and strict file comparison remain in force.
+
 ## Reproduce
 
 From the repository root, install InkProof with its development extras. Use fresh directories for new inference.

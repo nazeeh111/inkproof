@@ -3,7 +3,7 @@
 import unittest
 from math import comb
 
-from .evaluate import ALL, bind, gates, population_interval, summarize, text_position
+from .evaluate import ALL, bind, gates, population_interval, summarize, text_position, uncertainty
 
 
 class AuditTests(unittest.TestCase):
@@ -39,6 +39,7 @@ class AuditTests(unittest.TestCase):
     def test_every_draw_counts(self):
         rows = bind()
         self.assertEqual(len(rows), 600)
+        self.assertEqual(uncertainty(rows, True), uncertainty(rows, False))
         full = summarize(rows)
         weighted = summarize(rows, True)
         self.assertEqual(gates(full, weighted)["primary"], "missed")
