@@ -1,0 +1,15 @@
+{
+  "benchmarks/extractors/fetch_models.py": "c2c6708e3cb462da97926ee3ba67e0b52437ca9fd4ebc670368b7a1fe9d0104d",
+  "benchmarks/extractors/recognize.py": "a4150ddfb060a66333e9d5efe7e936df04bc43b604409a5feb86db0714e1c769",
+  "benchmarks/extractors/tesseract.cjs": "40f46b6ba3109b05ae30c2bb9a6932b790dc7342f10fc74448442271c6bf67dc",
+  "benchmarks/separator/PLAN.md": "301c30fc2b8d8cf08326da4e16a8867df1a1ba30062a89a386fde0ea78378be7",
+  "benchmarks/separator/SELECTION.md": "d09cc5e5d99500bb09e9cae3b612e92b95bfa770d604f2a55bf4966dd7f6d1e6",
+  "benchmarks/separator/ctc.py": "f87efa0fba0b465c6a127ee8286ed67affb2bf8a551b4f182ff4a6ee9572daf6",
+  "benchmarks/separator/development.py": "5f5ac6d3098980f769f6ec2fc01a7dfd6a88b916cb3d20474bfc36895ff6f827",
+  "benchmarks/separator/predict.py": "a3226cf5ef3bee07638cd6152e6abbff6df81d85cba8a23e6b1886c7fff4b948",
+  "src/inkproof/disclosure.py": "921a9938e65f8d88f337f7e15eca69023f81944dc1e914ec4fd7b276c9a84a4e",
+  "src/inkproof/exposure.py": "d6df5bbdf3cd53c20a082b1385186f4f9ad75bfc5e6122028360f8014104ceed",
+  "src/inkproof/positions.py": "3b658361357f3c2334530504b8fb2ce1c581d4404c15834a84c843ef695e26dc",
+  "src/inkproof/punctuation.py": "d46a09602335d3c012881f5761284037742258479ff9fe27ec70076bd67a5a26",
+  "src/inkproof/runs.py": "4cbf823d1c501072e6d5659ab13fcff78ba6392683561e4abc0383137846a257"
+}
