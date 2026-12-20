@@ -1,0 +1,7 @@
+{
+  "benchmarks/script_transfer/PLAN.md": "7dec410846f03e86127b281e257ac4e2dd9a71f28278cb9faaa97577ec5c9196",
+  "benchmarks/script_transfer/SELECTION.md": "0cd8679719cb8bd378437c1bca54665d32fd208c65c83b327f486ce4bbf1b60a",
+  "benchmarks/script_transfer/predict.py": "f315ee5f65d9380ec1342e144f717ee54298e58b561475934df984cad8c358aa",
+  "benchmarks/scripts/lock.json": "9cf827c2fd5ae1bb2ae3d3c5d077d103ce05a643d22768beeed7a3a0286b18f9",
+  "src/inkproof/trimmed.py": "84c0f71aac90141d6f4ddce5c90129bb4c00c9d7563899fac64a5d4339503358"
+}
