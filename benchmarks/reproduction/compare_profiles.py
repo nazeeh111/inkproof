@@ -3,6 +3,7 @@
 import argparse
 import hashlib
 import json
+import os
 from collections import Counter
 from pathlib import Path
 
@@ -77,5 +78,11 @@ if __name__ == "__main__":
         raise ValueError("Missing prospective reference ledger")
     out = {name: compare(args.reference / name, args.replica / name) for name in names}
     print(json.dumps(out, sort_keys=True, allow_nan=False))
+    if os.environ.get("GITHUB_ACTIONS") == "true":
+        for name, payload in out.items():
+            print(
+                f"::notice title={name}::"
+                + json.dumps({name: payload}, sort_keys=True, allow_nan=False)
+            )
     if args.strict and any(s["discrete_changes"] for s in out.values()):
         raise SystemExit(2)

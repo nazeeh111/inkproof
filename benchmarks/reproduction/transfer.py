@@ -69,6 +69,91 @@ def fingerprints(folder, name):
     )
 
 
+def _differences(a, b):
+    if isinstance(a, dict) and isinstance(b, dict) and a.keys() == b.keys():
+        for key in a:
+            for path, x, y in _differences(a[key], b[key]):
+                yield (key, *path), x, y
+    elif isinstance(a, list) and isinstance(b, list) and len(a) == len(b):
+        for x, y in zip(a, b, strict=True):
+            for path, u, v in _differences(x, y):
+                yield ("[]", *path), u, v
+    elif a != b:
+        yield (), a, b
+
+
+def details(first, second, name):
+    """Keep changes to fitted templates distinct from changes to outputs."""
+    left, right = [read(p / "fields.jsonl") for p in (first, second)]
+    affected = set()
+    changes = {}
+    samples = []
+    for a, b in zip(left, right, strict=True):
+        for path, x, y in _differences(a, b):
+            if path[:1] == ("methods",) and path[-1:] == ("score",):
+                continue
+            intermediate = False
+            if name == "decimal" and path[:1] in (("rank",), ("unadapted",)):
+                intermediate = path[1:2] in (("margin",), ("losses",), ("rivals",), ("minimum",))
+            if not intermediate:
+                affected.add((a["page"], a["id"]))
+            label = ".".join(path[:2] if path[1:2] == ("losses",) else path)
+            entry = changes.setdefault(label, [0, 0])
+            entry[0] += 1
+            if type(x) in (int, float) and type(y) in (int, float):
+                entry[1] = max(entry[1], abs(x - y))
+            if (
+                len(samples) < 3
+                and isinstance(x, (int, float, str))
+                and isinstance(y, (int, float, str))
+            ):
+                samples.append([a["page"], a["id"], label, x, y])
+    return dict(decision_or_input_changes=len(affected), non_score_deltas=changes, sample=samples)
+
+
+def drift(first, second, name):
+    """Report the scale of score drift separately from decision differences."""
+
+    def load_scores(folder):
+        for row in read(folder / "fields.jsonl"):
+            methods = row["methods"]
+            groups = {row["track"]: methods} if name == "boundary" else methods
+            for track, block in sorted(groups.items()):
+                for method, v in sorted(block.items()):
+                    yield (row["page"], row["id"], track, method), v["score"]
+
+    count = changed = 0
+    largest = 0
+    for (key, x), (other, y) in zip(load_scores(first), load_scores(second), strict=True):
+        if key != other:
+            raise ValueError("Unmatched score bindings")
+        count += 1
+        if x != y:
+            changed += 1
+            largest = max(largest, abs(x - y))
+
+    def aps(o, keys=()):
+        if isinstance(o, dict):
+            if "ap" in o:
+                yield ".".join(keys), o["ap"]
+            for k, v in o.items():
+                yield from aps(v, (*keys, k))
+
+    a, b = [dict(aps(json.loads((p / "metrics.json").read_bytes()))) for p in (first, second)]
+    if a.keys() != b.keys():
+        raise ValueError("Unmatched AP metrics")
+    gaps = {k: b[k] - a[k] for k in a if a[k] != b[k]}
+    return dict(
+        scores=count,
+        changed=changed,
+        max_abs=largest,
+        ap_compared=len(a),
+        ap_changed=len(gaps),
+        max_abs_ap=max(map(abs, gaps.values()), default=0),
+        ap_deltas=gaps,
+    )
+
+
 def run(name, out):
     start = perf_counter()
 
@@ -112,6 +197,8 @@ def run(name, out):
         record["checked_sheets"] = len(encoding["pixel_sha256"])
     if (ref / "metrics.json").is_file():
         expected = fingerprints(ref, name)
+        record["drift"] = drift(ref, work, name)
+        record["differences"] = details(ref, work, name)
         record["agreement"] = {
             k: counts[k] == expected[k]
             for k in ("fields", "metrics", "scores", "except_review_scores")
@@ -124,8 +211,8 @@ def run(name, out):
         print(
             "::notice title=InkProof replay::" + json.dumps(record, allow_nan=False, sort_keys=True)
         )
-    if record.get("agreement", {}).get("except_review_scores") is False:
-        raise SystemExit("Decision or other non-score difference. Compare the two ledgers.")
+    if record.get("differences", {}).get("decision_or_input_changes"):
+        raise SystemExit("Input or decision difference. Compare the two ledgers.")
 
 
 if __name__ == "__main__":

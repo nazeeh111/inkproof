@@ -34,13 +34,18 @@ jobs:
       - name: Refit and remeasure using the registered reader captures
         run: python -u -m benchmarks.reproduction.transfer ${{ matrix.study }} runs/transfer
       - name: Independently check the reconstructed Fort William images and decisions
-        if: matrix.study == 'boundary'
+        if: ${{ !cancelled() && matrix.study == 'boundary' }}
         run: |
           mkdir -p runs/copy
           cp -a src benchmarks runs/copy/
           mkdir -p runs/copy/benchmarks/results
           cp -aT runs/transfer/boundary runs/copy/benchmarks/results/boundary
           python -BS -m benchmarks.reproduction.boundary --benchmarks runs/copy/benchmarks --images runs/transfer/sheets/images
+      - name: Independently check six-way rankings and all atmosphere metrics
+        if: ${{ !cancelled() && matrix.study == 'decimal' }}
+        run: |
+          python -BS -m unittest benchmarks.reproduction.test_decimal
+          python -BS -m benchmarks.reproduction.decimal --results runs/transfer/decimal
       - name: Preserve the regenerated records
         if: always()
         uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
