@@ -13,7 +13,6 @@ from random import Random
 from time import process_time
 
 import numpy as np
-
 from exact import direct, oracle
 from sparse import sparse_mass
 

@@ -19,3 +19,6 @@ docs/birr.html -diff linguist-generated=true
 benchmarks/gazette/** -text
 benchmarks/gazette/pilot/*.xml -diff
 benchmarks/gazette-confirm/** -text
+benchmarks/gazette-census/** -text
+benchmarks/gazette-lines/** -text
+benchmarks/results/aperture/**/captures/** -text

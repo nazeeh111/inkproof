@@ -38,6 +38,11 @@ jobs:
       - uses: actions/setup-python@ece7cb06caefa5fff74198d8649806c4678c61a1 # v6
         with:
           python-version: '3.12'
+      - name: Verify the frozen analysis before opening new inputs
+        if: inputs.panel != 'development'
+        run: |
+          python -m pip install Pillow==13.0.0
+          python -m benchmarks.aperture.provenance
       - name: Install and test local readers
         run: |
           python -m pip install Pillow==13.0.0
@@ -57,6 +62,7 @@ jobs:
       - name: Read all assigned windows and seal outputs
         run: |
           python -m benchmarks.aperture.predict --panel "$PANEL" --engine "$ENGINE" --part "$PART" --parts "$PARTS" --models runs/models --out runs/measure
+          python -m benchmarks.aperture.provenance --job runs/measure
       - uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
         if: always()
         with:

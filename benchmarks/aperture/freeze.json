@@ -1,0 +1,96 @@
+{
+  "files": {
+    ".github/workflows/aperture-jev.yml": "b192d1e6a4be093fdd662b6b826510a51cda80be9c6831a058cab9dc8243d05b",
+    ".github/workflows/aperture.yml": "8dbd7012472acdffc728b061ad436e2b71fc27bf782a3df9afb5f7e491ec7972",
+    "benchmarks/aperture/CENSUS.md": "b664411df288f4f93b6a713d8801f023ecefe11f23a1e00459717ff53d52351b",
+    "benchmarks/aperture/PLAN.md": "2f37ce6ede21afd2e425c24c356e54f180193ffa7f448c82320bbd0a11e6eb94",
+    "benchmarks/aperture/captures.py": "849a7fa45d780cac3c0940a4ed20c88a63f7a7078ec6f1284c35fa5f0dc5e78b",
+    "benchmarks/aperture/curves.json": "571a66e8791e006322c8ea558f07afd8c80a221ee6954ca4fb14a600a35ee27b",
+    "benchmarks/aperture/decisions.py": "46bad6763d4cab0dda35a985d469382c800c2411ec709c2faf2b63e41cd84b9e",
+    "benchmarks/aperture/evaluate.py": "100c7a0af7d449e5b371f663a7676a749adf2f5ef4e7dc0c2791b706d1322ed1",
+    "benchmarks/aperture/judge.py": "42655a7aebbaf78511a62b064c0ddc6fad636288f53029ce9983a997a029668e",
+    "benchmarks/aperture/metrics.py": "1570088df618815f0e0761b64733fcb6407184b0f85627c94873e79570561663",
+    "benchmarks/aperture/pairs.py": "ddefcec1de29a23a431216fab182657d78cec0655e2e6f2370535267c6e73ba9",
+    "benchmarks/aperture/predict.py": "3b7eabde9e754ab7c79f71f2d6ed2fca9d6fa36e01d0a1653eff2f0e0c0de34f",
+    "benchmarks/aperture/provenance.py": "8438d1215c9d2a476be4c6c6ba4c4b05fa734d8c8b473620ed29c90341a0de0d",
+    "benchmarks/aperture/seal.py": "8616c9aaf6e171045f5b36667a974d85e3d9783438250ae228f98facf724cfa9",
+    "benchmarks/extractors/fetch_models.py": "c2c6708e3cb462da97926ee3ba67e0b52437ca9fd4ebc670368b7a1fe9d0104d",
+    "benchmarks/extractors/recognize.py": "a4150ddfb060a66333e9d5efe7e936df04bc43b604409a5feb86db0714e1c769",
+    "benchmarks/extractors/tesseract.cjs": "40f46b6ba3109b05ae30c2bb9a6932b790dc7342f10fc74448442271c6bf67dc",
+    "benchmarks/extractors/vision/build.sh": "bf233a6626ceac7befb4852a15d3e6985400c8d2352226f2a3d1cd80a2dae6de",
+    "benchmarks/extractors/vision/reader.py": "5c757d6a07dde2e479a5cfcf7c10b70cc509abcac1e5821ed4073d7774887115",
+    "benchmarks/extractors/vision/vision.m": "3e8e4f2447fe2767ab5167789c62885181ef6da3496d902bb4a2c7dae5ccbd70",
+    "benchmarks/gazette-census/BLIND.sha256": "de05d8c4e3fc62349114805d0927458d18f91cfcfc54097394562b41b6a444c3",
+    "benchmarks/gazette-lines/BLIND.sha256": "4527cce68b85f6e7acc49e23eaffafade176d83bc62e833c08585b4ed7a93132",
+    "benchmarks/jev/assets.py": "08c6bd6d84711f868b07145d6443d29507f3dd07744c603f6218df3598fa5e5d",
+    "benchmarks/jev/engine.py": "cdcc72774634eb6efec19909cf2e82b7502d3277c76c33b280da15aaea743677",
+    "benchmarks/jev/ledger.py": "c04fe1ccc742b09ba479ed57d6141c587010b98adeccdba385cea3f3eca9fe11",
+    "benchmarks/jev/project.py": "c5e051ea65ffb26007a198f7138379beb107d862f37b95f84a39c7ebd409e688",
+    "benchmarks/jev/recover.py": "f9e3e116d2057b739d41d570ac6c8a9cb8a51e184d613af6b27ef82abda190f3",
+    "benchmarks/jev/requirements-linux.txt": "cf6058014f54e4e72e2ca46373a2eef299e9a1b9bbbfd0eef118b0e7ee17dd06",
+    "src/inkproof/aperture.py": "4d128ea686d81db71d4270357eeebd151fae56fcf7edcaa903b838c4eb55a187",
+    "src/inkproof/aperture_reader.py": "6044ebfbe18f4bb5e06da1090ce89caebaa4378f08fb032d7c0434aecc443768",
+    "src/inkproof/assets/Tinos.ttf": "60a0e8ef0c04dd5dd69ffe91025fa2ae5836cbd35600a82ba031977557e2cb61",
+    "src/inkproof/conditional.py": "f87efa0fba0b465c6a127ee8286ed67affb2bf8a551b4f182ff4a6ee9572daf6",
+    "src/inkproof/context.py": "353169726b5cd64f4a4235d33ee78c445102f9ea66c0ce1f3809361c4a1cf040",
+    "src/inkproof/ctc_window.py": "bb390ed92cd7cd6a2a0f7147de00213dfb4a35d103f847293b94303f9e4faa6d",
+    "src/inkproof/portable.py": "2c17cd140d84130eec26b3f444469fc7df23da436607279c51a56dc55d1667fc",
+    "src/inkproof/reader.py": "a1a60c3da37aa6bdbb07097360ef9bbcd0f43922fd49238d232751046025e099"
+  },
+  "settings": {
+    "pp": {
+      "arch": "x86_64",
+      "settings": {
+        "decoder": "float64 log CTC, integer recheck for close scores, all frames, blank 0, ASCII digits, zero or one internal mark, strict argmax, entropy in nats",
+        "execution": "CPU, one thread, batch 1",
+        "greedy": "all classes, merge repeats then remove blanks, 5-decimal scores",
+        "marks": ",.\u00b7",
+        "model": "PP-OCRv6_rec_small.onnx",
+        "model_sha256": "6f327246b50388f3c176ae304bd95767ea6dc0c9ae92153ef8cbe210b3c14884",
+        "numpy": "2.5.5",
+        "opencv": "5.1.0",
+        "pillow": "13.0.0",
+        "preprocess": "RGB on white, BGR integer bilinear v1 (centered, clamp, half up) resize to 48 high, float32 [-1,1], zero pad right to at least 320 wide",
+        "providers": [
+          "CPUExecutionProvider"
+        ],
+        "version": "PP-OCRv6 small (RapidAI v3.10.0), ONNX Runtime 1.32.0"
+      },
+      "system": "Linux"
+    },
+    "tesseract": {
+      "arch": "x86_64",
+      "settings": {
+        "crop": "minimum 48 px height, bicubic upsample, 10 px white border",
+        "engine": "LSTM only, single-line PSM 7",
+        "model": "tessdata_best eng",
+        "version": "Tesseract 5.1.0-288-g2a9c1 (tesseract.js-core v7.0.0)"
+      },
+      "system": "Linux"
+    },
+    "vision": {
+      "arch": "arm64",
+      "settings": {
+        "engine": "vision",
+        "options": {
+          "automatic_language_detection": false,
+          "cpu_stages": [
+            "VNComputeStageMain"
+          ],
+          "crop": "minimum 48 px height, bicubic upsample, 10 px white border",
+          "decode": "top 1 per observation, join left to right without separators",
+          "framework": "8.0.92",
+          "language": "en-US",
+          "language_correction": false,
+          "metal": 1,
+          "minimum_text_height": 0,
+          "pillow": "13.0.0",
+          "recognition": "accurate",
+          "revision": 3,
+          "software_context": 1
+        }
+      },
+      "system": "Darwin"
+    }
+  }
+}
