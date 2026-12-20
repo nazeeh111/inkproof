@@ -1,0 +1,22 @@
+{
+  "blind": {
+    "calls": 105,
+    "cpu": 0.999512,
+    "elapsed": 21.002079459000015,
+    "input": "3b5d6f027a81e16389e0a964d997b2b56506fecd733a8edc3a4cb0c92afd4c33",
+    "predictions": "29d9758bb8d0cdfe3352981d8c8c688eb16c8d479f25025eac8c041a9e18043e"
+  },
+  "cpu_arch": "arm64",
+  "lock": "3cbafe1030e02fdffe02397633ddc227cbc151aee84835ccde4009dc3fca6042",
+  "native": {
+    "calls": 105,
+    "cpu": 0.8898130000000002,
+    "elapsed": 13.749887457999648,
+    "input": "ebf36835ebe35e0573b3b7d99bd095a3ed282efae712427a9fec8d3e59ad2f64",
+    "predictions": "ca5eca6201b956a47a2684265df1e381325cca120a7e2e57e828ed224c4ed96f"
+  },
+  "numpy": "2.5.5",
+  "opencv": "5.1.0",
+  "python": "3.12.13",
+  "system": "Darwin"
+}
