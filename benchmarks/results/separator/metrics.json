@@ -1,0 +1,6238 @@
+{
+  "advantage_ctc": false,
+  "calibration": {
+    "abstain": 0,
+    "bins": [
+      {
+        "accuracy": null,
+        "correct": 0,
+        "low": 0.0,
+        "mean_top": null,
+        "n": 0
+      },
+      {
+        "accuracy": null,
+        "correct": 0,
+        "low": 0.1,
+        "mean_top": null,
+        "n": 0
+      },
+      {
+        "accuracy": null,
+        "correct": 0,
+        "low": 0.2,
+        "mean_top": null,
+        "n": 0
+      },
+      {
+        "accuracy": null,
+        "correct": 0,
+        "low": 0.3,
+        "mean_top": null,
+        "n": 0
+      },
+      {
+        "accuracy": null,
+        "correct": 0,
+        "low": 0.4,
+        "mean_top": null,
+        "n": 0
+      },
+      {
+        "accuracy": null,
+        "correct": 0,
+        "low": 0.5,
+        "mean_top": null,
+        "n": 0
+      },
+      {
+        "accuracy": null,
+        "correct": 0,
+        "low": 0.6,
+        "mean_top": null,
+        "n": 0
+      },
+      {
+        "accuracy": null,
+        "correct": 0,
+        "low": 0.7,
+        "mean_top": null,
+        "n": 0
+      },
+      {
+        "accuracy": 0.0,
+        "correct": 0,
+        "low": 0.8,
+        "mean_top": 0.8823174066453049,
+        "n": 1
+      },
+      {
+        "accuracy": 1.0,
+        "correct": 503,
+        "low": 0.9,
+        "mean_top": 0.9989343713515338,
+        "n": 503
+      }
+    ],
+    "brier": 0.0031321372703928996,
+    "ece": 0.0028141440809995298,
+    "high": {
+      "accuracy": 1.0,
+      "coverage": 1.0,
+      "invented": 0,
+      "misplaced": 0,
+      "omitted": 0,
+      "right": 502,
+      "selective": 1.0,
+      "total": 502,
+      "unresolved": 0,
+      "wrong": 0
+    },
+    "n": 504
+  },
+  "comparison": {
+    "paired": {
+      "both": {
+        "agreement": {
+          "accuracy": 0.3145539906103286,
+          "both_decided": 88,
+          "both_right": 67,
+          "both_wrong": 0,
+          "pairs": 213
+        },
+        "clean": {
+          "accuracy": 0.15492957746478872,
+          "both_decided": 48,
+          "both_right": 33,
+          "both_wrong": 0,
+          "pairs": 213
+        },
+        "clean_stable": {
+          "accuracy": 0.09859154929577464,
+          "both_decided": 26,
+          "both_right": 21,
+          "both_wrong": 0,
+          "pairs": 213
+        },
+        "clean_vote": {
+          "accuracy": 0.20187793427230047,
+          "both_decided": 61,
+          "both_right": 43,
+          "both_wrong": 1,
+          "pairs": 213
+        },
+        "combined": {
+          "accuracy": 0.676056338028169,
+          "both_decided": 188,
+          "both_right": 144,
+          "both_wrong": 0,
+          "pairs": 213
+        },
+        "confirmed": {
+          "accuracy": 0.40375586854460094,
+          "both_decided": 89,
+          "both_right": 86,
+          "both_wrong": 0,
+          "pairs": 213
+        },
+        "connected": {
+          "accuracy": 0.37089201877934275,
+          "both_decided": 85,
+          "both_right": 79,
+          "both_wrong": 0,
+          "pairs": 213
+        },
+        "connected_stable": {
+          "accuracy": 0.18779342723004694,
+          "both_decided": 40,
+          "both_right": 40,
+          "both_wrong": 0,
+          "pairs": 213
+        },
+        "connected_vote": {
+          "accuracy": 0.4460093896713615,
+          "both_decided": 108,
+          "both_right": 95,
+          "both_wrong": 0,
+          "pairs": 213
+        },
+        "ctc": {
+          "accuracy": 0.9953051643192489,
+          "both_decided": 213,
+          "both_right": 212,
+          "both_wrong": 0,
+          "pairs": 213
+        },
+        "margin": {
+          "accuracy": 0.5727699530516432,
+          "both_decided": 180,
+          "both_right": 122,
+          "both_wrong": 0,
+          "pairs": 213
+        },
+        "nearest": {
+          "accuracy": 0.3380281690140845,
+          "both_decided": 161,
+          "both_right": 72,
+          "both_wrong": 0,
+          "pairs": 213
+        },
+        "pattern": {
+          "accuracy": 0.0,
+          "both_decided": 0,
+          "both_right": 0,
+          "both_wrong": 0,
+          "pairs": 213
+        },
+        "position": {
+          "accuracy": 0.018779342723004695,
+          "both_decided": 10,
+          "both_right": 4,
+          "both_wrong": 0,
+          "pairs": 213
+        },
+        "ppocr": {
+          "accuracy": 0.9577464788732394,
+          "both_decided": 204,
+          "both_right": 204,
+          "both_wrong": 0,
+          "pairs": 213
+        },
+        "projection": {
+          "accuracy": 0.15023474178403756,
+          "both_decided": 53,
+          "both_right": 32,
+          "both_wrong": 1,
+          "pairs": 213
+        },
+        "projection_stable": {
+          "accuracy": 0.09389671361502347,
+          "both_decided": 28,
+          "both_right": 20,
+          "both_wrong": 0,
+          "pairs": 213
+        },
+        "projection_vote": {
+          "accuracy": 0.16901408450704225,
+          "both_decided": 66,
+          "both_right": 36,
+          "both_wrong": 1,
+          "pairs": 213
+        },
+        "rank": {
+          "accuracy": 0.6197183098591549,
+          "both_decided": 200,
+          "both_right": 132,
+          "both_wrong": 0,
+          "pairs": 213
+        },
+        "rank_stable": {
+          "accuracy": 0.4647887323943662,
+          "both_decided": 143,
+          "both_right": 99,
+          "both_wrong": 0,
+          "pairs": 213
+        },
+        "rank_vote": {
+          "accuracy": 0.6338028169014085,
+          "both_decided": 203,
+          "both_right": 135,
+          "both_wrong": 1,
+          "pairs": 213
+        },
+        "tesseract": {
+          "accuracy": 0.2112676056338028,
+          "both_decided": 58,
+          "both_right": 45,
+          "both_wrong": 0,
+          "pairs": 213
+        }
+      },
+      "distinct_strings": 201,
+      "fields": {
+        "agreement": {
+          "accuracy": 0.5868544600938967,
+          "coverage": 0.6596244131455399,
+          "invented": 2,
+          "misplaced": 2,
+          "omitted": 27,
+          "right": 250,
+          "selective": 0.8896797153024911,
+          "total": 426,
+          "unresolved": 145,
+          "wrong": 31
+        },
+        "clean": {
+          "accuracy": 0.43427230046948356,
+          "coverage": 0.4953051643192488,
+          "invented": 11,
+          "misplaced": 0,
+          "omitted": 15,
+          "right": 185,
+          "selective": 0.8767772511848341,
+          "total": 426,
+          "unresolved": 215,
+          "wrong": 26
+        },
+        "clean_stable": {
+          "accuracy": 0.34507042253521125,
+          "coverage": 0.3685446009389671,
+          "invented": 4,
+          "misplaced": 0,
+          "omitted": 6,
+          "right": 147,
+          "selective": 0.9363057324840764,
+          "total": 426,
+          "unresolved": 269,
+          "wrong": 10
+        },
+        "clean_vote": {
+          "accuracy": 0.4859154929577465,
+          "coverage": 0.5657276995305164,
+          "invented": 16,
+          "misplaced": 1,
+          "omitted": 17,
+          "right": 207,
+          "selective": 0.8589211618257261,
+          "total": 426,
+          "unresolved": 185,
+          "wrong": 34
+        },
+        "combined": {
+          "accuracy": 0.8309859154929577,
+          "coverage": 0.9389671361502347,
+          "invented": 2,
+          "misplaced": 5,
+          "omitted": 39,
+          "right": 354,
+          "selective": 0.885,
+          "total": 426,
+          "unresolved": 26,
+          "wrong": 46
+        },
+        "confirmed": {
+          "accuracy": 0.5774647887323944,
+          "coverage": 0.5868544600938967,
+          "invented": 0,
+          "misplaced": 1,
+          "omitted": 3,
+          "right": 246,
+          "selective": 0.984,
+          "total": 426,
+          "unresolved": 176,
+          "wrong": 4
+        },
+        "connected": {
+          "accuracy": 0.5375586854460094,
+          "coverage": 0.5985915492957746,
+          "invented": 21,
+          "misplaced": 2,
+          "omitted": 3,
+          "right": 229,
+          "selective": 0.8980392156862745,
+          "total": 426,
+          "unresolved": 171,
+          "wrong": 26
+        },
+        "connected_stable": {
+          "accuracy": 0.3826291079812207,
+          "coverage": 0.39436619718309857,
+          "invented": 4,
+          "misplaced": 0,
+          "omitted": 1,
+          "right": 163,
+          "selective": 0.9702380952380952,
+          "total": 426,
+          "unresolved": 258,
+          "wrong": 5
+        },
+        "connected_vote": {
+          "accuracy": 0.607981220657277,
+          "coverage": 0.6830985915492958,
+          "invented": 22,
+          "misplaced": 5,
+          "omitted": 5,
+          "right": 259,
+          "selective": 0.8900343642611683,
+          "total": 426,
+          "unresolved": 135,
+          "wrong": 32
+        },
+        "ctc": {
+          "accuracy": 0.9976525821596244,
+          "coverage": 1.0,
+          "invented": 0,
+          "misplaced": 0,
+          "omitted": 1,
+          "right": 425,
+          "selective": 0.9976525821596244,
+          "total": 426,
+          "unresolved": 0,
+          "wrong": 1
+        },
+        "margin": {
+          "accuracy": 0.7816901408450704,
+          "coverage": 0.9225352112676056,
+          "invented": 0,
+          "misplaced": 6,
+          "omitted": 54,
+          "right": 333,
+          "selective": 0.8473282442748091,
+          "total": 426,
+          "unresolved": 33,
+          "wrong": 60
+        },
+        "nearest": {
+          "accuracy": 0.6549295774647887,
+          "coverage": 0.8708920187793427,
+          "invented": 0,
+          "misplaced": 7,
+          "omitted": 85,
+          "right": 279,
+          "selective": 0.7520215633423181,
+          "total": 426,
+          "unresolved": 55,
+          "wrong": 92
+        },
+        "pattern": {
+          "accuracy": 0.025821596244131457,
+          "coverage": 0.028169014084507043,
+          "invented": 0,
+          "misplaced": 1,
+          "omitted": 0,
+          "right": 11,
+          "selective": 0.9166666666666666,
+          "total": 426,
+          "unresolved": 414,
+          "wrong": 1
+        },
+        "position": {
+          "accuracy": 0.19953051643192488,
+          "coverage": 0.25586854460093894,
+          "invented": 0,
+          "misplaced": 1,
+          "omitted": 23,
+          "right": 85,
+          "selective": 0.7798165137614679,
+          "total": 426,
+          "unresolved": 317,
+          "wrong": 24
+        },
+        "ppocr": {
+          "accuracy": 0.9741784037558685,
+          "coverage": 0.9741784037558685,
+          "invented": 0,
+          "misplaced": 0,
+          "omitted": 0,
+          "right": 415,
+          "selective": 1.0,
+          "total": 426,
+          "unresolved": 11,
+          "wrong": 0
+        },
+        "projection": {
+          "accuracy": 0.41784037558685444,
+          "coverage": 0.5046948356807511,
+          "invented": 24,
+          "misplaced": 0,
+          "omitted": 13,
+          "right": 178,
+          "selective": 0.827906976744186,
+          "total": 426,
+          "unresolved": 211,
+          "wrong": 37
+        },
+        "projection_stable": {
+          "accuracy": 0.3333333333333333,
+          "coverage": 0.3755868544600939,
+          "invented": 12,
+          "misplaced": 0,
+          "omitted": 6,
+          "right": 142,
+          "selective": 0.8875,
+          "total": 426,
+          "unresolved": 266,
+          "wrong": 18
+        },
+        "projection_vote": {
+          "accuracy": 0.460093896713615,
+          "coverage": 0.568075117370892,
+          "invented": 30,
+          "misplaced": 0,
+          "omitted": 16,
+          "right": 196,
+          "selective": 0.8099173553719008,
+          "total": 426,
+          "unresolved": 184,
+          "wrong": 46
+        },
+        "rank": {
+          "accuracy": 0.8051643192488263,
+          "coverage": 0.9694835680751174,
+          "invented": 1,
+          "misplaced": 7,
+          "omitted": 62,
+          "right": 343,
+          "selective": 0.8305084745762712,
+          "total": 426,
+          "unresolved": 13,
+          "wrong": 70
+        },
+        "rank_stable": {
+          "accuracy": 0.7206572769953051,
+          "coverage": 0.8333333333333334,
+          "invented": 1,
+          "misplaced": 2,
+          "omitted": 45,
+          "right": 307,
+          "selective": 0.8647887323943662,
+          "total": 426,
+          "unresolved": 71,
+          "wrong": 48
+        },
+        "rank_vote": {
+          "accuracy": 0.812206572769953,
+          "coverage": 0.9765258215962441,
+          "invented": 2,
+          "misplaced": 6,
+          "omitted": 62,
+          "right": 346,
+          "selective": 0.8317307692307693,
+          "total": 426,
+          "unresolved": 10,
+          "wrong": 70
+        },
+        "tesseract": {
+          "accuracy": 0.43896713615023475,
+          "coverage": 0.5164319248826291,
+          "invented": 0,
+          "misplaced": 0,
+          "omitted": 33,
+          "right": 187,
+          "selective": 0.85,
+          "total": 426,
+          "unresolved": 206,
+          "wrong": 33
+        }
+      },
+      "pairs": 213,
+      "same_spread": 213,
+      "scans": 13
+    },
+    "same_digits": {
+      "both": {
+        "agreement": {
+          "accuracy": 0.42528735632183906,
+          "both_decided": 44,
+          "both_right": 37,
+          "both_wrong": 0,
+          "pairs": 87
+        },
+        "clean": {
+          "accuracy": 0.1839080459770115,
+          "both_decided": 21,
+          "both_right": 16,
+          "both_wrong": 0,
+          "pairs": 87
+        },
+        "clean_stable": {
+          "accuracy": 0.11494252873563218,
+          "both_decided": 14,
+          "both_right": 10,
+          "both_wrong": 0,
+          "pairs": 87
+        },
+        "clean_vote": {
+          "accuracy": 0.22988505747126436,
+          "both_decided": 26,
+          "both_right": 20,
+          "both_wrong": 0,
+          "pairs": 87
+        },
+        "combined": {
+          "accuracy": 0.7701149425287356,
+          "both_decided": 78,
+          "both_right": 67,
+          "both_wrong": 0,
+          "pairs": 87
+        },
+        "confirmed": {
+          "accuracy": 0.5862068965517241,
+          "both_decided": 53,
+          "both_right": 51,
+          "both_wrong": 0,
+          "pairs": 87
+        },
+        "connected": {
+          "accuracy": 0.5517241379310345,
+          "both_decided": 52,
+          "both_right": 48,
+          "both_wrong": 0,
+          "pairs": 87
+        },
+        "connected_stable": {
+          "accuracy": 0.2988505747126437,
+          "both_decided": 26,
+          "both_right": 26,
+          "both_wrong": 0,
+          "pairs": 87
+        },
+        "connected_vote": {
+          "accuracy": 0.632183908045977,
+          "both_decided": 61,
+          "both_right": 55,
+          "both_wrong": 0,
+          "pairs": 87
+        },
+        "ctc": {
+          "accuracy": 0.9885057471264368,
+          "both_decided": 87,
+          "both_right": 86,
+          "both_wrong": 0,
+          "pairs": 87
+        },
+        "margin": {
+          "accuracy": 0.6206896551724138,
+          "both_decided": 68,
+          "both_right": 54,
+          "both_wrong": 0,
+          "pairs": 87
+        },
+        "nearest": {
+          "accuracy": 0.4827586206896552,
+          "both_decided": 70,
+          "both_right": 42,
+          "both_wrong": 0,
+          "pairs": 87
+        },
+        "pattern": {
+          "accuracy": 0.0,
+          "both_decided": 0,
+          "both_right": 0,
+          "both_wrong": 0,
+          "pairs": 87
+        },
+        "position": {
+          "accuracy": 0.022988505747126436,
+          "both_decided": 5,
+          "both_right": 2,
+          "both_wrong": 0,
+          "pairs": 87
+        },
+        "ppocr": {
+          "accuracy": 0.9770114942528736,
+          "both_decided": 85,
+          "both_right": 85,
+          "both_wrong": 0,
+          "pairs": 87
+        },
+        "projection": {
+          "accuracy": 0.1724137931034483,
+          "both_decided": 27,
+          "both_right": 15,
+          "both_wrong": 1,
+          "pairs": 87
+        },
+        "projection_stable": {
+          "accuracy": 0.10344827586206896,
+          "both_decided": 16,
+          "both_right": 9,
+          "both_wrong": 0,
+          "pairs": 87
+        },
+        "projection_vote": {
+          "accuracy": 0.1724137931034483,
+          "both_decided": 29,
+          "both_right": 15,
+          "both_wrong": 0,
+          "pairs": 87
+        },
+        "rank": {
+          "accuracy": 0.6896551724137931,
+          "both_decided": 78,
+          "both_right": 60,
+          "both_wrong": 0,
+          "pairs": 87
+        },
+        "rank_stable": {
+          "accuracy": 0.5632183908045977,
+          "both_decided": 62,
+          "both_right": 49,
+          "both_wrong": 0,
+          "pairs": 87
+        },
+        "rank_vote": {
+          "accuracy": 0.7241379310344828,
+          "both_decided": 82,
+          "both_right": 63,
+          "both_wrong": 1,
+          "pairs": 87
+        },
+        "tesseract": {
+          "accuracy": 0.1724137931034483,
+          "both_decided": 21,
+          "both_right": 15,
+          "both_wrong": 0,
+          "pairs": 87
+        }
+      },
+      "distinct_strings": 36,
+      "fields": {
+        "agreement": {
+          "accuracy": 0.6839080459770115,
+          "coverage": 0.735632183908046,
+          "invented": 2,
+          "misplaced": 0,
+          "omitted": 7,
+          "right": 119,
+          "selective": 0.9296875,
+          "total": 174,
+          "unresolved": 46,
+          "wrong": 9
+        },
+        "clean": {
+          "accuracy": 0.5114942528735632,
+          "coverage": 0.5517241379310345,
+          "invented": 4,
+          "misplaced": 0,
+          "omitted": 3,
+          "right": 89,
+          "selective": 0.9270833333333334,
+          "total": 174,
+          "unresolved": 78,
+          "wrong": 7
+        },
+        "clean_stable": {
+          "accuracy": 0.39655172413793105,
+          "coverage": 0.42528735632183906,
+          "invented": 3,
+          "misplaced": 0,
+          "omitted": 2,
+          "right": 69,
+          "selective": 0.9324324324324325,
+          "total": 174,
+          "unresolved": 100,
+          "wrong": 5
+        },
+        "clean_vote": {
+          "accuracy": 0.5459770114942529,
+          "coverage": 0.603448275862069,
+          "invented": 6,
+          "misplaced": 0,
+          "omitted": 4,
+          "right": 95,
+          "selective": 0.9047619047619048,
+          "total": 174,
+          "unresolved": 69,
+          "wrong": 10
+        },
+        "combined": {
+          "accuracy": 0.8793103448275862,
+          "coverage": 0.9482758620689655,
+          "invented": 2,
+          "misplaced": 0,
+          "omitted": 10,
+          "right": 153,
+          "selective": 0.9272727272727272,
+          "total": 174,
+          "unresolved": 9,
+          "wrong": 12
+        },
+        "confirmed": {
+          "accuracy": 0.7298850574712644,
+          "coverage": 0.7413793103448276,
+          "invented": 0,
+          "misplaced": 0,
+          "omitted": 2,
+          "right": 127,
+          "selective": 0.9844961240310077,
+          "total": 174,
+          "unresolved": 45,
+          "wrong": 2
+        },
+        "connected": {
+          "accuracy": 0.6954022988505747,
+          "coverage": 0.7471264367816092,
+          "invented": 8,
+          "misplaced": 0,
+          "omitted": 1,
+          "right": 121,
+          "selective": 0.9307692307692308,
+          "total": 174,
+          "unresolved": 44,
+          "wrong": 9
+        },
+        "connected_stable": {
+          "accuracy": 0.5344827586206896,
+          "coverage": 0.5402298850574713,
+          "invented": 1,
+          "misplaced": 0,
+          "omitted": 0,
+          "right": 93,
+          "selective": 0.9893617021276596,
+          "total": 174,
+          "unresolved": 80,
+          "wrong": 1
+        },
+        "connected_vote": {
+          "accuracy": 0.7528735632183908,
+          "coverage": 0.8045977011494253,
+          "invented": 7,
+          "misplaced": 0,
+          "omitted": 2,
+          "right": 131,
+          "selective": 0.9357142857142857,
+          "total": 174,
+          "unresolved": 34,
+          "wrong": 9
+        },
+        "ctc": {
+          "accuracy": 0.9942528735632183,
+          "coverage": 1.0,
+          "invented": 0,
+          "misplaced": 0,
+          "omitted": 1,
+          "right": 173,
+          "selective": 0.9942528735632183,
+          "total": 174,
+          "unresolved": 0,
+          "wrong": 1
+        },
+        "margin": {
+          "accuracy": 0.8045977011494253,
+          "coverage": 0.8908045977011494,
+          "invented": 0,
+          "misplaced": 0,
+          "omitted": 15,
+          "right": 140,
+          "selective": 0.9032258064516129,
+          "total": 174,
+          "unresolved": 19,
+          "wrong": 15
+        },
+        "nearest": {
+          "accuracy": 0.735632183908046,
+          "coverage": 0.896551724137931,
+          "invented": 0,
+          "misplaced": 1,
+          "omitted": 27,
+          "right": 128,
+          "selective": 0.8205128205128205,
+          "total": 174,
+          "unresolved": 18,
+          "wrong": 28
+        },
+        "pattern": {
+          "accuracy": 0.040229885057471264,
+          "coverage": 0.040229885057471264,
+          "invented": 0,
+          "misplaced": 0,
+          "omitted": 0,
+          "right": 7,
+          "selective": 1.0,
+          "total": 174,
+          "unresolved": 167,
+          "wrong": 0
+        },
+        "position": {
+          "accuracy": 0.20689655172413793,
+          "coverage": 0.23563218390804597,
+          "invented": 0,
+          "misplaced": 0,
+          "omitted": 5,
+          "right": 36,
+          "selective": 0.8780487804878049,
+          "total": 174,
+          "unresolved": 133,
+          "wrong": 5
+        },
+        "ppocr": {
+          "accuracy": 0.9885057471264368,
+          "coverage": 0.9885057471264368,
+          "invented": 0,
+          "misplaced": 0,
+          "omitted": 0,
+          "right": 172,
+          "selective": 1.0,
+          "total": 174,
+          "unresolved": 2,
+          "wrong": 0
+        },
+        "projection": {
+          "accuracy": 0.5057471264367817,
+          "coverage": 0.6091954022988506,
+          "invented": 15,
+          "misplaced": 0,
+          "omitted": 3,
+          "right": 88,
+          "selective": 0.8301886792452831,
+          "total": 174,
+          "unresolved": 68,
+          "wrong": 18
+        },
+        "projection_stable": {
+          "accuracy": 0.3850574712643678,
+          "coverage": 0.45977011494252873,
+          "invented": 11,
+          "misplaced": 0,
+          "omitted": 2,
+          "right": 67,
+          "selective": 0.8375,
+          "total": 174,
+          "unresolved": 94,
+          "wrong": 13
+        },
+        "projection_vote": {
+          "accuracy": 0.5114942528735632,
+          "coverage": 0.6264367816091954,
+          "invented": 17,
+          "misplaced": 0,
+          "omitted": 3,
+          "right": 89,
+          "selective": 0.8165137614678899,
+          "total": 174,
+          "unresolved": 65,
+          "wrong": 20
+        },
+        "rank": {
+          "accuracy": 0.8390804597701149,
+          "coverage": 0.9482758620689655,
+          "invented": 1,
+          "misplaced": 0,
+          "omitted": 18,
+          "right": 146,
+          "selective": 0.8848484848484849,
+          "total": 174,
+          "unresolved": 9,
+          "wrong": 19
+        },
+        "rank_stable": {
+          "accuracy": 0.764367816091954,
+          "coverage": 0.8505747126436781,
+          "invented": 1,
+          "misplaced": 0,
+          "omitted": 14,
+          "right": 133,
+          "selective": 0.8986486486486487,
+          "total": 174,
+          "unresolved": 26,
+          "wrong": 15
+        },
+        "rank_vote": {
+          "accuracy": 0.8563218390804598,
+          "coverage": 0.9712643678160919,
+          "invented": 2,
+          "misplaced": 0,
+          "omitted": 18,
+          "right": 149,
+          "selective": 0.8816568047337278,
+          "total": 174,
+          "unresolved": 5,
+          "wrong": 20
+        },
+        "tesseract": {
+          "accuracy": 0.3620689655172414,
+          "coverage": 0.4942528735632184,
+          "invented": 0,
+          "misplaced": 0,
+          "omitted": 23,
+          "right": 63,
+          "selective": 0.7325581395348837,
+          "total": 174,
+          "unresolved": 88,
+          "wrong": 23
+        }
+      },
+      "pairs": 87,
+      "same_spread": 87,
+      "scans": 5
+    }
+  },
+  "edge": {
+    "forced": 60,
+    "outcomes": {
+      "forced": 60,
+      "insufficient": 444
+    }
+  },
+  "methods": {
+    "agreement": {
+      "accuracy": 0.6031746031746031,
+      "coverage": 0.6726190476190477,
+      "invented": 2,
+      "misplaced": 3,
+      "omitted": 30,
+      "right": 304,
+      "selective": 0.8967551622418879,
+      "total": 504,
+      "unresolved": 165,
+      "wrong": 35
+    },
+    "clean": {
+      "accuracy": 0.4384920634920635,
+      "coverage": 0.49603174603174605,
+      "invented": 13,
+      "misplaced": 0,
+      "omitted": 16,
+      "right": 221,
+      "selective": 0.884,
+      "total": 504,
+      "unresolved": 254,
+      "wrong": 29
+    },
+    "clean_stable": {
+      "accuracy": 0.3492063492063492,
+      "coverage": 0.37103174603174605,
+      "invented": 5,
+      "misplaced": 0,
+      "omitted": 6,
+      "right": 176,
+      "selective": 0.9411764705882353,
+      "total": 504,
+      "unresolved": 317,
+      "wrong": 11
+    },
+    "clean_vote": {
+      "accuracy": 0.49206349206349204,
+      "coverage": 0.5674603174603174,
+      "invented": 19,
+      "misplaced": 1,
+      "omitted": 18,
+      "right": 248,
+      "selective": 0.8671328671328671,
+      "total": 504,
+      "unresolved": 218,
+      "wrong": 38
+    },
+    "combined": {
+      "accuracy": 0.8353174603174603,
+      "coverage": 0.9424603174603174,
+      "invented": 2,
+      "misplaced": 7,
+      "omitted": 45,
+      "right": 421,
+      "selective": 0.8863157894736842,
+      "total": 504,
+      "unresolved": 29,
+      "wrong": 54
+    },
+    "confirmed": {
+      "accuracy": 0.5674603174603174,
+      "coverage": 0.5813492063492064,
+      "invented": 0,
+      "misplaced": 3,
+      "omitted": 4,
+      "right": 286,
+      "selective": 0.9761092150170648,
+      "total": 504,
+      "unresolved": 211,
+      "wrong": 7
+    },
+    "connected": {
+      "accuracy": 0.5297619047619048,
+      "coverage": 0.5892857142857143,
+      "invented": 24,
+      "misplaced": 3,
+      "omitted": 3,
+      "right": 267,
+      "selective": 0.898989898989899,
+      "total": 504,
+      "unresolved": 207,
+      "wrong": 30
+    },
+    "connected_stable": {
+      "accuracy": 0.38293650793650796,
+      "coverage": 0.39285714285714285,
+      "invented": 4,
+      "misplaced": 0,
+      "omitted": 1,
+      "right": 193,
+      "selective": 0.9747474747474747,
+      "total": 504,
+      "unresolved": 306,
+      "wrong": 5
+    },
+    "connected_vote": {
+      "accuracy": 0.5952380952380952,
+      "coverage": 0.6746031746031746,
+      "invented": 26,
+      "misplaced": 8,
+      "omitted": 6,
+      "right": 300,
+      "selective": 0.8823529411764706,
+      "total": 504,
+      "unresolved": 164,
+      "wrong": 40
+    },
+    "ctc": {
+      "accuracy": 0.998015873015873,
+      "coverage": 1.0,
+      "invented": 0,
+      "misplaced": 0,
+      "omitted": 1,
+      "right": 503,
+      "selective": 0.998015873015873,
+      "total": 504,
+      "unresolved": 0,
+      "wrong": 1
+    },
+    "margin": {
+      "accuracy": 0.7956349206349206,
+      "coverage": 0.9325396825396826,
+      "invented": 0,
+      "misplaced": 8,
+      "omitted": 61,
+      "right": 401,
+      "selective": 0.8531914893617021,
+      "total": 504,
+      "unresolved": 34,
+      "wrong": 69
+    },
+    "nearest": {
+      "accuracy": 0.6765873015873016,
+      "coverage": 0.8809523809523809,
+      "invented": 0,
+      "misplaced": 11,
+      "omitted": 92,
+      "right": 341,
+      "selective": 0.7680180180180181,
+      "total": 504,
+      "unresolved": 60,
+      "wrong": 103
+    },
+    "pattern": {
+      "accuracy": 0.025793650793650792,
+      "coverage": 0.027777777777777776,
+      "invented": 0,
+      "misplaced": 1,
+      "omitted": 0,
+      "right": 13,
+      "selective": 0.9285714285714286,
+      "total": 504,
+      "unresolved": 490,
+      "wrong": 1
+    },
+    "position": {
+      "accuracy": 0.2261904761904762,
+      "coverage": 0.2757936507936508,
+      "invented": 0,
+      "misplaced": 1,
+      "omitted": 24,
+      "right": 114,
+      "selective": 0.8201438848920863,
+      "total": 504,
+      "unresolved": 365,
+      "wrong": 25
+    },
+    "ppocr": {
+      "accuracy": 0.9761904761904762,
+      "coverage": 0.9761904761904762,
+      "invented": 0,
+      "misplaced": 0,
+      "omitted": 0,
+      "right": 492,
+      "selective": 1.0,
+      "total": 504,
+      "unresolved": 12,
+      "wrong": 0
+    },
+    "projection": {
+      "accuracy": 0.4246031746031746,
+      "coverage": 0.5079365079365079,
+      "invented": 29,
+      "misplaced": 0,
+      "omitted": 13,
+      "right": 214,
+      "selective": 0.8359375,
+      "total": 504,
+      "unresolved": 248,
+      "wrong": 42
+    },
+    "projection_stable": {
+      "accuracy": 0.3373015873015873,
+      "coverage": 0.376984126984127,
+      "invented": 14,
+      "misplaced": 0,
+      "omitted": 6,
+      "right": 170,
+      "selective": 0.8947368421052632,
+      "total": 504,
+      "unresolved": 314,
+      "wrong": 20
+    },
+    "projection_vote": {
+      "accuracy": 0.46825396825396826,
+      "coverage": 0.5753968253968254,
+      "invented": 38,
+      "misplaced": 0,
+      "omitted": 16,
+      "right": 236,
+      "selective": 0.8137931034482758,
+      "total": 504,
+      "unresolved": 214,
+      "wrong": 54
+    },
+    "rank": {
+      "accuracy": 0.8154761904761905,
+      "coverage": 0.9742063492063492,
+      "invented": 1,
+      "misplaced": 9,
+      "omitted": 70,
+      "right": 411,
+      "selective": 0.8370672097759674,
+      "total": 504,
+      "unresolved": 13,
+      "wrong": 80
+    },
+    "rank_stable": {
+      "accuracy": 0.7380952380952381,
+      "coverage": 0.8492063492063492,
+      "invented": 1,
+      "misplaced": 3,
+      "omitted": 52,
+      "right": 372,
+      "selective": 0.8691588785046729,
+      "total": 504,
+      "unresolved": 76,
+      "wrong": 56
+    },
+    "rank_vote": {
+      "accuracy": 0.8194444444444444,
+      "coverage": 0.9801587301587301,
+      "invented": 2,
+      "misplaced": 9,
+      "omitted": 70,
+      "right": 413,
+      "selective": 0.8360323886639676,
+      "total": 504,
+      "unresolved": 10,
+      "wrong": 81
+    },
+    "tesseract": {
+      "accuracy": 0.44841269841269843,
+      "coverage": 0.5218253968253969,
+      "invented": 0,
+      "misplaced": 0,
+      "omitted": 37,
+      "right": 226,
+      "selective": 0.8593155893536122,
+      "total": 504,
+      "unresolved": 241,
+      "wrong": 37
+    }
+  },
+  "passed": false,
+  "readers": {
+    "ppocr": {
+      "exact": 486,
+      "normalized": 491
+    },
+    "tesseract": {
+      "exact": 212,
+      "normalized": 218
+    }
+  },
+  "shape_ceiling": 272,
+  "shapes": 18,
+  "size_abstain": 0,
+  "subsets": {
+    "flags": {
+      "": {
+        "edge": 0,
+        "fields": 160,
+        "methods": {
+          "agreement": [
+            136,
+            2,
+            22
+          ],
+          "clean": [
+            128,
+            4,
+            28
+          ],
+          "clean_stable": [
+            109,
+            1,
+            50
+          ],
+          "clean_vote": [
+            137,
+            2,
+            21
+          ],
+          "combined": [
+            157,
+            2,
+            1
+          ],
+          "confirmed": [
+            126,
+            1,
+            33
+          ],
+          "connected": [
+            119,
+            7,
+            34
+          ],
+          "connected_stable": [
+            97,
+            2,
+            61
+          ],
+          "connected_vote": [
+            126,
+            6,
+            28
+          ],
+          "ctc": [
+            159,
+            1,
+            0
+          ],
+          "margin": [
+            157,
+            2,
+            1
+          ],
+          "nearest": [
+            144,
+            2,
+            14
+          ],
+          "pattern": [
+            9,
+            0,
+            151
+          ],
+          "position": [
+            64,
+            0,
+            96
+          ],
+          "ppocr": [
+            159,
+            0,
+            1
+          ],
+          "projection": [
+            129,
+            4,
+            27
+          ],
+          "projection_stable": [
+            106,
+            1,
+            53
+          ],
+          "projection_vote": [
+            137,
+            3,
+            20
+          ],
+          "rank": [
+            157,
+            3,
+            0
+          ],
+          "rank_stable": [
+            151,
+            2,
+            7
+          ],
+          "rank_vote": [
+            157,
+            3,
+            0
+          ],
+          "tesseract": [
+            107,
+            19,
+            34
+          ]
+        },
+        "runs": [
+          54,
+          32,
+          9
+        ]
+      },
+      "e": {
+        "edge": 17,
+        "fields": 122,
+        "methods": {
+          "agreement": [
+            52,
+            11,
+            59
+          ],
+          "clean": [
+            77,
+            10,
+            35
+          ],
+          "clean_stable": [
+            65,
+            4,
+            53
+          ],
+          "clean_vote": [
+            84,
+            10,
+            28
+          ],
+          "combined": [
+            87,
+            16,
+            19
+          ],
+          "confirmed": [
+            40,
+            0,
+            82
+          ],
+          "connected": [
+            35,
+            12,
+            75
+          ],
+          "connected_stable": [
+            25,
+            2,
+            95
+          ],
+          "connected_vote": [
+            45,
+            15,
+            62
+          ],
+          "ctc": [
+            122,
+            0,
+            0
+          ],
+          "margin": [
+            74,
+            36,
+            12
+          ],
+          "nearest": [
+            63,
+            46,
+            13
+          ],
+          "pattern": [
+            2,
+            0,
+            120
+          ],
+          "position": [
+            28,
+            7,
+            87
+          ],
+          "ppocr": [
+            122,
+            0,
+            0
+          ],
+          "projection": [
+            76,
+            10,
+            36
+          ],
+          "projection_stable": [
+            64,
+            4,
+            54
+          ],
+          "projection_vote": [
+            82,
+            9,
+            31
+          ],
+          "rank": [
+            78,
+            40,
+            4
+          ],
+          "rank_stable": [
+            72,
+            34,
+            16
+          ],
+          "rank_vote": [
+            78,
+            40,
+            4
+          ],
+          "tesseract": [
+            98,
+            12,
+            12
+          ]
+        },
+        "runs": [
+          60,
+          43,
+          22
+        ]
+      },
+      "r": {
+        "edge": 10,
+        "fields": 120,
+        "methods": {
+          "agreement": [
+            73,
+            1,
+            46
+          ],
+          "clean": [
+            10,
+            9,
+            101
+          ],
+          "clean_stable": [
+            0,
+            5,
+            115
+          ],
+          "clean_vote": [
+            17,
+            15,
+            88
+          ],
+          "combined": [
+            110,
+            4,
+            6
+          ],
+          "confirmed": [
+            90,
+            0,
+            30
+          ],
+          "connected": [
+            80,
+            5,
+            35
+          ],
+          "connected_stable": [
+            50,
+            0,
+            70
+          ],
+          "connected_vote": [
+            94,
+            7,
+            19
+          ],
+          "ctc": [
+            120,
+            0,
+            0
+          ],
+          "margin": [
+            108,
+            2,
+            10
+          ],
+          "nearest": [
+            82,
+            21,
+            17
+          ],
+          "pattern": [
+            1,
+            1,
+            118
+          ],
+          "position": [
+            18,
+            8,
+            94
+          ],
+          "ppocr": [
+            119,
+            0,
+            1
+          ],
+          "projection": [
+            4,
+            19,
+            97
+          ],
+          "projection_stable": [
+            0,
+            11,
+            109
+          ],
+          "projection_vote": [
+            9,
+            30,
+            81
+          ],
+          "rank": [
+            111,
+            5,
+            4
+          ],
+          "rank_stable": [
+            96,
+            0,
+            24
+          ],
+          "rank_vote": [
+            112,
+            5,
+            3
+          ],
+          "tesseract": [
+            14,
+            2,
+            104
+          ]
+        },
+        "runs": [
+          100,
+          90,
+          77
+        ]
+      },
+      "re": {
+        "edge": 33,
+        "fields": 102,
+        "methods": {
+          "agreement": [
+            43,
+            21,
+            38
+          ],
+          "clean": [
+            6,
+            6,
+            90
+          ],
+          "clean_stable": [
+            2,
+            1,
+            99
+          ],
+          "clean_vote": [
+            10,
+            11,
+            81
+          ],
+          "combined": [
+            67,
+            32,
+            3
+          ],
+          "confirmed": [
+            30,
+            6,
+            66
+          ],
+          "connected": [
+            33,
+            6,
+            63
+          ],
+          "connected_stable": [
+            21,
+            1,
+            80
+          ],
+          "connected_vote": [
+            35,
+            12,
+            55
+          ],
+          "ctc": [
+            102,
+            0,
+            0
+          ],
+          "margin": [
+            62,
+            29,
+            11
+          ],
+          "nearest": [
+            52,
+            34,
+            16
+          ],
+          "pattern": [
+            1,
+            0,
+            101
+          ],
+          "position": [
+            4,
+            10,
+            88
+          ],
+          "ppocr": [
+            92,
+            0,
+            10
+          ],
+          "projection": [
+            5,
+            9,
+            88
+          ],
+          "projection_stable": [
+            0,
+            4,
+            98
+          ],
+          "projection_vote": [
+            8,
+            12,
+            82
+          ],
+          "rank": [
+            65,
+            32,
+            5
+          ],
+          "rank_stable": [
+            53,
+            20,
+            29
+          ],
+          "rank_vote": [
+            66,
+            33,
+            3
+          ],
+          "tesseract": [
+            7,
+            4,
+            91
+          ]
+        },
+        "runs": [
+          81,
+          76,
+          69
+        ]
+      }
+    },
+    "mark": {
+      "0": {
+        "edge": 36,
+        "fields": 272,
+        "methods": {
+          "agreement": [
+            202,
+            2,
+            68
+          ],
+          "clean": [
+            109,
+            13,
+            150
+          ],
+          "clean_stable": [
+            90,
+            5,
+            177
+          ],
+          "clean_vote": [
+            132,
+            19,
+            121
+          ],
+          "combined": [
+            264,
+            2,
+            6
+          ],
+          "confirmed": [
+            173,
+            0,
+            99
+          ],
+          "connected": [
+            155,
+            24,
+            93
+          ],
+          "connected_stable": [
+            124,
+            4,
+            144
+          ],
+          "connected_vote": [
+            173,
+            26,
+            73
+          ],
+          "ctc": [
+            272,
+            0,
+            0
+          ],
+          "margin": [
+            262,
+            0,
+            10
+          ],
+          "nearest": [
+            258,
+            0,
+            14
+          ],
+          "pattern": [
+            0,
+            0,
+            272
+          ],
+          "position": [
+            98,
+            0,
+            174
+          ],
+          "ppocr": [
+            263,
+            0,
+            9
+          ],
+          "projection": [
+            103,
+            29,
+            140
+          ],
+          "projection_stable": [
+            88,
+            14,
+            170
+          ],
+          "projection_vote": [
+            119,
+            38,
+            115
+          ],
+          "rank": [
+            266,
+            1,
+            5
+          ],
+          "rank_stable": [
+            259,
+            1,
+            12
+          ],
+          "rank_vote": [
+            269,
+            2,
+            1
+          ],
+          "tesseract": [
+            140,
+            0,
+            132
+          ]
+        },
+        "runs": [
+          111,
+          101,
+          82
+        ]
+      },
+      "1": {
+        "edge": 10,
+        "fields": 170,
+        "methods": {
+          "agreement": [
+            88,
+            21,
+            61
+          ],
+          "clean": [
+            97,
+            9,
+            64
+          ],
+          "clean_stable": [
+            75,
+            5,
+            90
+          ],
+          "clean_vote": [
+            100,
+            10,
+            60
+          ],
+          "combined": [
+            126,
+            29,
+            15
+          ],
+          "confirmed": [
+            97,
+            6,
+            67
+          ],
+          "connected": [
+            95,
+            4,
+            71
+          ],
+          "connected_stable": [
+            60,
+            1,
+            109
+          ],
+          "connected_vote": [
+            103,
+            11,
+            56
+          ],
+          "ctc": [
+            169,
+            1,
+            0
+          ],
+          "margin": [
+            114,
+            41,
+            15
+          ],
+          "nearest": [
+            76,
+            69,
+            25
+          ],
+          "pattern": [
+            13,
+            0,
+            157
+          ],
+          "position": [
+            16,
+            19,
+            135
+          ],
+          "ppocr": [
+            169,
+            0,
+            1
+          ],
+          "projection": [
+            98,
+            8,
+            64
+          ],
+          "projection_stable": [
+            72,
+            5,
+            93
+          ],
+          "projection_vote": [
+            103,
+            9,
+            58
+          ],
+          "rank": [
+            119,
+            44,
+            7
+          ],
+          "rank_stable": [
+            96,
+            37,
+            37
+          ],
+          "rank_vote": [
+            119,
+            45,
+            6
+          ],
+          "tesseract": [
+            60,
+            36,
+            74
+          ]
+        },
+        "runs": [
+          145,
+          106,
+          68
+        ]
+      },
+      "2": {
+        "edge": 7,
+        "fields": 38,
+        "methods": {
+          "agreement": [
+            11,
+            6,
+            21
+          ],
+          "clean": [
+            14,
+            6,
+            18
+          ],
+          "clean_stable": [
+            11,
+            1,
+            26
+          ],
+          "clean_vote": [
+            16,
+            6,
+            16
+          ],
+          "combined": [
+            21,
+            11,
+            6
+          ],
+          "confirmed": [
+            11,
+            0,
+            27
+          ],
+          "connected": [
+            11,
+            1,
+            26
+          ],
+          "connected_stable": [
+            7,
+            0,
+            31
+          ],
+          "connected_vote": [
+            14,
+            1,
+            23
+          ],
+          "ctc": [
+            38,
+            0,
+            0
+          ],
+          "margin": [
+            17,
+            17,
+            4
+          ],
+          "nearest": [
+            6,
+            22,
+            10
+          ],
+          "pattern": [
+            0,
+            0,
+            38
+          ],
+          "position": [
+            0,
+            2,
+            36
+          ],
+          "ppocr": [
+            38,
+            0,
+            0
+          ],
+          "projection": [
+            13,
+            5,
+            20
+          ],
+          "projection_stable": [
+            10,
+            1,
+            27
+          ],
+          "projection_vote": [
+            14,
+            4,
+            20
+          ],
+          "rank": [
+            18,
+            20,
+            0
+          ],
+          "rank_stable": [
+            13,
+            13,
+            12
+          ],
+          "rank_vote": [
+            17,
+            20,
+            1
+          ],
+          "tesseract": [
+            23,
+            1,
+            14
+          ]
+        },
+        "runs": [
+          25,
+          23,
+          18
+        ]
+      },
+      "3": {
+        "edge": 7,
+        "fields": 24,
+        "methods": {
+          "agreement": [
+            3,
+            6,
+            15
+          ],
+          "clean": [
+            1,
+            1,
+            22
+          ],
+          "clean_stable": [
+            0,
+            0,
+            24
+          ],
+          "clean_vote": [
+            0,
+            3,
+            21
+          ],
+          "combined": [
+            10,
+            12,
+            2
+          ],
+          "confirmed": [
+            5,
+            1,
+            18
+          ],
+          "connected": [
+            6,
+            1,
+            17
+          ],
+          "connected_stable": [
+            2,
+            0,
+            22
+          ],
+          "connected_vote": [
+            10,
+            2,
+            12
+          ],
+          "ctc": [
+            24,
+            0,
+            0
+          ],
+          "margin": [
+            8,
+            11,
+            5
+          ],
+          "nearest": [
+            1,
+            12,
+            11
+          ],
+          "pattern": [
+            0,
+            1,
+            23
+          ],
+          "position": [
+            0,
+            4,
+            20
+          ],
+          "ppocr": [
+            22,
+            0,
+            2
+          ],
+          "projection": [
+            0,
+            0,
+            24
+          ],
+          "projection_stable": [
+            0,
+            0,
+            24
+          ],
+          "projection_vote": [
+            0,
+            3,
+            21
+          ],
+          "rank": [
+            8,
+            15,
+            1
+          ],
+          "rank_stable": [
+            4,
+            5,
+            15
+          ],
+          "rank_vote": [
+            8,
+            14,
+            2
+          ],
+          "tesseract": [
+            3,
+            0,
+            21
+          ]
+        },
+        "runs": [
+          14,
+          11,
+          9
+        ]
+      }
+    },
+    "n": {
+      "2": {
+        "edge": 19,
+        "fields": 250,
+        "methods": {
+          "agreement": [
+            179,
+            12,
+            59
+          ],
+          "clean": [
+            125,
+            8,
+            117
+          ],
+          "clean_stable": [
+            98,
+            4,
+            148
+          ],
+          "clean_vote": [
+            133,
+            10,
+            107
+          ],
+          "combined": [
+            225,
+            15,
+            10
+          ],
+          "confirmed": [
+            191,
+            4,
+            55
+          ],
+          "connected": [
+            185,
+            11,
+            54
+          ],
+          "connected_stable": [
+            140,
+            3,
+            107
+          ],
+          "connected_vote": [
+            196,
+            11,
+            43
+          ],
+          "ctc": [
+            249,
+            1,
+            0
+          ],
+          "margin": [
+            210,
+            23,
+            17
+          ],
+          "nearest": [
+            193,
+            37,
+            20
+          ],
+          "pattern": [
+            9,
+            0,
+            241
+          ],
+          "position": [
+            63,
+            15,
+            172
+          ],
+          "ppocr": [
+            249,
+            0,
+            1
+          ],
+          "projection": [
+            125,
+            18,
+            107
+          ],
+          "projection_stable": [
+            96,
+            11,
+            143
+          ],
+          "projection_vote": [
+            134,
+            23,
+            93
+          ],
+          "rank": [
+            218,
+            25,
+            7
+          ],
+          "rank_stable": [
+            198,
+            20,
+            32
+          ],
+          "rank_vote": [
+            221,
+            25,
+            4
+          ],
+          "tesseract": [
+            91,
+            32,
+            127
+          ]
+        },
+        "runs": [
+          166,
+          133,
+          99
+        ]
+      },
+      "3": {
+        "edge": 20,
+        "fields": 161,
+        "methods": {
+          "agreement": [
+            83,
+            12,
+            66
+          ],
+          "clean": [
+            75,
+            13,
+            73
+          ],
+          "clean_stable": [
+            63,
+            7,
+            91
+          ],
+          "clean_vote": [
+            86,
+            13,
+            62
+          ],
+          "combined": [
+            127,
+            19,
+            15
+          ],
+          "confirmed": [
+            68,
+            2,
+            91
+          ],
+          "connected": [
+            56,
+            14,
+            91
+          ],
+          "connected_stable": [
+            39,
+            2,
+            120
+          ],
+          "connected_vote": [
+            71,
+            21,
+            69
+          ],
+          "ctc": [
+            161,
+            0,
+            0
+          ],
+          "margin": [
+            126,
+            27,
+            8
+          ],
+          "nearest": [
+            98,
+            44,
+            19
+          ],
+          "pattern": [
+            4,
+            0,
+            157
+          ],
+          "position": [
+            36,
+            5,
+            120
+          ],
+          "ppocr": [
+            160,
+            0,
+            1
+          ],
+          "projection": [
+            73,
+            18,
+            70
+          ],
+          "projection_stable": [
+            61,
+            9,
+            91
+          ],
+          "projection_vote": [
+            80,
+            20,
+            61
+          ],
+          "rank": [
+            127,
+            30,
+            4
+          ],
+          "rank_stable": [
+            116,
+            24,
+            21
+          ],
+          "rank_vote": [
+            126,
+            32,
+            3
+          ],
+          "tesseract": [
+            97,
+            5,
+            59
+          ]
+        },
+        "runs": [
+          96,
+          79,
+          55
+        ]
+      },
+      "4": {
+        "edge": 20,
+        "fields": 66,
+        "methods": {
+          "agreement": [
+            29,
+            6,
+            31
+          ],
+          "clean": [
+            18,
+            5,
+            43
+          ],
+          "clean_stable": [
+            14,
+            0,
+            52
+          ],
+          "clean_vote": [
+            21,
+            11,
+            34
+          ],
+          "combined": [
+            51,
+            11,
+            4
+          ],
+          "confirmed": [
+            22,
+            1,
+            43
+          ],
+          "connected": [
+            21,
+            4,
+            41
+          ],
+          "connected_stable": [
+            12,
+            0,
+            54
+          ],
+          "connected_vote": [
+            27,
+            5,
+            34
+          ],
+          "ctc": [
+            66,
+            0,
+            0
+          ],
+          "margin": [
+            48,
+            13,
+            5
+          ],
+          "nearest": [
+            36,
+            13,
+            17
+          ],
+          "pattern": [
+            0,
+            1,
+            65
+          ],
+          "position": [
+            10,
+            4,
+            52
+          ],
+          "ppocr": [
+            56,
+            0,
+            10
+          ],
+          "projection": [
+            15,
+            4,
+            47
+          ],
+          "projection_stable": [
+            13,
+            0,
+            53
+          ],
+          "projection_vote": [
+            16,
+            9,
+            41
+          ],
+          "rank": [
+            48,
+            16,
+            2
+          ],
+          "rank_stable": [
+            41,
+            9,
+            16
+          ],
+          "rank_vote": [
+            48,
+            15,
+            3
+          ],
+          "tesseract": [
+            21,
+            0,
+            45
+          ]
+        },
+        "runs": [
+          33,
+          29,
+          23
+        ]
+      },
+      "5": {
+        "edge": 0,
+        "fields": 14,
+        "methods": {
+          "agreement": [
+            8,
+            1,
+            5
+          ],
+          "clean": [
+            1,
+            2,
+            11
+          ],
+          "clean_stable": [
+            1,
+            0,
+            13
+          ],
+          "clean_vote": [
+            4,
+            2,
+            8
+          ],
+          "combined": [
+            11,
+            3,
+            0
+          ],
+          "confirmed": [
+            4,
+            0,
+            10
+          ],
+          "connected": [
+            4,
+            1,
+            9
+          ],
+          "connected_stable": [
+            2,
+            0,
+            12
+          ],
+          "connected_vote": [
+            5,
+            1,
+            8
+          ],
+          "ctc": [
+            14,
+            0,
+            0
+          ],
+          "margin": [
+            10,
+            2,
+            2
+          ],
+          "nearest": [
+            8,
+            4,
+            2
+          ],
+          "pattern": [
+            0,
+            0,
+            14
+          ],
+          "position": [
+            2,
+            0,
+            12
+          ],
+          "ppocr": [
+            14,
+            0,
+            0
+          ],
+          "projection": [
+            0,
+            2,
+            12
+          ],
+          "projection_stable": [
+            0,
+            0,
+            14
+          ],
+          "projection_vote": [
+            3,
+            1,
+            10
+          ],
+          "rank": [
+            11,
+            3,
+            0
+          ],
+          "rank_stable": [
+            10,
+            1,
+            3
+          ],
+          "rank_vote": [
+            11,
+            3,
+            0
+          ],
+          "tesseract": [
+            9,
+            0,
+            5
+          ]
+        },
+        "runs": [
+          0,
+          0,
+          0
+        ]
+      },
+      "6": {
+        "edge": 1,
+        "fields": 13,
+        "methods": {
+          "agreement": [
+            5,
+            4,
+            4
+          ],
+          "clean": [
+            2,
+            1,
+            10
+          ],
+          "clean_stable": [
+            0,
+            0,
+            13
+          ],
+          "clean_vote": [
+            4,
+            2,
+            7
+          ],
+          "combined": [
+            7,
+            6,
+            0
+          ],
+          "confirmed": [
+            1,
+            0,
+            12
+          ],
+          "connected": [
+            1,
+            0,
+            12
+          ],
+          "connected_stable": [
+            0,
+            0,
+            13
+          ],
+          "connected_vote": [
+            1,
+            2,
+            10
+          ],
+          "ctc": [
+            13,
+            0,
+            0
+          ],
+          "margin": [
+            7,
+            4,
+            2
+          ],
+          "nearest": [
+            6,
+            5,
+            2
+          ],
+          "pattern": [
+            0,
+            0,
+            13
+          ],
+          "position": [
+            3,
+            1,
+            9
+          ],
+          "ppocr": [
+            13,
+            0,
+            0
+          ],
+          "projection": [
+            1,
+            0,
+            12
+          ],
+          "projection_stable": [
+            0,
+            0,
+            13
+          ],
+          "projection_vote": [
+            3,
+            1,
+            9
+          ],
+          "rank": [
+            7,
+            6,
+            0
+          ],
+          "rank_stable": [
+            7,
+            2,
+            4
+          ],
+          "rank_vote": [
+            7,
+            6,
+            0
+          ],
+          "tesseract": [
+            8,
+            0,
+            5
+          ]
+        },
+        "runs": [
+          0,
+          0,
+          0
+        ]
+      }
+    },
+    "presence": {
+      "0": {
+        "edge": 36,
+        "fields": 272,
+        "methods": {
+          "agreement": [
+            202,
+            2,
+            68
+          ],
+          "clean": [
+            109,
+            13,
+            150
+          ],
+          "clean_stable": [
+            90,
+            5,
+            177
+          ],
+          "clean_vote": [
+            132,
+            19,
+            121
+          ],
+          "combined": [
+            264,
+            2,
+            6
+          ],
+          "confirmed": [
+            173,
+            0,
+            99
+          ],
+          "connected": [
+            155,
+            24,
+            93
+          ],
+          "connected_stable": [
+            124,
+            4,
+            144
+          ],
+          "connected_vote": [
+            173,
+            26,
+            73
+          ],
+          "ctc": [
+            272,
+            0,
+            0
+          ],
+          "margin": [
+            262,
+            0,
+            10
+          ],
+          "nearest": [
+            258,
+            0,
+            14
+          ],
+          "pattern": [
+            0,
+            0,
+            272
+          ],
+          "position": [
+            98,
+            0,
+            174
+          ],
+          "ppocr": [
+            263,
+            0,
+            9
+          ],
+          "projection": [
+            103,
+            29,
+            140
+          ],
+          "projection_stable": [
+            88,
+            14,
+            170
+          ],
+          "projection_vote": [
+            119,
+            38,
+            115
+          ],
+          "rank": [
+            266,
+            1,
+            5
+          ],
+          "rank_stable": [
+            259,
+            1,
+            12
+          ],
+          "rank_vote": [
+            269,
+            2,
+            1
+          ],
+          "tesseract": [
+            140,
+            0,
+            132
+          ]
+        },
+        "runs": [
+          111,
+          101,
+          82
+        ]
+      },
+      "1": {
+        "edge": 24,
+        "fields": 232,
+        "methods": {
+          "agreement": [
+            102,
+            33,
+            97
+          ],
+          "clean": [
+            112,
+            16,
+            104
+          ],
+          "clean_stable": [
+            86,
+            6,
+            140
+          ],
+          "clean_vote": [
+            116,
+            19,
+            97
+          ],
+          "combined": [
+            157,
+            52,
+            23
+          ],
+          "confirmed": [
+            113,
+            7,
+            112
+          ],
+          "connected": [
+            112,
+            6,
+            114
+          ],
+          "connected_stable": [
+            69,
+            1,
+            162
+          ],
+          "connected_vote": [
+            127,
+            14,
+            91
+          ],
+          "ctc": [
+            231,
+            1,
+            0
+          ],
+          "margin": [
+            139,
+            69,
+            24
+          ],
+          "nearest": [
+            83,
+            103,
+            46
+          ],
+          "pattern": [
+            13,
+            1,
+            218
+          ],
+          "position": [
+            16,
+            25,
+            191
+          ],
+          "ppocr": [
+            229,
+            0,
+            3
+          ],
+          "projection": [
+            111,
+            13,
+            108
+          ],
+          "projection_stable": [
+            82,
+            6,
+            144
+          ],
+          "projection_vote": [
+            117,
+            16,
+            99
+          ],
+          "rank": [
+            145,
+            79,
+            8
+          ],
+          "rank_stable": [
+            113,
+            55,
+            64
+          ],
+          "rank_vote": [
+            144,
+            79,
+            9
+          ],
+          "tesseract": [
+            86,
+            37,
+            109
+          ]
+        },
+        "runs": [
+          184,
+          140,
+          95
+        ]
+      }
+    },
+    "scan": {
+      "1875_2_0020": {
+        "edge": 15,
+        "fields": 74,
+        "methods": {
+          "agreement": [
+            38,
+            9,
+            27
+          ],
+          "clean": [
+            17,
+            1,
+            56
+          ],
+          "clean_stable": [
+            11,
+            1,
+            62
+          ],
+          "clean_vote": [
+            19,
+            5,
+            50
+          ],
+          "combined": [
+            56,
+            16,
+            2
+          ],
+          "confirmed": [
+            36,
+            4,
+            34
+          ],
+          "connected": [
+            34,
+            4,
+            36
+          ],
+          "connected_stable": [
+            20,
+            0,
+            54
+          ],
+          "connected_vote": [
+            41,
+            5,
+            28
+          ],
+          "ctc": [
+            74,
+            0,
+            0
+          ],
+          "margin": [
+            51,
+            16,
+            7
+          ],
+          "nearest": [
+            42,
+            23,
+            9
+          ],
+          "pattern": [
+            0,
+            0,
+            74
+          ],
+          "position": [
+            9,
+            10,
+            55
+          ],
+          "ppocr": [
+            65,
+            0,
+            9
+          ],
+          "projection": [
+            17,
+            1,
+            56
+          ],
+          "projection_stable": [
+            11,
+            1,
+            62
+          ],
+          "projection_vote": [
+            20,
+            3,
+            51
+          ],
+          "rank": [
+            53,
+            18,
+            3
+          ],
+          "rank_stable": [
+            44,
+            10,
+            20
+          ],
+          "rank_vote": [
+            54,
+            18,
+            2
+          ],
+          "tesseract": [
+            13,
+            4,
+            57
+          ]
+        },
+        "runs": [
+          50,
+          41,
+          35
+        ]
+      },
+      "1876_158_0491": {
+        "edge": 0,
+        "fields": 9,
+        "methods": {
+          "agreement": [
+            6,
+            2,
+            1
+          ],
+          "clean": [
+            6,
+            1,
+            2
+          ],
+          "clean_stable": [
+            6,
+            0,
+            3
+          ],
+          "clean_vote": [
+            6,
+            1,
+            2
+          ],
+          "combined": [
+            6,
+            3,
+            0
+          ],
+          "confirmed": [
+            6,
+            0,
+            3
+          ],
+          "connected": [
+            6,
+            0,
+            3
+          ],
+          "connected_stable": [
+            6,
+            0,
+            3
+          ],
+          "connected_vote": [
+            6,
+            0,
+            3
+          ],
+          "ctc": [
+            9,
+            0,
+            0
+          ],
+          "margin": [
+            6,
+            3,
+            0
+          ],
+          "nearest": [
+            6,
+            3,
+            0
+          ],
+          "pattern": [
+            0,
+            0,
+            9
+          ],
+          "position": [
+            6,
+            1,
+            2
+          ],
+          "ppocr": [
+            9,
+            0,
+            0
+          ],
+          "projection": [
+            6,
+            0,
+            3
+          ],
+          "projection_stable": [
+            6,
+            0,
+            3
+          ],
+          "projection_vote": [
+            6,
+            0,
+            3
+          ],
+          "rank": [
+            6,
+            3,
+            0
+          ],
+          "rank_stable": [
+            6,
+            2,
+            1
+          ],
+          "rank_vote": [
+            6,
+            3,
+            0
+          ],
+          "tesseract": [
+            5,
+            0,
+            4
+          ]
+        },
+        "runs": [
+          2,
+          2,
+          2
+        ]
+      },
+      "1877_7_0059": {
+        "edge": 0,
+        "fields": 2,
+        "methods": {
+          "agreement": [
+            1,
+            1,
+            0
+          ],
+          "clean": [
+            1,
+            0,
+            1
+          ],
+          "clean_stable": [
+            1,
+            0,
+            1
+          ],
+          "clean_vote": [
+            1,
+            0,
+            1
+          ],
+          "combined": [
+            1,
+            1,
+            0
+          ],
+          "confirmed": [
+            1,
+            0,
+            1
+          ],
+          "connected": [
+            1,
+            0,
+            1
+          ],
+          "connected_stable": [
+            1,
+            0,
+            1
+          ],
+          "connected_vote": [
+            1,
+            0,
+            1
+          ],
+          "ctc": [
+            2,
+            0,
+            0
+          ],
+          "margin": [
+            1,
+            1,
+            0
+          ],
+          "nearest": [
+            1,
+            1,
+            0
+          ],
+          "pattern": [
+            0,
+            0,
+            2
+          ],
+          "position": [
+            0,
+            1,
+            1
+          ],
+          "ppocr": [
+            2,
+            0,
+            0
+          ],
+          "projection": [
+            2,
+            0,
+            0
+          ],
+          "projection_stable": [
+            1,
+            0,
+            1
+          ],
+          "projection_vote": [
+            2,
+            0,
+            0
+          ],
+          "rank": [
+            1,
+            1,
+            0
+          ],
+          "rank_stable": [
+            1,
+            1,
+            0
+          ],
+          "rank_vote": [
+            1,
+            1,
+            0
+          ],
+          "tesseract": [
+            1,
+            1,
+            0
+          ]
+        },
+        "runs": [
+          0,
+          0,
+          0
+        ]
+      },
+      "1883_55_0044": {
+        "edge": 0,
+        "fields": 4,
+        "methods": {
+          "agreement": [
+            3,
+            0,
+            1
+          ],
+          "clean": [
+            4,
+            0,
+            0
+          ],
+          "clean_stable": [
+            3,
+            0,
+            1
+          ],
+          "clean_vote": [
+            4,
+            0,
+            0
+          ],
+          "combined": [
+            4,
+            0,
+            0
+          ],
+          "confirmed": [
+            3,
+            0,
+            1
+          ],
+          "connected": [
+            4,
+            0,
+            0
+          ],
+          "connected_stable": [
+            2,
+            0,
+            2
+          ],
+          "connected_vote": [
+            3,
+            0,
+            1
+          ],
+          "ctc": [
+            4,
+            0,
+            0
+          ],
+          "margin": [
+            4,
+            0,
+            0
+          ],
+          "nearest": [
+            3,
+            0,
+            1
+          ],
+          "pattern": [
+            0,
+            0,
+            4
+          ],
+          "position": [
+            2,
+            0,
+            2
+          ],
+          "ppocr": [
+            4,
+            0,
+            0
+          ],
+          "projection": [
+            4,
+            0,
+            0
+          ],
+          "projection_stable": [
+            3,
+            0,
+            1
+          ],
+          "projection_vote": [
+            4,
+            0,
+            0
+          ],
+          "rank": [
+            4,
+            0,
+            0
+          ],
+          "rank_stable": [
+            4,
+            0,
+            0
+          ],
+          "rank_vote": [
+            4,
+            0,
+            0
+          ],
+          "tesseract": [
+            3,
+            1,
+            0
+          ]
+        },
+        "runs": [
+          0,
+          0,
+          0
+        ]
+      },
+      "1885_120_0249": {
+        "edge": 7,
+        "fields": 8,
+        "methods": {
+          "agreement": [
+            3,
+            0,
+            5
+          ],
+          "clean": [
+            0,
+            0,
+            8
+          ],
+          "clean_stable": [
+            0,
+            0,
+            8
+          ],
+          "clean_vote": [
+            0,
+            1,
+            7
+          ],
+          "combined": [
+            8,
+            0,
+            0
+          ],
+          "confirmed": [
+            2,
+            0,
+            6
+          ],
+          "connected": [
+            4,
+            0,
+            4
+          ],
+          "connected_stable": [
+            0,
+            0,
+            8
+          ],
+          "connected_vote": [
+            2,
+            1,
+            5
+          ],
+          "ctc": [
+            8,
+            0,
+            0
+          ],
+          "margin": [
+            8,
+            0,
+            0
+          ],
+          "nearest": [
+            5,
+            0,
+            3
+          ],
+          "pattern": [
+            0,
+            0,
+            8
+          ],
+          "position": [
+            0,
+            0,
+            8
+          ],
+          "ppocr": [
+            8,
+            0,
+            0
+          ],
+          "projection": [
+            1,
+            1,
+            6
+          ],
+          "projection_stable": [
+            0,
+            0,
+            8
+          ],
+          "projection_vote": [
+            1,
+            1,
+            6
+          ],
+          "rank": [
+            8,
+            0,
+            0
+          ],
+          "rank_stable": [
+            7,
+            0,
+            1
+          ],
+          "rank_vote": [
+            8,
+            0,
+            0
+          ],
+          "tesseract": [
+            0,
+            0,
+            8
+          ]
+        },
+        "runs": [
+          7,
+          7,
+          6
+        ]
+      },
+      "1887_52_0313": {
+        "edge": 2,
+        "fields": 2,
+        "methods": {
+          "agreement": [
+            0,
+            1,
+            1
+          ],
+          "clean": [
+            0,
+            0,
+            2
+          ],
+          "clean_stable": [
+            0,
+            0,
+            2
+          ],
+          "clean_vote": [
+            0,
+            0,
+            2
+          ],
+          "combined": [
+            0,
+            1,
+            1
+          ],
+          "confirmed": [
+            0,
+            0,
+            2
+          ],
+          "connected": [
+            0,
+            0,
+            2
+          ],
+          "connected_stable": [
+            0,
+            0,
+            2
+          ],
+          "connected_vote": [
+            0,
+            0,
+            2
+          ],
+          "ctc": [
+            2,
+            0,
+            0
+          ],
+          "margin": [
+            1,
+            1,
+            0
+          ],
+          "nearest": [
+            0,
+            0,
+            2
+          ],
+          "pattern": [
+            0,
+            0,
+            2
+          ],
+          "position": [
+            0,
+            0,
+            2
+          ],
+          "ppocr": [
+            1,
+            0,
+            1
+          ],
+          "projection": [
+            0,
+            0,
+            2
+          ],
+          "projection_stable": [
+            0,
+            0,
+            2
+          ],
+          "projection_vote": [
+            0,
+            0,
+            2
+          ],
+          "rank": [
+            1,
+            1,
+            0
+          ],
+          "rank_stable": [
+            0,
+            1,
+            1
+          ],
+          "rank_vote": [
+            0,
+            1,
+            1
+          ],
+          "tesseract": [
+            0,
+            0,
+            2
+          ]
+        },
+        "runs": [
+          2,
+          2,
+          2
+        ]
+      },
+      "1900_160_0099": {
+        "edge": 6,
+        "fields": 133,
+        "methods": {
+          "agreement": [
+            110,
+            0,
+            23
+          ],
+          "clean": [
+            58,
+            4,
+            71
+          ],
+          "clean_stable": [
+            39,
+            1,
+            93
+          ],
+          "clean_vote": [
+            62,
+            6,
+            65
+          ],
+          "combined": [
+            132,
+            0,
+            1
+          ],
+          "confirmed": [
+            116,
+            0,
+            17
+          ],
+          "connected": [
+            113,
+            2,
+            18
+          ],
+          "connected_stable": [
+            88,
+            0,
+            45
+          ],
+          "connected_vote": [
+            116,
+            4,
+            13
+          ],
+          "ctc": [
+            132,
+            1,
+            0
+          ],
+          "margin": [
+            127,
+            0,
+            6
+          ],
+          "nearest": [
+            111,
+            6,
+            16
+          ],
+          "pattern": [
+            8,
+            0,
+            125
+          ],
+          "position": [
+            22,
+            0,
+            111
+          ],
+          "ppocr": [
+            132,
+            0,
+            1
+          ],
+          "projection": [
+            54,
+            14,
+            65
+          ],
+          "projection_stable": [
+            37,
+            8,
+            88
+          ],
+          "projection_vote": [
+            56,
+            18,
+            59
+          ],
+          "rank": [
+            131,
+            0,
+            2
+          ],
+          "rank_stable": [
+            122,
+            0,
+            11
+          ],
+          "rank_vote": [
+            133,
+            0,
+            0
+          ],
+          "tesseract": [
+            26,
+            20,
+            87
+          ]
+        },
+        "runs": [
+          108,
+          89,
+          65
+        ]
+      },
+      "1906_260_0025": {
+        "edge": 1,
+        "fields": 67,
+        "methods": {
+          "agreement": [
+            48,
+            0,
+            19
+          ],
+          "clean": [
+            35,
+            0,
+            32
+          ],
+          "clean_stable": [
+            29,
+            0,
+            38
+          ],
+          "clean_vote": [
+            38,
+            1,
+            28
+          ],
+          "combined": [
+            64,
+            0,
+            3
+          ],
+          "confirmed": [
+            53,
+            0,
+            14
+          ],
+          "connected": [
+            51,
+            3,
+            13
+          ],
+          "connected_stable": [
+            38,
+            2,
+            27
+          ],
+          "connected_vote": [
+            57,
+            3,
+            7
+          ],
+          "ctc": [
+            67,
+            0,
+            0
+          ],
+          "margin": [
+            61,
+            2,
+            4
+          ],
+          "nearest": [
+            46,
+            12,
+            9
+          ],
+          "pattern": [
+            0,
+            1,
+            66
+          ],
+          "position": [
+            24,
+            6,
+            37
+          ],
+          "ppocr": [
+            67,
+            0,
+            0
+          ],
+          "projection": [
+            32,
+            0,
+            35
+          ],
+          "projection_stable": [
+            28,
+            0,
+            39
+          ],
+          "projection_vote": [
+            35,
+            3,
+            29
+          ],
+          "rank": [
+            61,
+            3,
+            3
+          ],
+          "rank_stable": [
+            53,
+            1,
+            13
+          ],
+          "rank_vote": [
+            61,
+            2,
+            4
+          ],
+          "tesseract": [
+            42,
+            0,
+            25
+          ]
+        },
+        "runs": [
+          27,
+          21,
+          18
+        ]
+      },
+      "1910_299_0335": {
+        "edge": 1,
+        "fields": 29,
+        "methods": {
+          "agreement": [
+            15,
+            0,
+            14
+          ],
+          "clean": [
+            15,
+            2,
+            12
+          ],
+          "clean_stable": [
+            12,
+            0,
+            17
+          ],
+          "clean_vote": [
+            20,
+            2,
+            7
+          ],
+          "combined": [
+            29,
+            0,
+            0
+          ],
+          "confirmed": [
+            19,
+            0,
+            10
+          ],
+          "connected": [
+            10,
+            6,
+            13
+          ],
+          "connected_stable": [
+            4,
+            1,
+            24
+          ],
+          "connected_vote": [
+            19,
+            6,
+            4
+          ],
+          "ctc": [
+            29,
+            0,
+            0
+          ],
+          "margin": [
+            29,
+            0,
+            0
+          ],
+          "nearest": [
+            21,
+            1,
+            7
+          ],
+          "pattern": [
+            2,
+            0,
+            27
+          ],
+          "position": [
+            7,
+            0,
+            22
+          ],
+          "ppocr": [
+            29,
+            0,
+            0
+          ],
+          "projection": [
+            15,
+            3,
+            11
+          ],
+          "projection_stable": [
+            12,
+            0,
+            17
+          ],
+          "projection_vote": [
+            18,
+            3,
+            8
+          ],
+          "rank": [
+            29,
+            0,
+            0
+          ],
+          "rank_stable": [
+            25,
+            0,
+            4
+          ],
+          "rank_vote": [
+            29,
+            0,
+            0
+          ],
+          "tesseract": [
+            22,
+            1,
+            6
+          ]
+        },
+        "runs": [
+          21,
+          14,
+          6
+        ]
+      },
+      "1916_169_0087": {
+        "edge": 2,
+        "fields": 8,
+        "methods": {
+          "agreement": [
+            4,
+            1,
+            3
+          ],
+          "clean": [
+            3,
+            2,
+            3
+          ],
+          "clean_stable": [
+            3,
+            0,
+            5
+          ],
+          "clean_vote": [
+            3,
+            2,
+            3
+          ],
+          "combined": [
+            7,
+            1,
+            0
+          ],
+          "confirmed": [
+            3,
+            0,
+            5
+          ],
+          "connected": [
+            3,
+            1,
+            4
+          ],
+          "connected_stable": [
+            3,
+            0,
+            5
+          ],
+          "connected_vote": [
+            3,
+            2,
+            3
+          ],
+          "ctc": [
+            8,
+            0,
+            0
+          ],
+          "margin": [
+            7,
+            1,
+            0
+          ],
+          "nearest": [
+            5,
+            3,
+            0
+          ],
+          "pattern": [
+            1,
+            0,
+            7
+          ],
+          "position": [
+            2,
+            0,
+            6
+          ],
+          "ppocr": [
+            8,
+            0,
+            0
+          ],
+          "projection": [
+            3,
+            2,
+            3
+          ],
+          "projection_stable": [
+            3,
+            0,
+            5
+          ],
+          "projection_vote": [
+            3,
+            2,
+            3
+          ],
+          "rank": [
+            7,
+            1,
+            0
+          ],
+          "rank_stable": [
+            6,
+            1,
+            1
+          ],
+          "rank_vote": [
+            7,
+            1,
+            0
+          ],
+          "tesseract": [
+            7,
+            0,
+            1
+          ]
+        },
+        "runs": [
+          4,
+          4,
+          2
+        ]
+      },
+      "1918_72_0794": {
+        "edge": 25,
+        "fields": 112,
+        "methods": {
+          "agreement": [
+            51,
+            16,
+            45
+          ],
+          "clean": [
+            55,
+            14,
+            43
+          ],
+          "clean_stable": [
+            48,
+            8,
+            56
+          ],
+          "clean_vote": [
+            63,
+            15,
+            34
+          ],
+          "combined": [
+            73,
+            23,
+            16
+          ],
+          "confirmed": [
+            29,
+            3,
+            80
+          ],
+          "connected": [
+            23,
+            11,
+            78
+          ],
+          "connected_stable": [
+            20,
+            2,
+            90
+          ],
+          "connected_vote": [
+            31,
+            15,
+            66
+          ],
+          "ctc": [
+            112,
+            0,
+            0
+          ],
+          "margin": [
+            69,
+            31,
+            12
+          ],
+          "nearest": [
+            67,
+            38,
+            7
+          ],
+          "pattern": [
+            1,
+            0,
+            111
+          ],
+          "position": [
+            26,
+            5,
+            81
+          ],
+          "ppocr": [
+            111,
+            0,
+            1
+          ],
+          "projection": [
+            55,
+            17,
+            40
+          ],
+          "projection_stable": [
+            46,
+            10,
+            56
+          ],
+          "projection_vote": [
+            61,
+            21,
+            30
+          ],
+          "rank": [
+            71,
+            36,
+            5
+          ],
+          "rank_stable": [
+            67,
+            32,
+            13
+          ],
+          "rank_vote": [
+            72,
+            38,
+            2
+          ],
+          "tesseract": [
+            64,
+            7,
+            41
+          ]
+        },
+        "runs": [
+          63,
+          52,
+          35
+        ]
+      },
+      "1920_147_0606": {
+        "edge": 0,
+        "fields": 29,
+        "methods": {
+          "agreement": [
+            12,
+            0,
+            17
+          ],
+          "clean": [
+            24,
+            2,
+            3
+          ],
+          "clean_stable": [
+            23,
+            1,
+            5
+          ],
+          "clean_vote": [
+            24,
+            1,
+            4
+          ],
+          "combined": [
+            23,
+            0,
+            6
+          ],
+          "confirmed": [
+            13,
+            0,
+            16
+          ],
+          "connected": [
+            13,
+            2,
+            14
+          ],
+          "connected_stable": [
+            9,
+            0,
+            20
+          ],
+          "connected_vote": [
+            15,
+            1,
+            13
+          ],
+          "ctc": [
+            29,
+            0,
+            0
+          ],
+          "margin": [
+            20,
+            8,
+            1
+          ],
+          "nearest": [
+            20,
+            7,
+            2
+          ],
+          "pattern": [
+            1,
+            0,
+            28
+          ],
+          "position": [
+            11,
+            1,
+            17
+          ],
+          "ppocr": [
+            29,
+            0,
+            0
+          ],
+          "projection": [
+            24,
+            2,
+            3
+          ],
+          "projection_stable": [
+            23,
+            1,
+            5
+          ],
+          "projection_vote": [
+            24,
+            1,
+            4
+          ],
+          "rank": [
+            21,
+            8,
+            0
+          ],
+          "rank_stable": [
+            20,
+            5,
+            4
+          ],
+          "rank_vote": [
+            20,
+            8,
+            1
+          ],
+          "tesseract": [
+            26,
+            3,
+            0
+          ]
+        },
+        "runs": [
+          11,
+          9,
+          6
+        ]
+      },
+      "1924_1_0006": {
+        "edge": 1,
+        "fields": 27,
+        "methods": {
+          "agreement": [
+            13,
+            5,
+            9
+          ],
+          "clean": [
+            3,
+            3,
+            21
+          ],
+          "clean_stable": [
+            1,
+            0,
+            26
+          ],
+          "clean_vote": [
+            8,
+            4,
+            15
+          ],
+          "combined": [
+            18,
+            9,
+            0
+          ],
+          "confirmed": [
+            5,
+            0,
+            22
+          ],
+          "connected": [
+            5,
+            1,
+            21
+          ],
+          "connected_stable": [
+            2,
+            0,
+            25
+          ],
+          "connected_vote": [
+            6,
+            3,
+            18
+          ],
+          "ctc": [
+            27,
+            0,
+            0
+          ],
+          "margin": [
+            17,
+            6,
+            4
+          ],
+          "nearest": [
+            14,
+            9,
+            4
+          ],
+          "pattern": [
+            0,
+            0,
+            27
+          ],
+          "position": [
+            5,
+            1,
+            21
+          ],
+          "ppocr": [
+            27,
+            0,
+            0
+          ],
+          "projection": [
+            1,
+            2,
+            24
+          ],
+          "projection_stable": [
+            0,
+            0,
+            27
+          ],
+          "projection_vote": [
+            6,
+            2,
+            19
+          ],
+          "rank": [
+            18,
+            9,
+            0
+          ],
+          "rank_stable": [
+            17,
+            3,
+            7
+          ],
+          "rank_vote": [
+            18,
+            9,
+            0
+          ],
+          "tesseract": [
+            17,
+            0,
+            10
+          ]
+        },
+        "runs": [
+          0,
+          0,
+          0
+        ]
+      }
+    }
+  },
+  "tests": {
+    "classes": false,
+    "paired": false,
+    "same_digits": false,
+    "selective": false,
+    "total": false
+  },
+  "uncertainty": {
+    "clusters": 13,
+    "difference_ctc": [
+      -0.32735426008968604,
+      -0.08389001968191101
+    ],
+    "difference_simple": [
+      0.15674490672557684,
+      0.3475177304964539
+    ],
+    "intervals": {
+      "agreement": {
+        "accuracy": [
+          0.4688259819201995,
+          0.7295351422033345
+        ],
+        "coverage": [
+          0.5739063026626222,
+          0.7587073374386808
+        ],
+        "selective": [
+          0.7874009208151307,
+          0.9746424485125859
+        ],
+        "selective_draws": 4000
+      },
+      "clean": {
+        "accuracy": [
+          0.3307822418642025,
+          0.5349665668980449
+        ],
+        "coverage": [
+          0.371569178688792,
+          0.6123807504769982
+        ],
+        "selective": [
+          0.8153091447611995,
+          0.9475816052227343
+        ],
+        "selective_draws": 4000
+      },
+      "clean_stable": {
+        "accuracy": [
+          0.24357940446650123,
+          0.46473175150487994
+        ],
+        "coverage": [
+          0.25173503325942354,
+          0.49379421928295875
+        ],
+        "selective": [
+          0.8941164007976072,
+          0.9902935959671396
+        ],
+        "selective_draws": 4000
+      },
+      "clean_vote": {
+        "accuracy": [
+          0.3838103896410069,
+          0.5949496547756041
+        ],
+        "coverage": [
+          0.45692734321714473,
+          0.6804233384514149
+        ],
+        "selective": [
+          0.8055494100294985,
+          0.9234052733380841
+        ],
+        "selective_draws": 4000
+      },
+      "combined": {
+        "accuracy": [
+          0.7133251121076234,
+          0.945359925336796
+        ],
+        "coverage": [
+          0.8917513896147086,
+          0.9864864864864865
+        ],
+        "selective": [
+          0.7829049394573827,
+          0.9734316587289394
+        ],
+        "selective_draws": 4000
+      },
+      "confirmed": {
+        "accuracy": [
+          0.34844851832570467,
+          0.7573707305502847
+        ],
+        "coverage": [
+          0.3708242897851115,
+          0.7612539839868951
+        ],
+        "selective": [
+          0.9305555555555556,
+          1.0
+        ],
+        "selective_draws": 4000
+      },
+      "connected": {
+        "accuracy": [
+          0.3041702801944847,
+          0.728668916663576
+        ],
+        "coverage": [
+          0.38918530802342816,
+          0.7649006781395944
+        ],
+        "selective": [
+          0.7692307692307693,
+          0.960557007940917
+        ],
+        "selective_draws": 4000
+      },
+      "connected_stable": {
+        "accuracy": [
+          0.2022432760443174,
+          0.5467951271417658
+        ],
+        "coverage": [
+          0.21342915340705063,
+          0.5534921589592801
+        ],
+        "selective": [
+          0.9324324324324325,
+          1.0
+        ],
+        "selective_draws": 4000
+      },
+      "connected_vote": {
+        "accuracy": [
+          0.3781764271099494,
+          0.7767466340269278
+        ],
+        "coverage": [
+          0.4896370369574098,
+          0.8302432325995938
+        ],
+        "selective": [
+          0.7627887268427277,
+          0.9446178861788618
+        ],
+        "selective_draws": 4000
+      },
+      "ctc": {
+        "accuracy": [
+          0.995049504950495,
+          1.0
+        ],
+        "coverage": [
+          1.0,
+          1.0
+        ],
+        "selective": [
+          0.995049504950495,
+          1.0
+        ],
+        "selective_draws": 4000
+      },
+      "margin": {
+        "accuracy": [
+          0.672645739910314,
+          0.91244383640553
+        ],
+        "coverage": [
+          0.9078204519011288,
+          0.9619077757685353
+        ],
+        "selective": [
+          0.736411268460188,
+          0.9552679629495272
+        ],
+        "selective_draws": 4000
+      },
+      "nearest": {
+        "accuracy": [
+          0.5906931635926223,
+          0.7653767931659478
+        ],
+        "coverage": [
+          0.8363622835497835,
+          0.9090909090909091
+        ],
+        "selective": [
+          0.6621050560994053,
+          0.8831550816274741
+        ],
+        "selective_draws": 4000
+      },
+      "pattern": {
+        "accuracy": [
+          0.005272003584221113,
+          0.04845963404063313
+        ],
+        "coverage": [
+          0.008107561739637212,
+          0.049274365824980515
+        ],
+        "selective": [
+          0.5710317460317461,
+          1.0
+        ],
+        "selective_draws": 4000
+      },
+      "position": {
+        "accuracy": [
+          0.17314865694399065,
+          0.3033564814814815
+        ],
+        "coverage": [
+          0.20994926535361996,
+          0.3663389743229642
+        ],
+        "selective": [
+          0.6896551724137931,
+          0.9295836422041018
+        ],
+        "selective_draws": 4000
+      },
+      "ppocr": {
+        "accuracy": [
+          0.9342085565710684,
+          0.9968953625728766
+        ],
+        "coverage": [
+          0.9342085565710684,
+          0.9968953625728766
+        ],
+        "selective": [
+          1.0,
+          1.0
+        ],
+        "selective_draws": 4000
+      },
+      "projection": {
+        "accuracy": [
+          0.32067258191508696,
+          0.5267336137758853
+        ],
+        "coverage": [
+          0.36826805435809007,
+          0.6255720066326784
+        ],
+        "selective": [
+          0.782608695652174,
+          0.9294117647058824
+        ],
+        "selective_draws": 4000
+      },
+      "projection_stable": {
+        "accuracy": [
+          0.2336410024687004,
+          0.4536667664222655
+        ],
+        "coverage": [
+          0.2558582394622093,
+          0.49316368996011795
+        ],
+        "selective": [
+          0.8464912280701754,
+          0.9863013698630136
+        ],
+        "selective_draws": 4000
+      },
+      "projection_vote": {
+        "accuracy": [
+          0.37012609483539716,
+          0.5729617897901583
+        ],
+        "coverage": [
+          0.44127320670582687,
+          0.6891943079443079
+        ],
+        "selective": [
+          0.7662337662337663,
+          0.9021751207729469
+        ],
+        "selective_draws": 4000
+      },
+      "rank": {
+        "accuracy": [
+          0.6938150014197135,
+          0.9316326530612246
+        ],
+        "coverage": [
+          0.9629629629629629,
+          0.990000830564784
+        ],
+        "selective": [
+          0.7149159910129921,
+          0.9473684210526315
+        ],
+        "selective_draws": 4000
+      },
+      "rank_stable": {
+        "accuracy": [
+          0.6264753802613627,
+          0.8516163811842448
+        ],
+        "coverage": [
+          0.7806932544539643,
+          0.8935064935064935
+        ],
+        "selective": [
+          0.7499852245862885,
+          0.9694326176613295
+        ],
+        "selective_draws": 4000
+      },
+      "rank_vote": {
+        "accuracy": [
+          0.6943997678916828,
+          0.9368658682369609
+        ],
+        "coverage": [
+          0.9613731467030823,
+          0.9941096316387305
+        ],
+        "selective": [
+          0.7084218200189677,
+          0.9504969318224598
+        ],
+        "selective_draws": 4000
+      },
+      "tesseract": {
+        "accuracy": [
+          0.28464891665711334,
+          0.6588316379183252
+        ],
+        "coverage": [
+          0.38211910669975185,
+          0.7081509285229795
+        ],
+        "selective": [
+          0.7262280486990585,
+          0.9545539986329461
+        ],
+        "selective_draws": 4000
+      }
+    },
+    "omitting": {
+      "1875_2_0020": {
+        "fields": {
+          "clean": {
+            "accuracy": 0.4744186046511628,
+            "coverage": 0.5395348837209303,
+            "invented": 13,
+            "misplaced": 0,
+            "omitted": 15,
+            "right": 204,
+            "selective": 0.8793103448275862,
+            "total": 430,
+            "unresolved": 198,
+            "wrong": 28
+          },
+          "connected": {
+            "accuracy": 0.541860465116279,
+            "coverage": 0.6023255813953489,
+            "invented": 23,
+            "misplaced": 2,
+            "omitted": 1,
+            "right": 233,
+            "selective": 0.8996138996138996,
+            "total": 430,
+            "unresolved": 171,
+            "wrong": 26
+          },
+          "ctc": {
+            "accuracy": 0.9976744186046511,
+            "coverage": 1.0,
+            "invented": 0,
+            "misplaced": 0,
+            "omitted": 1,
+            "right": 429,
+            "selective": 0.9976744186046511,
+            "total": 430,
+            "unresolved": 0,
+            "wrong": 1
+          },
+          "margin": {
+            "accuracy": 0.813953488372093,
+            "coverage": 0.9372093023255814,
+            "invented": 0,
+            "misplaced": 4,
+            "omitted": 49,
+            "right": 350,
+            "selective": 0.8684863523573201,
+            "total": 430,
+            "unresolved": 27,
+            "wrong": 53
+          },
+          "projection": {
+            "accuracy": 0.45813953488372094,
+            "coverage": 0.5534883720930233,
+            "invented": 29,
+            "misplaced": 0,
+            "omitted": 12,
+            "right": 197,
+            "selective": 0.8277310924369747,
+            "total": 430,
+            "unresolved": 192,
+            "wrong": 41
+          }
+        },
+        "paired": {
+          "ctc": {
+            "accuracy": 0.9944444444444445,
+            "both_decided": 180,
+            "both_right": 179,
+            "both_wrong": 0,
+            "pairs": 180
+          },
+          "margin": {
+            "accuracy": 0.6111111111111112,
+            "both_decided": 154,
+            "both_right": 110,
+            "both_wrong": 0,
+            "pairs": 180
+          }
+        },
+        "same_digits": {
+          "ctc": {
+            "accuracy": 0.9866666666666667,
+            "both_decided": 75,
+            "both_right": 74,
+            "both_wrong": 0,
+            "pairs": 75
+          },
+          "margin": {
+            "accuracy": 0.6533333333333333,
+            "both_decided": 60,
+            "both_right": 49,
+            "both_wrong": 0,
+            "pairs": 75
+          }
+        }
+      },
+      "1876_158_0491": {
+        "fields": {
+          "clean": {
+            "accuracy": 0.43434343434343436,
+            "coverage": 0.4909090909090909,
+            "invented": 13,
+            "misplaced": 0,
+            "omitted": 15,
+            "right": 215,
+            "selective": 0.8847736625514403,
+            "total": 495,
+            "unresolved": 252,
+            "wrong": 28
+          },
+          "connected": {
+            "accuracy": 0.5272727272727272,
+            "coverage": 0.5878787878787879,
+            "invented": 24,
+            "misplaced": 3,
+            "omitted": 3,
+            "right": 261,
+            "selective": 0.8969072164948454,
+            "total": 495,
+            "unresolved": 204,
+            "wrong": 30
+          },
+          "ctc": {
+            "accuracy": 0.997979797979798,
+            "coverage": 1.0,
+            "invented": 0,
+            "misplaced": 0,
+            "omitted": 1,
+            "right": 494,
+            "selective": 0.997979797979798,
+            "total": 495,
+            "unresolved": 0,
+            "wrong": 1
+          },
+          "margin": {
+            "accuracy": 0.797979797979798,
+            "coverage": 0.9313131313131313,
+            "invented": 0,
+            "misplaced": 8,
+            "omitted": 58,
+            "right": 395,
+            "selective": 0.8568329718004338,
+            "total": 495,
+            "unresolved": 34,
+            "wrong": 66
+          },
+          "projection": {
+            "accuracy": 0.4202020202020202,
+            "coverage": 0.5050505050505051,
+            "invented": 29,
+            "misplaced": 0,
+            "omitted": 13,
+            "right": 208,
+            "selective": 0.832,
+            "total": 495,
+            "unresolved": 245,
+            "wrong": 42
+          }
+        },
+        "paired": {
+          "ctc": {
+            "accuracy": 0.9952380952380953,
+            "both_decided": 210,
+            "both_right": 209,
+            "both_wrong": 0,
+            "pairs": 210
+          },
+          "margin": {
+            "accuracy": 0.580952380952381,
+            "both_decided": 177,
+            "both_right": 122,
+            "both_wrong": 0,
+            "pairs": 210
+          }
+        },
+        "same_digits": {
+          "ctc": {
+            "accuracy": 0.9885057471264368,
+            "both_decided": 87,
+            "both_right": 86,
+            "both_wrong": 0,
+            "pairs": 87
+          },
+          "margin": {
+            "accuracy": 0.6206896551724138,
+            "both_decided": 68,
+            "both_right": 54,
+            "both_wrong": 0,
+            "pairs": 87
+          }
+        }
+      },
+      "1877_7_0059": {
+        "fields": {
+          "clean": {
+            "accuracy": 0.43824701195219123,
+            "coverage": 0.4960159362549801,
+            "invented": 13,
+            "misplaced": 0,
+            "omitted": 16,
+            "right": 220,
+            "selective": 0.8835341365461847,
+            "total": 502,
+            "unresolved": 253,
+            "wrong": 29
+          },
+          "connected": {
+            "accuracy": 0.5298804780876494,
+            "coverage": 0.5896414342629482,
+            "invented": 24,
+            "misplaced": 3,
+            "omitted": 3,
+            "right": 266,
+            "selective": 0.8986486486486487,
+            "total": 502,
+            "unresolved": 206,
+            "wrong": 30
+          },
+          "ctc": {
+            "accuracy": 0.99800796812749,
+            "coverage": 1.0,
+            "invented": 0,
+            "misplaced": 0,
+            "omitted": 1,
+            "right": 501,
+            "selective": 0.99800796812749,
+            "total": 502,
+            "unresolved": 0,
+            "wrong": 1
+          },
+          "margin": {
+            "accuracy": 0.796812749003984,
+            "coverage": 0.9322709163346613,
+            "invented": 0,
+            "misplaced": 8,
+            "omitted": 60,
+            "right": 400,
+            "selective": 0.8547008547008547,
+            "total": 502,
+            "unresolved": 34,
+            "wrong": 68
+          },
+          "projection": {
+            "accuracy": 0.42231075697211157,
+            "coverage": 0.5059760956175299,
+            "invented": 29,
+            "misplaced": 0,
+            "omitted": 13,
+            "right": 212,
+            "selective": 0.8346456692913385,
+            "total": 502,
+            "unresolved": 248,
+            "wrong": 42
+          }
+        },
+        "paired": {
+          "ctc": {
+            "accuracy": 0.9952830188679245,
+            "both_decided": 212,
+            "both_right": 211,
+            "both_wrong": 0,
+            "pairs": 212
+          },
+          "margin": {
+            "accuracy": 0.5754716981132075,
+            "both_decided": 179,
+            "both_right": 122,
+            "both_wrong": 0,
+            "pairs": 212
+          }
+        },
+        "same_digits": {
+          "ctc": {
+            "accuracy": 0.9885057471264368,
+            "both_decided": 87,
+            "both_right": 86,
+            "both_wrong": 0,
+            "pairs": 87
+          },
+          "margin": {
+            "accuracy": 0.6206896551724138,
+            "both_decided": 68,
+            "both_right": 54,
+            "both_wrong": 0,
+            "pairs": 87
+          }
+        }
+      },
+      "1883_55_0044": {
+        "fields": {
+          "clean": {
+            "accuracy": 0.434,
+            "coverage": 0.492,
+            "invented": 13,
+            "misplaced": 0,
+            "omitted": 16,
+            "right": 217,
+            "selective": 0.8821138211382114,
+            "total": 500,
+            "unresolved": 254,
+            "wrong": 29
+          },
+          "connected": {
+            "accuracy": 0.526,
+            "coverage": 0.586,
+            "invented": 24,
+            "misplaced": 3,
+            "omitted": 3,
+            "right": 263,
+            "selective": 0.8976109215017065,
+            "total": 500,
+            "unresolved": 207,
+            "wrong": 30
+          },
+          "ctc": {
+            "accuracy": 0.998,
+            "coverage": 1.0,
+            "invented": 0,
+            "misplaced": 0,
+            "omitted": 1,
+            "right": 499,
+            "selective": 0.998,
+            "total": 500,
+            "unresolved": 0,
+            "wrong": 1
+          },
+          "margin": {
+            "accuracy": 0.794,
+            "coverage": 0.932,
+            "invented": 0,
+            "misplaced": 8,
+            "omitted": 61,
+            "right": 397,
+            "selective": 0.851931330472103,
+            "total": 500,
+            "unresolved": 34,
+            "wrong": 69
+          },
+          "projection": {
+            "accuracy": 0.42,
+            "coverage": 0.504,
+            "invented": 29,
+            "misplaced": 0,
+            "omitted": 13,
+            "right": 210,
+            "selective": 0.8333333333333334,
+            "total": 500,
+            "unresolved": 248,
+            "wrong": 42
+          }
+        },
+        "paired": {
+          "ctc": {
+            "accuracy": 0.9952830188679245,
+            "both_decided": 212,
+            "both_right": 211,
+            "both_wrong": 0,
+            "pairs": 212
+          },
+          "margin": {
+            "accuracy": 0.5707547169811321,
+            "both_decided": 179,
+            "both_right": 121,
+            "both_wrong": 0,
+            "pairs": 212
+          }
+        },
+        "same_digits": {
+          "ctc": {
+            "accuracy": 0.9885057471264368,
+            "both_decided": 87,
+            "both_right": 86,
+            "both_wrong": 0,
+            "pairs": 87
+          },
+          "margin": {
+            "accuracy": 0.6206896551724138,
+            "both_decided": 68,
+            "both_right": 54,
+            "both_wrong": 0,
+            "pairs": 87
+          }
+        }
+      },
+      "1885_120_0249": {
+        "fields": {
+          "clean": {
+            "accuracy": 0.44556451612903225,
+            "coverage": 0.5040322580645161,
+            "invented": 13,
+            "misplaced": 0,
+            "omitted": 16,
+            "right": 221,
+            "selective": 0.884,
+            "total": 496,
+            "unresolved": 246,
+            "wrong": 29
+          },
+          "connected": {
+            "accuracy": 0.530241935483871,
+            "coverage": 0.5907258064516129,
+            "invented": 24,
+            "misplaced": 3,
+            "omitted": 3,
+            "right": 263,
+            "selective": 0.8976109215017065,
+            "total": 496,
+            "unresolved": 203,
+            "wrong": 30
+          },
+          "ctc": {
+            "accuracy": 0.9979838709677419,
+            "coverage": 1.0,
+            "invented": 0,
+            "misplaced": 0,
+            "omitted": 1,
+            "right": 495,
+            "selective": 0.9979838709677419,
+            "total": 496,
+            "unresolved": 0,
+            "wrong": 1
+          },
+          "margin": {
+            "accuracy": 0.7923387096774194,
+            "coverage": 0.9314516129032258,
+            "invented": 0,
+            "misplaced": 8,
+            "omitted": 61,
+            "right": 393,
+            "selective": 0.8506493506493507,
+            "total": 496,
+            "unresolved": 34,
+            "wrong": 69
+          },
+          "projection": {
+            "accuracy": 0.42943548387096775,
+            "coverage": 0.5120967741935484,
+            "invented": 28,
+            "misplaced": 0,
+            "omitted": 13,
+            "right": 213,
+            "selective": 0.8385826771653543,
+            "total": 496,
+            "unresolved": 242,
+            "wrong": 41
+          }
+        },
+        "paired": {
+          "ctc": {
+            "accuracy": 0.9952830188679245,
+            "both_decided": 212,
+            "both_right": 211,
+            "both_wrong": 0,
+            "pairs": 212
+          },
+          "margin": {
+            "accuracy": 0.5707547169811321,
+            "both_decided": 179,
+            "both_right": 121,
+            "both_wrong": 0,
+            "pairs": 212
+          }
+        },
+        "same_digits": {
+          "ctc": {
+            "accuracy": 0.9885057471264368,
+            "both_decided": 87,
+            "both_right": 86,
+            "both_wrong": 0,
+            "pairs": 87
+          },
+          "margin": {
+            "accuracy": 0.6206896551724138,
+            "both_decided": 68,
+            "both_right": 54,
+            "both_wrong": 0,
+            "pairs": 87
+          }
+        }
+      },
+      "1887_52_0313": {
+        "fields": {
+          "clean": {
+            "accuracy": 0.4402390438247012,
+            "coverage": 0.49800796812749004,
+            "invented": 13,
+            "misplaced": 0,
+            "omitted": 16,
+            "right": 221,
+            "selective": 0.884,
+            "total": 502,
+            "unresolved": 252,
+            "wrong": 29
+          },
+          "connected": {
+            "accuracy": 0.5318725099601593,
+            "coverage": 0.5916334661354582,
+            "invented": 24,
+            "misplaced": 3,
+            "omitted": 3,
+            "right": 267,
+            "selective": 0.898989898989899,
+            "total": 502,
+            "unresolved": 205,
+            "wrong": 30
+          },
+          "ctc": {
+            "accuracy": 0.99800796812749,
+            "coverage": 1.0,
+            "invented": 0,
+            "misplaced": 0,
+            "omitted": 1,
+            "right": 501,
+            "selective": 0.99800796812749,
+            "total": 502,
+            "unresolved": 0,
+            "wrong": 1
+          },
+          "margin": {
+            "accuracy": 0.796812749003984,
+            "coverage": 0.9322709163346613,
+            "invented": 0,
+            "misplaced": 7,
+            "omitted": 61,
+            "right": 400,
+            "selective": 0.8547008547008547,
+            "total": 502,
+            "unresolved": 34,
+            "wrong": 68
+          },
+          "projection": {
+            "accuracy": 0.4262948207171315,
+            "coverage": 0.5099601593625498,
+            "invented": 29,
+            "misplaced": 0,
+            "omitted": 13,
+            "right": 214,
+            "selective": 0.8359375,
+            "total": 502,
+            "unresolved": 246,
+            "wrong": 42
+          }
+        },
+        "paired": {
+          "ctc": {
+            "accuracy": 0.9952830188679245,
+            "both_decided": 212,
+            "both_right": 211,
+            "both_wrong": 0,
+            "pairs": 212
+          },
+          "margin": {
+            "accuracy": 0.5754716981132075,
+            "both_decided": 179,
+            "both_right": 122,
+            "both_wrong": 0,
+            "pairs": 212
+          }
+        },
+        "same_digits": {
+          "ctc": {
+            "accuracy": 0.9885057471264368,
+            "both_decided": 87,
+            "both_right": 86,
+            "both_wrong": 0,
+            "pairs": 87
+          },
+          "margin": {
+            "accuracy": 0.6206896551724138,
+            "both_decided": 68,
+            "both_right": 54,
+            "both_wrong": 0,
+            "pairs": 87
+          }
+        }
+      },
+      "1900_160_0099": {
+        "fields": {
+          "clean": {
+            "accuracy": 0.4393530997304582,
+            "coverage": 0.5067385444743935,
+            "invented": 10,
+            "misplaced": 0,
+            "omitted": 15,
+            "right": 163,
+            "selective": 0.8670212765957447,
+            "total": 371,
+            "unresolved": 183,
+            "wrong": 25
+          },
+          "connected": {
+            "accuracy": 0.41509433962264153,
+            "coverage": 0.49056603773584906,
+            "invented": 23,
+            "misplaced": 2,
+            "omitted": 3,
+            "right": 154,
+            "selective": 0.8461538461538461,
+            "total": 371,
+            "unresolved": 189,
+            "wrong": 28
+          },
+          "ctc": {
+            "accuracy": 1.0,
+            "coverage": 1.0,
+            "invented": 0,
+            "misplaced": 0,
+            "omitted": 0,
+            "right": 371,
+            "selective": 1.0,
+            "total": 371,
+            "unresolved": 0,
+            "wrong": 0
+          },
+          "margin": {
+            "accuracy": 0.738544474393531,
+            "coverage": 0.9245283018867925,
+            "invented": 0,
+            "misplaced": 8,
+            "omitted": 61,
+            "right": 274,
+            "selective": 0.7988338192419825,
+            "total": 371,
+            "unresolved": 28,
+            "wrong": 69
+          },
+          "projection": {
+            "accuracy": 0.431266846361186,
+            "coverage": 0.5067385444743935,
+            "invented": 16,
+            "misplaced": 0,
+            "omitted": 12,
+            "right": 160,
+            "selective": 0.851063829787234,
+            "total": 371,
+            "unresolved": 183,
+            "wrong": 28
+          }
+        },
+        "paired": {
+          "ctc": {
+            "accuracy": 1.0,
+            "both_decided": 152,
+            "both_right": 152,
+            "both_wrong": 0,
+            "pairs": 152
+          },
+          "margin": {
+            "accuracy": 0.4407894736842105,
+            "both_decided": 125,
+            "both_right": 67,
+            "both_wrong": 0,
+            "pairs": 152
+          }
+        },
+        "same_digits": {
+          "ctc": {
+            "accuracy": 1.0,
+            "both_decided": 43,
+            "both_right": 43,
+            "both_wrong": 0,
+            "pairs": 43
+          },
+          "margin": {
+            "accuracy": 0.37209302325581395,
+            "both_decided": 30,
+            "both_right": 16,
+            "both_wrong": 0,
+            "pairs": 43
+          }
+        }
+      },
+      "1906_260_0025": {
+        "fields": {
+          "clean": {
+            "accuracy": 0.425629290617849,
+            "coverage": 0.4919908466819222,
+            "invented": 13,
+            "misplaced": 0,
+            "omitted": 16,
+            "right": 186,
+            "selective": 0.8651162790697674,
+            "total": 437,
+            "unresolved": 222,
+            "wrong": 29
+          },
+          "connected": {
+            "accuracy": 0.494279176201373,
+            "coverage": 0.5560640732265446,
+            "invented": 21,
+            "misplaced": 3,
+            "omitted": 3,
+            "right": 216,
+            "selective": 0.8888888888888888,
+            "total": 437,
+            "unresolved": 194,
+            "wrong": 27
+          },
+          "ctc": {
+            "accuracy": 0.9977116704805492,
+            "coverage": 1.0,
+            "invented": 0,
+            "misplaced": 0,
+            "omitted": 1,
+            "right": 436,
+            "selective": 0.9977116704805492,
+            "total": 437,
+            "unresolved": 0,
+            "wrong": 1
+          },
+          "margin": {
+            "accuracy": 0.7780320366132724,
+            "coverage": 0.931350114416476,
+            "invented": 0,
+            "misplaced": 7,
+            "omitted": 60,
+            "right": 340,
+            "selective": 0.8353808353808354,
+            "total": 437,
+            "unresolved": 30,
+            "wrong": 67
+          },
+          "projection": {
+            "accuracy": 0.41647597254004576,
+            "coverage": 0.5125858123569794,
+            "invented": 29,
+            "misplaced": 0,
+            "omitted": 13,
+            "right": 182,
+            "selective": 0.8125,
+            "total": 437,
+            "unresolved": 213,
+            "wrong": 42
+          }
+        },
+        "paired": {
+          "ctc": {
+            "accuracy": 0.994535519125683,
+            "both_decided": 183,
+            "both_right": 182,
+            "both_wrong": 0,
+            "pairs": 183
+          },
+          "margin": {
+            "accuracy": 0.5355191256830601,
+            "both_decided": 154,
+            "both_right": 98,
+            "both_wrong": 0,
+            "pairs": 183
+          }
+        },
+        "same_digits": {
+          "ctc": {
+            "accuracy": 0.9878048780487805,
+            "both_decided": 82,
+            "both_right": 81,
+            "both_wrong": 0,
+            "pairs": 82
+          },
+          "margin": {
+            "accuracy": 0.6097560975609756,
+            "both_decided": 64,
+            "both_right": 50,
+            "both_wrong": 0,
+            "pairs": 82
+          }
+        }
+      },
+      "1910_299_0335": {
+        "fields": {
+          "clean": {
+            "accuracy": 0.4336842105263158,
+            "coverage": 0.4905263157894737,
+            "invented": 11,
+            "misplaced": 0,
+            "omitted": 16,
+            "right": 206,
+            "selective": 0.8841201716738197,
+            "total": 475,
+            "unresolved": 242,
+            "wrong": 27
+          },
+          "connected": {
+            "accuracy": 0.5410526315789473,
+            "coverage": 0.5915789473684211,
+            "invented": 18,
+            "misplaced": 3,
+            "omitted": 3,
+            "right": 257,
+            "selective": 0.9145907473309609,
+            "total": 475,
+            "unresolved": 194,
+            "wrong": 24
+          },
+          "ctc": {
+            "accuracy": 0.9978947368421053,
+            "coverage": 1.0,
+            "invented": 0,
+            "misplaced": 0,
+            "omitted": 1,
+            "right": 474,
+            "selective": 0.9978947368421053,
+            "total": 475,
+            "unresolved": 0,
+            "wrong": 1
+          },
+          "margin": {
+            "accuracy": 0.783157894736842,
+            "coverage": 0.9284210526315789,
+            "invented": 0,
+            "misplaced": 8,
+            "omitted": 61,
+            "right": 372,
+            "selective": 0.8435374149659864,
+            "total": 475,
+            "unresolved": 34,
+            "wrong": 69
+          },
+          "projection": {
+            "accuracy": 0.4189473684210526,
+            "coverage": 0.5010526315789474,
+            "invented": 26,
+            "misplaced": 0,
+            "omitted": 13,
+            "right": 199,
+            "selective": 0.8361344537815126,
+            "total": 475,
+            "unresolved": 237,
+            "wrong": 39
+          }
+        },
+        "paired": {
+          "ctc": {
+            "accuracy": 0.9949748743718593,
+            "both_decided": 199,
+            "both_right": 198,
+            "both_wrong": 0,
+            "pairs": 199
+          },
+          "margin": {
+            "accuracy": 0.542713567839196,
+            "both_decided": 166,
+            "both_right": 108,
+            "both_wrong": 0,
+            "pairs": 199
+          }
+        },
+        "same_digits": {
+          "ctc": {
+            "accuracy": 0.9879518072289156,
+            "both_decided": 83,
+            "both_right": 82,
+            "both_wrong": 0,
+            "pairs": 83
+          },
+          "margin": {
+            "accuracy": 0.6024096385542169,
+            "both_decided": 64,
+            "both_right": 50,
+            "both_wrong": 0,
+            "pairs": 83
+          }
+        }
+      },
+      "1916_169_0087": {
+        "fields": {
+          "clean": {
+            "accuracy": 0.43951612903225806,
+            "coverage": 0.4939516129032258,
+            "invented": 13,
+            "misplaced": 0,
+            "omitted": 14,
+            "right": 218,
+            "selective": 0.889795918367347,
+            "total": 496,
+            "unresolved": 251,
+            "wrong": 27
+          },
+          "connected": {
+            "accuracy": 0.532258064516129,
+            "coverage": 0.5907258064516129,
+            "invented": 23,
+            "misplaced": 3,
+            "omitted": 3,
+            "right": 264,
+            "selective": 0.9010238907849829,
+            "total": 496,
+            "unresolved": 203,
+            "wrong": 29
+          },
+          "ctc": {
+            "accuracy": 0.9979838709677419,
+            "coverage": 1.0,
+            "invented": 0,
+            "misplaced": 0,
+            "omitted": 1,
+            "right": 495,
+            "selective": 0.9979838709677419,
+            "total": 496,
+            "unresolved": 0,
+            "wrong": 1
+          },
+          "margin": {
+            "accuracy": 0.7943548387096774,
+            "coverage": 0.9314516129032258,
+            "invented": 0,
+            "misplaced": 8,
+            "omitted": 60,
+            "right": 394,
+            "selective": 0.8528138528138528,
+            "total": 496,
+            "unresolved": 34,
+            "wrong": 68
+          },
+          "projection": {
+            "accuracy": 0.4254032258064516,
+            "coverage": 0.5060483870967742,
+            "invented": 29,
+            "misplaced": 0,
+            "omitted": 11,
+            "right": 211,
+            "selective": 0.8406374501992032,
+            "total": 496,
+            "unresolved": 245,
+            "wrong": 40
+          }
+        },
+        "paired": {
+          "ctc": {
+            "accuracy": 0.9952153110047847,
+            "both_decided": 209,
+            "both_right": 208,
+            "both_wrong": 0,
+            "pairs": 209
+          },
+          "margin": {
+            "accuracy": 0.569377990430622,
+            "both_decided": 176,
+            "both_right": 119,
+            "both_wrong": 0,
+            "pairs": 209
+          }
+        },
+        "same_digits": {
+          "ctc": {
+            "accuracy": 0.9885057471264368,
+            "both_decided": 87,
+            "both_right": 86,
+            "both_wrong": 0,
+            "pairs": 87
+          },
+          "margin": {
+            "accuracy": 0.6206896551724138,
+            "both_decided": 68,
+            "both_right": 54,
+            "both_wrong": 0,
+            "pairs": 87
+          }
+        }
+      },
+      "1918_72_0794": {
+        "fields": {
+          "clean": {
+            "accuracy": 0.42346938775510207,
+            "coverage": 0.461734693877551,
+            "invented": 6,
+            "misplaced": 0,
+            "omitted": 9,
+            "right": 166,
+            "selective": 0.9171270718232044,
+            "total": 392,
+            "unresolved": 211,
+            "wrong": 15
+          },
+          "connected": {
+            "accuracy": 0.6224489795918368,
+            "coverage": 0.6709183673469388,
+            "invented": 15,
+            "misplaced": 2,
+            "omitted": 2,
+            "right": 244,
+            "selective": 0.9277566539923955,
+            "total": 392,
+            "unresolved": 129,
+            "wrong": 19
+          },
+          "ctc": {
+            "accuracy": 0.9974489795918368,
+            "coverage": 1.0,
+            "invented": 0,
+            "misplaced": 0,
+            "omitted": 1,
+            "right": 391,
+            "selective": 0.9974489795918368,
+            "total": 392,
+            "unresolved": 0,
+            "wrong": 1
+          },
+          "margin": {
+            "accuracy": 0.8469387755102041,
+            "coverage": 0.9438775510204082,
+            "invented": 0,
+            "misplaced": 7,
+            "omitted": 31,
+            "right": 332,
+            "selective": 0.8972972972972973,
+            "total": 392,
+            "unresolved": 22,
+            "wrong": 38
+          },
+          "projection": {
+            "accuracy": 0.40561224489795916,
+            "coverage": 0.46938775510204084,
+            "invented": 18,
+            "misplaced": 0,
+            "omitted": 7,
+            "right": 159,
+            "selective": 0.8641304347826086,
+            "total": 392,
+            "unresolved": 208,
+            "wrong": 25
+          }
+        },
+        "paired": {
+          "ctc": {
+            "accuracy": 0.9942196531791907,
+            "both_decided": 173,
+            "both_right": 172,
+            "both_wrong": 0,
+            "pairs": 173
+          },
+          "margin": {
+            "accuracy": 0.6647398843930635,
+            "both_decided": 151,
+            "both_right": 115,
+            "both_wrong": 0,
+            "pairs": 173
+          }
+        },
+        "same_digits": {
+          "ctc": {
+            "accuracy": 0.9846153846153847,
+            "both_decided": 65,
+            "both_right": 64,
+            "both_wrong": 0,
+            "pairs": 65
+          },
+          "margin": {
+            "accuracy": 0.7846153846153846,
+            "both_decided": 54,
+            "both_right": 51,
+            "both_wrong": 0,
+            "pairs": 65
+          }
+        }
+      },
+      "1920_147_0606": {
+        "fields": {
+          "clean": {
+            "accuracy": 0.4147368421052632,
+            "coverage": 0.47157894736842104,
+            "invented": 12,
+            "misplaced": 0,
+            "omitted": 15,
+            "right": 197,
+            "selective": 0.8794642857142857,
+            "total": 475,
+            "unresolved": 251,
+            "wrong": 27
+          },
+          "connected": {
+            "accuracy": 0.5347368421052632,
+            "coverage": 0.5936842105263158,
+            "invented": 22,
+            "misplaced": 3,
+            "omitted": 3,
+            "right": 254,
+            "selective": 0.900709219858156,
+            "total": 475,
+            "unresolved": 193,
+            "wrong": 28
+          },
+          "ctc": {
+            "accuracy": 0.9978947368421053,
+            "coverage": 1.0,
+            "invented": 0,
+            "misplaced": 0,
+            "omitted": 1,
+            "right": 474,
+            "selective": 0.9978947368421053,
+            "total": 475,
+            "unresolved": 0,
+            "wrong": 1
+          },
+          "margin": {
+            "accuracy": 0.8021052631578948,
+            "coverage": 0.9305263157894736,
+            "invented": 0,
+            "misplaced": 8,
+            "omitted": 53,
+            "right": 381,
+            "selective": 0.8619909502262444,
+            "total": 475,
+            "unresolved": 33,
+            "wrong": 61
+          },
+          "projection": {
+            "accuracy": 0.4,
+            "coverage": 0.4842105263157895,
+            "invented": 28,
+            "misplaced": 0,
+            "omitted": 12,
+            "right": 190,
+            "selective": 0.8260869565217391,
+            "total": 475,
+            "unresolved": 245,
+            "wrong": 40
+          }
+        },
+        "paired": {
+          "ctc": {
+            "accuracy": 0.9950248756218906,
+            "both_decided": 201,
+            "both_right": 200,
+            "both_wrong": 0,
+            "pairs": 201
+          },
+          "margin": {
+            "accuracy": 0.5920398009950248,
+            "both_decided": 169,
+            "both_right": 119,
+            "both_wrong": 0,
+            "pairs": 201
+          }
+        },
+        "same_digits": {
+          "ctc": {
+            "accuracy": 0.9885057471264368,
+            "both_decided": 87,
+            "both_right": 86,
+            "both_wrong": 0,
+            "pairs": 87
+          },
+          "margin": {
+            "accuracy": 0.6206896551724138,
+            "both_decided": 68,
+            "both_right": 54,
+            "both_wrong": 0,
+            "pairs": 87
+          }
+        }
+      },
+      "1924_1_0006": {
+        "fields": {
+          "clean": {
+            "accuracy": 0.4570230607966457,
+            "coverage": 0.5115303983228512,
+            "invented": 13,
+            "misplaced": 0,
+            "omitted": 13,
+            "right": 218,
+            "selective": 0.8934426229508197,
+            "total": 477,
+            "unresolved": 233,
+            "wrong": 26
+          },
+          "connected": {
+            "accuracy": 0.549266247379455,
+            "coverage": 0.610062893081761,
+            "invented": 23,
+            "misplaced": 3,
+            "omitted": 3,
+            "right": 262,
+            "selective": 0.9003436426116839,
+            "total": 477,
+            "unresolved": 186,
+            "wrong": 29
+          },
+          "ctc": {
+            "accuracy": 0.9979035639412998,
+            "coverage": 1.0,
+            "invented": 0,
+            "misplaced": 0,
+            "omitted": 1,
+            "right": 476,
+            "selective": 0.9979035639412998,
+            "total": 477,
+            "unresolved": 0,
+            "wrong": 1
+          },
+          "margin": {
+            "accuracy": 0.8050314465408805,
+            "coverage": 0.9371069182389937,
+            "invented": 0,
+            "misplaced": 7,
+            "omitted": 56,
+            "right": 384,
+            "selective": 0.8590604026845637,
+            "total": 477,
+            "unresolved": 30,
+            "wrong": 63
+          },
+          "projection": {
+            "accuracy": 0.44654088050314467,
+            "coverage": 0.5303983228511531,
+            "invented": 29,
+            "misplaced": 0,
+            "omitted": 11,
+            "right": 213,
+            "selective": 0.841897233201581,
+            "total": 477,
+            "unresolved": 224,
+            "wrong": 40
+          }
+        },
+        "paired": {
+          "ctc": {
+            "accuracy": 0.9950248756218906,
+            "both_decided": 201,
+            "both_right": 200,
+            "both_wrong": 0,
+            "pairs": 201
+          },
+          "margin": {
+            "accuracy": 0.5970149253731343,
+            "both_decided": 172,
+            "both_right": 120,
+            "both_wrong": 0,
+            "pairs": 201
+          }
+        },
+        "same_digits": {
+          "ctc": {
+            "accuracy": 0.9885057471264368,
+            "both_decided": 87,
+            "both_right": 86,
+            "both_wrong": 0,
+            "pairs": 87
+          },
+          "margin": {
+            "accuracy": 0.6206896551724138,
+            "both_decided": 68,
+            "both_right": 54,
+            "both_wrong": 0,
+            "pairs": 87
+          }
+        }
+      }
+    }
+  }
+}

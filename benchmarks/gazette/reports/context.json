@@ -1,0 +1,54 @@
+{
+  "boundary_flags": {
+    "e": 122,
+    "er": 102,
+    "none": 160,
+    "r": 120
+  },
+  "complete_pairs": {
+    "both_clear_of_other_crops": 112,
+    "both_clear_of_other_line_extrema": 154,
+    "distinct_sequences": 201,
+    "neither_boundary_flagged": 6,
+    "neither_boundary_flagged_nor_intersecting": 3,
+    "overlap_partner": 0,
+    "pairs": 213,
+    "pairs_by_digit_count": {
+      "2": 110,
+      "3": 65,
+      "4": 26,
+      "5": 6,
+      "6": 6
+    },
+    "same_boundary_flags": 51,
+    "same_rule_presence": 89,
+    "same_table": 57,
+    "same_table_column": 6,
+    "same_table_row": 1,
+    "spreads": 13
+  },
+  "equal_digits_pairs": {
+    "both_clear_of_other_crops": 52,
+    "both_clear_of_other_line_extrema": 69,
+    "distinct_sequences": 36,
+    "neither_boundary_flagged": 3,
+    "neither_boundary_flagged_nor_intersecting": 0,
+    "overlap_partner": 0,
+    "pairs": 87,
+    "pairs_by_digit_count": {
+      "2": 73,
+      "3": 14
+    },
+    "same_boundary_flags": 19,
+    "same_rule_presence": 28,
+    "same_table": 18,
+    "same_table_column": 1,
+    "same_table_row": 0,
+    "spreads": 5
+  },
+  "fields": 504,
+  "intersecting_line_extrema": 92,
+  "no_boundary_flags_or_overlap": 123,
+  "overlapping_fields": 149,
+  "status": "Post-screen geometry summary. No sample or decision changed."
+}

@@ -82,6 +82,31 @@ jobs:
           python -I -S tools/check_opening.py src/inkproof/demo/opening.json --comparison examples/wells/comparison.json
           python benchmarks/vfv/audit.py benchmarks/extractors/relay
           python -m unittest discover -s benchmarks/vfv -p test_adapter.py
+      - name: Reproduce position, disclosure and transfer results
+        if: matrix.python-version == '3.12'
+        env:
+          OMP_NUM_THREADS: '1'
+          OPENBLAS_NUM_THREADS: '1'
+        run: |
+          (cd benchmarks/placement-panel && sha256sum -c SHA256SUMS --quiet)
+          python -m benchmarks.script_transfer.predict benchmarks/placement-panel/sealed runs/placement
+          python -m benchmarks.script_transfer.analyze benchmarks/placement-panel/sealed runs/placement --replica
+          (cd benchmarks/birr-pairs && python -B audit.py --post-freeze-summary)
+          python -m benchmarks.matched.predict benchmarks/birr-pairs runs/birr
+          python -m benchmarks.matched.evaluate benchmarks/birr-pairs runs/birr benchmarks/results/captures/matched benchmarks/results/matched --replay
+          python -m benchmarks.matched.extra runs/jev-birr
+          python -m benchmarks.matched.disclosures
+          sha256sum -c benchmarks/matched/EDGE.sha256
+          python -m benchmarks.matched.edge
+          python -I -S tools/check_leading.py examples/434/edge-stored.json --crop examples/434/edge-stored.gray
+          python -I -S tools/check_leading.py examples/434/edge-collapsed.json --crop examples/434/edge-collapsed.gray
+          python -I -S tools/check_disclosure.py examples/434/pattern-1.json --crop examples/434/crop.gray --minimum
+          python -I -S tools/check_runs.py examples/434/runs-1.json --crop examples/434/crop.gray
+          (cd benchmarks/gazette && sha256sum -c custody/CATALOG.sha256 --quiet && python -B methods/audit.py)
+          python -m unittest benchmarks.separator.test_ctc
+          python -m benchmarks.separator.predict benchmarks/gazette/blind/inputs.jsonl runs/gazette
+          python -m benchmarks.matched.edge --negative benchmarks/gazette/blind/inputs.jsonl --save benchmarks/results/separator/edge.jsonl
+          python -m benchmarks.separator.evaluate --geometry runs/gazette/geometry.jsonl
       - name: Test edits and offline reports in Chromium
         if: matrix.python-version == '3.12'
         run: |

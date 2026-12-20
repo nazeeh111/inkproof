@@ -1,0 +1,218 @@
+{
+  "draw": {
+    "by_digit_count": {
+      "2": 286,
+      "3": 204,
+      "4": 80,
+      "5": 16,
+      "6": 14
+    },
+    "by_draw": {
+      "scan_digits": 248,
+      "scan_length": 352
+    },
+    "by_mark_index": {
+      "0": 300,
+      "1": 215,
+      "2": 53,
+      "3": 32
+    },
+    "by_mark_symbol": {
+      "": 300,
+      ",": 223,
+      ".": 77
+    },
+    "by_scan": {
+      "1875_2_0020": 82,
+      "1876_158_0491": 12,
+      "1877_7_0059": 2,
+      "1883_55_0044": 6,
+      "1885_120_0249": 14,
+      "1887_52_0313": 2,
+      "1900_160_0099": 150,
+      "1906_260_0025": 74,
+      "1910_299_0335": 30,
+      "1916_169_0087": 8,
+      "1918_72_0794": 156,
+      "1920_147_0606": 34,
+      "1924_1_0006": 30
+    },
+    "by_screen": {
+      "disagreement": 2,
+      "flagged": 78,
+      "flagged_disagreement": 16,
+      "retain": 504
+    },
+    "distinct_digits": 282,
+    "distinct_images": 600,
+    "fields": 600,
+    "flag_counts": {
+      "c": 58,
+      "d": 29,
+      "e": 262,
+      "f": 4,
+      "p": 4,
+      "r": 265,
+      "u": 1
+    },
+    "marked": 300,
+    "plain": 300,
+    "spreads": 13,
+    "symbol_only_differences": 3
+  },
+  "excluded": {
+    "by_digit_count": {
+      "2": 36,
+      "3": 43,
+      "4": 14,
+      "5": 2,
+      "6": 1
+    },
+    "by_draw": {
+      "scan_digits": 43,
+      "scan_length": 53
+    },
+    "by_mark_index": {
+      "0": 28,
+      "1": 45,
+      "2": 15,
+      "3": 8
+    },
+    "by_mark_symbol": {
+      "": 28,
+      ",": 58,
+      ".": 10
+    },
+    "by_scan": {
+      "1875_2_0020": 8,
+      "1876_158_0491": 3,
+      "1883_55_0044": 2,
+      "1885_120_0249": 6,
+      "1900_160_0099": 17,
+      "1906_260_0025": 7,
+      "1910_299_0335": 1,
+      "1918_72_0794": 44,
+      "1920_147_0606": 5,
+      "1924_1_0006": 3
+    },
+    "by_screen": {
+      "disagreement": 2,
+      "flagged": 78,
+      "flagged_disagreement": 16
+    },
+    "distinct_digits": 77,
+    "distinct_images": 96,
+    "fields": 96,
+    "flag_counts": {
+      "c": 58,
+      "d": 29,
+      "e": 38,
+      "f": 4,
+      "p": 4,
+      "r": 43,
+      "u": 1
+    },
+    "marked": 68,
+    "plain": 28,
+    "spreads": 10,
+    "symbol_only_differences": 0
+  },
+  "flag_meaning": {
+    "c": "possibly clipped target",
+    "d": "uncertain digit or digit count",
+    "e": "distinct external ink or neighbor fragment at the boundary",
+    "f": "foreign glyph or potentially confusing intruding ink",
+    "p": "uncertain internal mark or position",
+    "r": "distinct ruling at the boundary",
+    "u": "illegible or uncertain field"
+  },
+  "hashes": {
+    "annotations": "549bb0cd164f8f30c6d085399128ec2859c0da9f3f259fc9d3c6080dfe16a039",
+    "inputs": "cdfdec3c27e040812706a74a3ae2ff80627448f1b45703c5ce97581218d51d58",
+    "labels": "89b84b6451f4b7af68007fe2551ab63708d1abaa7fee1e88c6ddf9ea2fafb4c0",
+    "review_commitments": {
+      "custody/INITIAL_DRAW.sha256": "4a8d6db676b2b891a05d3cd37655b461249afe1fb538e4e59cfbcf08c3dfc02e",
+      "custody/OBSERVED.sha256": "08d78e9f3be7d562fa57fab2dc168127faff526fe5c8df63a2e950d7c1ea99f2",
+      "custody/REVIEW.sha256": "cb650f0e8679d84d02700a0e3c0a15ed08a28c3106e92c8f0cdac14c5e7ef3f1"
+    }
+  },
+  "image_sources": 13,
+  "original_image_bytes": 121431586,
+  "pairs_drawn": {
+    "complete": 300,
+    "matched_scans": 5,
+    "same_digits": 124,
+    "same_digits_and_scan": 124,
+    "same_scan": 300,
+    "singleton_members": 0,
+    "unique_matched_sequences": 60
+  },
+  "pairs_retained": {
+    "complete": 213,
+    "matched_scans": 5,
+    "same_digits": 87,
+    "same_digits_and_scan": 87,
+    "same_scan": 213,
+    "singleton_members": 78,
+    "unique_matched_sequences": 36
+  },
+  "retain": {
+    "by_digit_count": {
+      "2": 250,
+      "3": 161,
+      "4": 66,
+      "5": 14,
+      "6": 13
+    },
+    "by_draw": {
+      "scan_digits": 205,
+      "scan_length": 299
+    },
+    "by_mark_index": {
+      "0": 272,
+      "1": 170,
+      "2": 38,
+      "3": 24
+    },
+    "by_mark_symbol": {
+      "": 272,
+      ",": 165,
+      ".": 67
+    },
+    "by_scan": {
+      "1875_2_0020": 74,
+      "1876_158_0491": 9,
+      "1877_7_0059": 2,
+      "1883_55_0044": 4,
+      "1885_120_0249": 8,
+      "1887_52_0313": 2,
+      "1900_160_0099": 133,
+      "1906_260_0025": 67,
+      "1910_299_0335": 29,
+      "1916_169_0087": 8,
+      "1918_72_0794": 112,
+      "1920_147_0606": 29,
+      "1924_1_0006": 27
+    },
+    "by_screen": {
+      "retain": 504
+    },
+    "distinct_digits": 244,
+    "distinct_images": 504,
+    "fields": 504,
+    "flag_counts": {
+      "c": 0,
+      "d": 0,
+      "e": 224,
+      "f": 0,
+      "p": 0,
+      "r": 222,
+      "u": 0
+    },
+    "marked": 232,
+    "plain": 272,
+    "spreads": 13,
+    "symbol_only_differences": 3
+  },
+  "unique_scan_digests": 13
+}

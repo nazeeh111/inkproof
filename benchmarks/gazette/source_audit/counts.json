@@ -1,0 +1,31 @@
+{
+  "all_cells": 40819,
+  "authoritative_commit": "a5498863e83e9e020e61d347b45207e0a9bfe62a",
+  "disposition": {
+    "eligible": 87,
+    "pilot": 1,
+    "year": 13
+  },
+  "draw_types": {
+    "scan_digits": 248,
+    "scan_length": 352
+  },
+  "drawn": 600,
+  "eligible_by_arm": {
+    "marked": 2399,
+    "plain": 4155
+  },
+  "files": 101,
+  "images": 13,
+  "reasons": {
+    "cap": 5954,
+    "digit_count": 5082,
+    "drawn": 600,
+    "multiple_lines": 2549,
+    "no_line": 2700,
+    "not_standalone": 23934
+  },
+  "release_sha256": "cba67835dada2ec95052894932bbdab43ea03add034ae255d172249636f4b58a",
+  "sampling_commitment": "6ffe35cea6eb842d3cac0268987af8e90f9831da21a87f9e7024adebdb74c158",
+  "source_url": "https://zenodo.org/api/records/10144428/files/UB-Mannheim/reichsanzeiger-gt-1.0.0.zip/content"
+}

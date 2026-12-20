@@ -16,3 +16,5 @@ docs/wells.html -diff linguist-generated=true
 *.gz binary
 docs/birr.html -diff linguist-generated=true
 *.gray binary
+benchmarks/gazette/** -text
+benchmarks/gazette/pilot/*.xml -diff

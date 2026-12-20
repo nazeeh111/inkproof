@@ -1,0 +1,1714 @@
+{
+  "sha": "a5498863e83e9e020e61d347b45207e0a9bfe62a",
+  "url": "https://api.github.com/repos/UB-Mannheim/reichsanzeiger-gt/git/trees/a5498863e83e9e020e61d347b45207e0a9bfe62a",
+  "tree": [
+    {
+      "path": ".DS_Store",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "2bdcbd43b4427234808bef97330162726f6c0707",
+      "size": 6148,
+      "url": "https://api.github.com/repos/UB-Mannheim/reichsanzeiger-gt/git/blobs/2bdcbd43b4427234808bef97330162726f6c0707"
+    },
+    {
+      "path": ".gitignore",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "78c3739642956bcf06649f736530570d47ac0449",
+      "size": 21,
+      "url": "https://api.github.com/repos/UB-Mannheim/reichsanzeiger-gt/git/blobs/78c3739642956bcf06649f736530570d47ac0449"
+    },
+    {
+      "path": "LICENSE",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "0e259d42c996742e9e3cba14c677129b2c1b6311",
+      "size": 7048,
+      "url": "https://api.github.com/repos/UB-Mannheim/reichsanzeiger-gt/git/blobs/0e259d42c996742e9e3cba14c677129b2c1b6311"
+    },
+    {
+      "path": "METADATA.yml",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "3898ab5383a9d47c694d6a123d85591e9182ee95",
+      "size": 2729,
+      "url": "https://api.github.com/repos/UB-Mannheim/reichsanzeiger-gt/git/blobs/3898ab5383a9d47c694d6a123d85591e9182ee95"
+    },
+    {
+      "path": "README.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "2d7a11635e17a89194a0211c332dc677f0ae6d79",
+      "size": 2450,
+      "url": "https://api.github.com/repos/UB-Mannheim/reichsanzeiger-gt/git/blobs/2d7a11635e17a89194a0211c332dc677f0ae6d79"
+    },
+    {
+      "path": "data",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "bdf5277cbf0b760a1201638db42e09ff9bf6e49a",
+      "url": "https://api.github.com/repos/UB-Mannheim/reichsanzeiger-gt/git/trees/bdf5277cbf0b760a1201638db42e09ff9bf6e49a"
+    },
+    {
+      "path": "data/download_images.sh",
+      "mode": "100755",
+      "type": "blob",
+      "sha": "0f16bad2741e09d6fa3752fbab91397b940797ef",
+      "size": 281,
+      "url": "https://api.github.com/repos/UB-Mannheim/reichsanzeiger-gt/git/blobs/0f16bad2741e09d6fa3752fbab91397b940797ef"
+    },
+    {
+      "path": "data/imageurls.list",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "520f838d01dff2fb5aa3ef1d26c24a9208961037",
+      "size": 4464,
+      "url": "https://api.github.com/repos/UB-Mannheim/reichsanzeiger-gt/git/blobs/520f838d01dff2fb5aa3ef1d26c24a9208961037"
+    },
+    {
+      "path": "data/reichsanzeiger-1820-1939",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "099845403da0bc0ebf85557b8aa3e96bf60c8aa2",
+      "url": "https://api.github.com/repos/UB-Mannheim/reichsanzeiger-gt/git/trees/099845403da0bc0ebf85557b8aa3e96bf60c8aa2"
+    },
+    {
+      "path": "data/reichsanzeiger-1820-1939/GT-PAGE",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "c3c73d2cfbdba34782df52fa52ec59ff41942daf",
+      "url": "https://api.github.com/repos/UB-Mannheim/reichsanzeiger-gt/git/trees/c3c73d2cfbdba34782df52fa52ec59ff41942daf"
+    },
+    {
+      "path": "data/reichsanzeiger-1820-1939/GT-PAGE/1820_84_0220.xml",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "a11cec3d6aa683bfeb629e986dda23ff1953f8ce",
+      "size": 181086,
+      "url": "https://api.github.com/repos/UB-Mannheim/reichsanzeiger-gt/git/blobs/a11cec3d6aa683bfeb629e986dda23ff1953f8ce"
+    },
+    {
+      "path": "data/reichsanzeiger-1820-1939/GT-PAGE/1829_73_0295.xml",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "6755b33af733735b5591cfe1802226a31bf369b6",
+      "size": 224375,
+      "url": "https://api.github.com/repos/UB-Mannheim/reichsanzeiger-gt/git/blobs/6755b33af733735b5591cfe1802226a31bf369b6"
+    },
+    {
+      "path": "data/reichsanzeiger-1820-1939/GT-PAGE/1834_239_0518.xml",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "73aa47933c80d7a8f6d470153fe66930090d2faa",
+      "size": 512164,
+      "url": "https://api.github.com/repos/UB-Mannheim/reichsanzeiger-gt/git/blobs/73aa47933c80d7a8f6d470153fe66930090d2faa"
+    },
+    {
+      "path": "data/reichsanzeiger-1820-1939/GT-PAGE/1835_319_0682.xml",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "67c1dde1392ef9d0bdb9e96464c14b922ee18adc",
+      "size": 530623,
+      "url": "https://api.github.com/repos/UB-Mannheim/reichsanzeiger-gt/git/blobs/67c1dde1392ef9d0bdb9e96464c14b922ee18adc"
+    },
+    {
+      "path": "data/reichsanzeiger-1820-1939/GT-PAGE/1841_81_0181.xml",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "1aed0503f3022790765a8d7d93d62f07f76d4c9d",
+      "size": 517384,
+      "url": "https://api.github.com/repos/UB-Mannheim/reichsanzeiger-gt/git/blobs/1aed0503f3022790765a8d7d93d62f07f76d4c9d"
+    },
+    {
+      "path": "data/reichsanzeiger-1820-1939/GT-PAGE/1843_142_0207.xml",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "9c82d063f083b90677cd802e521008fac2a48bf9",
+      "size": 473067,
+      "url": "https://api.github.com/repos/UB-Mannheim/reichsanzeiger-gt/git/blobs/9c82d063f083b90677cd802e521008fac2a48bf9"
+    },
+    {
+      "path": "data/reichsanzeiger-1820-1939/GT-PAGE/1844_214_0615.xml",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "838b9bb3a8fc59549dc9a30cdc9d96788efa1d81",
+      "size": 492729,
+      "url": "https://api.github.com/repos/UB-Mannheim/reichsanzeiger-gt/git/blobs/838b9bb3a8fc59549dc9a30cdc9d96788efa1d81"
+    },
+    {
+      "path": "data/reichsanzeiger-1820-1939/GT-PAGE/1847_130_0342.xml",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "24a648ee04b1bbbb4cc1d6b5046d5e1fe8a4e2e1",
+      "size": 450144,
+      "url": "https://api.github.com/repos/UB-Mannheim/reichsanzeiger-gt/git/blobs/24a648ee04b1bbbb4cc1d6b5046d5e1fe8a4e2e1"
+    },
+    {
+      "path": "data/reichsanzeiger-1820-1939/GT-PAGE/1857_132_0507.xml",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "bb3bc3f5be580737b9f7aa7a5e88ec938a18d07b",
+      "size": 239987,
+      "url": "https://api.github.com/repos/UB-Mannheim/reichsanzeiger-gt/git/blobs/bb3bc3f5be580737b9f7aa7a5e88ec938a18d07b"
+    },
+    {
+      "path": "data/reichsanzeiger-1820-1939/GT-PAGE/1870_138_0554.xml",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "3086157103846122640d8354ea562107e14e1ef5",
+      "size": 739350,
+      "url": "https://api.github.com/repos/UB-Mannheim/reichsanzeiger-gt/git/blobs/3086157103846122640d8354ea562107e14e1ef5"
+    },
+    {
+      "path": "data/reichsanzeiger-1820-1939/GT-PAGE/1870_14_0126.xml",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "b8a8f205f8bb6813105c912ee4477594841ed6d2",
+      "size": 597360,
+      "url": "https://api.github.com/repos/UB-Mannheim/reichsanzeiger-gt/git/blobs/b8a8f205f8bb6813105c912ee4477594841ed6d2"
+    },
+    {
+      "path": "data/reichsanzeiger-1820-1939/GT-PAGE/1870_244_0431.xml",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "0f18717fafae80ea0da231bf873a397170ba9a27",
+      "size": 135852,
+      "url": "https://api.github.com/repos/UB-Mannheim/reichsanzeiger-gt/git/blobs/0f18717fafae80ea0da231bf873a397170ba9a27"
+    },
+    {
+      "path": "data/reichsanzeiger-1820-1939/GT-PAGE/1870_245_0433.xml",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "8b597d60bdb2229e4ae7e30847f8cda86a854655",
+      "size": 220917,
+      "url": "https://api.github.com/repos/UB-Mannheim/reichsanzeiger-gt/git/blobs/8b597d60bdb2229e4ae7e30847f8cda86a854655"
+    },
+    {
+      "path": "data/reichsanzeiger-1820-1939/GT-PAGE/1871_104_0417.xml",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "25a2a76b024ae49e057de0b853f51f0ae571d92f",
+      "size": 366508,
+      "url": "https://api.github.com/repos/UB-Mannheim/reichsanzeiger-gt/git/blobs/25a2a76b024ae49e057de0b853f51f0ae571d92f"
+    },
+    {
+      "path": "data/reichsanzeiger-1820-1939/GT-PAGE/1871_155_0279.xml",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "6da2bccb6f6fc20f89e2cd675c653c057a8623a9",
+      "size": 263050,
+      "url": "https://api.github.com/repos/UB-Mannheim/reichsanzeiger-gt/git/blobs/6da2bccb6f6fc20f89e2cd675c653c057a8623a9"
+    },
+    {
+      "path": "data/reichsanzeiger-1820-1939/GT-PAGE/1871_19_0143.xml",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "e197342d793ba08e1d417a8074f81fa4bf15901e",
+      "size": 286024,
+      "url": "https://api.github.com/repos/UB-Mannheim/reichsanzeiger-gt/git/blobs/e197342d793ba08e1d417a8074f81fa4bf15901e"
+    },
+    {
+      "path": "data/reichsanzeiger-1820-1939/GT-PAGE/1871_22_0169.xml",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "c9b3cbf07963b373236f5c05efdb6b36e5709708",
+      "size": 304884,
+      "url": "https://api.github.com/repos/UB-Mannheim/reichsanzeiger-gt/git/blobs/c9b3cbf07963b373236f5c05efdb6b36e5709708"
+    },
+    {
+      "path": "data/reichsanzeiger-1820-1939/GT-PAGE/1871_59_0469.xml",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "b56c28e9e5022b7c8b46b67a8649d533c8c8136e",
+      "size": 229772,
+      "url": "https://api.github.com/repos/UB-Mannheim/reichsanzeiger-gt/git/blobs/b56c28e9e5022b7c8b46b67a8649d533c8c8136e"
+    },
+    {
+      "path": "data/reichsanzeiger-1820-1939/GT-PAGE/1871_65_0045.xml",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "2e055122e61a222b8f6123842d120b4618502faf",
+      "size": 198582,
+      "url": "https://api.github.com/repos/UB-Mannheim/reichsanzeiger-gt/git/blobs/2e055122e61a222b8f6123842d120b4618502faf"
+    },
+    {
+      "path": "data/reichsanzeiger-1820-1939/GT-PAGE/1871_65_0046.xml",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "93058ed547a29a5a3400fb2391b37ddd3138f81d",
+      "size": 182960,
+      "url": "https://api.github.com/repos/UB-Mannheim/reichsanzeiger-gt/git/blobs/93058ed547a29a5a3400fb2391b37ddd3138f81d"
+    },
+    {
+      "path": "data/reichsanzeiger-1820-1939/GT-PAGE/1873_1_0017.xml",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "e2c630edb7163b97431abafc0db37df760b1d1cd",
+      "size": 327383,
+      "url": "https://api.github.com/repos/UB-Mannheim/reichsanzeiger-gt/git/blobs/e2c630edb7163b97431abafc0db37df760b1d1cd"
+    },
+    {
+      "path": "data/reichsanzeiger-1820-1939/GT-PAGE/1873_69_0497.xml",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "8cae29e4b17a977fb0888d9894557b0b2216cefc",
+      "size": 809657,
+      "url": "https://api.github.com/repos/UB-Mannheim/reichsanzeiger-gt/git/blobs/8cae29e4b17a977fb0888d9894557b0b2216cefc"
+    },
+    {
+      "path": "data/reichsanzeiger-1820-1939/GT-PAGE/1875_1_0013.xml",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "bfe7a7cced583be3273bd9f3cd8f11907677dd9b",
+      "size": 769639,
+      "url": "https://api.github.com/repos/UB-Mannheim/reichsanzeiger-gt/git/blobs/bfe7a7cced583be3273bd9f3cd8f11907677dd9b"
+    },
+    {
+      "path": "data/reichsanzeiger-1820-1939/GT-PAGE/1875_2_0020.xml",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "2496f2e485013dbf22c1ae4910a9518152096d62",
+      "size": 2428564,
+      "url": "https://api.github.com/repos/UB-Mannheim/reichsanzeiger-gt/git/blobs/2496f2e485013dbf22c1ae4910a9518152096d62"
+    },
+    {
+      "path": "data/reichsanzeiger-1820-1939/GT-PAGE/1876_158_0491.xml",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "28a759c59ef49b55a9e5d548a89912adac3e6ecd",
+      "size": 1948165,
+      "url": "https://api.github.com/repos/UB-Mannheim/reichsanzeiger-gt/git/blobs/28a759c59ef49b55a9e5d548a89912adac3e6ecd"
+    },
+    {
+      "path": "data/reichsanzeiger-1820-1939/GT-PAGE/1876_174_0602.xml",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "99bf11bb79ee07e5e730e5641cce95c6112641db",
+      "size": 515326,
+      "url": "https://api.github.com/repos/UB-Mannheim/reichsanzeiger-gt/git/blobs/99bf11bb79ee07e5e730e5641cce95c6112641db"
+    },
+    {
+      "path": "data/reichsanzeiger-1820-1939/GT-PAGE/1877_115_0136.xml",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "84defaeb51761a157d2e3802ac5a4832aa47dcc9",
+      "size": 652621,
+      "url": "https://api.github.com/repos/UB-Mannheim/reichsanzeiger-gt/git/blobs/84defaeb51761a157d2e3802ac5a4832aa47dcc9"
+    },
+    {
+      "path": "data/reichsanzeiger-1820-1939/GT-PAGE/1877_115_0137.xml",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "6545553ab0ef8f2af7e1d3a8d110a9c06fe9e34b",
+      "size": 625194,
+      "url": "https://api.github.com/repos/UB-Mannheim/reichsanzeiger-gt/git/blobs/6545553ab0ef8f2af7e1d3a8d110a9c06fe9e34b"
+    },
+    {
+      "path": "data/reichsanzeiger-1820-1939/GT-PAGE/1877_7_0059.xml",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "bf1b13c3f9c3c3039b5c4345a249a122a54405b4",
+      "size": 1714511,
+      "url": "https://api.github.com/repos/UB-Mannheim/reichsanzeiger-gt/git/blobs/bf1b13c3f9c3c3039b5c4345a249a122a54405b4"
+    },
+    {
+      "path": "data/reichsanzeiger-1820-1939/GT-PAGE/1878_248_0442.xml",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "5c7919384077ae270b5475d2fa37e37ac097c739",
+      "size": 488420,
+      "url": "https://api.github.com/repos/UB-Mannheim/reichsanzeiger-gt/git/blobs/5c7919384077ae270b5475d2fa37e37ac097c739"
+    },
+    {
+      "path": "data/reichsanzeiger-1820-1939/GT-PAGE/1878_248_0443.xml",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "1b20ccc5770d7afc2835cedb423baee2d90594e5",
+      "size": 516444,
+      "url": "https://api.github.com/repos/UB-Mannheim/reichsanzeiger-gt/git/blobs/1b20ccc5770d7afc2835cedb423baee2d90594e5"
+    },
+    {
+      "path": "data/reichsanzeiger-1820-1939/GT-PAGE/1878_249_0449.xml",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "98df5f91818299698a30e13485244e163f909e19",
+      "size": 465798,
+      "url": "https://api.github.com/repos/UB-Mannheim/reichsanzeiger-gt/git/blobs/98df5f91818299698a30e13485244e163f909e19"
+    },
+    {
+      "path": "data/reichsanzeiger-1820-1939/GT-PAGE/1878_249_0450.xml",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "64eb89bb260c43b3d90f95ec9754a10097bb8579",
+      "size": 495102,
+      "url": "https://api.github.com/repos/UB-Mannheim/reichsanzeiger-gt/git/blobs/64eb89bb260c43b3d90f95ec9754a10097bb8579"
+    },
+    {
+      "path": "data/reichsanzeiger-1820-1939/GT-PAGE/1879_1_0011.xml",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "bef2c4cd5d1e5601a10c790ef0aa8f5f45ffee21",
+      "size": 794841,
+      "url": "https://api.github.com/repos/UB-Mannheim/reichsanzeiger-gt/git/blobs/bef2c4cd5d1e5601a10c790ef0aa8f5f45ffee21"
+    },
+    {
+      "path": "data/reichsanzeiger-1820-1939/GT-PAGE/1879_247_0279.xml",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "3e35228e55c3540eeb16b10c16c1efd36db49dd4",
+      "size": 582607,
+      "url": "https://api.github.com/repos/UB-Mannheim/reichsanzeiger-gt/git/blobs/3e35228e55c3540eeb16b10c16c1efd36db49dd4"
+    },
+    {
+      "path": "data/reichsanzeiger-1820-1939/GT-PAGE/1879_2_0016.xml",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "9fe1f607e82d3a542a2cfcca61baed5393ee04f7",
+      "size": 490586,
+      "url": "https://api.github.com/repos/UB-Mannheim/reichsanzeiger-gt/git/blobs/9fe1f607e82d3a542a2cfcca61baed5393ee04f7"
+    },
+    {
+      "path": "data/reichsanzeiger-1820-1939/GT-PAGE/1879_45_0344.xml",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "2436db3a3c7075794fd4bad7b90ff70b638db77d",
+      "size": 1408506,
+      "url": "https://api.github.com/repos/UB-Mannheim/reichsanzeiger-gt/git/blobs/2436db3a3c7075794fd4bad7b90ff70b638db77d"
+    },
+    {
+      "path": "data/reichsanzeiger-1820-1939/GT-PAGE/1881_115_0163.xml",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "fde142c2a231a30298764ac511da030088fad9d6",
+      "size": 513273,
+      "url": "https://api.github.com/repos/UB-Mannheim/reichsanzeiger-gt/git/blobs/fde142c2a231a30298764ac511da030088fad9d6"
+    },
+    {
+      "path": "data/reichsanzeiger-1820-1939/GT-PAGE/1881_1_0662.xml",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "0237404e2fdd9d54951e2251fa62d4686a7560e5",
+      "size": 655143,
+      "url": "https://api.github.com/repos/UB-Mannheim/reichsanzeiger-gt/git/blobs/0237404e2fdd9d54951e2251fa62d4686a7560e5"
+    },
+    {
+      "path": "data/reichsanzeiger-1820-1939/GT-PAGE/1883_3_0028.xml",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "79fd5f27dd84a825ec4ea32e39f0e4bbbae8e8fb",
+      "size": 507349,
+      "url": "https://api.github.com/repos/UB-Mannheim/reichsanzeiger-gt/git/blobs/79fd5f27dd84a825ec4ea32e39f0e4bbbae8e8fb"
+    },
+    {
+      "path": "data/reichsanzeiger-1820-1939/GT-PAGE/1883_3_0036.xml",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "7d2ae11485a6062d930ae7c9308b1c3313e90407",
+      "size": 654493,
+      "url": "https://api.github.com/repos/UB-Mannheim/reichsanzeiger-gt/git/blobs/7d2ae11485a6062d930ae7c9308b1c3313e90407"
+    },
+    {
+      "path": "data/reichsanzeiger-1820-1939/GT-PAGE/1883_55_0044.xml",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "7ca3a57d182a7a68fa31827d9efa02060e8916e4",
+      "size": 2448653,
+      "url": "https://api.github.com/repos/UB-Mannheim/reichsanzeiger-gt/git/blobs/7ca3a57d182a7a68fa31827d9efa02060e8916e4"
+    },
+    {
+      "path": "data/reichsanzeiger-1820-1939/GT-PAGE/1885_120_0249.xml",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "edd2e249aee82fbfc55a8df04aa5ee9dd579ae4c",
+      "size": 1283363,
+      "url": "https://api.github.com/repos/UB-Mannheim/reichsanzeiger-gt/git/blobs/edd2e249aee82fbfc55a8df04aa5ee9dd579ae4c"
+    },
+    {
+      "path": "data/reichsanzeiger-1820-1939/GT-PAGE/1885_1_0007.xml",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "230e08a6e734712796584e4410ff9cee7558c891",
+      "size": 546989,
+      "url": "https://api.github.com/repos/UB-Mannheim/reichsanzeiger-gt/git/blobs/230e08a6e734712796584e4410ff9cee7558c891"
+    },
+    {
+      "path": "data/reichsanzeiger-1820-1939/GT-PAGE/1885_1_0008.xml",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "1daad7093ca023a83897e6f5c6aa26512df84697",
+      "size": 707383,
+      "url": "https://api.github.com/repos/UB-Mannheim/reichsanzeiger-gt/git/blobs/1daad7093ca023a83897e6f5c6aa26512df84697"
+    },
+    {
+      "path": "data/reichsanzeiger-1820-1939/GT-PAGE/1885_5_0054.xml",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "72aea7ca1c590cc51ba9128356b3e3065007c5d5",
+      "size": 599601,
+      "url": "https://api.github.com/repos/UB-Mannheim/reichsanzeiger-gt/git/blobs/72aea7ca1c590cc51ba9128356b3e3065007c5d5"
+    },
+    {
+      "path": "data/reichsanzeiger-1820-1939/GT-PAGE/1885_5_0055.xml",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "964d96c903697d30d89e66993b3c969ad4754f30",
+      "size": 528501,
+      "url": "https://api.github.com/repos/UB-Mannheim/reichsanzeiger-gt/git/blobs/964d96c903697d30d89e66993b3c969ad4754f30"
+    },
+    {
+      "path": "data/reichsanzeiger-1820-1939/GT-PAGE/1887_134_0444.xml",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "7275ff31232bd80a6033a2ceb42bf71162f03fcb",
+      "size": 689334,
+      "url": "https://api.github.com/repos/UB-Mannheim/reichsanzeiger-gt/git/blobs/7275ff31232bd80a6033a2ceb42bf71162f03fcb"
+    },
+    {
+      "path": "data/reichsanzeiger-1820-1939/GT-PAGE/1887_168_0177.xml",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "b0d4427770d3ef5db37c2482d6bc4541edda7572",
+      "size": 663654,
+      "url": "https://api.github.com/repos/UB-Mannheim/reichsanzeiger-gt/git/blobs/b0d4427770d3ef5db37c2482d6bc4541edda7572"
+    },
+    {
+      "path": "data/reichsanzeiger-1820-1939/GT-PAGE/1887_1_0330.xml",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "b445e4259e920f9534f0ef8a8999d39e07328bbb",
+      "size": 560196,
+      "url": "https://api.github.com/repos/UB-Mannheim/reichsanzeiger-gt/git/blobs/b445e4259e920f9534f0ef8a8999d39e07328bbb"
+    },
+    {
+      "path": "data/reichsanzeiger-1820-1939/GT-PAGE/1887_52_0313.xml",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "e817c9fbad920447ecfe99fca442dfbc46cbeadc",
+      "size": 1821253,
+      "url": "https://api.github.com/repos/UB-Mannheim/reichsanzeiger-gt/git/blobs/e817c9fbad920447ecfe99fca442dfbc46cbeadc"
+    },
+    {
+      "path": "data/reichsanzeiger-1820-1939/GT-PAGE/1887_54_0333.xml",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "f48d2b9dc9dd56aca73f1b3cc32087cc8c0c205b",
+      "size": 524836,
+      "url": "https://api.github.com/repos/UB-Mannheim/reichsanzeiger-gt/git/blobs/f48d2b9dc9dd56aca73f1b3cc32087cc8c0c205b"
+    },
+    {
+      "path": "data/reichsanzeiger-1820-1939/GT-PAGE/1889_1_0018.xml",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "32b12a98c80188eb887951bdc394734eab1c05e4",
+      "size": 809812,
+      "url": "https://api.github.com/repos/UB-Mannheim/reichsanzeiger-gt/git/blobs/32b12a98c80188eb887951bdc394734eab1c05e4"
+    },
+    {
+      "path": "data/reichsanzeiger-1820-1939/GT-PAGE/1889_1_0019.xml",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "2efd01ba58dff127f2e7100dccef16a03fea9e92",
+      "size": 1136803,
+      "url": "https://api.github.com/repos/UB-Mannheim/reichsanzeiger-gt/git/blobs/2efd01ba58dff127f2e7100dccef16a03fea9e92"
+    },
+    {
+      "path": "data/reichsanzeiger-1820-1939/GT-PAGE/1891_1_0001.xml",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "bfe2fb4364403a84ffc48b3e4dee8f28496a14b1",
+      "size": 156270,
+      "url": "https://api.github.com/repos/UB-Mannheim/reichsanzeiger-gt/git/blobs/bfe2fb4364403a84ffc48b3e4dee8f28496a14b1"
+    },
+    {
+      "path": "data/reichsanzeiger-1820-1939/GT-PAGE/1891_33_0452.xml",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "5ae90aa6406968bc124b83c4e8679506464e1733",
+      "size": 616681,
+      "url": "https://api.github.com/repos/UB-Mannheim/reichsanzeiger-gt/git/blobs/5ae90aa6406968bc124b83c4e8679506464e1733"
+    },
+    {
+      "path": "data/reichsanzeiger-1820-1939/GT-PAGE/1891_5_0058.xml",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "87bfc6807cc5e9d12ee66908b9b7983278cab090",
+      "size": 1723610,
+      "url": "https://api.github.com/repos/UB-Mannheim/reichsanzeiger-gt/git/blobs/87bfc6807cc5e9d12ee66908b9b7983278cab090"
+    },
+    {
+      "path": "data/reichsanzeiger-1820-1939/GT-PAGE/1893_2_0023.xml",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "8bc2ce0ac3448743a95d2f26a5b6ad8c44e48679",
+      "size": 694536,
+      "url": "https://api.github.com/repos/UB-Mannheim/reichsanzeiger-gt/git/blobs/8bc2ce0ac3448743a95d2f26a5b6ad8c44e48679"
+    },
+    {
+      "path": "data/reichsanzeiger-1820-1939/GT-PAGE/1893_78_0481.xml",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "204c74bcf22ac0f2d1712cd5e3d027d2ee05ed2e",
+      "size": 770837,
+      "url": "https://api.github.com/repos/UB-Mannheim/reichsanzeiger-gt/git/blobs/204c74bcf22ac0f2d1712cd5e3d027d2ee05ed2e"
+    },
+    {
+      "path": "data/reichsanzeiger-1820-1939/GT-PAGE/1893_78_0497.xml",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "0c12bfd71dbf5e4ebbb121366f37685d5c4882a8",
+      "size": 1165413,
+      "url": "https://api.github.com/repos/UB-Mannheim/reichsanzeiger-gt/git/blobs/0c12bfd71dbf5e4ebbb121366f37685d5c4882a8"
+    },
+    {
+      "path": "data/reichsanzeiger-1820-1939/GT-PAGE/1900_160_0099.xml",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "74e6bc4ed1103dd705a6839f7e7d05090cbc1d14",
+      "size": 2480248,
+      "url": "https://api.github.com/repos/UB-Mannheim/reichsanzeiger-gt/git/blobs/74e6bc4ed1103dd705a6839f7e7d05090cbc1d14"
+    },
+    {
+      "path": "data/reichsanzeiger-1820-1939/GT-PAGE/1904_263_0459.xml",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "a3188ac742d9d9a9544eace2d0e32a26bcc4789e",
+      "size": 269187,
+      "url": "https://api.github.com/repos/UB-Mannheim/reichsanzeiger-gt/git/blobs/a3188ac742d9d9a9544eace2d0e32a26bcc4789e"
+    },
+    {
+      "path": "data/reichsanzeiger-1820-1939/GT-PAGE/1906_1_0010.xml",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "4805a037555f6ac078f4c5f76726012086f4b81b",
+      "size": 622709,
+      "url": "https://api.github.com/repos/UB-Mannheim/reichsanzeiger-gt/git/blobs/4805a037555f6ac078f4c5f76726012086f4b81b"
+    },
+    {
+      "path": "data/reichsanzeiger-1820-1939/GT-PAGE/1906_260_0025.xml",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "e198c6b42a11a3bfb5bba1a3cd65d10d113263ad",
+      "size": 1082604,
+      "url": "https://api.github.com/repos/UB-Mannheim/reichsanzeiger-gt/git/blobs/e198c6b42a11a3bfb5bba1a3cd65d10d113263ad"
+    },
+    {
+      "path": "data/reichsanzeiger-1820-1939/GT-PAGE/1910_299_0335.xml",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "a43b0cdcfe0e70107851c3d3258a09cd178bd7b3",
+      "size": 1123249,
+      "url": "https://api.github.com/repos/UB-Mannheim/reichsanzeiger-gt/git/blobs/a43b0cdcfe0e70107851c3d3258a09cd178bd7b3"
+    },
+    {
+      "path": "data/reichsanzeiger-1820-1939/GT-PAGE/1910_2_0031.xml",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "0cd1376b5448c094ef8ce177ba3b1954d8b68088",
+      "size": 596850,
+      "url": "https://api.github.com/repos/UB-Mannheim/reichsanzeiger-gt/git/blobs/0cd1376b5448c094ef8ce177ba3b1954d8b68088"
+    },
+    {
+      "path": "data/reichsanzeiger-1820-1939/GT-PAGE/1912_1_0031.xml",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "23338ba627eae1b31cf7bcd4859920aafcd35f1e",
+      "size": 544505,
+      "url": "https://api.github.com/repos/UB-Mannheim/reichsanzeiger-gt/git/blobs/23338ba627eae1b31cf7bcd4859920aafcd35f1e"
+    },
+    {
+      "path": "data/reichsanzeiger-1820-1939/GT-PAGE/1912_2_0033.xml",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "0771daceceb9f05ac1f3226f9a336e97a05788d4",
+      "size": 1378501,
+      "url": "https://api.github.com/repos/UB-Mannheim/reichsanzeiger-gt/git/blobs/0771daceceb9f05ac1f3226f9a336e97a05788d4"
+    },
+    {
+      "path": "data/reichsanzeiger-1820-1939/GT-PAGE/1912_74_0150.xml",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "e5cff31a9bf2436a72c7ca630eda5112971792ad",
+      "size": 495926,
+      "url": "https://api.github.com/repos/UB-Mannheim/reichsanzeiger-gt/git/blobs/e5cff31a9bf2436a72c7ca630eda5112971792ad"
+    },
+    {
+      "path": "data/reichsanzeiger-1820-1939/GT-PAGE/1914_145_0673.xml",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "289266cab2161a96aebf72e1df1c615cab451225",
+      "size": 3199528,
+      "url": "https://api.github.com/repos/UB-Mannheim/reichsanzeiger-gt/git/blobs/289266cab2161a96aebf72e1df1c615cab451225"
+    },
+    {
+      "path": "data/reichsanzeiger-1820-1939/GT-PAGE/1914_150_0748.xml",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "48819d1685549d6a06cc16e5f35de12a7f9cb77c",
+      "size": 454949,
+      "url": "https://api.github.com/repos/UB-Mannheim/reichsanzeiger-gt/git/blobs/48819d1685549d6a06cc16e5f35de12a7f9cb77c"
+    },
+    {
+      "path": "data/reichsanzeiger-1820-1939/GT-PAGE/1914_178_0448.xml",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "2158a7a055a2ae32ebb951c79e922b5acef242fe",
+      "size": 70997,
+      "url": "https://api.github.com/repos/UB-Mannheim/reichsanzeiger-gt/git/blobs/2158a7a055a2ae32ebb951c79e922b5acef242fe"
+    },
+    {
+      "path": "data/reichsanzeiger-1820-1939/GT-PAGE/1914_180_0470.xml",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "0c718092e306077406511ec4963246d9be16ac24",
+      "size": 382264,
+      "url": "https://api.github.com/repos/UB-Mannheim/reichsanzeiger-gt/git/blobs/0c718092e306077406511ec4963246d9be16ac24"
+    },
+    {
+      "path": "data/reichsanzeiger-1820-1939/GT-PAGE/1914_180_0471.xml",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "8de4b759b87b06869d7ffc50f3e043d3a0c2b32a",
+      "size": 18980,
+      "url": "https://api.github.com/repos/UB-Mannheim/reichsanzeiger-gt/git/blobs/8de4b759b87b06869d7ffc50f3e043d3a0c2b32a"
+    },
+    {
+      "path": "data/reichsanzeiger-1820-1939/GT-PAGE/1914_192_0589.xml",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "22c14aebe043555b1d378b5dfab1736b77a1183e",
+      "size": 430540,
+      "url": "https://api.github.com/repos/UB-Mannheim/reichsanzeiger-gt/git/blobs/22c14aebe043555b1d378b5dfab1736b77a1183e"
+    },
+    {
+      "path": "data/reichsanzeiger-1820-1939/GT-PAGE/1916_166_0035.xml",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "cb539806bb2b0fe670c90a643431abcba8bfde01",
+      "size": 660498,
+      "url": "https://api.github.com/repos/UB-Mannheim/reichsanzeiger-gt/git/blobs/cb539806bb2b0fe670c90a643431abcba8bfde01"
+    },
+    {
+      "path": "data/reichsanzeiger-1820-1939/GT-PAGE/1916_169_0087.xml",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "8da2bb2aa5fffa8bde64d1d8eb30737a482c74df",
+      "size": 538643,
+      "url": "https://api.github.com/repos/UB-Mannheim/reichsanzeiger-gt/git/blobs/8da2bb2aa5fffa8bde64d1d8eb30737a482c74df"
+    },
+    {
+      "path": "data/reichsanzeiger-1820-1939/GT-PAGE/1918_1_0015.xml",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "513d37faa579cfb1fd736b5457d344d177c2b612",
+      "size": 638302,
+      "url": "https://api.github.com/repos/UB-Mannheim/reichsanzeiger-gt/git/blobs/513d37faa579cfb1fd736b5457d344d177c2b612"
+    },
+    {
+      "path": "data/reichsanzeiger-1820-1939/GT-PAGE/1918_266_0126.xml",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "49ca17b18141a0d54873a03df71a140993d12006",
+      "size": 441084,
+      "url": "https://api.github.com/repos/UB-Mannheim/reichsanzeiger-gt/git/blobs/49ca17b18141a0d54873a03df71a140993d12006"
+    },
+    {
+      "path": "data/reichsanzeiger-1820-1939/GT-PAGE/1918_267_0129.xml",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "cd5e9402ef61510c8af2d429feb03a6332331b97",
+      "size": 554607,
+      "url": "https://api.github.com/repos/UB-Mannheim/reichsanzeiger-gt/git/blobs/cd5e9402ef61510c8af2d429feb03a6332331b97"
+    },
+    {
+      "path": "data/reichsanzeiger-1820-1939/GT-PAGE/1918_268_0134.xml",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "4635aa57a4724d2bd98ccc05a8719957cc941d89",
+      "size": 166632,
+      "url": "https://api.github.com/repos/UB-Mannheim/reichsanzeiger-gt/git/blobs/4635aa57a4724d2bd98ccc05a8719957cc941d89"
+    },
+    {
+      "path": "data/reichsanzeiger-1820-1939/GT-PAGE/1918_268_0135.xml",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "220317a5e94144bdef89ceebd7c873e63add8678",
+      "size": 400522,
+      "url": "https://api.github.com/repos/UB-Mannheim/reichsanzeiger-gt/git/blobs/220317a5e94144bdef89ceebd7c873e63add8678"
+    },
+    {
+      "path": "data/reichsanzeiger-1820-1939/GT-PAGE/1918_71_0779.xml",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "1d9f4fc239f75a51ce7e0ed657e290ae5ea875ec",
+      "size": 500078,
+      "url": "https://api.github.com/repos/UB-Mannheim/reichsanzeiger-gt/git/blobs/1d9f4fc239f75a51ce7e0ed657e290ae5ea875ec"
+    },
+    {
+      "path": "data/reichsanzeiger-1820-1939/GT-PAGE/1918_72_0794.xml",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "739df1d616205c560cf184265926863cf1a38f9e",
+      "size": 1322460,
+      "url": "https://api.github.com/repos/UB-Mannheim/reichsanzeiger-gt/git/blobs/739df1d616205c560cf184265926863cf1a38f9e"
+    },
+    {
+      "path": "data/reichsanzeiger-1820-1939/GT-PAGE/1920_147_0606.xml",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "f7e1f07e0cd37f59f1a73a437952c62cd04a334b",
+      "size": 501627,
+      "url": "https://api.github.com/repos/UB-Mannheim/reichsanzeiger-gt/git/blobs/f7e1f07e0cd37f59f1a73a437952c62cd04a334b"
+    },
+    {
+      "path": "data/reichsanzeiger-1820-1939/GT-PAGE/1922_4_0057.xml",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "7346597b067fb219252d88d9f2a445883620863a",
+      "size": 972704,
+      "url": "https://api.github.com/repos/UB-Mannheim/reichsanzeiger-gt/git/blobs/7346597b067fb219252d88d9f2a445883620863a"
+    },
+    {
+      "path": "data/reichsanzeiger-1820-1939/GT-PAGE/1924_1_0006.xml",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "0ae22178aee1684f998dc7127a9a5e4143d7a084",
+      "size": 862760,
+      "url": "https://api.github.com/repos/UB-Mannheim/reichsanzeiger-gt/git/blobs/0ae22178aee1684f998dc7127a9a5e4143d7a084"
+    },
+    {
+      "path": "data/reichsanzeiger-1820-1939/GT-PAGE/1924_307_0396.xml",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "a37bb7fb019a7053f9872e91e7adce43191aa454",
+      "size": 835117,
+      "url": "https://api.github.com/repos/UB-Mannheim/reichsanzeiger-gt/git/blobs/a37bb7fb019a7053f9872e91e7adce43191aa454"
+    },
+    {
+      "path": "data/reichsanzeiger-1820-1939/GT-PAGE/1926_161_0210.xml",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "552c64e4614e6dcba33149bf99a39633c9db2def",
+      "size": 1805184,
+      "url": "https://api.github.com/repos/UB-Mannheim/reichsanzeiger-gt/git/blobs/552c64e4614e6dcba33149bf99a39633c9db2def"
+    },
+    {
+      "path": "data/reichsanzeiger-1820-1939/GT-PAGE/1926_71_0331.xml",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "4bb148d94ef4fd58e322af1346405b8d5397cb49",
+      "size": 690163,
+      "url": "https://api.github.com/repos/UB-Mannheim/reichsanzeiger-gt/git/blobs/4bb148d94ef4fd58e322af1346405b8d5397cb49"
+    },
+    {
+      "path": "data/reichsanzeiger-1820-1939/GT-PAGE/1928_4_0039.xml",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "66cc22a6c6f21f0d139ac46ece2a970cd7567520",
+      "size": 721288,
+      "url": "https://api.github.com/repos/UB-Mannheim/reichsanzeiger-gt/git/blobs/66cc22a6c6f21f0d139ac46ece2a970cd7567520"
+    },
+    {
+      "path": "data/reichsanzeiger-1820-1939/GT-PAGE/1929_250_0019.xml",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "e110a2e699340edccf7e7e7398f2522ea709fba1",
+      "size": 2829617,
+      "url": "https://api.github.com/repos/UB-Mannheim/reichsanzeiger-gt/git/blobs/e110a2e699340edccf7e7e7398f2522ea709fba1"
+    },
+    {
+      "path": "data/reichsanzeiger-1820-1939/GT-PAGE/1930_113_0193.xml",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "bd6402df71a71399a2855caa153094ba5492437a",
+      "size": 795700,
+      "url": "https://api.github.com/repos/UB-Mannheim/reichsanzeiger-gt/git/blobs/bd6402df71a71399a2855caa153094ba5492437a"
+    },
+    {
+      "path": "data/reichsanzeiger-1820-1939/GT-PAGE/1932_300_0488.xml",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "9f2a7d1f57cc0499cad07572fa5b86972892455a",
+      "size": 1788763,
+      "url": "https://api.github.com/repos/UB-Mannheim/reichsanzeiger-gt/git/blobs/9f2a7d1f57cc0499cad07572fa5b86972892455a"
+    },
+    {
+      "path": "data/reichsanzeiger-1820-1939/GT-PAGE/1932_5_0036.xml",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "66e1649395818e9756ae16b1e13be9a74f5e94ad",
+      "size": 4035122,
+      "url": "https://api.github.com/repos/UB-Mannheim/reichsanzeiger-gt/git/blobs/66e1649395818e9756ae16b1e13be9a74f5e94ad"
+    },
+    {
+      "path": "data/reichsanzeiger-1820-1939/GT-PAGE/1936_123_0292.xml",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "794ac8b110b86ef94efb791af978c31f2110d4c9",
+      "size": 1476992,
+      "url": "https://api.github.com/repos/UB-Mannheim/reichsanzeiger-gt/git/blobs/794ac8b110b86ef94efb791af978c31f2110d4c9"
+    },
+    {
+      "path": "data/reichsanzeiger-1820-1939/GT-PAGE/1936_124_0299.xml",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "d5039231b0584568ca9bdeb43ab7284cbdfc6588",
+      "size": 1429404,
+      "url": "https://api.github.com/repos/UB-Mannheim/reichsanzeiger-gt/git/blobs/d5039231b0584568ca9bdeb43ab7284cbdfc6588"
+    },
+    {
+      "path": "data/reichsanzeiger-1820-1939/GT-PAGE/1938_1_0006.xml",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "be45801e530fe31c543b17bc87d7f2d8ecec1a77",
+      "size": 546916,
+      "url": "https://api.github.com/repos/UB-Mannheim/reichsanzeiger-gt/git/blobs/be45801e530fe31c543b17bc87d7f2d8ecec1a77"
+    },
+    {
+      "path": "data/reichsanzeiger-1820-1939/GT-PAGE/1938_41_0426.xml",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "dddadc47af9310a006d96416f2df22e0f8e7205a",
+      "size": 999025,
+      "url": "https://api.github.com/repos/UB-Mannheim/reichsanzeiger-gt/git/blobs/dddadc47af9310a006d96416f2df22e0f8e7205a"
+    },
+    {
+      "path": "data/reichsanzeiger-1820-1939/GT-PAGE/1938_66_0181.xml",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "ac44a04cfc97bd3bcd615dca2311be70a881e29d",
+      "size": 1163344,
+      "url": "https://api.github.com/repos/UB-Mannheim/reichsanzeiger-gt/git/blobs/ac44a04cfc97bd3bcd615dca2311be70a881e29d"
+    },
+    {
+      "path": "data/reichsanzeiger-1820-1939/GT-PAGE/1939_202_0006.xml",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "020c7b8acbac5fd926aaf481a1e1b04b112529ec",
+      "size": 493083,
+      "url": "https://api.github.com/repos/UB-Mannheim/reichsanzeiger-gt/git/blobs/020c7b8acbac5fd926aaf481a1e1b04b112529ec"
+    },
+    {
+      "path": "data/reichsanzeiger-1820-1939_with-TableRegion",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "b0bb0da414afdcda35fc4d5cfcc57ff964f6f33b",
+      "url": "https://api.github.com/repos/UB-Mannheim/reichsanzeiger-gt/git/trees/b0bb0da414afdcda35fc4d5cfcc57ff964f6f33b"
+    },
+    {
+      "path": "data/reichsanzeiger-1820-1939_with-TableRegion/GT-PAGE",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "20d1a6ce63664d29e34a7c8958f49acf3306d646",
+      "url": "https://api.github.com/repos/UB-Mannheim/reichsanzeiger-gt/git/trees/20d1a6ce63664d29e34a7c8958f49acf3306d646"
+    },
+    {
+      "path": "data/reichsanzeiger-1820-1939_with-TableRegion/GT-PAGE/1820_84_0220.xml",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "ff0cca6d546a9f04361aa567f491489770fb5e3f",
+      "size": 181084,
+      "url": "https://api.github.com/repos/UB-Mannheim/reichsanzeiger-gt/git/blobs/ff0cca6d546a9f04361aa567f491489770fb5e3f"
+    },
+    {
+      "path": "data/reichsanzeiger-1820-1939_with-TableRegion/GT-PAGE/1829_73_0295.xml",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "0c17c037290f9ba3d67947774a3e36671347c939",
+      "size": 224373,
+      "url": "https://api.github.com/repos/UB-Mannheim/reichsanzeiger-gt/git/blobs/0c17c037290f9ba3d67947774a3e36671347c939"
+    },
+    {
+      "path": "data/reichsanzeiger-1820-1939_with-TableRegion/GT-PAGE/1834_239_0518.xml",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "804aa4aa8c81e48c3a4221cc1a2483243fabe2c9",
+      "size": 511570,
+      "url": "https://api.github.com/repos/UB-Mannheim/reichsanzeiger-gt/git/blobs/804aa4aa8c81e48c3a4221cc1a2483243fabe2c9"
+    },
+    {
+      "path": "data/reichsanzeiger-1820-1939_with-TableRegion/GT-PAGE/1835_319_0682.xml",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "17d10f0a9e51131dff4481ef49067c46db3895be",
+      "size": 528373,
+      "url": "https://api.github.com/repos/UB-Mannheim/reichsanzeiger-gt/git/blobs/17d10f0a9e51131dff4481ef49067c46db3895be"
+    },
+    {
+      "path": "data/reichsanzeiger-1820-1939_with-TableRegion/GT-PAGE/1841_81_0181.xml",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "b89e7885cf327d69c4ea5d60d594c98f75636fbf",
+      "size": 517382,
+      "url": "https://api.github.com/repos/UB-Mannheim/reichsanzeiger-gt/git/blobs/b89e7885cf327d69c4ea5d60d594c98f75636fbf"
+    },
+    {
+      "path": "data/reichsanzeiger-1820-1939_with-TableRegion/GT-PAGE/1843_142_0207.xml",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "37e42b65d6f3717d0f7d1822f8185468bf39f603",
+      "size": 473065,
+      "url": "https://api.github.com/repos/UB-Mannheim/reichsanzeiger-gt/git/blobs/37e42b65d6f3717d0f7d1822f8185468bf39f603"
+    },
+    {
+      "path": "data/reichsanzeiger-1820-1939_with-TableRegion/GT-PAGE/1844_214_0615.xml",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "302f1e6e7c04cf27458251dfd2799757084f2637",
+      "size": 492728,
+      "url": "https://api.github.com/repos/UB-Mannheim/reichsanzeiger-gt/git/blobs/302f1e6e7c04cf27458251dfd2799757084f2637"
+    },
+    {
+      "path": "data/reichsanzeiger-1820-1939_with-TableRegion/GT-PAGE/1847_130_0342.xml",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "fe81c8eb0cbc0d3728b1a38e6f9a2c778c06638f",
+      "size": 450143,
+      "url": "https://api.github.com/repos/UB-Mannheim/reichsanzeiger-gt/git/blobs/fe81c8eb0cbc0d3728b1a38e6f9a2c778c06638f"
+    },
+    {
+      "path": "data/reichsanzeiger-1820-1939_with-TableRegion/GT-PAGE/1857_132_0507.xml",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "70a4a4d6e490859068d721b9db8760eb0e0206e1",
+      "size": 239318,
+      "url": "https://api.github.com/repos/UB-Mannheim/reichsanzeiger-gt/git/blobs/70a4a4d6e490859068d721b9db8760eb0e0206e1"
+    },
+    {
+      "path": "data/reichsanzeiger-1820-1939_with-TableRegion/GT-PAGE/1870_138_0554.xml",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "92bcf827a295a9a5141a9df80fc1e69a95cc2c96",
+      "size": 741829,
+      "url": "https://api.github.com/repos/UB-Mannheim/reichsanzeiger-gt/git/blobs/92bcf827a295a9a5141a9df80fc1e69a95cc2c96"
+    },
+    {
+      "path": "data/reichsanzeiger-1820-1939_with-TableRegion/GT-PAGE/1870_14_0126.xml",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "7dfe379c3fc46086239b2b27b9ba5cd5c07571fa",
+      "size": 616256,
+      "url": "https://api.github.com/repos/UB-Mannheim/reichsanzeiger-gt/git/blobs/7dfe379c3fc46086239b2b27b9ba5cd5c07571fa"
+    },
+    {
+      "path": "data/reichsanzeiger-1820-1939_with-TableRegion/GT-PAGE/1870_244_0431.xml",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "e5da2e3cdab64bc680462c79d5232ec3db8358da",
+      "size": 135850,
+      "url": "https://api.github.com/repos/UB-Mannheim/reichsanzeiger-gt/git/blobs/e5da2e3cdab64bc680462c79d5232ec3db8358da"
+    },
+    {
+      "path": "data/reichsanzeiger-1820-1939_with-TableRegion/GT-PAGE/1870_245_0433.xml",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "aceb113acf5282c97b531e4219ff9e519cc758cc",
+      "size": 220915,
+      "url": "https://api.github.com/repos/UB-Mannheim/reichsanzeiger-gt/git/blobs/aceb113acf5282c97b531e4219ff9e519cc758cc"
+    },
+    {
+      "path": "data/reichsanzeiger-1820-1939_with-TableRegion/GT-PAGE/1871_104_0417.xml",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "112780d7bc3c12c5aec93cf78d990331376e0e68",
+      "size": 373377,
+      "url": "https://api.github.com/repos/UB-Mannheim/reichsanzeiger-gt/git/blobs/112780d7bc3c12c5aec93cf78d990331376e0e68"
+    },
+    {
+      "path": "data/reichsanzeiger-1820-1939_with-TableRegion/GT-PAGE/1871_155_0279.xml",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "e73d8073fc34a2235e46efecd853db0c1bbdd506",
+      "size": 263048,
+      "url": "https://api.github.com/repos/UB-Mannheim/reichsanzeiger-gt/git/blobs/e73d8073fc34a2235e46efecd853db0c1bbdd506"
+    },
+    {
+      "path": "data/reichsanzeiger-1820-1939_with-TableRegion/GT-PAGE/1871_19_0143.xml",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "5ca7b6e732c9e400e5f46db5d629e1e945a7fa12",
+      "size": 283633,
+      "url": "https://api.github.com/repos/UB-Mannheim/reichsanzeiger-gt/git/blobs/5ca7b6e732c9e400e5f46db5d629e1e945a7fa12"
+    },
+    {
+      "path": "data/reichsanzeiger-1820-1939_with-TableRegion/GT-PAGE/1871_22_0169.xml",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "fcecf3b84665682dbc5661504415a6f994f45c31",
+      "size": 304528,
+      "url": "https://api.github.com/repos/UB-Mannheim/reichsanzeiger-gt/git/blobs/fcecf3b84665682dbc5661504415a6f994f45c31"
+    },
+    {
+      "path": "data/reichsanzeiger-1820-1939_with-TableRegion/GT-PAGE/1871_59_0469.xml",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "072ec7072d6174723094e1443fa84fc7078179fa",
+      "size": 229798,
+      "url": "https://api.github.com/repos/UB-Mannheim/reichsanzeiger-gt/git/blobs/072ec7072d6174723094e1443fa84fc7078179fa"
+    },
+    {
+      "path": "data/reichsanzeiger-1820-1939_with-TableRegion/GT-PAGE/1871_65_0045.xml",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "957afea0e8d6ad01772eb13e04a15eac71e25953",
+      "size": 198580,
+      "url": "https://api.github.com/repos/UB-Mannheim/reichsanzeiger-gt/git/blobs/957afea0e8d6ad01772eb13e04a15eac71e25953"
+    },
+    {
+      "path": "data/reichsanzeiger-1820-1939_with-TableRegion/GT-PAGE/1871_65_0046.xml",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "aa55abfb39353889675f040f2697fc6508658f29",
+      "size": 182958,
+      "url": "https://api.github.com/repos/UB-Mannheim/reichsanzeiger-gt/git/blobs/aa55abfb39353889675f040f2697fc6508658f29"
+    },
+    {
+      "path": "data/reichsanzeiger-1820-1939_with-TableRegion/GT-PAGE/1873_1_0017.xml",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "3e5066bff314f6d75c5a2c504b433f7954ed6067",
+      "size": 339141,
+      "url": "https://api.github.com/repos/UB-Mannheim/reichsanzeiger-gt/git/blobs/3e5066bff314f6d75c5a2c504b433f7954ed6067"
+    },
+    {
+      "path": "data/reichsanzeiger-1820-1939_with-TableRegion/GT-PAGE/1873_69_0497.xml",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "3ec7b668ceb43801f1852e0eb72874968e565908",
+      "size": 799289,
+      "url": "https://api.github.com/repos/UB-Mannheim/reichsanzeiger-gt/git/blobs/3ec7b668ceb43801f1852e0eb72874968e565908"
+    },
+    {
+      "path": "data/reichsanzeiger-1820-1939_with-TableRegion/GT-PAGE/1875_1_0013.xml",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "6fbc792d0eca4aef1c901ad96506d14fc5ecad48",
+      "size": 790629,
+      "url": "https://api.github.com/repos/UB-Mannheim/reichsanzeiger-gt/git/blobs/6fbc792d0eca4aef1c901ad96506d14fc5ecad48"
+    },
+    {
+      "path": "data/reichsanzeiger-1820-1939_with-TableRegion/GT-PAGE/1875_2_0020.xml",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "7ccd9881bda00893c4b793776cf79a8445747a64",
+      "size": 2353531,
+      "url": "https://api.github.com/repos/UB-Mannheim/reichsanzeiger-gt/git/blobs/7ccd9881bda00893c4b793776cf79a8445747a64"
+    },
+    {
+      "path": "data/reichsanzeiger-1820-1939_with-TableRegion/GT-PAGE/1876_158_0491.xml",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "1decd76949214d6ff1968fa10d8ba5dbcda9a8a2",
+      "size": 1983692,
+      "url": "https://api.github.com/repos/UB-Mannheim/reichsanzeiger-gt/git/blobs/1decd76949214d6ff1968fa10d8ba5dbcda9a8a2"
+    },
+    {
+      "path": "data/reichsanzeiger-1820-1939_with-TableRegion/GT-PAGE/1876_174_0602.xml",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "db1204fc0d0bbd62f87d7e7f932ddd7d9c81dc4e",
+      "size": 515324,
+      "url": "https://api.github.com/repos/UB-Mannheim/reichsanzeiger-gt/git/blobs/db1204fc0d0bbd62f87d7e7f932ddd7d9c81dc4e"
+    },
+    {
+      "path": "data/reichsanzeiger-1820-1939_with-TableRegion/GT-PAGE/1877_115_0136.xml",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "b51b2ebfff18747d8a3c6bd5646fe42d1ee950f6",
+      "size": 649624,
+      "url": "https://api.github.com/repos/UB-Mannheim/reichsanzeiger-gt/git/blobs/b51b2ebfff18747d8a3c6bd5646fe42d1ee950f6"
+    },
+    {
+      "path": "data/reichsanzeiger-1820-1939_with-TableRegion/GT-PAGE/1877_115_0137.xml",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "d956529f79d8cad97d2a84f6a0eea4205b1fc6ae",
+      "size": 628239,
+      "url": "https://api.github.com/repos/UB-Mannheim/reichsanzeiger-gt/git/blobs/d956529f79d8cad97d2a84f6a0eea4205b1fc6ae"
+    },
+    {
+      "path": "data/reichsanzeiger-1820-1939_with-TableRegion/GT-PAGE/1877_7_0059.xml",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "891aa814afeefe7a8cb0aa412c20b6b9fee7bb8b",
+      "size": 1706778,
+      "url": "https://api.github.com/repos/UB-Mannheim/reichsanzeiger-gt/git/blobs/891aa814afeefe7a8cb0aa412c20b6b9fee7bb8b"
+    },
+    {
+      "path": "data/reichsanzeiger-1820-1939_with-TableRegion/GT-PAGE/1878_248_0442.xml",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "689da2e4271152b2f5acc60de9e98b05b1f6c457",
+      "size": 487302,
+      "url": "https://api.github.com/repos/UB-Mannheim/reichsanzeiger-gt/git/blobs/689da2e4271152b2f5acc60de9e98b05b1f6c457"
+    },
+    {
+      "path": "data/reichsanzeiger-1820-1939_with-TableRegion/GT-PAGE/1878_248_0443.xml",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "817a9a00c63d32dd7a7c8b673a6dc1e8c1f014a5",
+      "size": 516442,
+      "url": "https://api.github.com/repos/UB-Mannheim/reichsanzeiger-gt/git/blobs/817a9a00c63d32dd7a7c8b673a6dc1e8c1f014a5"
+    },
+    {
+      "path": "data/reichsanzeiger-1820-1939_with-TableRegion/GT-PAGE/1878_249_0449.xml",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "fdd6fdfcb351ab7736b29e762a858b56639e3ac8",
+      "size": 465797,
+      "url": "https://api.github.com/repos/UB-Mannheim/reichsanzeiger-gt/git/blobs/fdd6fdfcb351ab7736b29e762a858b56639e3ac8"
+    },
+    {
+      "path": "data/reichsanzeiger-1820-1939_with-TableRegion/GT-PAGE/1878_249_0450.xml",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "734fac67bff5b6b8bc004859a32a17a3a3f045f0",
+      "size": 494496,
+      "url": "https://api.github.com/repos/UB-Mannheim/reichsanzeiger-gt/git/blobs/734fac67bff5b6b8bc004859a32a17a3a3f045f0"
+    },
+    {
+      "path": "data/reichsanzeiger-1820-1939_with-TableRegion/GT-PAGE/1879_1_0011.xml",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "34b64d4399f17b1f47b66078b510c42451d1f617",
+      "size": 785170,
+      "url": "https://api.github.com/repos/UB-Mannheim/reichsanzeiger-gt/git/blobs/34b64d4399f17b1f47b66078b510c42451d1f617"
+    },
+    {
+      "path": "data/reichsanzeiger-1820-1939_with-TableRegion/GT-PAGE/1879_247_0279.xml",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "ec7b8302912624158c7a7136ff814041e77d8e2e",
+      "size": 579846,
+      "url": "https://api.github.com/repos/UB-Mannheim/reichsanzeiger-gt/git/blobs/ec7b8302912624158c7a7136ff814041e77d8e2e"
+    },
+    {
+      "path": "data/reichsanzeiger-1820-1939_with-TableRegion/GT-PAGE/1879_2_0016.xml",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "bed2b6a42ba24b1d02bf88e41ac63b36023e650c",
+      "size": 490584,
+      "url": "https://api.github.com/repos/UB-Mannheim/reichsanzeiger-gt/git/blobs/bed2b6a42ba24b1d02bf88e41ac63b36023e650c"
+    },
+    {
+      "path": "data/reichsanzeiger-1820-1939_with-TableRegion/GT-PAGE/1879_45_0344.xml",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "f013dcf96a6ab714c0be934f369d2ca38ea6f385",
+      "size": 1518050,
+      "url": "https://api.github.com/repos/UB-Mannheim/reichsanzeiger-gt/git/blobs/f013dcf96a6ab714c0be934f369d2ca38ea6f385"
+    },
+    {
+      "path": "data/reichsanzeiger-1820-1939_with-TableRegion/GT-PAGE/1881_115_0163.xml",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "7d3bfbdd488d5c5120c6a4121824b9186d29b374",
+      "size": 511019,
+      "url": "https://api.github.com/repos/UB-Mannheim/reichsanzeiger-gt/git/blobs/7d3bfbdd488d5c5120c6a4121824b9186d29b374"
+    },
+    {
+      "path": "data/reichsanzeiger-1820-1939_with-TableRegion/GT-PAGE/1881_1_0662.xml",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "6e7876b2cf1f7cf2cca14be65e678563cfef6d39",
+      "size": 664185,
+      "url": "https://api.github.com/repos/UB-Mannheim/reichsanzeiger-gt/git/blobs/6e7876b2cf1f7cf2cca14be65e678563cfef6d39"
+    },
+    {
+      "path": "data/reichsanzeiger-1820-1939_with-TableRegion/GT-PAGE/1883_3_0028.xml",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "8cf352bdcf1d0db5d175210c5b3d98b1001014f6",
+      "size": 504655,
+      "url": "https://api.github.com/repos/UB-Mannheim/reichsanzeiger-gt/git/blobs/8cf352bdcf1d0db5d175210c5b3d98b1001014f6"
+    },
+    {
+      "path": "data/reichsanzeiger-1820-1939_with-TableRegion/GT-PAGE/1883_3_0036.xml",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "71a134a8ccec6ec61bff7266d5d595dd938dbedf",
+      "size": 662911,
+      "url": "https://api.github.com/repos/UB-Mannheim/reichsanzeiger-gt/git/blobs/71a134a8ccec6ec61bff7266d5d595dd938dbedf"
+    },
+    {
+      "path": "data/reichsanzeiger-1820-1939_with-TableRegion/GT-PAGE/1883_55_0044.xml",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "a4f2cb25370bb858f2702bb6e5b1e9ca33981417",
+      "size": 2466243,
+      "url": "https://api.github.com/repos/UB-Mannheim/reichsanzeiger-gt/git/blobs/a4f2cb25370bb858f2702bb6e5b1e9ca33981417"
+    },
+    {
+      "path": "data/reichsanzeiger-1820-1939_with-TableRegion/GT-PAGE/1885_120_0249.xml",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "0d9cce1f5e59d73956f875b851c3b759fa9bcc5d",
+      "size": 1407012,
+      "url": "https://api.github.com/repos/UB-Mannheim/reichsanzeiger-gt/git/blobs/0d9cce1f5e59d73956f875b851c3b759fa9bcc5d"
+    },
+    {
+      "path": "data/reichsanzeiger-1820-1939_with-TableRegion/GT-PAGE/1885_1_0007.xml",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "0fc0def5daee42921bcc8428c15d0e9805a24d4e",
+      "size": 557296,
+      "url": "https://api.github.com/repos/UB-Mannheim/reichsanzeiger-gt/git/blobs/0fc0def5daee42921bcc8428c15d0e9805a24d4e"
+    },
+    {
+      "path": "data/reichsanzeiger-1820-1939_with-TableRegion/GT-PAGE/1885_1_0008.xml",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "153741570c922906df86ddd247798309be8a7f21",
+      "size": 714961,
+      "url": "https://api.github.com/repos/UB-Mannheim/reichsanzeiger-gt/git/blobs/153741570c922906df86ddd247798309be8a7f21"
+    },
+    {
+      "path": "data/reichsanzeiger-1820-1939_with-TableRegion/GT-PAGE/1885_5_0054.xml",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "be093dbfd173eceab18747b0ad6b83bef19c890e",
+      "size": 595019,
+      "url": "https://api.github.com/repos/UB-Mannheim/reichsanzeiger-gt/git/blobs/be093dbfd173eceab18747b0ad6b83bef19c890e"
+    },
+    {
+      "path": "data/reichsanzeiger-1820-1939_with-TableRegion/GT-PAGE/1885_5_0055.xml",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "5b83e2a318948525e047abfe5efc6180639f1af7",
+      "size": 528500,
+      "url": "https://api.github.com/repos/UB-Mannheim/reichsanzeiger-gt/git/blobs/5b83e2a318948525e047abfe5efc6180639f1af7"
+    },
+    {
+      "path": "data/reichsanzeiger-1820-1939_with-TableRegion/GT-PAGE/1887_134_0444.xml",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "015224fc6bef5b958523f4df9f470b1b972417d4",
+      "size": 682133,
+      "url": "https://api.github.com/repos/UB-Mannheim/reichsanzeiger-gt/git/blobs/015224fc6bef5b958523f4df9f470b1b972417d4"
+    },
+    {
+      "path": "data/reichsanzeiger-1820-1939_with-TableRegion/GT-PAGE/1887_168_0177.xml",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "b5b990fff9fe681f888685306bb2c66c05a137f5",
+      "size": 657160,
+      "url": "https://api.github.com/repos/UB-Mannheim/reichsanzeiger-gt/git/blobs/b5b990fff9fe681f888685306bb2c66c05a137f5"
+    },
+    {
+      "path": "data/reichsanzeiger-1820-1939_with-TableRegion/GT-PAGE/1887_1_0330.xml",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "d8da69e69cc9d5432af73e715e5e44ab8b0f1ed6",
+      "size": 563408,
+      "url": "https://api.github.com/repos/UB-Mannheim/reichsanzeiger-gt/git/blobs/d8da69e69cc9d5432af73e715e5e44ab8b0f1ed6"
+    },
+    {
+      "path": "data/reichsanzeiger-1820-1939_with-TableRegion/GT-PAGE/1887_52_0313.xml",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "99e767c796ef9551d27b26309633f10afc2721b5",
+      "size": 1794963,
+      "url": "https://api.github.com/repos/UB-Mannheim/reichsanzeiger-gt/git/blobs/99e767c796ef9551d27b26309633f10afc2721b5"
+    },
+    {
+      "path": "data/reichsanzeiger-1820-1939_with-TableRegion/GT-PAGE/1887_54_0333.xml",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "8a306de379a6928afa800a25e61e3cc33b51e2e2",
+      "size": 526218,
+      "url": "https://api.github.com/repos/UB-Mannheim/reichsanzeiger-gt/git/blobs/8a306de379a6928afa800a25e61e3cc33b51e2e2"
+    },
+    {
+      "path": "data/reichsanzeiger-1820-1939_with-TableRegion/GT-PAGE/1889_1_0018.xml",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "dcbe4b5682eabfcbce5e76c3ba04a67a16586c69",
+      "size": 799900,
+      "url": "https://api.github.com/repos/UB-Mannheim/reichsanzeiger-gt/git/blobs/dcbe4b5682eabfcbce5e76c3ba04a67a16586c69"
+    },
+    {
+      "path": "data/reichsanzeiger-1820-1939_with-TableRegion/GT-PAGE/1889_1_0019.xml",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "9f24f0c4b98e38ba17ee8fb5d395dcea5ceaa18c",
+      "size": 1159900,
+      "url": "https://api.github.com/repos/UB-Mannheim/reichsanzeiger-gt/git/blobs/9f24f0c4b98e38ba17ee8fb5d395dcea5ceaa18c"
+    },
+    {
+      "path": "data/reichsanzeiger-1820-1939_with-TableRegion/GT-PAGE/1891_1_0001.xml",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "65f51d1cb6d06603295e9a33cbd5c38d43e9842e",
+      "size": 156268,
+      "url": "https://api.github.com/repos/UB-Mannheim/reichsanzeiger-gt/git/blobs/65f51d1cb6d06603295e9a33cbd5c38d43e9842e"
+    },
+    {
+      "path": "data/reichsanzeiger-1820-1939_with-TableRegion/GT-PAGE/1891_33_0452.xml",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "642f91105f0e144b0d9a174aac073b708c8a9c9d",
+      "size": 613018,
+      "url": "https://api.github.com/repos/UB-Mannheim/reichsanzeiger-gt/git/blobs/642f91105f0e144b0d9a174aac073b708c8a9c9d"
+    },
+    {
+      "path": "data/reichsanzeiger-1820-1939_with-TableRegion/GT-PAGE/1891_5_0058.xml",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "5b245760d6fe17d319fde74c8f9e3d22e051fb8d",
+      "size": 1681762,
+      "url": "https://api.github.com/repos/UB-Mannheim/reichsanzeiger-gt/git/blobs/5b245760d6fe17d319fde74c8f9e3d22e051fb8d"
+    },
+    {
+      "path": "data/reichsanzeiger-1820-1939_with-TableRegion/GT-PAGE/1893_2_0023.xml",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "9768105f850cfa1b4f318cce3a0909407dda7622",
+      "size": 691924,
+      "url": "https://api.github.com/repos/UB-Mannheim/reichsanzeiger-gt/git/blobs/9768105f850cfa1b4f318cce3a0909407dda7622"
+    },
+    {
+      "path": "data/reichsanzeiger-1820-1939_with-TableRegion/GT-PAGE/1893_78_0481.xml",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "82d1ae7c19fc9364652cada78ff40a97d828310e",
+      "size": 759797,
+      "url": "https://api.github.com/repos/UB-Mannheim/reichsanzeiger-gt/git/blobs/82d1ae7c19fc9364652cada78ff40a97d828310e"
+    },
+    {
+      "path": "data/reichsanzeiger-1820-1939_with-TableRegion/GT-PAGE/1893_78_0497.xml",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "5f2acdb71bc2905a2bce3599ace83ae37782c7a6",
+      "size": 1155351,
+      "url": "https://api.github.com/repos/UB-Mannheim/reichsanzeiger-gt/git/blobs/5f2acdb71bc2905a2bce3599ace83ae37782c7a6"
+    },
+    {
+      "path": "data/reichsanzeiger-1820-1939_with-TableRegion/GT-PAGE/1900_160_0099.xml",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "bf088c35d9b0b86152980819c033f8b860b0c0fe",
+      "size": 2452364,
+      "url": "https://api.github.com/repos/UB-Mannheim/reichsanzeiger-gt/git/blobs/bf088c35d9b0b86152980819c033f8b860b0c0fe"
+    },
+    {
+      "path": "data/reichsanzeiger-1820-1939_with-TableRegion/GT-PAGE/1904_263_0459.xml",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "3005b3e72da0df2c3a78e622f3f1d2d479ed2874",
+      "size": 268385,
+      "url": "https://api.github.com/repos/UB-Mannheim/reichsanzeiger-gt/git/blobs/3005b3e72da0df2c3a78e622f3f1d2d479ed2874"
+    },
+    {
+      "path": "data/reichsanzeiger-1820-1939_with-TableRegion/GT-PAGE/1906_1_0010.xml",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "58ee934c2d4dcc6417b9358f860c8f9b42953681",
+      "size": 622708,
+      "url": "https://api.github.com/repos/UB-Mannheim/reichsanzeiger-gt/git/blobs/58ee934c2d4dcc6417b9358f860c8f9b42953681"
+    },
+    {
+      "path": "data/reichsanzeiger-1820-1939_with-TableRegion/GT-PAGE/1906_260_0025.xml",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "b255046b8f05c0a8740a8a625f3e1e9ea46964a3",
+      "size": 1074872,
+      "url": "https://api.github.com/repos/UB-Mannheim/reichsanzeiger-gt/git/blobs/b255046b8f05c0a8740a8a625f3e1e9ea46964a3"
+    },
+    {
+      "path": "data/reichsanzeiger-1820-1939_with-TableRegion/GT-PAGE/1910_299_0335.xml",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "db8e6116cc0e76c7fb58ea6f10ff8aaa732c703f",
+      "size": 1184050,
+      "url": "https://api.github.com/repos/UB-Mannheim/reichsanzeiger-gt/git/blobs/db8e6116cc0e76c7fb58ea6f10ff8aaa732c703f"
+    },
+    {
+      "path": "data/reichsanzeiger-1820-1939_with-TableRegion/GT-PAGE/1910_2_0031.xml",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "05df0b0f7abdc8836b221f89f26ea260cbdeef86",
+      "size": 593399,
+      "url": "https://api.github.com/repos/UB-Mannheim/reichsanzeiger-gt/git/blobs/05df0b0f7abdc8836b221f89f26ea260cbdeef86"
+    },
+    {
+      "path": "data/reichsanzeiger-1820-1939_with-TableRegion/GT-PAGE/1912_1_0031.xml",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "1b9bd32099c3742a201cc619d23cc0ee9b40b553",
+      "size": 548140,
+      "url": "https://api.github.com/repos/UB-Mannheim/reichsanzeiger-gt/git/blobs/1b9bd32099c3742a201cc619d23cc0ee9b40b553"
+    },
+    {
+      "path": "data/reichsanzeiger-1820-1939_with-TableRegion/GT-PAGE/1912_2_0033.xml",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "33b3b89c16f0f864b7081e6ad9a83e9281139860",
+      "size": 1365396,
+      "url": "https://api.github.com/repos/UB-Mannheim/reichsanzeiger-gt/git/blobs/33b3b89c16f0f864b7081e6ad9a83e9281139860"
+    },
+    {
+      "path": "data/reichsanzeiger-1820-1939_with-TableRegion/GT-PAGE/1912_74_0150.xml",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "9d85e7353bf12c484d17bfc13318531af18fc3f9",
+      "size": 495683,
+      "url": "https://api.github.com/repos/UB-Mannheim/reichsanzeiger-gt/git/blobs/9d85e7353bf12c484d17bfc13318531af18fc3f9"
+    },
+    {
+      "path": "data/reichsanzeiger-1820-1939_with-TableRegion/GT-PAGE/1914_145_0673.xml",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "e1b9348101dd55c29865048808ff53183be537d2",
+      "size": 3148353,
+      "url": "https://api.github.com/repos/UB-Mannheim/reichsanzeiger-gt/git/blobs/e1b9348101dd55c29865048808ff53183be537d2"
+    },
+    {
+      "path": "data/reichsanzeiger-1820-1939_with-TableRegion/GT-PAGE/1914_150_0748.xml",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "389e01ca3db8418687ad75de84fa068242040448",
+      "size": 454948,
+      "url": "https://api.github.com/repos/UB-Mannheim/reichsanzeiger-gt/git/blobs/389e01ca3db8418687ad75de84fa068242040448"
+    },
+    {
+      "path": "data/reichsanzeiger-1820-1939_with-TableRegion/GT-PAGE/1914_178_0448.xml",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "c509aacea0051abbdb8a4fa9eba6a21ab3dc5759",
+      "size": 70996,
+      "url": "https://api.github.com/repos/UB-Mannheim/reichsanzeiger-gt/git/blobs/c509aacea0051abbdb8a4fa9eba6a21ab3dc5759"
+    },
+    {
+      "path": "data/reichsanzeiger-1820-1939_with-TableRegion/GT-PAGE/1914_180_0470.xml",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "da47ac66e6931ffbe47e83236809018cda51e6dc",
+      "size": 382264,
+      "url": "https://api.github.com/repos/UB-Mannheim/reichsanzeiger-gt/git/blobs/da47ac66e6931ffbe47e83236809018cda51e6dc"
+    },
+    {
+      "path": "data/reichsanzeiger-1820-1939_with-TableRegion/GT-PAGE/1914_180_0471.xml",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "5c3277a58148db80f4faaac44cd2a9b1a15aa6e2",
+      "size": 18979,
+      "url": "https://api.github.com/repos/UB-Mannheim/reichsanzeiger-gt/git/blobs/5c3277a58148db80f4faaac44cd2a9b1a15aa6e2"
+    },
+    {
+      "path": "data/reichsanzeiger-1820-1939_with-TableRegion/GT-PAGE/1914_192_0589.xml",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "277278461cffdfd63ae7e9245528c1c26da644ab",
+      "size": 430281,
+      "url": "https://api.github.com/repos/UB-Mannheim/reichsanzeiger-gt/git/blobs/277278461cffdfd63ae7e9245528c1c26da644ab"
+    },
+    {
+      "path": "data/reichsanzeiger-1820-1939_with-TableRegion/GT-PAGE/1916_166_0035.xml",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "d4d133cd83fbd707d32938e2d755108d7a917ede",
+      "size": 664766,
+      "url": "https://api.github.com/repos/UB-Mannheim/reichsanzeiger-gt/git/blobs/d4d133cd83fbd707d32938e2d755108d7a917ede"
+    },
+    {
+      "path": "data/reichsanzeiger-1820-1939_with-TableRegion/GT-PAGE/1916_169_0087.xml",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "b5f5b1f80b68e632953b745ce84f7a29579fd41e",
+      "size": 537111,
+      "url": "https://api.github.com/repos/UB-Mannheim/reichsanzeiger-gt/git/blobs/b5f5b1f80b68e632953b745ce84f7a29579fd41e"
+    },
+    {
+      "path": "data/reichsanzeiger-1820-1939_with-TableRegion/GT-PAGE/1918_1_0015.xml",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "1bd80ad65b39e897b588e541a5ab86a580e3d335",
+      "size": 639220,
+      "url": "https://api.github.com/repos/UB-Mannheim/reichsanzeiger-gt/git/blobs/1bd80ad65b39e897b588e541a5ab86a580e3d335"
+    },
+    {
+      "path": "data/reichsanzeiger-1820-1939_with-TableRegion/GT-PAGE/1918_266_0126.xml",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "62394c97952f013870eba030abd2cfad18aa626d",
+      "size": 441083,
+      "url": "https://api.github.com/repos/UB-Mannheim/reichsanzeiger-gt/git/blobs/62394c97952f013870eba030abd2cfad18aa626d"
+    },
+    {
+      "path": "data/reichsanzeiger-1820-1939_with-TableRegion/GT-PAGE/1918_267_0129.xml",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "bb1b9f4c81c728b656b863bf377a3bce908d944a",
+      "size": 551928,
+      "url": "https://api.github.com/repos/UB-Mannheim/reichsanzeiger-gt/git/blobs/bb1b9f4c81c728b656b863bf377a3bce908d944a"
+    },
+    {
+      "path": "data/reichsanzeiger-1820-1939_with-TableRegion/GT-PAGE/1918_268_0134.xml",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "d3f95d3b9f94e302d1cc535eb658ca8f93b37da7",
+      "size": 166631,
+      "url": "https://api.github.com/repos/UB-Mannheim/reichsanzeiger-gt/git/blobs/d3f95d3b9f94e302d1cc535eb658ca8f93b37da7"
+    },
+    {
+      "path": "data/reichsanzeiger-1820-1939_with-TableRegion/GT-PAGE/1918_268_0135.xml",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "801bc345617979184e06e18726c96ed74db6aa49",
+      "size": 400521,
+      "url": "https://api.github.com/repos/UB-Mannheim/reichsanzeiger-gt/git/blobs/801bc345617979184e06e18726c96ed74db6aa49"
+    },
+    {
+      "path": "data/reichsanzeiger-1820-1939_with-TableRegion/GT-PAGE/1918_71_0779.xml",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "07e193e6ebe45a7c5e14e50eb8297c8cc8ee9ef8",
+      "size": 500899,
+      "url": "https://api.github.com/repos/UB-Mannheim/reichsanzeiger-gt/git/blobs/07e193e6ebe45a7c5e14e50eb8297c8cc8ee9ef8"
+    },
+    {
+      "path": "data/reichsanzeiger-1820-1939_with-TableRegion/GT-PAGE/1918_72_0794.xml",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "17237ef5f907b06882609cd5735aa6af2ec03395",
+      "size": 1292717,
+      "url": "https://api.github.com/repos/UB-Mannheim/reichsanzeiger-gt/git/blobs/17237ef5f907b06882609cd5735aa6af2ec03395"
+    },
+    {
+      "path": "data/reichsanzeiger-1820-1939_with-TableRegion/GT-PAGE/1920_147_0606.xml",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "7d48e1fa87bb1db0180028dde880aa73a903677e",
+      "size": 506958,
+      "url": "https://api.github.com/repos/UB-Mannheim/reichsanzeiger-gt/git/blobs/7d48e1fa87bb1db0180028dde880aa73a903677e"
+    },
+    {
+      "path": "data/reichsanzeiger-1820-1939_with-TableRegion/GT-PAGE/1922_4_0057.xml",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "b8562e9f418b1f8eed544127207b9e519b33a711",
+      "size": 950380,
+      "url": "https://api.github.com/repos/UB-Mannheim/reichsanzeiger-gt/git/blobs/b8562e9f418b1f8eed544127207b9e519b33a711"
+    },
+    {
+      "path": "data/reichsanzeiger-1820-1939_with-TableRegion/GT-PAGE/1924_1_0006.xml",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "cbd35b8cddce9691f9cc17b778b06621ea4edbd9",
+      "size": 867442,
+      "url": "https://api.github.com/repos/UB-Mannheim/reichsanzeiger-gt/git/blobs/cbd35b8cddce9691f9cc17b778b06621ea4edbd9"
+    },
+    {
+      "path": "data/reichsanzeiger-1820-1939_with-TableRegion/GT-PAGE/1924_307_0396.xml",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "6de94084d5f3aedb65879dc1fda886790f461883",
+      "size": 826786,
+      "url": "https://api.github.com/repos/UB-Mannheim/reichsanzeiger-gt/git/blobs/6de94084d5f3aedb65879dc1fda886790f461883"
+    },
+    {
+      "path": "data/reichsanzeiger-1820-1939_with-TableRegion/GT-PAGE/1926_161_0210.xml",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "d17d0a24b2ecf9fcd4594bf2eecee99072561399",
+      "size": 1778976,
+      "url": "https://api.github.com/repos/UB-Mannheim/reichsanzeiger-gt/git/blobs/d17d0a24b2ecf9fcd4594bf2eecee99072561399"
+    },
+    {
+      "path": "data/reichsanzeiger-1820-1939_with-TableRegion/GT-PAGE/1926_71_0331.xml",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "78adf4857f1c8e30ac0606ad9369a1055afff7d1",
+      "size": 679008,
+      "url": "https://api.github.com/repos/UB-Mannheim/reichsanzeiger-gt/git/blobs/78adf4857f1c8e30ac0606ad9369a1055afff7d1"
+    },
+    {
+      "path": "data/reichsanzeiger-1820-1939_with-TableRegion/GT-PAGE/1928_4_0039.xml",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "0a56785913644a1150acd48cba97c806779aa149",
+      "size": 713942,
+      "url": "https://api.github.com/repos/UB-Mannheim/reichsanzeiger-gt/git/blobs/0a56785913644a1150acd48cba97c806779aa149"
+    },
+    {
+      "path": "data/reichsanzeiger-1820-1939_with-TableRegion/GT-PAGE/1929_250_0019.xml",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "f23e04a0974179a0e6f8de47bf99eae92da6d870",
+      "size": 2867152,
+      "url": "https://api.github.com/repos/UB-Mannheim/reichsanzeiger-gt/git/blobs/f23e04a0974179a0e6f8de47bf99eae92da6d870"
+    },
+    {
+      "path": "data/reichsanzeiger-1820-1939_with-TableRegion/GT-PAGE/1930_113_0193.xml",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "a0f10fbeeb35924734ea740c27398d10432019ba",
+      "size": 786920,
+      "url": "https://api.github.com/repos/UB-Mannheim/reichsanzeiger-gt/git/blobs/a0f10fbeeb35924734ea740c27398d10432019ba"
+    },
+    {
+      "path": "data/reichsanzeiger-1820-1939_with-TableRegion/GT-PAGE/1932_300_0488.xml",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "f7dc0c4a1d0829a9fb6e47222242527b69d5a294",
+      "size": 1817091,
+      "url": "https://api.github.com/repos/UB-Mannheim/reichsanzeiger-gt/git/blobs/f7dc0c4a1d0829a9fb6e47222242527b69d5a294"
+    },
+    {
+      "path": "data/reichsanzeiger-1820-1939_with-TableRegion/GT-PAGE/1932_5_0036.xml",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "200e92fa9bd36efe0141a24921859258d4eb51e5",
+      "size": 4406258,
+      "url": "https://api.github.com/repos/UB-Mannheim/reichsanzeiger-gt/git/blobs/200e92fa9bd36efe0141a24921859258d4eb51e5"
+    },
+    {
+      "path": "data/reichsanzeiger-1820-1939_with-TableRegion/GT-PAGE/1936_123_0292.xml",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "00aae227cf0b39c9ba7002b48e8cf71400c28387",
+      "size": 1482423,
+      "url": "https://api.github.com/repos/UB-Mannheim/reichsanzeiger-gt/git/blobs/00aae227cf0b39c9ba7002b48e8cf71400c28387"
+    },
+    {
+      "path": "data/reichsanzeiger-1820-1939_with-TableRegion/GT-PAGE/1936_124_0299.xml",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "3bc224490fed4d2c6bcb0bbb9bf9812a81edd491",
+      "size": 1444073,
+      "url": "https://api.github.com/repos/UB-Mannheim/reichsanzeiger-gt/git/blobs/3bc224490fed4d2c6bcb0bbb9bf9812a81edd491"
+    },
+    {
+      "path": "data/reichsanzeiger-1820-1939_with-TableRegion/GT-PAGE/1938_1_0006.xml",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "90d52474a29224884beee1439d310a8954026db5",
+      "size": 558372,
+      "url": "https://api.github.com/repos/UB-Mannheim/reichsanzeiger-gt/git/blobs/90d52474a29224884beee1439d310a8954026db5"
+    },
+    {
+      "path": "data/reichsanzeiger-1820-1939_with-TableRegion/GT-PAGE/1938_41_0426.xml",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "79b7be80e194c1b8d4409d8a8f4c8e7dc4a6da68",
+      "size": 996470,
+      "url": "https://api.github.com/repos/UB-Mannheim/reichsanzeiger-gt/git/blobs/79b7be80e194c1b8d4409d8a8f4c8e7dc4a6da68"
+    },
+    {
+      "path": "data/reichsanzeiger-1820-1939_with-TableRegion/GT-PAGE/1938_66_0181.xml",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "dbb08c8690ab9348971fa3aed38602f51937c998",
+      "size": 1155918,
+      "url": "https://api.github.com/repos/UB-Mannheim/reichsanzeiger-gt/git/blobs/dbb08c8690ab9348971fa3aed38602f51937c998"
+    },
+    {
+      "path": "data/reichsanzeiger-1820-1939_with-TableRegion/GT-PAGE/1939_202_0006.xml",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "bb56e0caf2ea8a1c70bca7d2b977c87351c543bc",
+      "size": 492265,
+      "url": "https://api.github.com/repos/UB-Mannheim/reichsanzeiger-gt/git/blobs/bb56e0caf2ea8a1c70bca7d2b977c87351c543bc"
+    }
+  ],
+  "truncated": false
+}
