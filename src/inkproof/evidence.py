@@ -173,6 +173,7 @@ def arguments(commands):
     read.add_argument(
         "--models", required=True, type=Path, help="Verified local PP-OCRv6 small weights"
     )
+    read.add_argument("--resize", choices=["native", "portable"], default="native")
     read.add_argument("--min-top-mass", type=float, default=0.0)
     read.add_argument("--min-grammar-mass", type=float, default=0.0)
 
@@ -191,5 +192,6 @@ def run(options):
         kw.pop("models"),
         min_top_mass=kw.pop("min_top_mass"),
         min_grammar_mass=kw.pop("min_grammar_mass"),
+        resize=kw.pop("resize"),
     )
     return reader.read(kw.pop("source"), kw.pop("digits"), **kw)

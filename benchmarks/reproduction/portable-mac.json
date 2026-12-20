@@ -1,0 +1,78 @@
+{
+  "cpu": 42.318788,
+  "elapsed": 782.1582747089997,
+  "load_seconds": 1.6238162089994148,
+  "platform": [
+    "Darwin",
+    "arm64"
+  ],
+  "settings": {
+    "decoder": "float64 log CTC, integer recheck for close scores, all frames, blank 0, ASCII digits, zero or one internal mark, strict argmax, entropy in nats",
+    "execution": "CPU, one thread, batch 1",
+    "greedy": "all classes, merge repeats then remove blanks, 5-decimal scores",
+    "marks": ",.\u00b7",
+    "model": "PP-OCRv6_rec_small.onnx",
+    "model_sha256": "6f327246b50388f3c176ae304bd95767ea6dc0c9ae92153ef8cbe210b3c14884",
+    "numpy": "2.5.2",
+    "opencv": "5.1.0",
+    "pillow": "12.3.0",
+    "preprocess": "RGB on white, BGR integer bilinear v1 (centered, clamp, half up) resize to 48 high, float32 [-1,1], zero pad right to at least 320 wide",
+    "providers": [
+      "CPUExecutionProvider"
+    ],
+    "python": "3.13.2",
+    "version": "PP-OCRv6 small (RapidAI v3.10.0), ONNX Runtime 1.29.0"
+  },
+  "studies": {
+    "disjoint": {
+      "changed_greedy": [],
+      "changed_log_zero": 0,
+      "changed_winner": [],
+      "count": 600,
+      "greedy_examples": [],
+      "input_sha256": "1f0625927722157eb5193c899dc816cb16403fec1cabe37efe07d38360ed098b",
+      "max_log_mass_delta": 3.1886492231507226,
+      "max_top_delta": 0.045399854378531,
+      "original_sha256": "8ffc042f4161e32a60f9ef18fee9afa85f312e50347eb747130fcb117a285392",
+      "portable": {
+        "literal": 570,
+        "position": 598
+      },
+      "predictions_sha256": "8ba9146a169babaee9d88e26b516609897d41547119a022b075138a2995ba96a",
+      "reference": {
+        "literal": 570,
+        "position": 598
+      },
+      "sdk_withheld": []
+    },
+    "first": {
+      "changed_greedy": [
+        "f62fbc067ff9f8b2adb406a89a6fc54e"
+      ],
+      "changed_log_zero": 0,
+      "changed_winner": [],
+      "count": 504,
+      "greedy_examples": [
+        [
+          "f62fbc067ff9f8b2adb406a89a6fc54e",
+          "60,150",
+          "60.150"
+        ]
+      ],
+      "input_sha256": "68a60286b391f631c3fea76f6a46c7cd48bc109df4e1e0c072446f4d27045062",
+      "max_log_mass_delta": 1.4952257558581739,
+      "max_top_delta": 0.009788548871830338,
+      "original_sha256": "d722fb9651b154410103ecabdc1a89d3b18c1f7f2b6105ae9905a166398c2f51",
+      "portable": {
+        "literal": 487,
+        "position": 503
+      },
+      "predictions_sha256": "8ca7c2edfb3c7fd309df26eb08f9dee6213f868a887aa1df45e72bac0a014e6a",
+      "reference": {
+        "literal": 486,
+        "position": 503
+      },
+      "sdk_withheld": []
+    }
+  }
+}

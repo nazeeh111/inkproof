@@ -185,8 +185,18 @@ class OptionalRuntimeTest(unittest.TestCase):
             row = reader.read(images / f"{key}.png", n)
             self.assertEqual(row["slot"], winner)
             self.assertEqual(row["top_slot"], winner)
-            self.assertAlmostEqual(row["top_mass"], top, delta=2e-4)
-            self.assertAlmostEqual(row["grammar_log_mass"], log_grammar, delta=2e-4)
+            # Native interpolation differs across CPU builds. Both independently
+            # observed baselines are in benchmarks/reproduction/READER.md.
+            known = [(top, log_grammar)]
+            if key.startswith("da6c"):
+                known.append((0.887893, -5.11620))
+            self.assertTrue(
+                any(
+                    abs(row["top_mass"] - a) < 2e-4 and abs(row["grammar_log_mass"] - b) < 2e-4
+                    for a, b in known
+                ),
+                row,
+            )
             self.assertAlmostEqual(sum(row["slot_mass"]), 1.0)
             self.assertEqual(row["settings"]["model_sha256"], conditional.MODEL_SHA256)
             self.assertEqual(row["settings"]["providers"], ["CPUExecutionProvider"])

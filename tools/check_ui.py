@@ -137,7 +137,8 @@ def exercise(browser, url, directory, screenshots=None):
     expect(el("ptContextNote")).not_to_contain_text("7,18")
     record_view("aperture-original")
     case = "f069ac074d9b533d7b520eaa1b251640.png"
-    original = json.loads(download("ptSave").read_bytes())
+    original_bytes = download("ptSave").read_bytes()
+    original = json.loads(original_bytes)
     original_crop = ROOT / "benchmarks/gazette-confirm/blind/images" / case
     assert original["origin"]["box"] == [2620, 5388, 2746, 5443]
     assert (
@@ -156,12 +157,13 @@ def exercise(browser, url, directory, screenshots=None):
     match = inspect_point(expanded_crop, [0, 0, 180, 55], 3, budget=2)
     assert expanded == {**match, "origin": expanded["origin"]}
     click("ptWiden")
-    assert json.loads(download("ptSave").read_bytes()) == original
+    assert download("ptSave").read_bytes() == original_bytes
     click("ptNext")
     expect(el("ptContextTitle")).to_contain_text("745,1 · 0.95875")
     click("ptWiden")
     expect(el("ptContextTitle")).to_contain_text("7451 · 0.99984")
     expect(el("ptContextNote")).to_contain_text("Reference 745,1")
+    record_view("aperture-counterexample")
     page.set_viewport_size({"width": 360, "height": 780})
     assert el("modal").evaluate("d=>d.scrollWidth<=d.clientWidth+1")
     click("ptNext")
@@ -296,7 +298,8 @@ def exercise(browser, url, directory, screenshots=None):
     click("ptDelta")
     el("ptRows").get_by_role("button", name="No point", exact=False).click()
     expect(el("ptDetail")).to_contain_text("Remove 0 · Add 4 · No separate point")
-    low = json.loads(download("ptSave").read_bytes())
+    low_bytes = download("ptSave").read_bytes()
+    low = json.loads(low_bytes)
     source = ROOT / "benchmarks/atmosphere/images/ussa-097.png"
     assert low == inspect_point(source, [741, 448, 849, 473], 5)
     el("ptBudget").fill("4")
@@ -325,7 +328,7 @@ def exercise(browser, url, directory, screenshots=None):
     click("ptApply")
     expect(el("ptPicker")).to_be_hidden()
     el("ptDigits").select_option("5")
-    assert json.loads(download("ptSave").read_bytes()) == low
+    assert download("ptSave").read_bytes() == low_bytes
     expect(el("ptError")).to_be_empty()
     click("ptWiden")
     assert json.loads(download("ptSave").read_bytes()) == inspect_point(

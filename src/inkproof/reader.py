@@ -67,6 +67,8 @@ class SeparatorReader:
     """Reuse one pinned PP-OCRv6 small model for numeric fields of known length.
 
     Pass the local model directory or its PP-OCRv6_rec_small.onnx file.
+    The native resizer matches the original studies. Pass resize="portable"
+    for integer bilinear resampling independent of the OpenCV build.
     The optional mass floors are caller policies, with no fitted defaults.
     The model's strict winner remains available as top_slot on abstention.
     """
@@ -77,7 +79,10 @@ class SeparatorReader:
         *,
         min_top_mass: float = 0.0,
         min_grammar_mass: float = 0.0,
+        resize: str = "native",
     ):
+        if resize not in ("native", "portable"):
+            raise ValueError("resize must be native or portable")
         self._top = _floor(min_top_mass, "min_top_mass")
         self._grammar = _floor(min_grammar_mass, "min_grammar_mass")
         path = Path(models)
@@ -89,7 +94,12 @@ class SeparatorReader:
         # ONNX Runtime to load it. No downloads, fallback models or caches.
         with _local_cpu():
             try:
-                self._reader = conditional.PPReader(path)
+                if resize == "portable":
+                    from .portable import PortablePPReader
+
+                    self._reader = PortablePPReader(path)
+                else:
+                    self._reader = conditional.PPReader(path)
             except ModuleNotFoundError as exc:
                 if exc.name != "onnxruntime":
                     raise

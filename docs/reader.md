@@ -10,6 +10,13 @@ the [extractor manifest](../benchmarks/extractors/fetch_models.py). The
 constructor accepts its directory or the file `PP-OCRv6_rec_small.onnx`.
 It verifies the pinned SHA-256 and never fetches a model.
 
+The example below downloads only the pinned recognition model from the public manifest when called explicitly from a checkout. It does not upload the document. Cache the weights for offline use.
+
+```sh
+python benchmarks/extractors/fetch_models.py models --engine ppocr
+inkproof read-separator benchmarks/gazette/blind/images/da6cb9d72642f66f53127b4c0a62881b.png --models models --digits 2
+```
+
 ```python
 from pathlib import Path
 from inkproof.reader import SeparatorReader
@@ -49,10 +56,16 @@ covers grayscale pixels.
   model pass. Agreement with another PP-OCRv6 reading is circular evidence.
   Neither the greedy scores nor the conditional masses establish correctness.
 
+## Which resizer should I use?
+
+The default `resize="native"` uses OpenCV as in the original benchmark. Pass `resize="portable"` to the constructor or `--resize portable` to the CLI when you need an unambiguous definition of the resampling step. The portable variant uses integer numerators and denominators, maps cell centers, clamps at the border and rounds each channel once with half values rounded up. Both modes use a 48-pixel target height, the same padding, weights and decoder. Neither can guarantee identical floats or text on every CPU. Read the `settings.preprocess` field before comparing runs.
+
+This is an observable difference in processing. Native resizing gave `1.7` on one CPU and `1.8` on another for the [same field](../benchmarks/gazette-confirm/blind/images/8a2d95948503faf7901f0e937a48ccd8.png). [An intervention with identical inputs](../benchmarks/reproduction/READER.md) restored the first reading on both. An exact resize can still preserve an OCR error.
+
 ## Reproduce a miss
 
 The example above is the known [Gazette miss](../benchmarks/gazette/blind/images/da6cb9d72642f66f53127b4c0a62881b.png).
-The print reads **1.4**. Only 0.6932% of the model's mass fits the two-digit
+The print reads **1.4**. In the original arm64 Mac capture only 0.6932% of the model's mass fits the two-digit
 grammar. Within that small fraction, 88.23% favors the incorrect unmarked
 reading. Its unrestricted OCR text is `差`. The
 [second crop](../benchmarks/gazette/blind/images/00ab88dcc0b346b5f7d9bf37c7fb80d3.png)
