@@ -48,7 +48,7 @@ def send(raw, group):
     validate(raw)
     checksum = sha256(raw).hexdigest()
     payload = base64.urlsafe_b64encode(zlib.compress(raw, 9)).decode()
-    chunks = [payload[i : i + 4200] for i in range(0, len(payload), 4200)]
+    chunks = [payload[i : i + 3400] for i in range(0, len(payload), 3400)]
     if len(chunks) > 40:
         raise ValueError("Public ledger exceeds the secondary transport cap")
     for i, value in enumerate(chunks):
@@ -65,7 +65,7 @@ def recover(lines, target):
             raise ValueError("Expected one BIRR1 record per line")
         sha, i, n, data = found.groups()
         totals.add((sha, int(n)))
-        if int(i) in chunks or int(n) > 40 or len(data) > 4200:
+        if int(i) in chunks or int(n) > 40 or len(data) > 3400:
             raise ValueError("Duplicate or oversized block")
         chunks[int(i)] = data
     [(digest, n)] = totals
