@@ -169,6 +169,131 @@
         }
       }
     },
+    "/api/positions": {
+      "post": {
+        "operationId": "inspectPoint",
+        "summary": "Find compatible decimal positions given a digit count",
+        "description": "Supply a page and a field box. Omit drift for independent ambiguity, or set drift to a nonnegative integer for a shared cutoff with bounded local variation. Zero requires one cutoff. Send JSON with Content-Length from 1 through 50331648 bytes.",
+        "parameters": [
+          {
+            "name": "X-InkProof",
+            "in": "header",
+            "required": true,
+            "schema": {"type": "string", "const": "1"},
+            "example": "1"
+          }
+        ],
+        "requestBody": {
+          "required": true,
+          "content": {
+            "application/json": {
+              "schema": {"$ref": "./positions-request.schema.json"},
+              "examples": {
+                "science": {
+                  "summary": "One compatible point after the first of four digits",
+                  "description": "Lossless grayscale crop [526, 360, 626, 396] of examples/science/record.png. The request uses crop coordinates.",
+                  "value": {
+                    "source": "iVBORw0KGgoAAAANSUhEUgAAAGQAAAAkCAAAAABa0cDkAAAETElEQVR42u1WW0xUVxRdAwjl5RTpHmaofSRARWiRRzRUDG1SUBIBm2qKGrEPampag2lMtKHBD2ts+FFo/bCkDU21UkZQUWO0qT8gDRBiG2xACIJPHkNDU3kNzt3Qj3vPnXvuHfrXpEndX+esffZZ55y9z97bxvj3JQhPSP5rJCGGcZe7fZSd2SVrAi8dPt3SPxURHZu8crsdQOMeWZ3QBkxc6+6/5/GG2RMzN7/kV9n06PJWnkRqxlzbMHYcfspKMX/0y8dLc2l8qHceV1cFIMm8rGIvZMZ6b92Yx+Yjdl3HmijvUtz3zOz9jOg9hc0yV0p0cJqZeWwD3WBmbiBZ6pm5gQramZm5J5sob1IY6yRfE1Wooy1EtRaS/USfa8PjgqTKr+53Zs4xcwPVaUCf02/AwvGzNQjS7n8AqJ4xPVZbHRIOaOP81HDtgfz6Y/yx6t0sDUh8HTg1b4qu5nFkxGm2z2G82UTyBVAeLOyvqT61+Ulun3NsA4D4gmQBZQATAyaSq0Ca0K8Grsgc3V1YUmDiXd/ytD6u5g/DAGDtd+IkWAbgD5lkoRVYIfQvA60L0obngVfsJpKlSfpw8Kz9HXM0TgOIkkmGpwCH0C8HZh7ILgFS/uGzVXNZlBn7E4BLJhkA8IzQOzTAH+Y9wIuLcww1ReyygANAEsk/3gMgWujtAMalv+4DYiZ+vt5zfzoiPuf9BNN+x7g0xszB7UCRKa3MAAgVWKj2pLp4ANR+ipSkNUr3b7fqKuS/fufskt2Wi7Q8gn1XABI9jYVpgC6zAJZX5oQDwKXdymF7qXQRZYfLQlID7I8xZWEbAD2gFjQARmBrnvoFCz8ADk0ZL9IUvMfCcbEdxWXmVB8BwCewxxqgSyQAr5hsBSYvGENLKbYExd19WFVjqSeR2t5qPjaTRGlPBgBYEQ50GPZrtJVbwnfnozR3uIXEBeAvgU0AcBqNnJrz1Zd1AQ+NF8lfaeZ4uy+7yW6tjAmGJAAPgETpc7uAUX0WAUzqk3tnsNfEMfbWzSJ3dIDyG2cHRgR2H4iU4yUF6NcnPn++AKqVnCyZY7Co96Pa0IA1/jWgT2C/A7lSdCEfuKmX0EmA9PNYLtJVOHL0oC1wI5EP/CoKbSewXl61MRizbSL2Rg2VpNqXniutvLKF67cv1q0Ux6H3jjr8xYPYTQAAd3r6GQAAbQPqtZWd8wgSZ3jgNl3kZJnj8jprdhMl8huicrXYbyQ6wczMt11E8YPMzDySSI4OdWEZUZkw+oTWSe1AFeWNsVWMjYTjhMLs3ac3EheJiC6p6uvPUnIHMytfEaWPazZ346nBuFmnqbd4Q8P1hGU7Hv1j5Q+r51pHsPOQ6rjUEAUhWh15tXHvUGF2srdjCJnfLhMJyvf8m8ZXURapBTZDV99+umskxLm2RHdrwxFUlOh5oPlCvyeEsoo2iNh5mO2rkipixyZ587SfrCRPGu7/EcnfUHMpUr3GXO4AAAAASUVORK5CYII=",
+                    "box": [0, 0, 100, 36], "digits": 4
+                  }
+                },
+                "birr": {
+                  "summary": "Two compatible positions with a shared cutoff and drift of two",
+                  "description": "Lossless grayscale crop [1213, 1325, 1269, 1357] of src/inkproof/demo/quarter-18.png. Set drift to zero to compare the stricter assumption.",
+                  "value": {
+                    "source": "iVBORw0KGgoAAAANSUhEUgAAADgAAAAgCAAAAABiaOQ0AAACAklEQVR42qXUz24bNxDH8Q/J3ZVsyUqcpgkcGCnaBAiSFj3k1Kfuo/SUWwrYQRvUrtw2hi3F2j9kD1r7ASTyQswQ850ZzG/Cr9+LakTBIAsiKCiyStTrBQlGf6jqNH7LoiAIioAgGARFGcMW25MxRt/hVDHKiiLrRRFFEUTB1jcwvjzkswex29bWa2RFJ0pj7O3dVlUEtWG0FHkPYhEkvbWlQzONIOukbdsVRW/QqlQmY1fL7sRqm3Plb7859ZMoqw1uTTQGtUrQ++SFY9GdoNPsTqyDbNBYeGE6Wq+dWXrmpUNfra18sVFLlpaS5GR3YtnOSXbsvU6F4krr2KWnFlbOfdJ4a2HtzIFD/1jvQcyKBoOpqcEg45WiUgmm5n4xcYBrN049s3a5OzEVSZAfpJokj3X+VQs6rdbK3NydLGoEjWEPPRIVRRLHVcGRczduHTiy8Z8rf/nRHK3WYHCzOzEnZdR1NIz6nvjOUx/dKR752YULS0dmFq6snO0zqzmMeo9jjRtrrZkD2Ua0MfGDQ7eKb0WXOsHLPdRRHvYKDII//eE1Oq8Mzq280Xqi1nli5nfNPsTkfm8polrvGxc+OPHGc199cS2JThSdzz7rvTPfq6v3PY2yXuO5qawxtxa8t9GbmsvWWqcemwl7T849kY3okajXmiiimaDVSxbmkqTI/wN2YtKlUcw2GQAAAABJRU5ErkJggg==",
+                    "box": [0, 0, 56, 32], "digits": 3, "style": "raised",
+                    "pale": true, "budget": 2, "drift": 2
+                  }
+                }
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "A detailed position receipt. A unique slot of -1 means no point. An abstention has a null position.",
+            "content": {"application/json": {"schema": {"$ref": "./positions.schema.json"}}}
+          },
+          "400": {
+            "description": "Malformed JSON, invalid base64 or a rejected source, box or inspection option.",
+            "content": {"application/json": {"schema": {"$ref": "#/components/schemas/Error"}}}
+          },
+          "403": {"$ref": "#/components/responses/Forbidden"},
+          "404": {"$ref": "#/components/responses/UnknownRoute"},
+          "413": {
+            "description": "Content-Length is missing, nonpositive or above 48 MiB.",
+            "content": {"application/json": {"schema": {"$ref": "#/components/schemas/Error"}}}
+          },
+          "415": {
+            "description": "Expected application/json.",
+            "content": {"application/json": {"schema": {"$ref": "#/components/schemas/Error"}}}
+          },
+          "422": {
+            "description": "Another failure occurred while reading or processing the document.",
+            "content": {"application/json": {"schema": {"$ref": "#/components/schemas/Error"}}}
+          }
+        }
+      }
+    },
+    "/api/script": {
+      "post": {
+        "operationId": "inspectScript",
+        "summary": "Bound the vertical order of ink in two marks",
+        "description": "Supply disjoint boxes with the base left of the operand. The fraction counts operand ink above base ink, giving half credit to ties. A script label is heuristic. Send JSON with Content-Length from 1 through 50331648 bytes.",
+        "parameters": [
+          {
+            "name": "X-InkProof",
+            "in": "header",
+            "required": true,
+            "schema": {"type": "string", "const": "1"},
+            "example": "1"
+          }
+        ],
+        "requestBody": {
+          "required": true,
+          "content": {
+            "application/json": {
+              "schema": {"$ref": "./script-request.schema.json"},
+              "examples": {
+                "power": {
+                  "summary": "Upper placement of an operand in a science record",
+                  "description": "Lossless grayscale crop [222, 676, 323, 727] of examples/science/record.png. The boxes meet at x = 59 in crop coordinates.",
+                  "value": {
+                    "source": "iVBORw0KGgoAAAANSUhEUgAAAGUAAAAzCAAAAACrwJn5AAADIklEQVR42u2YW0gUYRTHf7te8kam2+dmalJ5ATN7KMwM68FACkuw7KGHoBCSCAQfQwPJKAi1iC5EGF00etAKLIKgQksI6b5JkebdTSl1w7s72oPjOo66rTUTQX4vc/5n5psf+53zfXPOGiT+wjCyQPkXKe46vLO49ktPv4eI3Zk2+RsMOuTYCpERbx6oOde3scxXR0rxboDKTI7k6hiXBABS/XmoY1xa5GuIrfcv5Ng3wvWnvOnigN6UH4+zfE7smTMuHXn3r25XO2srapsHvMPj96yf8XxhkVLlZQFYNyB5puWsZI79Mnq5cAA1pSPnKeBuB7YVBalX/5tSmQMA7PUM1d94lZ6/RHZL00ZVohBCVE531sUIsenOd3vrmQgh4uolF4c9UyTaJsxpFGuWEDMp3euESO6WJEmS3kUJEW9zFdMkxNkJSxF96crmckyeMxb+eAfu5/wBWJMPjadcTYAwE1XqHPuQkiull741qZ9tuw27omWREQ3Xra5ivOhRUx6Zz1suJM/MuYujkOpIlgwYueT83TcrZGOsG6GmZJfu9plt0gPHwQSwFah0Tmm9JxuvB0lSUwyzz7FYITjQIWO8oL3OKcX7xTgAIwWE7HfxtKwGVk5JtwgLVMc4pfSm7YgMHnpf8inymq+LlM/AcmXiWCZ8c4+kzI8lP/qNptjD6R6unvwNwFLl5gbqnc6IKZh/ddEI+Ct0oOzTtobpBZS55wfYtKZII8AiZWyBoTGNKQPq4Lk5vBpSRtRbyQgwrDHFC0C5QPbfqUl+RfEBkNQUT40pBi9gUOEYBDy8tc7kQKBfWTUAJs33yyqY/EqAbIdqTlkNdCm0VSZrS4kC2hW6GVijOWWLfGLKY7hp2kdNK0pkGNhaHfKtHcRa7Tu+VOC5Qz0Bdhm1pxzyhLuOPVkOxoM6dK/L9sHTF7K41gL7VuvRIx8Ng5yJZH55EsKP6dKJLy4TNKSW9463F+3tI/jW4vlTpmr+OktnZ2dXZ8sYBISazeYgs6Pyb89+BrhJQMrpIP6EklOmvvd1yqwpr20b8gtPyIj7rZbJsPCf0n9M+QmWcmu9RsINvAAAAABJRU5ErkJggg==",
+                    "base": [0, 8, 59, 51], "operand": [59, 0, 101, 29]
+                  }
+                }
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "A pair of attained bounds, possibly without a position label, or an abstention when ink may disappear.",
+            "content": {"application/json": {"schema": {"$ref": "./script.schema.json"}}}
+          },
+          "400": {
+            "description": "Malformed JSON, invalid base64 or a rejected source, box or inspection option.",
+            "content": {"application/json": {"schema": {"$ref": "#/components/schemas/Error"}}}
+          },
+          "403": {"$ref": "#/components/responses/Forbidden"},
+          "404": {"$ref": "#/components/responses/UnknownRoute"},
+          "413": {
+            "description": "Content-Length is missing, nonpositive or above 48 MiB.",
+            "content": {"application/json": {"schema": {"$ref": "#/components/schemas/Error"}}}
+          },
+          "415": {
+            "description": "Expected application/json.",
+            "content": {"application/json": {"schema": {"$ref": "#/components/schemas/Error"}}}
+          },
+          "422": {
+            "description": "Another failure occurred while reading or processing the document.",
+            "content": {"application/json": {"schema": {"$ref": "#/components/schemas/Error"}}}
+          }
+        }
+      }
+    },
     "/api/verify": {
       "post": {
         "operationId": "verifyDocument",

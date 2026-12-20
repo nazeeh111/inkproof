@@ -1,0 +1,373 @@
+'use strict';
+// In-browser inspection uses only the displayed gray samples. A digit count
+// is supplied as a condition. Characters are placeholders for the slot labels.
+async function makePointTest({focused, getPage, dialog, download, icon}) {
+  const $=id=>document.getElementById(id);
+  const plane=(w,h)=>{
+    const c=document.createElement('canvas');
+    c.width=w;c.height=h;
+    return c;
+  };
+  const read=(im,x,y,w,h)=>{
+    const c=plane(w,h),ctx=c.getContext('2d');
+    ctx.fillStyle='#fff';ctx.fillRect(0,0,w,h);
+    ctx.drawImage(im,x,y,w,h,0,0,w,h);
+    const rgba=ctx.getImageData(0,0,w,h).data;
+    const gray=new Uint8Array(w*h);
+    for(let i=0;i<gray.length;i++){
+      const p=i*4;
+      gray[i]=(19595*rgba[p]+38470*rgba[p+1]+7471*rgba[p+2]+32768)>>16;
+    }
+    return gray;
+  };
+  const positioned=focused && focused.box[2]-focused.box[0]<=256 &&
+    focused.box[3]-focused.box[1]<=128 && focused.box[2]>focused.box[0] &&
+    focused.box[3]>focused.box[1] && focused.labels.length<=12 && focused.labels.length;
+  dialog('Where can the point go?',`<div id="pointTest">
+    <div class="ptTop">
+      <select id="ptCase" aria-label="Test image"></select>
+      <button id="ptOpen" class="outline">${icon('folder',16)} Open image</button>
+      <input type="file" id="ptFile" accept="image/png,image/jpeg,image/webp" hidden>
+      <button id="ptSave" class="dark" disabled>Export test ${icon('download',15)}</button>
+    </div>
+    <div id="ptError" role="alert"></div>
+    <div id="ptPicker" hidden></div>
+    <div id="ptResults">
+      <div class="ptGrid">
+        <section class="ptVisual">
+          <div class="ptLabel"><h3>Source</h3><span id="ptCredit"></span></div>
+          <div class="ptViewport"><canvas id="ptSource" aria-label="Source crop, enlarged without smoothing"></canvas></div>
+          <div class="ptLabel"><h3 id="ptCaption">Closest mask</h3>
+            <div class="ptTabs">
+              <button id="ptDelta" aria-pressed="true">Conflicts</button>
+              <button id="ptMask" aria-pressed="false">Mask</button>
+            </div>
+          </div>
+          <div class="ptViewport" id="ptLower">
+            <canvas id="ptFit" aria-label="One attaining layout"></canvas>
+            <span id="ptNoMask" hidden>No attainable layout</span>
+          </div>
+          <div class="ptLegend">
+            <span class="ptMinus">Remove ink</span><span class="ptPlus">Add ink</span>
+            <span class="ptBand">Point region</span>
+            <span id="ptReadout"></span>
+          </div>
+        </section>
+        <section class="ptChoices">
+          <div id="ptStatus" role="status"></div>
+          <div class="ptRow ptHead"><span>Position</span><span>Min. conflicts</span><span>Fits</span></div>
+          <div id="ptRows" aria-label="Candidate positions"></div>
+          <p class="small" id="ptDetail"></p>
+        </section>
+      </div>
+      <div id="ptControls">
+        <label>Digits
+          <select id="ptDigits">${Array.from({length:12},(_,i)=>'<option>'+(i+1)+'</option>').join('')}</select>
+        </label>
+        <label>Point
+          <select id="ptStyle"><option value="baseline">Low</option><option value="raised">Raised</option></select>
+        </label>
+        <label>Paper
+          <select id="ptTone"><option value="auto">Standard</option><option value="pale">Pale</option></select>
+        </label>
+        <label>Faint pixels
+          <select id="ptMethod">
+            <option value="free">Independent</option>
+            <option value="shared">Shared cutoff</option>
+            <option value="soft">Shared ± drift</option>
+          </select>
+        </label>
+        <label class="ptBudget">Allow <output id="ptNumber" for="ptBudget">2</output> conflicts
+          <input type="range" min="0" max="16" step="1" value="2" id="ptBudget" aria-label="Allowed pixel conflicts">
+        </label>
+      </div>
+      <div id="ptFoot">
+        <p id="ptNote"></p>
+        <details><summary>How to interpret this test</summary>
+          <p>It assumes one uninterrupted horizontal span for each digit, separated by blank columns, and at most one point before or between digits. It checks every legal split. The digit names are placeholders. Confirm the count and type style separately.</p>
+          <p>Each disagreement with certain ink or paper costs one stored pixel. A faint pixel can go either way. The shared model requires one cutoff for the whole crop. Drift permits a small local variation around it. All cutoffs use a single fixed vertical frame.</p>
+          <p>Inspect a row to see a closest mask. Alternative masks can tie. A unique position holds only under these assumptions. Changing the allowance after seeing a result is exploratory. A stain can look just like a mark. Repeated source samples can count several times.</p>
+          <p class="mono" id="ptLevels"></p>
+        </details>
+      </div>
+    </div>
+  </div>`,true);
+  $('modal').classList.add('placement');
+  const root=$('pointTest');
+  const fields=['ptDigits','ptStyle','ptTone','ptMethod','ptBudget'];
+  const options=$('ptCase');
+  const cases=PointExamples.map(d=>({...d,gray:Uint8Array.from(atob(d.gray),c=>c.charCodeAt(0))}));
+  const option=(id,title)=>options.add(new Option(title,id));
+  if(positioned)option('selected','Selected field');
+  for(const rec of cases)option(rec.key,rec.title);
+  let input=null, result=null, picked=null,changes=true, local=null,job=0;
+  let width,height;
+  const error=t=>{$('ptError').textContent=t;};
+  const current=()=>result?.trials?.find(row=>row.position===picked);
+  function colorImage(canvas,w,h,samples){
+    canvas.width=w;canvas.height=h;
+    const ctx=canvas.getContext('2d'),data=ctx.createImageData(w,h);
+    for(let j=0;j<w*h;j++){
+      const v=samples(j);
+      data.data.set(typeof v==='number'?[v,v,v,255]:[v[0],v[1],v[2],255],4*j);
+    }
+    ctx.putImageData(data,0,0);
+  }
+  function literal(slot){
+    const n=Number($('ptDigits').value);
+    const s=input.labels?.length===n?input.labels:'□'.repeat(n);
+    const symbol=$('ptStyle').value==='raised'?'·':'.';
+    return slot===-1?s:s.slice(0,slot)+symbol+s.slice(slot);
+  }
+  function draw(){
+    const row=current(),canvas=$('ptFit'),ok=row?.mask!=null;
+    $('ptMask').setAttribute('aria-pressed',String(!changes));
+    $('ptDelta').setAttribute('aria-pressed',String(changes));
+    canvas.hidden=!ok;$('ptNoMask').hidden=ok;
+    $('ptLower').closest('section').classList.toggle('ptMuted',!ok||!changes);
+    if(!ok){$('ptCaption').textContent='Closest mask';$('ptDetail').textContent='';return;}
+    $('ptCaption').textContent=literal(picked)+'  ·  closest mask';
+    const bits=atob(row.mask);
+    const [lo,hi]=row.threshold==null?result.levels:[row.threshold-result.drift,row.threshold+result.drift+1];
+    const span=picked<0?null:row.spans[picked];
+    let removed=0,added=0;
+    colorImage(canvas,width,height,i=>{
+      const ink=(bits.charCodeAt(i>>3)>>(7-(i&7)))&1;
+      const gray=input.gray[i];
+      const x=i%width;
+      if(!ink&&gray<=lo){
+        removed++;return changes?[0,96,231]:255;
+      }
+      if(ink&&gray>=hi){
+        added++;return changes?[220,38,48]:20;
+      }
+      const dot=span&&x>=span[0]&&x<span[1];
+      if(!changes)return ink?20:255;
+      if(ink)return gray<=lo?(dot?[21,88,69]:42):(dot?[80,157,132]:161);
+      return dot?[210,240,229]:253;
+    });
+    $('ptFit').setAttribute('aria-label',`${literal(picked)}. Remove ${removed} ink pixels and add ${added}.`);
+    $('ptDetail').textContent=`Remove ${removed} · Add ${added}${row.threshold==null?'':' · Cutoff '+row.threshold}`+
+      (span?' · Mark in columns '+(input.box[0]+span[0])+'–'+(input.box[0]+span[1]-1):' · No mark');
+    $('ptLevels').textContent=`Ink ≤ ${result.levels[0]} · Paper ≥ ${result.levels[1]} · ${result.uncertain} uncertain pixels`+
+      (result.thresholds?` · Shared ${result.thresholds.join('–')} ± ${result.drift}`:'');
+  }
+  function update(){
+    const choice=$('ptStatus');
+    const valid=result.compatible;
+    let title,body;
+    if(!result.trials.length){
+      title='Insufficient detail';
+      body='The crop is too short or has too little contrast to compare positions.';
+    }else if(valid.length===0){
+      title='No layout fits';
+      body='Check the digit count, crop and print style. Leave the point unresolved.';
+    }else if(valid.length>1){
+      title=valid.length+' readings fit';
+      body='More than one position is possible. The test abstains.';
+    }else{
+      title=valid[0]===-1?'Only the integer fits':valid[0]===0?'Only a leading point fits':'One point position fits';
+      body='Under these assumptions, the only fit is '+literal(valid[0])+'. Digit identities remain unchecked.';
+    }
+    const h=document.createElement('h3'),p=document.createElement('p');
+    h.textContent=title;p.textContent=body;choice.replaceChildren(h,p);
+    const rows=$('ptRows');
+    rows.replaceChildren();
+    for(const row of result.trials){
+      const k=row.position,inSet=valid.includes(k);
+      const li=document.createElement('button');
+      li.type='button';li.className='ptRow';li.disabled=row.distance==null;
+      li.setAttribute('aria-pressed',String(k===picked));
+      const name=k===-1?'No point':k===0?'Leading point':'Point after '+k;
+      li.setAttribute('aria-label',name+(row.distance==null?' unavailable':`, ${row.distance} conflicts, ${inSet?'fits':'outside allowance'}`));
+      const s=document.createElement('span'),q=document.createElement('span'),mark=document.createElement('span');
+      s.textContent=literal(k);
+      q.textContent=row.distance??'—';
+      mark.textContent=inSet?'Yes':'—';
+      li.classList.toggle('ptPass',inSet);
+      li.append(s,q,mark);rows.appendChild(li);
+      li.onclick=()=>{
+        picked=k;
+        for(const b of rows.children)b.setAttribute('aria-pressed',String(b===li));
+        draw();
+      };
+    }
+    $('ptSave').disabled=!result.levels;
+    draw();
+  }
+  function measure(){
+    if(!input)return;
+    const budget=Number($('ptBudget').value),digits=Number($('ptDigits').value);
+    const style=$('ptStyle').value,method=$('ptMethod').value;
+    $('ptNumber').textContent=String(budget);
+    $('ptLevels').textContent='';
+    const levels=($('ptTone').value==='pale'?PositionEngine.band(input.gray):null)||PositionEngine.contrast(input.gray);
+    const drift=method==='free'?null:(method==='soft'&&levels?Math.floor((levels[1]-levels[0])/8):0);
+    error('');
+    try{
+      result=PositionEngine.solve(input.gray,width,height,digits,{style,levels,budget,drift});
+      if(!current()?.mask){
+        const ranked=result.trials.filter(t=>t.mask).sort((a,b)=>a.distance-b.distance);
+        picked=ranked[0]?.position??null;
+      }
+      update();
+    }catch(e){
+      result=null;picked=null;error(e.message);
+      $('ptRows').replaceChildren();$('ptSave').disabled=true;
+      $('ptStatus').textContent='Cannot run this comparison. Try a smaller crop or independent thresholds.';
+      $('ptLevels').textContent='';draw();
+    }
+  }
+  function show(rec){
+    picked=null;input=rec;
+    options.value=rec.key;
+    $('ptPicker').replaceChildren();$('ptPicker').hidden=true;
+    $('ptResults').hidden=false;
+    const [x,y,r,b]=rec.box;
+    width=r-x;height=b-y;
+    $('ptCredit').textContent=rec.credit;
+    $('ptNote').textContent=rec.note;
+    $('ptDigits').value=String(rec.labels?.length||3);
+    $('ptStyle').value=rec.style;
+    $('ptMethod').value=rec.key==='quarter'?'soft':'free';
+    $('ptTone').value=rec.style==='raised'?'pale':'auto';
+    $('ptBudget').value=String(rec.budget);
+    const measureAt=e=>{
+      const rect=e.target.getBoundingClientRect();
+      const col=Math.floor(width*(e.clientX-rect.x)/rect.width);
+      const line=Math.floor(height*(e.clientY-rect.y)/rect.height);
+      if(col>=0&&line>=0&&col<width&&line<height)
+        $('ptReadout').textContent=`(${x+col}, ${y+line}) · Gray ${rec.gray[line*width+col]}`;
+    };
+    const restore=()=>{$('ptReadout').textContent=`${width} × ${height} px`;};
+    for(const el of [$('ptSource'),$('ptFit')]){
+      el.onpointermove=measureAt;
+      el.onpointerleave=restore;
+
+    }
+    restore();
+    colorImage($('ptSource'),width,height,i=>rec.gray[i]);
+    measure();
+  }
+  async function select(key){
+    const currentJob=++job;
+    if(key==='local')return show(local);
+    if(key!=='selected')return show(cases.find(c=>c.key===key));
+    try{
+      const im=await getPage();
+      if(!root.isConnected||currentJob!==job)return;
+      const [x,y,r,b]=focused.box;
+      show({...focused,key,gray:read(im,x,y,r-x,b-y)});
+    }catch(e){error(e.message);}
+  }
+  options.onchange=()=>select(options.value);
+  for(const id of fields)$(id).onchange=()=>{if(id!=='ptBudget')picked=null;measure();};
+  $('ptBudget').oninput=measure;
+  $('ptDelta').onclick=()=>{changes=true;draw();};
+  $('ptMask').onclick=()=>{changes=false;draw();};
+  $('ptSave').onclick=async()=>{
+    if(!result||!input)return;
+    const selected=result,origin=input.origin;
+    try{
+      const proof=await PositionEngine.receipt(selected);
+      if(origin)proof.origin=origin;
+      if(root.isConnected)download(JSON.stringify(proof,null,2),'application/json','inkproof-position.json');
+    }catch(e){error('Could not build the crop receipt. '+e.message);}
+  };
+  function picker(image,file){
+    const pick=$('ptPicker');
+    $('ptResults').hidden=true;$('ptSave').disabled=true;
+    pick.hidden=false;
+    pick.innerHTML=`<h3>Draw a box around one printed number</h3>
+      <p>Include every mark and a little blank paper. Drag on the image or enter coordinates from its top left. Use up to 256 × 128 pixels.</p>
+      <div class="ptFrame"><div><canvas id="ptSheet" aria-label="Local image. Use the crop coordinates below for keyboard selection."></canvas>
+        <div id="ptSelection" hidden></div></div></div>
+      <div class="ptForm">
+       ${['Left','Top','Width','Height'].map((t,i)=>`<label>${t}<input id="ptCoord${i}" type="number" min="${i<2?0:1}" step="1"></label>`).join('')}
+       <div class="ptAction"><button id="ptCancel">Cancel</button><button id="ptApply" class="dark">Use crop ${icon('right',16)}</button></div>
+      </div><p class="small" id="ptHint" role="status"></p>`;
+    const w=image.width,h=image.height,c=$('ptSheet'),rect=$('ptSelection');
+    c.width=w;c.height=h;c.style.width='100%';
+    c.getContext('2d').drawImage(image,0,0);
+    const inputs=[0,1,2,3].map(i=>$('ptCoord'+i));
+    const paint=()=>{
+      const [x,y,a,b]=inputs.map(el=>el.valueAsNumber);
+      const inside=[x,y,a,b].every(Number.isInteger)&&x>=0&&y>=0&&a>=1&&b>=1&&x+a<=w&&y+b<=h;
+      const ok=inside&&a<=256&&b<=128;
+      rect.hidden=!inside;
+      if(inside)Object.assign(rect.style,{left:100*x/w+'%',top:100*y/h+'%',width:100*a/w+'%',height:100*b/h+'%'});
+      $('ptApply').disabled=!ok;
+      $('ptHint').textContent=!inside?'Select a rectangle fully inside the image.':ok?
+        'Check the digit count and the point height after cropping.':'Use a smaller box, at most 256 × 128 pixels.';
+      return ok?[x,y,a,b]:null;
+    };
+    const write=vals=>{inputs.forEach((el,i)=>{el.value=String(vals[i]);});paint();};
+    inputs.forEach(el=>{el.oninput=paint;});
+    const at=ev=>{
+      const r=c.getBoundingClientRect();
+      return [Math.min(w-1,Math.max(0,Math.floor(w*(ev.clientX-r.left)/r.width))),
+        Math.min(h-1,Math.max(0,Math.floor(h*(ev.clientY-r.top)/r.height)))];
+    };
+    let anchor=null;
+    c.onpointerdown=e=>{
+      if(!e.isPrimary||e.button!==0)return;
+      c.setPointerCapture(e.pointerId);
+      anchor=at(e);write([...anchor,1,1]);
+    };
+    c.onpointermove=e=>{
+      if(!anchor||!e.isPrimary||!c.hasPointerCapture(e.pointerId))return;
+      const [x,y]=at(e),[a,b]=anchor;
+      write([Math.min(x,a),Math.min(y,b),Math.abs(x-a)+1,Math.abs(y-b)+1]);
+    };
+    c.onpointerup=c.onpointercancel=c.onlostpointercapture=()=>{anchor=null;};
+    if(w<=256&&h<=128)write([0,0,w,h]);else paint();
+    $('ptCancel').onclick=()=>select(options.value);
+    const hash=async bytes=>{
+      const digest=await crypto.subtle.digest('SHA-256',bytes);
+      return Array.from(new Uint8Array(digest),v=>v.toString(16).padStart(2,'0')).join('');
+    };
+    $('ptApply').onclick=async()=>{
+      const v=paint();
+      if(!v)return;
+      const token=++job;
+      const [x,y,a,b]=v,box=[x,y,x+a,y+b];
+      const note=$('ptHint');
+      note.textContent='Reading the image locally…';$('ptApply').disabled=true;
+      try{
+        const gray=read(c,x,y,a,b);
+        const origin={box,page:1,dpi:180,
+          file_sha256:await hash(await file.arrayBuffer()),
+          page_sha256:await hash(read(c,0,0,w,h))};
+        if(job!==token||!root.isConnected||!note.isConnected)return;
+        local={key:'local',title:'Your image',credit:'Crop · '+box.join(', '),origin,
+          gray,box,style:'baseline',budget:1,labels:'',
+          note:'Choose the number of printed digits. The squares stand for any digit. This crop stays in the browser. Export a test to retain it.'};
+        if(!options.querySelector('option[value="local"]'))option('local','Your image');
+        show(local);
+      }catch(e){
+        if(!note.isConnected)return;
+        note.textContent='Could not read the crop. '+e.message;paint();
+      }
+    };
+  }
+  $('ptOpen').onclick=()=>$('ptFile').click();
+  $('ptFile').onchange=async event=>{
+    const file=event.target.files?.[0];
+    if(!file)return;
+    const token=++job;
+    event.target.value='';
+    let image=null;
+    try{
+      error('');
+      if(!['image/png','image/jpeg','image/webp'].includes(file.type)||file.size>24*1024*1024)
+        throw Error('Choose a PNG, JPEG or WebP up to 24 MiB.');
+      image=await createImageBitmap(file);
+      if(job!==token||!root.isConnected)return;
+      if(image.width*image.height>24000000||Math.max(image.width,image.height)>15000)
+        throw Error('Choose a smaller image, up to 24 megapixels and 15,000 pixels per side.');
+      picker(image,file);
+    }catch(e){error('Could not read this image. '+e.message);}
+    finally{image?.close();}
+  };
+  await select(options.value);
+}

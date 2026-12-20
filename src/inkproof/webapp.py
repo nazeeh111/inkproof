@@ -99,6 +99,9 @@ def html(report: Report, *, live=False):
             "wells.js",
             "birr.js",
             "rank.js",
+            "position_engine.js",
+            "point_examples.js",
+            "point_test.js",
             "spotcheck.js",
             "review.js",
             "challenges.js",
@@ -181,6 +184,26 @@ def _rank_api(request):
     return rank_numeric(raw, **opts)
 
 
+def _position_api(request, *, script=False):
+    from .inspection import inspect_point, inspect_script
+
+    keys = {"source", "page", "dpi", "levels", "budget"}
+    keys.update({"base", "operand"} if script else {"box", "digits", "pale", "style", "drift"})
+    mandatory = {"base", "operand"} if script else {"box", "digits"}
+    if (
+        not isinstance(request, dict)
+        or set(request) - keys
+        or not mandatory <= request.keys()
+        or not isinstance(request.get("source"), str)
+    ):
+        raise ValueError("Supply a base64 source and the required field coordinates")
+    opts = request.copy()
+    raw = base64.b64decode(opts.pop("source"), validate=True)
+    if not raw:
+        raise ValueError("Empty source")
+    return (inspect_script if script else inspect_point)(raw, **opts)
+
+
 def server(port=8765, initial=None):
     """Construct a single-user local HTTP server. No path-to-file endpoint."""
     initial = initial if initial is not None else demo()
@@ -230,7 +253,7 @@ def server(port=8765, initial=None):
                 return self.answer(
                     403, {"error": "Expected a same-origin request with X-InkProof: 1"}
                 )
-            if self.path not in ("/api/verify", "/api/rank"):
+            if self.path not in ("/api/verify", "/api/rank", "/api/positions", "/api/script"):
                 return self.answer(404, {"error": "Unknown route"})
             if self.headers.get_content_type() != "application/json":
                 return self.answer(415, {"error": "Send JSON"})
@@ -240,7 +263,11 @@ def server(port=8765, initial=None):
                 if not 0 < n <= MAX_REQUEST:
                     return self.answer(413, {"error": "Request exceeds 48 MiB"})
                 payload = self.rfile.read(n)
-                result = (_rank_api if self.path == "/api/rank" else _api)(json.loads(payload))
+                request = json.loads(payload)
+                if self.path in ("/api/positions", "/api/script"):
+                    result = _position_api(request, script=self.path == "/api/script")
+                else:
+                    result = (_rank_api if self.path == "/api/rank" else _api)(request)
                 body = canonical(result)
             except (ValueError, TypeError, KeyError, OverflowError) as exc:
                 return self.answer(400, {"error": str(exc)[:280]})

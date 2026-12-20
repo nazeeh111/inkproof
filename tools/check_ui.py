@@ -181,6 +181,49 @@ def exercise(browser, url, directory, screenshots=None):
     click("open")
     expect(el("inputClaims")).not_to_be_attached()
     expect(el("modalContent")).to_contain_text("Open a saved InkProof JSON report")
+    # A static report can inspect a user image without uploading it.
+    click("ptQuick")
+    expect(el("ptStatus")).to_contain_text("9.7727")
+    expect(el("ptRows").locator("button")).to_have_count(6)
+    record_view("positions")
+    click("ptMask")
+    expect(el("ptMask")).to_have_attribute("aria-pressed", "true")
+    click("ptDelta")
+    el("ptRows").get_by_role("button", name="No point", exact=False).click()
+    expect(el("ptDetail")).to_contain_text("Remove 4")
+    low = json.loads(download("ptSave").read_bytes())
+    from inkproof.inspection import inspect_point
+
+    source = ROOT / "benchmarks/atmosphere/images/ussa-097.png"
+    assert low == inspect_point(source, [741, 448, 849, 473], 5)
+    el("ptBudget").fill("4")
+    expect(el("ptStatus")).to_contain_text("2 readings fit")
+    el("ptCase").select_option("quarter")
+    expect(el("ptStatus")).to_contain_text("2 readings fit")
+    record_view("ambiguous")
+    pale = json.loads(download("ptSave").read_bytes())
+    assert pale == inspect_point(
+        ROOT / "benchmarks/corpus/images/quarter-18.png",
+        [1213, 1325, 1269, 1357],
+        3,
+        budget=2,
+        style="raised",
+        pale=True,
+        drift=2,
+    )
+    page.set_viewport_size({"width": 360, "height": 780})
+    assert el("modal").evaluate("d=>d.scrollWidth<=d.clientWidth+1")
+    el("ptFile").set_input_files(str(source))
+    expect(el("ptApply")).to_be_disabled()
+    for i, num in enumerate([741, 448, 108, 25]):
+        el(f"ptCoord{i}").fill(str(num))
+    expect(el("ptApply")).to_be_enabled()
+    assert el("modal").evaluate("d=>d.scrollWidth<=d.clientWidth+1")
+    click("ptApply")
+    expect(el("ptPicker")).to_be_hidden()
+    el("ptDigits").select_option("5")
+    assert json.loads(download("ptSave").read_bytes()) == low
+    expect(el("ptError")).to_be_empty()
     click("closeModal")
     assert [r for r in requests if not r.startswith(("blob:", "data:"))] == [preview], requests
     # Check the published historical source, including the masked prediction.

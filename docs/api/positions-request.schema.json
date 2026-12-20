@@ -1,0 +1,48 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://nazeeh111.github.io/inkproof/api/positions-request.schema.json",
+  "title": "Inspect decimal placement given a digit count",
+  "type": "object",
+  "required": ["source", "box", "digits"],
+  "properties": {
+    "source": {
+      "$ref": "types.schema.json#/$defs/base64",
+      "description": "Original image or PDF bytes. The entire JSON body must fit in 48 MiB.",
+      "maxLength": 50331648
+    },
+    "page": {"$ref": "types.schema.json#/$defs/positive", "default": 1},
+    "dpi": {"$ref": "types.schema.json#/$defs/dpi"},
+    "box": {
+      "$ref": "types.schema.json#/$defs/box",
+      "description": "One field, at most 512 pixels wide, 160 high and 32,768 pixels total."
+    },
+    "digits": {"type": "integer", "minimum": 1, "maximum": 20},
+    "style": {"enum": ["baseline", "raised"], "default": "baseline"},
+    "budget": {"type": "integer", "minimum": 0, "maximum": 32768, "default": 1},
+    "levels": {
+      "description": "Certain ink at or below the first value, certain paper at or above the second. Omit or use null for automatic levels.",
+      "anyOf": [{"$ref": "#/$defs/band"}, {"type": "null"}]
+    },
+    "pale": {
+      "description": "Estimate levels for pale print. Cannot be combined with an explicit band.",
+      "type": "boolean", "default": false
+    },
+    "drift": {
+      "description": "Maximum local offset from a common integer cutoff. Zero selects a single shared cutoff. Omit or use null for independent ambiguity.",
+      "type": ["integer", "null"], "minimum": 0, "maximum": 127
+    }
+  },
+  "if": {"required": ["pale"], "properties": {"pale": {"const": true}}},
+  "then": {"properties": {"levels": {"type": "null"}}},
+  "additionalProperties": false,
+  "$defs": {
+    "band": {
+      "description": "Strictly increasing pair of integer gray values.",
+      "type": "array", "minItems": 2, "maxItems": 2, "uniqueItems": true,
+      "prefixItems": [
+        {"type": "integer", "minimum": 0, "maximum": 254},
+        {"type": "integer", "minimum": 1, "maximum": 255}
+      ]
+    }
+  }
+}

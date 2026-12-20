@@ -1,0 +1,96 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://nazeeh111.github.io/inkproof/api/script.schema.json",
+  "title": "Vertical ink order and selective script placement",
+  "description": "A detailed inspect_script receipt. Bounds describe pairwise ink order. A position label is a heuristic.",
+  "type": "object",
+  "required": [
+    "schema", "status", "position", "boxes", "axis", "levels", "budget", "hashes", "crops", "origin"
+  ],
+  "properties": {
+    "schema": {"const": "inkproof.relative/1"},
+    "axis": {"const": "y"},
+    "boxes": {
+      "description": "Base and operand in page coordinates, in that order.",
+      "type": "array", "minItems": 2, "maxItems": 2,
+      "items": {"$ref": "types.schema.json#/$defs/box"}
+    },
+    "levels": {"$ref": "script-request.schema.json#/$defs/cutoffs"},
+    "budget": {"type": "integer", "minimum": 0, "maximum": 4},
+    "hashes": {
+      "type": "array", "minItems": 2, "maxItems": 2,
+      "items": {"$ref": "types.schema.json#/$defs/sha256"}
+    },
+    "crops": {
+      "description": "Base64 of raw row-major 8-bit grayscale bytes for each box, in box order.",
+      "type": "array", "minItems": 2, "maxItems": 2,
+      "items": {"$ref": "types.schema.json#/$defs/base64", "maxLength": 43692}
+    },
+    "origin": {
+      "type": "object",
+      "required": ["page", "dpi", "file_sha256", "page_sha256"],
+      "properties": {
+        "page": {"$ref": "types.schema.json#/$defs/positive"},
+        "dpi": {"$ref": "types.schema.json#/$defs/dpi"},
+        "file_sha256": {"$ref": "types.schema.json#/$defs/sha256"},
+        "page_sha256": {"$ref": "types.schema.json#/$defs/sha256"}
+      },
+      "additionalProperties": false
+    }
+  },
+  "oneOf": [
+    {
+      "required": ["reason"],
+      "properties": {
+        "status": {"const": "abstain"},
+        "reason": {"const": "ink_may_disappear"},
+        "position": {"type": "null"}
+      }
+    },
+    {
+      "required": ["distinct_thresholds", "lower", "upper"],
+      "properties": {
+        "status": {"const": "bounded"},
+        "position": {"enum": ["super", "sub", "baseline", null]},
+        "distinct_thresholds": {"type": "integer", "minimum": 1, "maximum": 255},
+        "lower": {"$ref": "#/$defs/witness"},
+        "upper": {"$ref": "#/$defs/witness"}
+      }
+    }
+  ],
+  "unevaluatedProperties": false,
+  "$defs": {
+    "witness": {
+      "type": "object",
+      "required": ["fraction", "threshold", "first", "second"],
+      "properties": {
+        "fraction": {
+          "description": "Reduced numerator and denominator for the fraction of pairs with operand ink above base ink, counting ties as one half.",
+          "type": "array", "minItems": 2, "maxItems": 2,
+          "prefixItems": [
+            {"type": "integer", "minimum": 0, "maximum": 2147483648},
+            {"type": "integer", "minimum": 1, "maximum": 2147483648}
+          ]
+        },
+        "threshold": {"type": "integer", "minimum": 0, "maximum": 254},
+        "first": {"$ref": "#/$defs/edits", "description": "Edits to the base."},
+        "second": {"$ref": "#/$defs/edits", "description": "Edits to the operand."}
+      },
+      "additionalProperties": false
+    },
+    "edits": {
+      "type": "object",
+      "required": ["insert", "remove"],
+      "properties": {
+        "insert": {"$ref": "#/$defs/pixels"},
+        "remove": {"$ref": "#/$defs/pixels"}
+      },
+      "additionalProperties": false
+    },
+    "pixels": {
+      "description": "Page coordinates [x, y]. Each witness shares one edit budget across all four lists.",
+      "type": "array", "maxItems": 4, "uniqueItems": true,
+      "items": {"$ref": "types.schema.json#/$defs/xy", "items": {"maximum": 24999}}
+    }
+  }
+}

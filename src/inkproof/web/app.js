@@ -498,6 +498,8 @@ function renderEvidence(){
   if((live&&['number','point'].includes(f.kind)&&f.box[2]-f.box[0]<=512)||(target&&example?.ranking)){
     body+='<button id="rankReadings" class="comparelink">'+(live?'Rank alternative readings':'Compare the font fit')+icon('right')+'</button>';
   }
+  if(['point','number'].includes(f.kind)&&/[0-9]/.test(f.text||'')&&f.box[2]-f.box[0]<=256&&f.box[3]-f.box[1]<=128&&String(f.text).replace(/[^0-9]/g,'').length<=12)
+    body+='<button id="positionTest" class="comparelink">Test point placement '+icon('right')+'</button>';
   if(wells&&f.page===2)body+='<p class="small">Controlled trial. The submitted text can differ from both original readings.</p>';
   if(e.forecast)body+='<button id="forecastLink" class="comparelink">Cover this cell and predict the mark '+icon('right')+'</button>';
   if(f.kind==='point')body+='<p class="small">Only the separator is compared. Unchanged digits are shown for context.</p>';
@@ -588,7 +590,7 @@ function record(action){
   say(action==='edit'?'Correction saved':action==='keep'?'Kept the original entry':action==='undo'?'Undone':'Redone');
 }
 function modal(title,body,wide=false){
-  $('modal').classList.remove('challenge','forecast','wells','sampling','tournament','spot');
+  $('modal').classList.remove('challenge','forecast','wells','sampling','tournament','spot','placement');
   $('modalTitle').textContent=title;
   $('modalContent').innerHTML=body;
   $('modal').classList.toggle('wide',wide);
@@ -856,6 +858,25 @@ async function recheck(){
   }catch(error){if(loading.isConnected)loading.textContent=String(error.message||error);}
 }
 
+
+function pointTest(fromField=true){
+  const here=page,box=focus?.box,labels=String(focus?.text||'').replace(/[^0-9]/g,'');
+  const style=['birr','archive'].includes(report.example?.kind)||String(focus?.text||'').includes('·')?'raised':'baseline';
+  const focused=fromField&&here&&box?{
+    labels,style,box,budget:style==='raised'?2:1,
+    credit:'Page '+here.page+' · '+box.join(', '),
+    origin:{box,page:here.page,dpi:report.source.dpi,page_sha256:here.sha256,file_sha256:report.source.sha256},
+    note:'The digit count comes from the submitted field. Confirm it independently. This test does not identify the digits and makes no change to the review.'
+  }:null;
+  makePointTest({focused,getPage:()=>pages.get(here)||getImage(here.image),
+    dialog:modal,download,icon}).catch(fail);
+}
+function route(){
+  if(location.hash==='#challenge')challenge();
+  else if(location.hash==='#positions')pointTest(false);
+  else if(location.hash==='#field')pointTest(true);
+}
+
 function openDialog(){
   const instructions=live?'Choose a scan and its transcription. For a PDF with embedded text, you can leave the transcription empty.':
     'Open a saved InkProof JSON report. To check a new source, start the local workbench with the command below.';
@@ -863,6 +884,8 @@ function openDialog(){
     ${live?'<label for="inputPage">Image, PDF or saved report</label><input id="inputPage" type="file" accept=".json,.pdf,.jpg,.jpeg,.png,.tif,.tiff,.webp,.bmp"><label for="inputClaims">Transcription file</label><input type="file" id="inputClaims" accept=".json,.tsv,.txt,.xml,.alto"><label for="plain">Or paste text</label><textarea id="plain" rows="3" placeholder="One line per source line" spellcheck="false"></textarea><label><input type="checkbox" id="coverage"> Check for unclaimed ink across the page</label><label for="profile">Verification</label><select id="profile"><option value="visual">Standard · text and layout</option><option value="table">Tables · repeated marks</option><option value="guarded">Guarded · challenge the fit</option></select><p id="profileHint" class="small">Compare fitted text with the source. See help for the limits of support.</p>':'<pre class="raw">inkproof serve</pre><label for="inputPage">Report JSON</label><input id="inputPage" type="file" accept=".json">'}
     <div id="error" class="error" role="alert"></div>
     <div class="line group"><span class="small">${live?'Processed on this device':'Offline report'}</span><button id="submitFile" class="dark">${live?'Open and verify':'Open report'}</button></div>`);
+  $('modalContent').insertAdjacentHTML('beforeend','<div class="group"><button id="ptQuick" class="option">Test a decimal on any image '+icon('right')+'</button><p class="small">Crop a number and compare all point positions directly in your browser.</p></div>');
+  $('ptQuick').onclick=()=>pointTest(false);
   if(location.origin==='https://nazeeh111.github.io' && !live){
     $('modalContent').insertAdjacentHTML('beforeend','<div class="group"><h3>Try another example</h3><p><a href="./birr.html#challenge">Three readers and one raised point</a> · <a href="./wells.html#challenge">A tenfold error in a well record</a> · <a href="./aberdeen.html#challenge">A masked cell from 1922</a> · <a href="./#challenge">The missing decimal</a> · <a href="./science.html">Scientific notation and layout</a></p><p class="small"><a href="https://github.com/nazeeh111/inkproof">Get the local workbench</a> to verify your own scans.</p></div>');
   }
@@ -992,6 +1015,7 @@ $('evidence').onclick=e=>{
     if(link)selectItem(link);
   }
   if(e.target.closest('#twins'))twins();
+  if(e.target.closest('#positionTest'))pointTest();
   if(e.target.closest('#otherTest')){
     try{presentChallenge({item:focus,modal,esc,fact,icon,download});}catch(error){fail(error);}
   }
@@ -1026,7 +1050,7 @@ $('spotButton').onclick=()=>{
 $('open').onclick=openDialog;$('export').onclick=exportMenu;$('help').onclick=help;
 $('closeModal').onclick=()=>$('modal').close();
 window.addEventListener('beforeunload',e=>{if(pending){e.preventDefault();e.returnValue=true;}});
-window.addEventListener('hashchange',()=>{if(location.hash==='#challenge')challenge();});
+window.addEventListener('hashchange',route);
 document.addEventListener('keydown',e=>{
   if($('modal').open)return;
   if(e.target===$('editText')&&e.key==='Enter'){e.preventDefault();record('edit');return;}
@@ -1049,6 +1073,6 @@ window.addEventListener('resize',()=>{
   clearTimeout(timer);
   timer=setTimeout(()=>{if(innerWidth>1070)showRail(false);sizePage();if(!fitMode&&imageData)centerSelection();updateLens();},100);
 });
-try{activate(JSON.parse($('payload').textContent));if(location.hash==='#challenge')challenge();}catch(error){fail(error);}
+try{activate(JSON.parse($('payload').textContent));route();}catch(error){fail(error);}
 
 })();

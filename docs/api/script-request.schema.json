@@ -1,0 +1,32 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://nazeeh111.github.io/inkproof/api/script-request.schema.json",
+  "title": "Inspect the vertical placement of two marks",
+  "description": "Use disjoint boxes on one page with the base to the left. Each box can contain up to 32,768 pixels. Their combined vertical span is at most 512 pixels.",
+  "type": "object",
+  "required": ["source", "base", "operand"],
+  "properties": {
+    "source": {
+      "$ref": "types.schema.json#/$defs/base64",
+      "description": "Original image or PDF bytes. The entire JSON body must fit in 48 MiB.",
+      "maxLength": 50331648
+    },
+    "page": {"$ref": "types.schema.json#/$defs/positive", "default": 1},
+    "dpi": {"$ref": "types.schema.json#/$defs/dpi"},
+    "base": {"$ref": "types.schema.json#/$defs/box"},
+    "operand": {"$ref": "types.schema.json#/$defs/box"},
+    "budget": {
+      "description": "Maximum number of ink and paper label changes across both boxes together.",
+      "type": "integer", "minimum": 0, "maximum": 4, "default": 2
+    },
+    "levels": {"$ref": "#/$defs/cutoffs", "default": [80, 176]}
+  },
+  "additionalProperties": false,
+  "$defs": {
+    "cutoffs": {
+      "description": "Inclusive range of shared integer cutoffs. The first must not exceed the second.",
+      "type": "array", "minItems": 2, "maxItems": 2,
+      "items": {"type": "integer", "minimum": 0, "maximum": 254}
+    }
+  }
+}

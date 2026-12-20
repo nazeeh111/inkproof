@@ -1,5 +1,7 @@
 # InkProof API
 
+[Check point placement or mathematical scripts](inspection.md) · [Audit a sample of unreviewed fields](../review.md)
+
 Use `verify` to check submitted readings against the rendered page. Use `audit` for the experimental table profile. Both return a [Report](report.schema.json) with normalized claims, findings and a separate review history.
 
 [Loopback HTTP](#loopback-http) · [Claims and coordinates](#claims-and-coordinates) · [Review and export](#review-and-export) · [Pixel evidence](#pixel-evidence) · [Offline validation](#offline-validation)

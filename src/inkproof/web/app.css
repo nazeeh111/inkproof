@@ -564,3 +564,85 @@ body:has(#modal.challenge[open])>:is(header,#body){visibility:hidden}
   .spotCounts,.spotChoices{gap:6px}
   #spot .spotChoices .outline{font-size:13px}
 }
+
+/* Point placement. The two images use the same pixel scale. */
+#modal.placement{width:min(1070px,96vw);max-height:95dvh}
+#modal.placement #modalContent{padding:0}
+#modal.placement .modalhead{padding:14px 24px}
+#pointTest{padding:0 24px 16px}
+.ptTop,.ptLabel,.ptLegend,.ptForm,.ptAction,#ptControls{display:flex;gap:12px;align-items:center}
+.ptTop{padding:14px 0;flex-wrap:wrap}
+#ptCase{max-width:100%;font-weight:600;min-width:218px}
+#ptSave{margin-left:auto}
+#ptError:not(:empty){padding:8px 0 16px;color:var(--issue)}
+.ptGrid{display:grid;grid-template-columns:minmax(0,1.72fr) minmax(314px,1fr);border:1px solid var(--edge);border-radius:10px;overflow:hidden}
+.ptVisual{background:#f6f7f7;padding:8px 18px 4px;min-width:0}
+.ptLabel{height:41px;justify-content:space-between;gap:6px;line-height:1.2}
+#modalContent .ptLabel h3{margin:0;overflow-wrap:anywhere}
+.ptLabel>span{color:var(--muted);font-size:12px;text-align:right}
+.ptViewport{background:#fff;border:1px solid var(--edge);border-radius:6px;display:grid;place-items:center;height:clamp(117px,18dvh,188px);overflow:hidden}
+#modalContent .ptViewport canvas{image-rendering:pixelated;border:0;max-height:100%;width:100%;height:100%;object-fit:contain;cursor:crosshair;border-radius:0;margin:0;min-height:0}
+.ptViewport{grid-template-columns:minmax(0,1fr);grid-template-rows:minmax(0,1fr)}
+#ptNoMask{color:var(--muted)}
+.ptTabs{display:flex;gap:2px;align-items:center}
+.ptTabs button{font-size:12px;padding:0 9px;min-height:27px;color:#565b62}
+.ptTabs button[aria-pressed=true]{background:#fff;box-shadow:0 0 0 1px #dde1e6;color:var(--ink)}
+.ptLegend{min-height:36px;font-size:12px;line-height:1.15;color:#444951;flex-wrap:wrap;gap:6px 12px;padding:8px 0}
+.ptLegend>span:not(:last-child)::before{content:'';display:inline-block;vertical-align:1px;width:8px;height:8px;border-radius:2px;margin-right:6px;background:var(--swatch)}
+.ptMinus{--swatch:#0060e7}.ptPlus{--swatch:#dc2630}.ptBand{--swatch:#2e906f}
+.ptMuted .ptLegend>span:not(:last-child){visibility:hidden}
+#ptReadout{margin-left:auto;font:11px var(--mono)}
+.ptChoices{padding:18px 20px 12px;display:flex;flex-direction:column;gap:6px;border-left:1px solid var(--edge);min-width:0}
+#ptStatus h3{font-size:21px;letter-spacing:-.5px;font-weight:600;line-height:1.18;overflow-wrap:anywhere}
+#modalContent #ptStatus p{font-size:13px;margin-bottom:4px;color:var(--muted);overflow-wrap:anywhere}
+.ptRow{display:grid;width:100%;grid-template-columns:minmax(95px,1fr) 94px 44px;gap:4px;padding:0 8px;text-align:left;font-size:13px}
+.ptRow>span+span{text-align:right}
+.ptHead{color:var(--muted);font-size:12px;align-items:end;border-bottom:1px solid var(--edge);padding-block:3px 6px}
+#ptRows{display:flex;flex-direction:column;gap:4px;max-height:clamp(202px,29dvh,300px);overflow:auto;padding:3px}
+button.ptRow{min-height:35px;flex:none;border:1px solid transparent}
+button.ptRow>span:first-child{font:16px var(--mono);overflow-wrap:anywhere;white-space:normal}
+.ptRow.ptPass>span:last-child{color:var(--ok);font-weight:600}
+button.ptRow[aria-pressed=true]{background:#f0f6ff;border-color:#4379b8;color:#133e73}
+#modalContent #ptDetail{color:var(--muted);margin:2px 0 0;font-size:12px}
+#ptControls{display:grid;grid-template-columns:72px 112px 140px 160px minmax(135px,1fr);align-items:stretch;gap:20px;padding:16px 0}
+#modalContent #ptControls label,#modalContent .ptForm label{margin:0;font-size:13px;line-height:1.3}
+#ptControls select,#ptControls input,.ptForm input{display:block;width:100%;margin-top:5px}
+#ptControls .ptBudget input{height:32px;margin-top:5px}
+#ptNumber{font:600 13px var(--mono);color:var(--accent)}
+#ptFoot{border-top:1px solid var(--edge);padding-top:12px;color:var(--muted);font-size:13px}
+#ptFoot details{border:none;padding:0;margin:0}
+#ptFoot summary{color:var(--ink);padding:0;font-size:13px}
+#ptFoot details p{max-width:82ch;margin-top:10px}
+#modalContent #ptNote{margin:0 0 7px}
+.ptFrame{max-height:45dvh;background:#f2f4f6;overflow:auto;border-radius:6px;box-shadow:0 0 0 1px var(--edge)}
+.ptFrame>div{position:relative;margin:0 auto}
+#modalContent #ptSheet{display:block;image-rendering:pixelated;cursor:crosshair;touch-action:none;border:0;border-radius:0;margin:0}
+#ptSelection{position:absolute;outline:2px solid #0060e7;pointer-events:none;background:rgba(35,107,232,.12)}
+.ptForm{margin-top:15px;display:grid;grid-template-columns:repeat(4,84px) 1fr;align-items:end}
+.ptForm input{width:100%;border:1px solid var(--control);border-radius:5px;padding:5px;height:34px}
+.ptAction{justify-content:end}
+#modalContent #ptHint{margin:10px 0 0}
+@media(max-width:840px){
+  #ptControls{grid-template-columns:80px 1fr 1fr;gap:10px 16px}
+  #ptControls .ptBudget{grid-column:span 2}
+  .ptVisual{padding-inline:10px}
+  .ptChoices{padding:14px}
+  .ptLabel{height:auto;min-height:42px}
+  .ptGrid{grid-template-columns:minmax(0,1fr) 296px}
+  .ptForm{grid-template-columns:repeat(4,1fr)}
+  .ptAction{grid-column:1/-1}
+}
+@media(max-width:700px){
+  #modal.placement .modalhead{padding:10px 14px}
+  #pointTest{padding:0 12px 12px}
+  .ptGrid{display:flex;flex-direction:column}
+  .ptTop{gap:8px;padding:10px 0}
+  #ptCase{width:100%}
+  .ptViewport{height:clamp(92px,15dvh,128px)}
+  .ptChoices{border:0;border-top:1px solid var(--edge)}
+  .ptLegend{font-size:11px}
+  #ptStatus h3{font-size:18px}
+  #ptRows{max-height:230px}
+  #ptControls{grid-template-columns:repeat(2,minmax(0,1fr))}
+  #modal.placement{max-width:calc(100vw - 12px)}
+}
