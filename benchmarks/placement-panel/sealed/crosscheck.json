@@ -1,0 +1,4760 @@
+[
+ {
+  "id": "00036b2912471f800360f327",
+  "pdfminer": [
+   {
+    "origin": [
+     144.42753,
+     662.985
+    ],
+    "pdfium": [
+     144.42754,
+     662.98499
+    ],
+    "text": "i"
+   },
+   {
+    "origin": [
+     147.486,
+     666.602
+    ],
+    "pdfium": [
+     147.48599,
+     666.60199
+    ],
+    "text": "+"
+   }
+  ],
+  "xml": {
+   "paragraph_text": "d0a56bc1bf344aebbd054f0b8706bd58d7c21b764d0e915ae6f5e4eb4dffdd9f",
+   "raw_base": "i",
+   "raw_operand": "+",
+   "tag": "msup",
+   "xpath": "/article/body/sec[1]/p[1]/inline-formula[3]/mml:math/mml:mrow/mml:mrow/mml:msup"
+  }
+ },
+ {
+  "id": "003e25779199d0274c00f7f3",
+  "pdfminer": [
+   {
+    "origin": [
+     142.20432,
+     622.457
+    ],
+    "pdfium": [
+     142.20432,
+     622.45697
+    ],
+    "text": "F"
+   },
+   {
+    "origin": [
+     147.74907,
+     622.457
+    ],
+    "pdfium": [
+     147.74907,
+     622.45697
+    ],
+    "text": "e"
+   },
+   {
+    "origin": [
+     152.528,
+     626.073
+    ],
+    "pdfium": [
+     152.528,
+     626.073
+    ],
+    "text": "3"
+   },
+   {
+    "origin": [
+     156.314,
+     626.073
+    ],
+    "pdfium": [
+     156.314,
+     626.073
+    ],
+    "text": "+"
+   }
+  ],
+  "xml": {
+   "paragraph_text": "8056ef51f6be8038086600fec58444505dea6fb27e8380bb915cc2cc77324833",
+   "raw_base": "Fe",
+   "raw_operand": "3+",
+   "tag": "sup",
+   "xpath": "/article/body/sec[3]/p[1]/sup[5]"
+  }
+ },
+ {
+  "id": "00c336ea78f3d60c939fc80a",
+  "pdfminer": [
+   {
+    "origin": [
+     115.7657,
+     124.89392
+    ],
+    "pdfium": [
+     115.7657,
+     124.89392
+    ],
+    "text": "I"
+   },
+   {
+    "origin": [
+     118.09006,
+     124.89392
+    ],
+    "pdfium": [
+     118.09006,
+     124.89392
+    ],
+    "text": "n"
+   }
+  ],
+  "xml": {
+   "paragraph_text": "367ca1a33e2e8490a44ee9adb2ce59ee1be506900c7e5425bd47036226fab829",
+   "raw_base": "I",
+   "raw_operand": "n",
+   "tag": "p",
+   "xpath": "/article/body/sec[1]/p[5]"
+  }
+ },
+ {
+  "id": "019a2828e2a476929bd842be",
+  "pdfminer": [
+   {
+    "origin": [
+     492.20769,
+     323.99991
+    ],
+    "pdfium": [
+     492.20767,
+     323.99991
+    ],
+    "text": "H"
+   },
+   {
+    "origin": [
+     499.40771,
+     326.8913
+    ],
+    "pdfium": [
+     499.40771,
+     326.8913
+    ],
+    "text": "+"
+   }
+  ],
+  "xml": {
+   "paragraph_text": "3ef339923caa89fd128e55dac670aa9f3b8024748c074fd090f5bf711dfcfdf4",
+   "raw_base": "H",
+   "raw_operand": "+",
+   "tag": "sup",
+   "xpath": "/article/body/sec[2]/sec[4]/sec[8]/p[2]/sup"
+  }
+ },
+ {
+  "id": "01d66fe8dc51e4fbcb232a9c",
+  "pdfminer": [
+   {
+    "origin": [
+     155.637,
+     494.2836
+    ],
+    "pdfium": [
+     155.63702,
+     494.2836
+    ],
+    "text": "m"
+   },
+   {
+    "origin": [
+     163.4183,
+     497.5111
+    ],
+    "pdfium": [
+     163.4183,
+     497.51111
+    ],
+    "text": "3"
+   }
+  ],
+  "xml": {
+   "paragraph_text": "7ef8792e074c04dc6632a162365261a70ef2763b455b5fa3f0718560c72f4590",
+   "raw_base": "m",
+   "raw_operand": "3",
+   "tag": "sup",
+   "xpath": "/article/body/sec[1]/p/sup[2]"
+  }
+ },
+ {
+  "id": "03058e411abb71fbe97504a1",
+  "pdfminer": [
+   {
+    "origin": [
+     483.93082,
+     681.392
+    ],
+    "pdfium": [
+     483.93082,
+     681.39203
+    ],
+    "text": "O"
+   },
+   {
+    "origin": [
+     491.3007,
+     679.7478
+    ],
+    "pdfium": [
+     491.30069,
+     679.7478
+    ],
+    "text": "3"
+   }
+  ],
+  "xml": {
+   "paragraph_text": "887bc56ba382b32e329db580b3fec71914bc70d0830ca80d169b0bcb6f1a4258",
+   "raw_base": "O",
+   "raw_operand": "3",
+   "tag": "sub",
+   "xpath": "/article/body/sec[3]/p[2]/sub[3]"
+  }
+ },
+ {
+  "id": "04932af5953e73e045ff5b0e",
+  "pdfminer": [
+   {
+    "origin": [
+     532.57891,
+     655.42538
+    ],
+    "pdfium": [
+     532.57898,
+     655.42535
+    ],
+    "text": "T"
+   },
+   {
+    "origin": [
+     538.71897,
+     655.42538
+    ],
+    "pdfium": [
+     538.71899,
+     655.42535
+    ],
+    "text": "D"
+   },
+   {
+    "origin": [
+     546.00904,
+     655.42538
+    ],
+    "pdfium": [
+     546.00909,
+     655.42535
+    ],
+    "text": "7"
+   }
+  ],
+  "xml": {
+   "paragraph_text": "5b4ff2ef3ee6860e905b33c3d5f589e50c09c4e27093b16a54c1da88a474d095",
+   "raw_base": "TD",
+   "raw_operand": "7",
+   "tag": "p",
+   "xpath": "/article/body/sec[4]/p[4]"
+  }
+ },
+ {
+  "id": "05377aabae4ad4882b6adae5",
+  "pdfminer": [
+   {
+    "origin": [
+     344.3461,
+     127.7446
+    ],
+    "pdfium": [
+     344.37311,
+     127.7446
+    ],
+    "text": "κ"
+   },
+   {
+    "origin": [
+     349.5034,
+     130.8046
+    ],
+    "pdfium": [
+     349.50339,
+     130.8046
+    ],
+    "text": "e"
+   },
+   {
+    "origin": [
+     352.03645,
+     130.8046
+    ],
+    "pdfium": [
+     352.03644,
+     130.8046
+    ],
+    "text": "q"
+   }
+  ],
+  "xml": {
+   "paragraph_text": "a05c426149ad87d695c1738e379271d59c597b806b7ddf8dfab72691213a21fc",
+   "raw_base": "κ",
+   "raw_operand": "eq",
+   "tag": "sup",
+   "xpath": "/article/body/sec[2]/sec[2]/p[6]/sup[3]"
+  }
+ },
+ {
+  "id": "0588347a36bf2ecb6446d077",
+  "pdfminer": [
+   {
+    "origin": [
+     177.30727,
+     307.131
+    ],
+    "pdfium": [
+     177.30725,
+     307.13101
+    ],
+    "text": "D"
+   },
+   {
+    "origin": [
+     185.17254,
+     307.131
+    ],
+    "pdfium": [
+     185.17253,
+     307.13101
+    ],
+    "text": "5"
+   },
+   {
+    "origin": [
+     190.25346,
+     307.131
+    ],
+    "pdfium": [
+     190.25346,
+     307.13101
+    ],
+    "text": "0"
+   },
+   {
+    "origin": [
+     195.33439,
+     307.131
+    ],
+    "pdfium": [
+     195.33438,
+     307.13101
+    ],
+    "text": "0"
+   }
+  ],
+  "xml": {
+   "paragraph_text": "9d827e3da9473d283fa474350c7ab42d1656f8aab13727974f4bb7c043da5f9d",
+   "raw_base": "D",
+   "raw_operand": "500",
+   "tag": "p",
+   "xpath": "/article/body/sec[2]/p[5]"
+  }
+ },
+ {
+  "id": "0673bff804bcdb7e79055204",
+  "pdfminer": [
+   {
+    "origin": [
+     280.68742,
+     124.8944
+    ],
+    "pdfium": [
+     280.68741,
+     124.8944
+    ],
+    "text": "T"
+   },
+   {
+    "origin": [
+     285.67641,
+     124.8944
+    ],
+    "pdfium": [
+     285.67642,
+     124.8944
+    ],
+    "text": "h"
+   },
+   {
+    "origin": [
+     290.43856,
+     124.8944
+    ],
+    "pdfium": [
+     290.43857,
+     124.8944
+    ],
+    "text": "e"
+   }
+  ],
+  "xml": {
+   "paragraph_text": "cf3971cfa500db4cdd80ee7a88243c1a30321e02d61e4dd4cf447c083956c14b",
+   "raw_base": "Th",
+   "raw_operand": "e",
+   "tag": "p",
+   "xpath": "/article/body/sec[2]/sec[3]/p[2]"
+  }
+ },
+ {
+  "id": "0bfbe6b39ffa48da4fa5a845",
+  "pdfminer": [
+   {
+    "origin": [
+     97.88351,
+     183.34527
+    ],
+    "pdfium": [
+     97.88352,
+     183.34528
+    ],
+    "text": "L"
+   },
+   {
+    "origin": [
+     102.99913,
+     183.34527
+    ],
+    "pdfium": [
+     102.99915,
+     183.34528
+    ],
+    "text": "i"
+   },
+   {
+    "origin": [
+     105.5622,
+     186.2361
+    ],
+    "pdfium": [
+     105.5622,
+     186.2361
+    ],
+    "text": "+"
+   }
+  ],
+  "xml": {
+   "paragraph_text": "d2eb4136c4ff7dfe30881dbc60513a6bf6209950ab5b59663b27b519757f34bf",
+   "raw_base": "Li",
+   "raw_operand": "+",
+   "tag": "sup",
+   "xpath": "/article/body/sec[2]/sec[6]/p[2]/sup[2]"
+  }
+ },
+ {
+  "id": "0c3488d7f20725a675890284",
+  "pdfminer": [
+   {
+    "origin": [
+     528.44562,
+     559.22443
+    ],
+    "pdfium": [
+     528.44562,
+     559.22443
+    ],
+    "text": "p"
+   },
+   {
+    "origin": [
+     532.8194,
+     557.87439
+    ],
+    "pdfium": [
+     532.8194,
+     557.87439
+    ],
+    "text": "r"
+   }
+  ],
+  "xml": {
+   "paragraph_text": "45b5037a6c0be3fa6d785024affdc5e4b51a42ab25bd0bc5e0c7769060c37146",
+   "raw_base": "p",
+   "raw_operand": "r",
+   "tag": "msub",
+   "xpath": "/article/body/sec[3]/sec[3]/sec[1]/p[2]/inline-formula[2]/alternatives/mml:math/mml:mrow/mml:msub"
+  }
+ },
+ {
+  "id": "0d9f478df23a4a52faa00df2",
+  "pdfminer": [
+   {
+    "origin": [
+     483.70787,
+     217.24624
+    ],
+    "pdfium": [
+     483.70795,
+     217.24623
+    ],
+    "text": "P"
+   },
+   {
+    "origin": [
+     489.32792,
+     217.24624
+    ],
+    "pdfium": [
+     489.328,
+     217.24623
+    ],
+    "text": "M"
+   },
+   {
+    "origin": [
+     498.2172,
+     215.5464
+    ],
+    "pdfium": [
+     498.21719,
+     215.5464
+    ],
+    "text": "2"
+   },
+   {
+    "origin": [
+     501.80965,
+     215.5464
+    ],
+    "pdfium": [
+     501.80963,
+     215.5464
+    ],
+    "text": "."
+   },
+   {
+    "origin": [
+     503.44463,
+     215.5464
+    ],
+    "pdfium": [
+     503.44461,
+     215.5464
+    ],
+    "text": "5"
+   }
+  ],
+  "xml": {
+   "paragraph_text": "74546f34b4453f30821cda78a516975bef70d854bd949f0585fe08e5c22cc817",
+   "raw_base": "PM",
+   "raw_operand": "2.5",
+   "tag": "sub",
+   "xpath": "/article/body/sec[3]/sec/p[3]/sub[10]"
+  }
+ },
+ {
+  "id": "0dd67b4b1a0f44502670ab72",
+  "pdfminer": [
+   {
+    "origin": [
+     359.72235,
+     241.2388
+    ],
+    "pdfium": [
+     359.72235,
+     241.2388
+    ],
+    "text": "M"
+   },
+   {
+    "origin": [
+     368.98335,
+     241.2388
+    ],
+    "pdfium": [
+     368.98334,
+     241.2388
+    ],
+    "text": "C"
+   },
+   {
+    "origin": [
+     375.96585,
+     241.2388
+    ],
+    "pdfium": [
+     375.96585,
+     241.2388
+    ],
+    "text": "3"
+   }
+  ],
+  "xml": {
+   "paragraph_text": "178fdcdac605381a68bf9790cab409600669331bd42a6a0c35bafc27aaf5e259",
+   "raw_base": "MC",
+   "raw_operand": "3",
+   "tag": "p",
+   "xpath": "/article/body/sec[3]/sec[5]/p[2]"
+  }
+ },
+ {
+  "id": "0e27e2173d73bc34be8d9446",
+  "pdfminer": [
+   {
+    "origin": [
+     337.173,
+     179.3627
+    ],
+    "pdfium": [
+     337.173,
+     179.3627
+    ],
+    "text": "M"
+   },
+   {
+    "origin": [
+     345.111,
+     179.3627
+    ],
+    "pdfium": [
+     345.11099,
+     179.3627
+    ],
+    "text": "n"
+   },
+   {
+    "origin": [
+     350.01901,
+     182.5127
+    ],
+    "pdfium": [
+     350.01901,
+     182.5127
+    ],
+    "text": "2"
+   },
+   {
+    "origin": [
+     352.81531,
+     182.5127
+    ],
+    "pdfium": [
+     352.81531,
+     182.5127
+    ],
+    "text": "+"
+   }
+  ],
+  "xml": {
+   "paragraph_text": "2366c7228317f5289dc610954801c5f767a838234dbfd8df589448682dfeabc6",
+   "raw_base": "Mn",
+   "raw_operand": "2+",
+   "tag": "sup",
+   "xpath": "/article/body/sec[2]/sec[3]/p[2]/sup[2]"
+  }
+ },
+ {
+  "id": "0e4042fdf7a3db88086c63f7",
+  "pdfminer": [
+   {
+    "origin": [
+     185.9397,
+     126.8647
+    ],
+    "pdfium": [
+     185.93971,
+     126.8647
+    ],
+    "text": "P"
+   },
+   {
+    "origin": [
+     191.2882,
+     126.8647
+    ],
+    "pdfium": [
+     191.28821,
+     126.8647
+    ],
+    "text": "M"
+   },
+   {
+    "origin": [
+     199.757,
+     124.9622
+    ],
+    "pdfium": [
+     199.757,
+     124.9622
+    ],
+    "text": "2"
+   },
+   {
+    "origin": [
+     202.721,
+     124.9622
+    ],
+    "pdfium": [
+     202.72101,
+     124.9622
+    ],
+    "text": "."
+   },
+   {
+    "origin": [
+     204.1289,
+     124.9622
+    ],
+    "pdfium": [
+     204.12891,
+     124.9622
+    ],
+    "text": "5"
+   }
+  ],
+  "xml": {
+   "paragraph_text": "00254758b2a6108f6251bd09d4d6f8d33a248bca81bf63a62a7105adbbf89b08",
+   "raw_base": "PM",
+   "raw_operand": "2.5",
+   "tag": "sub",
+   "xpath": "/article/body/sec[2]/p/sub[23]"
+  }
+ },
+ {
+  "id": "0fb052fe58a027504a1b90fb",
+  "pdfminer": [
+   {
+    "origin": [
+     322.0889,
+     500.872
+    ],
+    "pdfium": [
+     322.08887,
+     500.87201
+    ],
+    "text": "S"
+   },
+   {
+    "origin": [
+     327.41864,
+     500.872
+    ],
+    "pdfium": [
+     327.41864,
+     500.87201
+    ],
+    "text": "r"
+   },
+   {
+    "origin": [
+     331.424,
+     499.053
+    ],
+    "pdfium": [
+     331.42401,
+     499.05301
+    ],
+    "text": "1"
+   },
+   {
+    "origin": [
+     335.2098,
+     499.053
+    ],
+    "pdfium": [
+     335.20981,
+     499.05301
+    ],
+    "text": "0"
+   }
+  ],
+  "xml": {
+   "paragraph_text": "35e4979266db42493d1ab1312f9a3904130fbee465bf34eb3a2bf3342bf21ece",
+   "raw_base": "Sr",
+   "raw_operand": "10",
+   "tag": "sub",
+   "xpath": "/article/body/sec[4]/sec[1]/p/sub[7]"
+  }
+ },
+ {
+  "id": "112eb7f3299f8c6e194a0683",
+  "pdfminer": [
+   {
+    "origin": [
+     416.74904,
+     704.63583
+    ],
+    "pdfium": [
+     416.74905,
+     704.6358
+    ],
+    "text": "t"
+   },
+   {
+    "origin": [
+     419.64081,
+     703.04858
+    ],
+    "pdfium": [
+     419.64081,
+     703.04858
+    ],
+    "text": "+"
+   }
+  ],
+  "xml": {
+   "paragraph_text": "7f17bc45ce5c13806037023aa59c470cdcaee2e50307deffdbe6c42d176a7bc6",
+   "raw_base": "t",
+   "raw_operand": "+",
+   "tag": "sub",
+   "xpath": "/article/body/sec[2]/p[7]/sub[2]"
+  }
+ },
+ {
+  "id": "128d92a8136306dac79382d3",
+  "pdfminer": [
+   {
+    "origin": [
+     291.731,
+     555.322
+    ],
+    "pdfium": [
+     291.73099,
+     555.32202
+    ],
+    "text": "D"
+   },
+   {
+    "origin": [
+     299.703,
+     553.513
+    ],
+    "pdfium": [
+     299.703,
+     553.513
+    ],
+    "text": "R"
+   }
+  ],
+  "xml": {
+   "paragraph_text": "787753e2cdd5c58c24a7678f8f0efead67de82f3244bdaafad80489431f26f77",
+   "raw_base": "D",
+   "raw_operand": "R",
+   "tag": "msub",
+   "xpath": "/article/body/sec[3]/sec[3]/sec[3]/p[1]/inline-formula[4]/mml:math/mml:mrow/mml:msub"
+  }
+ },
+ {
+  "id": "14e8df91d3cc0bf17d687010",
+  "pdfminer": [
+   {
+    "origin": [
+     353.99204,
+     668.40851
+    ],
+    "pdfium": [
+     353.99203,
+     668.40851
+    ],
+    "text": "2"
+   },
+   {
+    "origin": [
+     358.78209,
+     668.40851
+    ],
+    "pdfium": [
+     358.78207,
+     668.40851
+    ],
+    "text": "1"
+   },
+   {
+    "origin": [
+     363.57214,
+     668.40851
+    ],
+    "pdfium": [
+     363.57214,
+     668.40851
+    ],
+    "text": "3"
+   }
+  ],
+  "xml": {
+   "paragraph_text": "7c0127f116e7b6111ec9e14fbc74a0fbae967553358e2924d10b4421f8a7b68b",
+   "raw_base": "21",
+   "raw_operand": "3",
+   "tag": "p",
+   "xpath": "/article/body/sec[1]/p[1]"
+  }
+ },
+ {
+  "id": "1509985834b256fbc58b3085",
+  "pdfminer": [
+   {
+    "origin": [
+     181.05204,
+     460.344
+    ],
+    "pdfium": [
+     181.05203,
+     460.34399
+    ],
+    "text": "Z"
+   },
+   {
+    "origin": [
+     187.71038,
+     460.344
+    ],
+    "pdfium": [
+     187.71039,
+     460.34399
+    ],
+    "text": "n"
+   },
+   {
+    "origin": [
+     193.524,
+     463.961
+    ],
+    "pdfium": [
+     193.524,
+     463.961
+    ],
+    "text": "2"
+   },
+   {
+    "origin": [
+     197.3098,
+     463.961
+    ],
+    "pdfium": [
+     197.3098,
+     463.961
+    ],
+    "text": "+"
+   }
+  ],
+  "xml": {
+   "paragraph_text": "be1d6b6c2318fe8d3a5ad47d6e1a5b4a122264afb3f5904b1538079d284a797c",
+   "raw_base": "Zn",
+   "raw_operand": "2+",
+   "tag": "sup",
+   "xpath": "/article/body/sec[1]/p[4]/sup[7]"
+  }
+ },
+ {
+  "id": "171c133e1a4eed059ec881a6",
+  "pdfminer": [
+   {
+    "origin": [
+     381.91653,
+     473.38587
+    ],
+    "pdfium": [
+     381.91653,
+     473.38586
+    ],
+    "text": "m"
+   },
+   {
+    "origin": [
+     390.0471,
+     477.8644
+    ],
+    "pdfium": [
+     390.04709,
+     477.86441
+    ],
+    "text": "3"
+   }
+  ],
+  "xml": {
+   "paragraph_text": "4ebe6924f2d21fdba6d2d92fc700b693a209a2584c7159d97584d5ae616a98ab",
+   "raw_base": "m",
+   "raw_operand": "3",
+   "tag": "sup",
+   "xpath": "/article/body/sec[4]/p[3]/sup[3]"
+  }
+ },
+ {
+  "id": "18352ff656cc4eab27c969d2",
+  "pdfminer": [
+   {
+    "origin": [
+     505.1789,
+     133.0422
+    ],
+    "pdfium": [
+     505.17892,
+     133.04221
+    ],
+    "text": "π"
+   },
+   {
+    "origin": [
+     510.3314,
+     133.0422
+    ],
+    "pdfium": [
+     510.33142,
+     133.04221
+    ],
+    "text": "ε"
+   },
+   {
+    "origin": [
+     514.5453,
+     136.1022
+    ],
+    "pdfium": [
+     514.54529,
+     136.1022
+    ],
+    "text": "1"
+   },
+   {
+    "origin": [
+     517.365,
+     136.1022
+    ],
+    "pdfium": [
+     517.36499,
+     136.1022
+    ],
+    "text": "."
+   },
+   {
+    "origin": [
+     518.7105,
+     136.1022
+    ],
+    "pdfium": [
+     518.71051,
+     136.1022
+    ],
+    "text": "5"
+   }
+  ],
+  "xml": {
+   "paragraph_text": "cba29a199b49d7ab210021753ed9c15548f8551546820872d5756ce08acf690b",
+   "raw_base": "πε",
+   "raw_operand": "1.5",
+   "tag": "sup",
+   "xpath": "/article/body/sec[1]/sec[4]/p[7]/sup[2]"
+  }
+ },
+ {
+  "id": "1a0c885a64e3caf0728e98bf",
+  "pdfminer": [
+   {
+    "origin": [
+     142.01018,
+     174.475
+    ],
+    "pdfium": [
+     142.01018,
+     174.47501
+    ],
+    "text": "M"
+   },
+   {
+    "origin": [
+     151.41595,
+     174.475
+    ],
+    "pdfium": [
+     151.41595,
+     174.47501
+    ],
+    "text": "g"
+   },
+   {
+    "origin": [
+     156.941,
+     172.61
+    ],
+    "pdfium": [
+     156.94099,
+     172.61
+    ],
+    "text": "3"
+   }
+  ],
+  "xml": {
+   "paragraph_text": "013d4cae5a5ca7450cd7c9dffc327338dd836d8435d147fd4c6905482547de92",
+   "raw_base": "Mg",
+   "raw_operand": "3",
+   "tag": "sub",
+   "xpath": "/article/body/sec[5]/p/sub[2]"
+  }
+ },
+ {
+  "id": "1e7a8ef092d38e6b1930700f",
+  "pdfminer": [
+   {
+    "origin": [
+     187.6322,
+     45.8562
+    ],
+    "pdfium": [
+     187.6322,
+     45.8562
+    ],
+    "text": "E"
+   },
+   {
+    "origin": [
+     192.8567,
+     45.8562
+    ],
+    "pdfium": [
+     192.8567,
+     45.8562
+    ],
+    "text": "1"
+   }
+  ],
+  "xml": {
+   "paragraph_text": "96bb1b6bcbcfe34f99bdd89875aad735118dff51c4a8bc52e2b449b5796a1054",
+   "raw_base": "E",
+   "raw_operand": "1",
+   "tag": "p",
+   "xpath": "/article/body/sec[2]/p[9]"
+  }
+ },
+ {
+  "id": "20a752a0154d6d88264683b6",
+  "pdfminer": [
+   {
+    "origin": [
+     93.71,
+     657.008
+    ],
+    "pdfium": [
+     93.71001,
+     657.008
+    ],
+    "text": "1"
+   },
+   {
+    "origin": [
+     98.6913,
+     657.008
+    ],
+    "pdfium": [
+     98.69131,
+     657.008
+    ],
+    "text": "0"
+   },
+   {
+    "origin": [
+     103.767,
+     660.624
+    ],
+    "pdfium": [
+     103.767,
+     660.62402
+    ],
+    "text": "−"
+   },
+   {
+    "origin": [
+     109.994,
+     660.624
+    ],
+    "pdfium": [
+     109.994,
+     660.62402
+    ],
+    "text": "1"
+   },
+   {
+    "origin": [
+     113.7798,
+     660.624
+    ],
+    "pdfium": [
+     113.7798,
+     660.62402
+    ],
+    "text": "2"
+   }
+  ],
+  "xml": {
+   "paragraph_text": "b32ff36b5c00ca80dcceacad2bdcb94a7cbc3744a56a2270d47df6dd3d2d7dd9",
+   "raw_base": "10",
+   "raw_operand": "−12",
+   "tag": "msup",
+   "xpath": "/article/body/sec[3]/sec[3]/sec[4]/p[1]/inline-formula[1]/mml:math/mml:mrow/mml:mrow/mml:msup"
+  }
+ },
+ {
+  "id": "2159719412b971ac8ba0f269",
+  "pdfminer": [
+   {
+    "origin": [
+     331.14288,
+     193.09629
+    ],
+    "pdfium": [
+     331.14288,
+     193.09628
+    ],
+    "text": "β"
+   },
+   {
+    "origin": [
+     336.0755,
+     191.50861
+    ],
+    "pdfium": [
+     336.0755,
+     191.50861
+    ],
+    "text": "5"
+   }
+  ],
+  "xml": {
+   "paragraph_text": "2e3af44f57b1cbb25c36a3b6dd44d3fc721796dc11b3c6bed2909dba3c48dfaf",
+   "raw_base": "β",
+   "raw_operand": "5",
+   "tag": "sub",
+   "xpath": "/article/body/sec[2]/sec[6]/p[5]/sub[5]"
+  }
+ },
+ {
+  "id": "24258e1f4e61c0a842b2cd97",
+  "pdfminer": [
+   {
+    "origin": [
+     302.66294,
+     500.872
+    ],
+    "pdfium": [
+     302.66293,
+     500.87201
+    ],
+    "text": "C"
+   },
+   {
+    "origin": [
+     309.58515,
+     500.872
+    ],
+    "pdfium": [
+     309.58514,
+     500.87201
+    ],
+    "text": "a"
+   },
+   {
+    "origin": [
+     314.46682,
+     500.872
+    ],
+    "pdfium": [
+     314.4668,
+     500.87201
+    ],
+    "text": "4"
+   }
+  ],
+  "xml": {
+   "paragraph_text": "be1d6b6c2318fe8d3a5ad47d6e1a5b4a122264afb3f5904b1538079d284a797c",
+   "raw_base": "Ca",
+   "raw_operand": "4",
+   "tag": "p",
+   "xpath": "/article/body/sec[1]/p[4]"
+  }
+ },
+ {
+  "id": "250fb75808e0f2f3f0b658b2",
+  "pdfminer": [
+   {
+    "origin": [
+     105.747,
+     566.248
+    ],
+    "pdfium": [
+     105.747,
+     566.24799
+    ],
+    "text": "1"
+   },
+   {
+    "origin": [
+     110.75321,
+     566.248
+    ],
+    "pdfium": [
+     110.7532,
+     566.24799
+    ],
+    "text": "0"
+   },
+   {
+    "origin": [
+     115.855,
+     569.864
+    ],
+    "pdfium": [
+     115.855,
+     569.86401
+    ],
+    "text": "−"
+   },
+   {
+    "origin": [
+     122.082,
+     569.864
+    ],
+    "pdfium": [
+     122.082,
+     569.86401
+    ],
+    "text": "1"
+   },
+   {
+    "origin": [
+     125.8678,
+     569.864
+    ],
+    "pdfium": [
+     125.8678,
+     569.86401
+    ],
+    "text": "0"
+   }
+  ],
+  "xml": {
+   "paragraph_text": "30cf5148cbdaa6512e046b634ba77a72eb3ca97d1892e902ca3ad0d468873cf1",
+   "raw_base": "10",
+   "raw_operand": "−10",
+   "tag": "msup",
+   "xpath": "/article/body/sec[4]/p/inline-formula[6]/mml:math/mml:mrow/mml:mrow/mml:msup"
+  }
+ },
+ {
+  "id": "2520728f29b4d68ba00d17f9",
+  "pdfminer": [
+   {
+    "origin": [
+     218.49375,
+     547.25647
+    ],
+    "pdfium": [
+     218.49374,
+     547.25647
+    ],
+    "text": "D"
+   },
+   {
+    "origin": [
+     225.39344,
+     547.25647
+    ],
+    "pdfium": [
+     225.39343,
+     547.25647
+    ],
+    "text": "3"
+   }
+  ],
+  "xml": {
+   "paragraph_text": "0d05a98ffc46e60ac2fd27cb60f5065c1fa94c9d4a49a0cd5eb1fb15359d7a1b",
+   "raw_base": "D",
+   "raw_operand": "3",
+   "tag": "p",
+   "xpath": "/article/body/sec[2]/sec[4]/sec[10]/p"
+  }
+ },
+ {
+  "id": "2562a6d994af19fa8bd58fa4",
+  "pdfminer": [
+   {
+    "origin": [
+     511.6243,
+     295.8642
+    ],
+    "pdfium": [
+     511.62445,
+     295.86423
+    ],
+    "text": "O"
+   },
+   {
+    "origin": [
+     518.3014,
+     295.8642
+    ],
+    "pdfium": [
+     518.30157,
+     295.86423
+    ],
+    "text": "H"
+   },
+   {
+    "origin": [
+     525.1852,
+     298.9222
+    ],
+    "pdfium": [
+     525.18518,
+     298.92221
+    ],
+    "text": "−"
+   }
+  ],
+  "xml": {
+   "paragraph_text": "5bdf1d73701a6c70d022424521ca5e21531f7ca21f0b3491ef9268771be01b46",
+   "raw_base": "OH",
+   "raw_operand": "−",
+   "tag": "sup",
+   "xpath": "/article/body/sec[3]/p[14]/sup[3]"
+  }
+ },
+ {
+  "id": "2604abbececa07c6fef634c2",
+  "pdfminer": [
+   {
+    "origin": [
+     446.186,
+     699.409
+    ],
+    "pdfium": [
+     446.186,
+     699.409
+    ],
+    "text": "d"
+   },
+   {
+    "origin": [
+     451.24202,
+     699.409
+    ],
+    "pdfium": [
+     451.24203,
+     699.409
+    ],
+    "text": "V"
+   }
+  ],
+  "xml": {
+   "paragraph_text": "8c14e4d5478f5bebbd517a89326916db4d7852d01eb5be7257d096ca6e927785",
+   "raw_base": "d",
+   "raw_operand": "V",
+   "tag": "p",
+   "xpath": "/article/body/sec[2]/p[5]"
+  }
+ },
+ {
+  "id": "2691a12c304d1088995b4576",
+  "pdfminer": [
+   {
+    "origin": [
+     403.22735,
+     730.532
+    ],
+    "pdfium": [
+     403.22736,
+     730.53198
+    ],
+    "text": "C"
+   },
+   {
+    "origin": [
+     410.25552,
+     730.532
+    ],
+    "pdfium": [
+     410.25552,
+     730.53198
+    ],
+    "text": "d"
+   },
+   {
+    "origin": [
+     416.31,
+     734.149
+    ],
+    "pdfium": [
+     416.31,
+     734.14899
+    ],
+    "text": "2"
+   },
+   {
+    "origin": [
+     420.096,
+     734.149
+    ],
+    "pdfium": [
+     420.09601,
+     734.14899
+    ],
+    "text": "+"
+   }
+  ],
+  "xml": {
+   "paragraph_text": "ea2cd8f9c969237026c835f7b2f6a064e6d16927af1749549213d19c51f3f2e6",
+   "raw_base": "Cd",
+   "raw_operand": "2+",
+   "tag": "sup",
+   "xpath": "/article/body/sec[2]/sec[1]/p[6]/sup[4]"
+  }
+ },
+ {
+  "id": "2e9f0be22145f0fb1a7b096f",
+  "pdfminer": [
+   {
+    "origin": [
+     339.77734,
+     57.2356
+    ],
+    "pdfium": [
+     339.77734,
+     57.2356
+    ],
+    "text": "k"
+   },
+   {
+    "origin": [
+     344.20349,
+     60.5028
+    ],
+    "pdfium": [
+     344.20349,
+     60.5028
+    ],
+    "text": "−"
+   },
+   {
+    "origin": [
+     349.54236,
+     60.5028
+    ],
+    "pdfium": [
+     349.54236,
+     60.5028
+    ],
+    "text": "5"
+   },
+   {
+    "origin": [
+     352.82781,
+     60.5028
+    ],
+    "pdfium": [
+     352.82782,
+     60.5028
+    ],
+    "text": "/"
+   },
+   {
+    "origin": [
+     356.03798,
+     60.5028
+    ],
+    "pdfium": [
+     356.03796,
+     60.5028
+    ],
+    "text": "3"
+   }
+  ],
+  "xml": {
+   "paragraph_text": "d4934087c604b631fdc31d0fb40fc6f38817463e1a9042c87af4afe22380ef33",
+   "raw_base": "k",
+   "raw_operand": "-5/3",
+   "tag": "msup",
+   "xpath": "/article/body/sec[2]/p[1]/inline-formula[6]/alternatives/mml:math/mml:mrow/mml:msup"
+  }
+ },
+ {
+  "id": "2eceec559b2887b97c913494",
+  "pdfminer": [
+   {
+    "origin": [
+     478.91226,
+     345.20177
+    ],
+    "pdfium": [
+     478.91229,
+     345.20175
+    ],
+    "text": "1"
+   },
+   {
+    "origin": [
+     483.44581,
+     345.20177
+    ],
+    "pdfium": [
+     483.44586,
+     345.20175
+    ],
+    "text": "0"
+   },
+   {
+    "origin": [
+     487.95581,
+     348.09439
+    ],
+    "pdfium": [
+     487.95581,
+     348.09439
+    ],
+    "text": "3"
+   }
+  ],
+  "xml": {
+   "paragraph_text": "fbff935fe83b48e987afdd5da1b8ee9902d3211bb309608a4a2c75c2df0d95d6",
+   "raw_base": "10",
+   "raw_operand": "3",
+   "tag": "sup",
+   "xpath": "/article/body/sec[2]/sec[5]/p[6]/sup[6]"
+  }
+ },
+ {
+  "id": "30bd170e0f04ae7347277b09",
+  "pdfminer": [
+   {
+    "origin": [
+     76.2538,
+     443.84913
+    ],
+    "pdfium": [
+     76.2538,
+     443.84912
+    ],
+    "text": "Q"
+   },
+   {
+    "origin": [
+     83.3952,
+     442.20459
+    ],
+    "pdfium": [
+     83.3952,
+     442.20459
+    ],
+    "text": "a"
+   },
+   {
+    "origin": [
+     86.7351,
+     442.20459
+    ],
+    "pdfium": [
+     86.7351,
+     442.20459
+    ],
+    "text": "d"
+   },
+   {
+    "origin": [
+     90.471,
+     442.20459
+    ],
+    "pdfium": [
+     90.471,
+     442.20459
+    ],
+    "text": "s"
+   }
+  ],
+  "xml": {
+   "paragraph_text": "4a59c32e066faf0c61041bae21cbd9d6622ccb9ec02b830fd1b9c82610e2069c",
+   "raw_base": "Q",
+   "raw_operand": "ads",
+   "tag": "sub",
+   "xpath": "/article/body/sec[2]/sec[6]/p/sub[18]"
+  }
+ },
+ {
+  "id": "313f121f3bb67b5a3c4db39c",
+  "pdfminer": [
+   {
+    "origin": [
+     84.6426,
+     139.35141
+    ],
+    "pdfium": [
+     84.6426,
+     139.35141
+    ],
+    "text": "5"
+   },
+   {
+    "origin": [
+     89.6239,
+     139.35141
+    ],
+    "pdfium": [
+     89.6239,
+     139.35141
+    ],
+    "text": "3"
+   },
+   {
+    "origin": [
+     94.6052,
+     139.35141
+    ],
+    "pdfium": [
+     94.60519,
+     139.35141
+    ],
+    "text": "2"
+   }
+  ],
+  "xml": {
+   "paragraph_text": "d61d968091ec0d6a8c9b3adb3a780227a5d68ed7a6e99b5c664f0b00afc0c4c0",
+   "raw_base": "53",
+   "raw_operand": "2",
+   "tag": "p",
+   "xpath": "/article/body/sec[3]/sec[3]/p[1]"
+  }
+ },
+ {
+  "id": "3282bf2c00be17a7e6430ec4",
+  "pdfminer": [
+   {
+    "origin": [
+     479.4309,
+     83.6505
+    ],
+    "pdfium": [
+     479.43082,
+     83.6505
+    ],
+    "text": "2"
+   },
+   {
+    "origin": [
+     483.7509,
+     83.6505
+    ],
+    "pdfium": [
+     483.75082,
+     83.6505
+    ],
+    "text": "7"
+   },
+   {
+    "origin": [
+     488.0709,
+     83.6505
+    ],
+    "pdfium": [
+     488.07083,
+     83.6505
+    ],
+    "text": "3"
+   }
+  ],
+  "xml": {
+   "paragraph_text": "1b0be95ac6e6cb118f9e0044a117f6a898f14da5c009d6742fc8f78e68b96263",
+   "raw_base": "27",
+   "raw_operand": "3",
+   "tag": "p",
+   "xpath": "/article/body/sec[2]/sec[4]/p[1]"
+  }
+ },
+ {
+  "id": "33f92d11ac200ab7140cba3b",
+  "pdfminer": [
+   {
+    "origin": [
+     43.59663,
+     95.86818
+    ],
+    "pdfium": [
+     43.59663,
+     95.86818
+    ],
+    "text": "3"
+   },
+   {
+    "origin": [
+     48.13018,
+     95.86818
+    ],
+    "pdfium": [
+     48.13018,
+     95.86818
+    ],
+    "text": "3"
+   },
+   {
+    "origin": [
+     52.66372,
+     95.86818
+    ],
+    "pdfium": [
+     52.66372,
+     95.86818
+    ],
+    "text": "2"
+   }
+  ],
+  "xml": {
+   "paragraph_text": "95f62c59cfcf678649c79639e89fe6206be730e9d535dc735b81366e08d4c106",
+   "raw_base": "33",
+   "raw_operand": "2",
+   "tag": "p",
+   "xpath": "/article/body/sec[2]/sec[1]/p[2]"
+  }
+ },
+ {
+  "id": "351c69774173cad1e9d8b4f7",
+  "pdfminer": [
+   {
+    "origin": [
+     501.95889,
+     526.84711
+    ],
+    "pdfium": [
+     501.95889,
+     526.84711
+    ],
+    "text": "m"
+   },
+   {
+    "origin": [
+     509.61249,
+     529.68182
+    ],
+    "pdfium": [
+     509.61249,
+     529.68182
+    ],
+    "text": "2"
+   }
+  ],
+  "xml": {
+   "paragraph_text": "69476fdf7df4a93cb0255ea46b18c6e22b51e319ac9060d5e08a4855274b863b",
+   "raw_base": "m",
+   "raw_operand": "2",
+   "tag": "sup",
+   "xpath": "/article/body/sec[2]/p[9]/sup[4]"
+  }
+ },
+ {
+  "id": "35c6050db768daa8b89dfd3a",
+  "pdfminer": [
+   {
+    "origin": [
+     330.529,
+     483.911
+    ],
+    "pdfium": [
+     330.52899,
+     483.91101
+    ],
+    "text": "q"
+   },
+   {
+    "origin": [
+     335.234,
+     482.416
+    ],
+    "pdfium": [
+     335.23401,
+     482.41599
+    ],
+    "text": "m"
+   }
+  ],
+  "xml": {
+   "paragraph_text": "a7d63abd3ea559b474a8e28d243f3291c79defaa8e47feb084bb22f17a4def29",
+   "raw_base": "q",
+   "raw_operand": "m",
+   "tag": "sub",
+   "xpath": "/article/body/sec[2]/sec[2]/p[3]/italic[3]/sub"
+  }
+ },
+ {
+  "id": "371df55e4d86ee60945b2386",
+  "pdfminer": [
+   {
+    "origin": [
+     240.83114,
+     473.3857
+    ],
+    "pdfium": [
+     240.83115,
+     473.38571
+    ],
+    "text": "9"
+   },
+   {
+    "origin": [
+     245.62119,
+     473.3857
+    ],
+    "pdfium": [
+     245.62119,
+     473.38571
+    ],
+    "text": "2"
+   }
+  ],
+  "xml": {
+   "paragraph_text": "46682f17f36c2d728ce1927e5ab8928ebbd6462f4e439a1b941774026968f30f",
+   "raw_base": "9",
+   "raw_operand": "2",
+   "tag": "p",
+   "xpath": "/article/body/sec[3]/p[4]"
+  }
+ },
+ {
+  "id": "371e3b8806a2dd57abde44c7",
+  "pdfminer": [
+   {
+    "origin": [
+     99.55159,
+     290.162
+    ],
+    "pdfium": [
+     99.5516,
+     290.16199
+    ],
+    "text": "1"
+   },
+   {
+    "origin": [
+     104.63252,
+     290.162
+    ],
+    "pdfium": [
+     104.63252,
+     290.16199
+    ],
+    "text": "6"
+   },
+   {
+    "origin": [
+     109.71345,
+     290.162
+    ],
+    "pdfium": [
+     109.71346,
+     290.16199
+    ],
+    "text": "0"
+   },
+   {
+    "origin": [
+     114.79437,
+     290.162
+    ],
+    "pdfium": [
+     114.79437,
+     290.16199
+    ],
+    "text": "0"
+   }
+  ],
+  "xml": {
+   "paragraph_text": "975838fcc18663a281f46b207f66cc6789ac7b9b2c0cb115bed5b2082b46c029",
+   "raw_base": "16",
+   "raw_operand": "00",
+   "tag": "p",
+   "xpath": "/article/body/sec[2]/sec[1]/sec[1]/p"
+  }
+ },
+ {
+  "id": "39739d5092c4c9397f762d81",
+  "pdfminer": [
+   {
+    "origin": [
+     494.7823,
+     496.014
+    ],
+    "pdfium": [
+     494.78235,
+     496.01404
+    ],
+    "text": "K"
+   },
+   {
+    "origin": [
+     500.9951,
+     499.9747
+    ],
+    "pdfium": [
+     500.99509,
+     499.9747
+    ],
+    "text": "+"
+   }
+  ],
+  "xml": {
+   "paragraph_text": "8dc8a981fce33eee7052a28bc5c9bde1a585c56033399cbc273fa3f11ea7433f",
+   "raw_base": "K",
+   "raw_operand": "+",
+   "tag": "sup",
+   "xpath": "/article/body/sec[3]/sec[4]/p[3]/sup[1]"
+  }
+ },
+ {
+  "id": "3a6188b6597b598870e23c8c",
+  "pdfminer": [
+   {
+    "origin": [
+     425.16208,
+     190.156
+    ],
+    "pdfium": [
+     425.16208,
+     190.15601
+    ],
+    "text": "7"
+   },
+   {
+    "origin": [
+     430.04375,
+     190.156
+    ],
+    "pdfium": [
+     430.04376,
+     190.15601
+    ],
+    "text": "7"
+   },
+   {
+    "origin": [
+     434.92542,
+     190.156
+    ],
+    "pdfium": [
+     434.92542,
+     190.15601
+    ],
+    "text": "1"
+   },
+   {
+    "origin": [
+     439.8071,
+     190.156
+    ],
+    "pdfium": [
+     439.8071,
+     190.15601
+    ],
+    "text": "0"
+   }
+  ],
+  "xml": {
+   "paragraph_text": "35e4979266db42493d1ab1312f9a3904130fbee465bf34eb3a2bf3342bf21ece",
+   "raw_base": "77",
+   "raw_operand": "10",
+   "tag": "p",
+   "xpath": "/article/body/sec[4]/sec[1]/p"
+  }
+ },
+ {
+  "id": "3b37a30981a26c70de3bd667",
+  "pdfminer": [
+   {
+    "origin": [
+     184.15176,
+     730.532
+    ],
+    "pdfium": [
+     184.15175,
+     730.53198
+    ],
+    "text": "C"
+   },
+   {
+    "origin": [
+     191.26505,
+     730.532
+    ],
+    "pdfium": [
+     191.26505,
+     730.53198
+    ],
+    "text": "a"
+   },
+   {
+    "origin": [
+     196.25452,
+     730.532
+    ],
+    "pdfium": [
+     196.25452,
+     730.53198
+    ],
+    "text": "O"
+   }
+  ],
+  "xml": {
+   "paragraph_text": "1705a5afda28f2138576120adee98d0b97b78c33f528e78c729e31e3adea5236",
+   "raw_base": "Ca",
+   "raw_operand": "O",
+   "tag": "p",
+   "xpath": "/article/body/sec[3]/sec[1]/p[2]"
+  }
+ },
+ {
+  "id": "3ced999fa336d90284033aef",
+  "pdfminer": [
+   {
+    "origin": [
+     340.667,
+     174.633
+    ],
+    "pdfium": [
+     340.66699,
+     174.63297
+    ],
+    "text": "φ"
+   },
+   {
+    "origin": [
+     346.921,
+     173.139
+    ],
+    "pdfium": [
+     346.92099,
+     173.13896
+    ],
+    "text": "p"
+   },
+   {
+    "origin": [
+     350.89609,
+     173.139
+    ],
+    "pdfium": [
+     350.89609,
+     173.13896
+    ],
+    "text": "c"
+   }
+  ],
+  "xml": {
+   "paragraph_text": "a26b653c02b06bc5b52c143a3e4885d2d76f8cf09f06b2d2654e486fbf880caf",
+   "raw_base": "ϕ",
+   "raw_operand": "pc",
+   "tag": "msub",
+   "xpath": "/article/body/sec[3]/sec[3]/sec[1]/p[4]/inline-formula[2]/mml:math/mml:mrow/mml:msub"
+  }
+ },
+ {
+  "id": "40d355f22b843b04ba9abcc4",
+  "pdfminer": [
+   {
+    "origin": [
+     459.43454,
+     474.46289
+    ],
+    "pdfium": [
+     459.43454,
+     474.46289
+    ],
+    "text": "ν"
+   },
+   {
+    "origin": [
+     465.27859,
+     472.81879
+    ],
+    "pdfium": [
+     465.27859,
+     472.81879
+    ],
+    "text": "3"
+   }
+  ],
+  "xml": {
+   "paragraph_text": "301e7c77aa901684b6b552ac3e911a2e51bc16f6062f64ebcb6c284ad1a44543",
+   "raw_base": "ν",
+   "raw_operand": "3",
+   "tag": "sub",
+   "xpath": "/article/body/sec[3]/sec[1]/p[1]/sub[11]"
+  }
+ },
+ {
+  "id": "415213d0befe27ebdbceb760",
+  "pdfminer": [
+   {
+    "origin": [
+     111.9112,
+     462.27869
+    ],
+    "pdfium": [
+     111.91119,
+     462.27869
+    ],
+    "text": "1"
+   },
+   {
+    "origin": [
+     117.06983,
+     462.27869
+    ],
+    "pdfium": [
+     117.06982,
+     462.27869
+    ],
+    "text": "0"
+   },
+   {
+    "origin": [
+     122.28027,
+     462.27869
+    ],
+    "pdfium": [
+     122.28027,
+     462.27869
+    ],
+    "text": "0"
+   }
+  ],
+  "xml": {
+   "paragraph_text": "195d79151b807b18aa83f0dbef4aef2386687aba272f0b5abb522d1f8eda0f50",
+   "raw_base": "1",
+   "raw_operand": "00",
+   "tag": "p",
+   "xpath": "/article/body/sec[3]/sec[1]/p[5]"
+  }
+ },
+ {
+  "id": "45223921005871737a8dc883",
+  "pdfminer": [
+   {
+    "origin": [
+     371.1994,
+     259.337
+    ],
+    "pdfium": [
+     371.19937,
+     259.33701
+    ],
+    "text": "m"
+   },
+   {
+    "origin": [
+     379.82043,
+     259.337
+    ],
+    "pdfium": [
+     379.82043,
+     259.33701
+    ],
+    "text": "m"
+   },
+   {
+    "origin": [
+     388.437,
+     262.954
+    ],
+    "pdfium": [
+     388.43701,
+     262.95401
+    ],
+    "text": "3"
+   }
+  ],
+  "xml": {
+   "paragraph_text": "2e9a7686a3d63295f638b5bc10367c2b0b605b725ddf139eb49459ca212e8f63",
+   "raw_base": "mm",
+   "raw_operand": "3",
+   "tag": "sup",
+   "xpath": "/article/body/sec[2]/sec[1]/p[1]/sup"
+  }
+ },
+ {
+  "id": "495938a2b7d6da36bc66591a",
+  "pdfminer": [
+   {
+    "origin": [
+     317.75001,
+     417.644
+    ],
+    "pdfium": [
+     317.74997,
+     417.64401
+    ],
+    "text": "L"
+   },
+   {
+    "origin": [
+     323.83716,
+     417.644
+    ],
+    "pdfium": [
+     323.8371,
+     417.64401
+    ],
+    "text": "M"
+   },
+   {
+    "origin": [
+     333.26178,
+     417.644
+    ],
+    "pdfium": [
+     333.26172,
+     417.64401
+    ],
+    "text": "G"
+   }
+  ],
+  "xml": {
+   "paragraph_text": "c9f6f162d0af3dc51ff46155524cad919af61b58b9432927aee722a76ddc38ac",
+   "raw_base": "LM",
+   "raw_operand": "G",
+   "tag": "p",
+   "xpath": "/article/body/sec[2]/sec[2]/sec[2]/p[2]"
+  }
+ },
+ {
+  "id": "4ab0dfbc2d3f6b23c66e2d32",
+  "pdfminer": [
+   {
+    "origin": [
+     433.5305,
+     498.8975
+    ],
+    "pdfium": [
+     433.53049,
+     498.89749
+    ],
+    "text": "C"
+   },
+   {
+    "origin": [
+     439.4345,
+     498.8975
+    ],
+    "pdfium": [
+     439.43451,
+     498.89749
+    ],
+    "text": "a"
+   },
+   {
+    "origin": [
+     443.4518,
+     497.3668
+    ],
+    "pdfium": [
+     443.45181,
+     497.36679
+    ],
+    "text": "1"
+   },
+   {
+    "origin": [
+     446.685,
+     497.3668
+    ],
+    "pdfium": [
+     446.68503,
+     497.36679
+    ],
+    "text": "0"
+   }
+  ],
+  "xml": {
+   "paragraph_text": "7d4ccfff710aed4b24ceebbb1558471c72256d36cfa67aab852d08c5d650e2e0",
+   "raw_base": "Ca",
+   "raw_operand": "10",
+   "tag": "sub",
+   "xpath": "/article/body/sec[3]/sec[3]/sec[3]/p/sub[7]"
+  }
+ },
+ {
+  "id": "4b3a636eed520eed6d0623c2",
+  "pdfminer": [
+   {
+    "origin": [
+     306.14414,
+     550.20383
+    ],
+    "pdfium": [
+     306.14413,
+     550.20386
+    ],
+    "text": "1"
+   },
+   {
+    "origin": [
+     311.12544,
+     550.20383
+    ],
+    "pdfium": [
+     311.12543,
+     550.20386
+    ],
+    "text": "0"
+   },
+   {
+    "origin": [
+     315.95232,
+     550.20383
+    ],
+    "pdfium": [
+     315.9523,
+     550.20386
+    ],
+    "text": "5"
+   }
+  ],
+  "xml": {
+   "paragraph_text": "ee4b79b2a3c7555ccc81db78d4ef9d0347734f275fc89ad474c65b9c3dec30c4",
+   "raw_base": "10",
+   "raw_operand": "5",
+   "tag": "p",
+   "xpath": "/article/body/sec[3]/sec[2]/p[7]"
+  }
+ },
+ {
+  "id": "4c20db47fc6a776ed92aca9c",
+  "pdfminer": [
+   {
+    "origin": [
+     349.6821,
+     569.3694
+    ],
+    "pdfium": [
+     349.68213,
+     569.36938
+    ],
+    "text": "1"
+   },
+   {
+    "origin": [
+     353.9931,
+     569.3694
+    ],
+    "pdfium": [
+     353.9931,
+     569.36938
+    ],
+    "text": "3"
+   },
+   {
+    "origin": [
+     358.3041,
+     569.3694
+    ],
+    "pdfium": [
+     358.30411,
+     569.36938
+    ],
+    "text": "3"
+   }
+  ],
+  "xml": {
+   "paragraph_text": "f1befed81ed67c677f779ac8997dd54f2aabc660dd1a8f39a279e67a7cce15bc",
+   "raw_base": "13",
+   "raw_operand": "3",
+   "tag": "p",
+   "xpath": "/article/body/sec[3]/sec[2]/sec[2]/p[1]"
+  }
+ },
+ {
+  "id": "4c796517420302fed9a0b074",
+  "pdfminer": [
+   {
+    "origin": [
+     401.04368,
+     521.24169
+    ],
+    "pdfium": [
+     401.04373,
+     521.2417
+    ],
+    "text": "3"
+   },
+   {
+    "origin": [
+     406.02498,
+     521.24169
+    ],
+    "pdfium": [
+     406.02502,
+     521.2417
+    ],
+    "text": "3"
+   }
+  ],
+  "xml": {
+   "paragraph_text": "68163002f22ba1bc028e5b63975ef2cf792f911a474941d7e9c5efc6110a4f8a",
+   "raw_base": "3",
+   "raw_operand": "3",
+   "tag": "p",
+   "xpath": "/article/body/sec[3]/sec[1]/p"
+  }
+ },
+ {
+  "id": "4e7ab3002ff3b40096eb317c",
+  "pdfminer": [
+   {
+    "origin": [
+     480.35624,
+     222.35183
+    ],
+    "pdfium": [
+     480.35629,
+     222.35184
+    ],
+    "text": "8"
+   },
+   {
+    "origin": [
+     485.33754,
+     222.35183
+    ],
+    "pdfium": [
+     485.33759,
+     222.35184
+    ],
+    "text": "3"
+   },
+   {
+    "origin": [
+     490.31884,
+     222.35183
+    ],
+    "pdfium": [
+     490.31891,
+     222.35184
+    ],
+    "text": "0"
+   },
+   {
+    "origin": [
+     495.30014,
+     222.35183
+    ],
+    "pdfium": [
+     495.3002,
+     222.35184
+    ],
+    "text": "0"
+   }
+  ],
+  "xml": {
+   "paragraph_text": "4b92bfaebcea9f61ee746bd7779e94b3ea84fc0cb81082b243586cc0745d8f5c",
+   "raw_base": "83",
+   "raw_operand": "00",
+   "tag": "p",
+   "xpath": "/article/body/sec[2]/sec[2]/p[3]"
+  }
+ },
+ {
+  "id": "4ee0f530384fd9ce33719a87",
+  "pdfminer": [
+   {
+    "origin": [
+     356.787,
+     737.068
+    ],
+    "pdfium": [
+     356.78699,
+     737.06799
+    ],
+    "text": "C"
+   },
+   {
+    "origin": [
+     363.485,
+     735.248
+    ],
+    "pdfium": [
+     363.48499,
+     735.24799
+    ],
+    "text": "3"
+   }
+  ],
+  "xml": {
+   "paragraph_text": "8c14e4d5478f5bebbd517a89326916db4d7852d01eb5be7257d096ca6e927785",
+   "raw_base": "C",
+   "raw_operand": "3",
+   "tag": "sub",
+   "xpath": "/article/body/sec[2]/p[5]/sub[3]"
+  }
+ },
+ {
+  "id": "50719cae1814f79bf660f58e",
+  "pdfminer": [
+   {
+    "origin": [
+     197.67998,
+     485.71
+    ],
+    "pdfium": [
+     197.67998,
+     485.70999
+    ],
+    "text": "R"
+   },
+   {
+    "origin": [
+     204.4681,
+     485.71
+    ],
+    "pdfium": [
+     204.46809,
+     485.70999
+    ],
+    "text": "e"
+   },
+   {
+    "origin": [
+     209.338,
+     483.898
+    ],
+    "pdfium": [
+     209.338,
+     483.89801
+    ],
+    "text": "λ"
+   }
+  ],
+  "xml": {
+   "paragraph_text": "ea01a9144774883ae2ea08f02dd43a8c082a3c39528f3782fa88b0d7482c47f3",
+   "raw_base": "Re",
+   "raw_operand": "λ",
+   "tag": "sub",
+   "xpath": "/article/body/sec[2]/p[1]/sub[4]"
+  }
+ },
+ {
+  "id": "540c9e175e6dafd0ac36d7a8",
+  "pdfminer": [
+   {
+    "origin": [
+     423.724,
+     212.996
+    ],
+    "pdfium": [
+     423.724,
+     212.996
+    ],
+    "text": "p"
+   },
+   {
+    "origin": [
+     428.884,
+     212.996
+    ],
+    "pdfium": [
+     428.884,
+     212.996
+    ],
+    "text": "H"
+   }
+  ],
+  "xml": {
+   "paragraph_text": "1f849b84cd93dee4d92519b312d45b0af265abc570e5d29fbbeab0e8cd885dd6",
+   "raw_base": "p",
+   "raw_operand": "H",
+   "tag": "p",
+   "xpath": "/article/body/sec[3]/sec[1]/p[9]"
+  }
+ },
+ {
+  "id": "5754fe2ce0e89caae5198f95",
+  "pdfminer": [
+   {
+    "origin": [
+     79.88487,
+     624.92514
+    ],
+    "pdfium": [
+     79.88487,
+     624.92517
+    ],
+    "text": "F"
+   },
+   {
+    "origin": [
+     85.38422,
+     624.92514
+    ],
+    "pdfium": [
+     85.38422,
+     624.92517
+    ],
+    "text": "1"
+   }
+  ],
+  "xml": {
+   "paragraph_text": "9db371aa8057efcacead785aa3928ea286d3e63a5d88448efc5711c176be3c5d",
+   "raw_base": "F",
+   "raw_operand": "1",
+   "tag": "p",
+   "xpath": "/article/body/sec[2]/sec[2]/p[3]"
+  }
+ },
+ {
+  "id": "5b1a9db037606d56eba19933",
+  "pdfminer": [
+   {
+    "origin": [
+     422.30187,
+     546.18605
+    ],
+    "pdfium": [
+     422.30188,
+     546.1861
+    ],
+    "text": "S"
+   },
+   {
+    "origin": [
+     427.80123,
+     546.18605
+    ],
+    "pdfium": [
+     427.80124,
+     546.1861
+    ],
+    "text": "l"
+   },
+   {
+    "origin": [
+     430.60072,
+     546.18605
+    ],
+    "pdfium": [
+     430.60074,
+     546.1861
+    ],
+    "text": "4"
+   }
+  ],
+  "xml": {
+   "paragraph_text": "68163002f22ba1bc028e5b63975ef2cf792f911a474941d7e9c5efc6110a4f8a",
+   "raw_base": "Sl",
+   "raw_operand": "4",
+   "tag": "p",
+   "xpath": "/article/body/sec[3]/sec[1]/p"
+  }
+ },
+ {
+  "id": "5c1305fec5ff4a7f8d397091",
+  "pdfminer": [
+   {
+    "origin": [
+     320.201,
+     436.422
+    ],
+    "pdfium": [
+     320.20099,
+     436.422
+    ],
+    "text": "O"
+   },
+   {
+    "origin": [
+     327.685,
+     434.721
+    ],
+    "pdfium": [
+     327.685,
+     434.72101
+    ],
+    "text": "2"
+   }
+  ],
+  "xml": {
+   "paragraph_text": "a6e7a567ca252f55f495794ff91c47b14917e1bc7c35fd9a6f039840be74e28b",
+   "raw_base": "O",
+   "raw_operand": "2",
+   "tag": "sub",
+   "xpath": "/article/body/sec[4]/p[6]/sub[3]"
+  }
+ },
+ {
+  "id": "5c140b4bbe71cf2b82b31290",
+  "pdfminer": [
+   {
+    "origin": [
+     491.39792,
+     569.5366
+    ],
+    "pdfium": [
+     491.39789,
+     569.53662
+    ],
+    "text": "S"
+   },
+   {
+    "origin": [
+     496.25977,
+     569.5366
+    ],
+    "pdfium": [
+     496.25974,
+     569.53662
+    ],
+    "text": "i"
+   },
+   {
+    "origin": [
+     499.03945,
+     569.5366
+    ],
+    "pdfium": [
+     499.03943,
+     569.53662
+    ],
+    "text": "C"
+   }
+  ],
+  "xml": {
+   "paragraph_text": "5a8a505a0e4c511df15c82270e5627d18a78706a9d99f20e6edcd38dfc23a4ca",
+   "raw_base": "Si",
+   "raw_operand": "C",
+   "tag": "p",
+   "xpath": "/article/body/sec[2]/sec[1]/p[1]"
+  }
+ },
+ {
+  "id": "6132e2b90e3aaaddf3581f71",
+  "pdfminer": [
+   {
+    "origin": [
+     81.12705,
+     195.02517
+    ],
+    "pdfium": [
+     81.12704,
+     195.02518
+    ],
+    "text": "k"
+   },
+   {
+    "origin": [
+     86.10835,
+     195.02517
+    ],
+    "pdfium": [
+     86.10835,
+     195.02518
+    ],
+    "text": "g"
+   },
+   {
+    "origin": [
+     91.1055,
+     199.4456
+    ],
+    "pdfium": [
+     91.1055,
+     199.4456
+    ],
+    "text": "-"
+   },
+   {
+    "origin": [
+     96.94471,
+     199.4456
+    ],
+    "pdfium": [
+     96.94471,
+     199.4456
+    ],
+    "text": "1"
+   }
+  ],
+  "xml": {
+   "paragraph_text": "62df2b699b1876e93c68b856bf10f35b1a2fbe413a24f34e29f118e4b21e19de",
+   "raw_base": "kg",
+   "raw_operand": "−1",
+   "tag": "sup",
+   "xpath": "/article/body/sec[4]/sec[1]/p[1]/sup[1]"
+  }
+ },
+ {
+  "id": "617d4d9c0736ec1bbd3da4c5",
+  "pdfminer": [
+   {
+    "origin": [
+     339.9639,
+     304.05551
+    ],
+    "pdfium": [
+     339.9639,
+     304.05551
+    ],
+    "text": "s"
+   },
+   {
+    "origin": [
+     343.2669,
+     304.05551
+    ],
+    "pdfium": [
+     343.26691,
+     304.05551
+    ],
+    "text": "p"
+   },
+   {
+    "origin": [
+     348.01981,
+     307.20551
+    ],
+    "pdfium": [
+     348.01981,
+     307.20551
+    ],
+    "text": "3"
+   }
+  ],
+  "xml": {
+   "paragraph_text": "19449cf0a0263e0cc01cee66a95dca7d02ca97a8872b0cc697bf024a7df8c837",
+   "raw_base": "sp",
+   "raw_operand": "3",
+   "tag": "sup",
+   "xpath": "/article/body/sec[3]/sec[2]/sec[1]/p[2]/sup[5]"
+  }
+ },
+ {
+  "id": "64921b6e9e47f4cfcf5834a1",
+  "pdfminer": [
+   {
+    "origin": [
+     435.1731,
+     319.4645
+    ],
+    "pdfium": [
+     435.1731,
+     319.46451
+    ],
+    "text": "N"
+   },
+   {
+    "origin": [
+     441.8241,
+     319.4645
+    ],
+    "pdfium": [
+     441.82413,
+     319.46451
+    ],
+    "text": "a"
+   },
+   {
+    "origin": [
+     445.7762,
+     323.4897
+    ],
+    "pdfium": [
+     445.77621,
+     323.48969
+    ],
+    "text": "+"
+   }
+  ],
+  "xml": {
+   "paragraph_text": "7d4ccfff710aed4b24ceebbb1558471c72256d36cfa67aab852d08c5d650e2e0",
+   "raw_base": "Na",
+   "raw_operand": "+",
+   "tag": "sup",
+   "xpath": "/article/body/sec[3]/sec[3]/sec[3]/p/sup[1]"
+  }
+ },
+ {
+  "id": "65b7b805ef20e26f198aa3b8",
+  "pdfminer": [
+   {
+    "origin": [
+     405.84378,
+     106.928
+    ],
+    "pdfium": [
+     405.84375,
+     106.928
+    ],
+    "text": "C"
+   },
+   {
+    "origin": [
+     412.85745,
+     106.928
+    ],
+    "pdfium": [
+     412.85742,
+     106.928
+    ],
+    "text": "a"
+   },
+   {
+    "origin": [
+     417.78894,
+     106.928
+    ],
+    "pdfium": [
+     417.78891,
+     106.928
+    ],
+    "text": "1"
+   }
+  ],
+  "xml": {
+   "paragraph_text": "8697420afff09d3bea09b06be815ae7af3aad652494bf1cc71188b8fc30fdab4",
+   "raw_base": "Ca",
+   "raw_operand": "1",
+   "tag": "p",
+   "xpath": "/article/body/sec[4]/sec[3]/p"
+  }
+ },
+ {
+  "id": "678ff7e5d43dd7960f5d2c94",
+  "pdfminer": [
+   {
+    "origin": [
+     424.40761,
+     460.12009
+    ],
+    "pdfium": [
+     424.40759,
+     460.12009
+    ],
+    "text": "R"
+   },
+   {
+    "origin": [
+     429.99661,
+     460.12009
+    ],
+    "pdfium": [
+     429.99661,
+     460.12009
+    ],
+    "text": "1"
+   }
+  ],
+  "xml": {
+   "paragraph_text": "a5c02fece85c9426bfa1c2c85c97d7dc814841ab2d0030c56cb5d684ae473855",
+   "raw_base": "R",
+   "raw_operand": "1",
+   "tag": "p",
+   "xpath": "/article/body/sec[3]/sec[2]/p[1]"
+  }
+ },
+ {
+  "id": "694a04cffccb0d8bf887eef6",
+  "pdfminer": [
+   {
+    "origin": [
+     457.82521,
+     649.197
+    ],
+    "pdfium": [
+     457.8252,
+     649.19702
+    ],
+    "text": "R"
+   },
+   {
+    "origin": [
+     464.40702,
+     649.197
+    ],
+    "pdfium": [
+     464.40701,
+     649.19702
+    ],
+    "text": "e"
+   },
+   {
+    "origin": [
+     469.123,
+     647.703
+    ],
+    "pdfium": [
+     469.12299,
+     647.703
+    ],
+    "text": "τ"
+   }
+  ],
+  "xml": {
+   "paragraph_text": "0a9e21007bfa3e5877fdd8accbc311b6b2d20781168f7ff7311b2fff78e8e3f9",
+   "raw_base": "Re",
+   "raw_operand": "τ",
+   "tag": "sub",
+   "xpath": "/article/body/sec[3]/p[1]/sub[3]"
+  }
+ },
+ {
+  "id": "74826a5a3c598c962e6dc2d0",
+  "pdfminer": [
+   {
+    "origin": [
+     452.117,
+     155.468
+    ],
+    "pdfium": [
+     452.117,
+     155.468
+    ],
+    "text": "1"
+   },
+   {
+    "origin": [
+     457.0983,
+     155.468
+    ],
+    "pdfium": [
+     457.0983,
+     155.468
+    ],
+    "text": "0"
+   },
+   {
+    "origin": [
+     462.174,
+     159.085
+    ],
+    "pdfium": [
+     462.17401,
+     159.08501
+    ],
+    "text": "−"
+   },
+   {
+    "origin": [
+     468.402,
+     159.085
+    ],
+    "pdfium": [
+     468.40201,
+     159.08501
+    ],
+    "text": "4"
+   }
+  ],
+  "xml": {
+   "paragraph_text": "0f5a39cb21ab0784064f5d49f67d2ce53e2c87da4fdc7dfe995835108925ff39",
+   "raw_base": "10",
+   "raw_operand": "−4",
+   "tag": "msup",
+   "xpath": "/article/body/sec[3]/sec[3]/sec[4]/p[4]/inline-formula[2]/mml:math/mml:mrow/mml:mrow/mml:msup"
+  }
+ },
+ {
+  "id": "7506be5c661dd5d844f0981a",
+  "pdfminer": [
+   {
+    "origin": [
+     279.468,
+     325.25
+    ],
+    "pdfium": [
+     279.46799,
+     325.25
+    ],
+    "text": "C"
+   },
+   {
+    "origin": [
+     286.39021,
+     325.25
+    ],
+    "pdfium": [
+     286.3902,
+     325.25
+    ],
+    "text": "o"
+   },
+   {
+    "origin": [
+     291.721,
+     323.43
+    ],
+    "pdfium": [
+     291.72101,
+     323.42999
+    ],
+    "text": "0"
+   },
+   {
+    "origin": [
+     295.5068,
+     323.43
+    ],
+    "pdfium": [
+     295.50681,
+     323.42999
+    ],
+    "text": "."
+   },
+   {
+    "origin": [
+     297.3997,
+     323.43
+    ],
+    "pdfium": [
+     297.39972,
+     323.42999
+    ],
+    "text": "3"
+   },
+   {
+    "origin": [
+     301.1855,
+     323.43
+    ],
+    "pdfium": [
+     301.18552,
+     323.42999
+    ],
+    "text": "6"
+   }
+  ],
+  "xml": {
+   "paragraph_text": "35e4979266db42493d1ab1312f9a3904130fbee465bf34eb3a2bf3342bf21ece",
+   "raw_base": "Co",
+   "raw_operand": "0.36",
+   "tag": "sub",
+   "xpath": "/article/body/sec[4]/sec[1]/p/sub[19]"
+  }
+ },
+ {
+  "id": "7a3c0bd4e00e25b7cca014fe",
+  "pdfminer": [
+   {
+    "origin": [
+     407.46501,
+     714.98938
+    ],
+    "pdfium": [
+     407.465,
+     714.98938
+    ],
+    "text": "2"
+   },
+   {
+    "origin": [
+     411.78961,
+     718.25671
+    ],
+    "pdfium": [
+     411.78961,
+     718.25671
+    ],
+    "text": "1"
+   },
+   {
+    "origin": [
+     415.07507,
+     718.25671
+    ],
+    "pdfium": [
+     415.07507,
+     718.25671
+    ],
+    "text": "6"
+   }
+  ],
+  "xml": {
+   "paragraph_text": "2cc348e18ce92fadf8a24088482e0b0bcb4a0dd3c044eb2b7f0c9b07b3734d05",
+   "raw_base": "2",
+   "raw_operand": "16",
+   "tag": "msup",
+   "xpath": "/article/body/sec[2]/p[2]/inline-formula[2]/alternatives/mml:math/mml:mrow/mml:msup"
+  }
+ },
+ {
+  "id": "7bd0358ef0141d29afa9ce78",
+  "pdfminer": [
+   {
+    "origin": [
+     392.76311,
+     221.0472
+    ],
+    "pdfium": [
+     392.76303,
+     221.04721
+    ],
+    "text": "K"
+   },
+   {
+    "origin": [
+     398.86061,
+     221.0472
+    ],
+    "pdfium": [
+     398.86053,
+     221.04721
+    ],
+    "text": "4"
+   },
+   {
+    "origin": [
+     403.22561,
+     221.0472
+    ],
+    "pdfium": [
+     403.22552,
+     221.04721
+    ],
+    "text": "1"
+   }
+  ],
+  "xml": {
+   "paragraph_text": "7050b25cbe9a3ebff7da70c1df32db94d7d82319f5fd7858f84257cdcf58cab5",
+   "raw_base": "K",
+   "raw_operand": "41",
+   "tag": "p",
+   "xpath": "/article/body/sec[1]/p[2]"
+  }
+ },
+ {
+  "id": "828068f75f5e62009afebca5",
+  "pdfminer": [
+   {
+    "origin": [
+     249.78917,
+     252.0
+    ],
+    "pdfium": [
+     249.78917,
+     252.0
+    ],
+    "text": "S"
+   },
+   {
+    "origin": [
+     254.46922,
+     252.0
+    ],
+    "pdfium": [
+     254.46921,
+     252.0
+    ],
+    "text": "O"
+   },
+   {
+    "origin": [
+     261.9212,
+     250.3558
+    ],
+    "pdfium": [
+     261.9212,
+     250.3558
+    ],
+    "text": "2"
+   }
+  ],
+  "xml": {
+   "paragraph_text": "df2574562552bd0f687da1043e5aad23f7d9eef2e558be6d832625920ab5b079",
+   "raw_base": "SO",
+   "raw_operand": "2",
+   "tag": "sub",
+   "xpath": "/article/body/sec[3]/sec/p[2]/sub[2]"
+  }
+ },
+ {
+  "id": "89dcaa2c7bf13c3e2d5ee34d",
+  "pdfminer": [
+   {
+    "origin": [
+     390.25297,
+     593.266
+    ],
+    "pdfium": [
+     390.25296,
+     593.26599
+    ],
+    "text": "m"
+   },
+   {
+    "origin": [
+     399.22589,
+     593.266
+    ],
+    "pdfium": [
+     399.22589,
+     593.26599
+    ],
+    "text": "g"
+   },
+   {
+    "origin": [
+     404.872,
+     596.883
+    ],
+    "pdfium": [
+     404.87201,
+     596.883
+    ],
+    "text": "−"
+   },
+   {
+    "origin": [
+     409.937,
+     596.883
+    ],
+    "pdfium": [
+     409.93701,
+     596.883
+    ],
+    "text": "1"
+   }
+  ],
+  "xml": {
+   "paragraph_text": "bcb049182eedd2b54ea8a9b50fc7996c07728b55b9bc9c361ff1ff44f4a02022",
+   "raw_base": "mg",
+   "raw_operand": "−1",
+   "tag": "sup",
+   "xpath": "/article/body/sec[2]/sec[4]/sec[2]/p[2]/sup[1]"
+  }
+ },
+ {
+  "id": "8f62fd307f38cdc0609ad735",
+  "pdfminer": [
+   {
+    "origin": [
+     329.9097,
+     46.2061
+    ],
+    "pdfium": [
+     329.9097,
+     46.2061
+    ],
+    "text": "N"
+   },
+   {
+    "origin": [
+     336.4077,
+     46.2061
+    ],
+    "pdfium": [
+     336.40768,
+     46.2061
+    ],
+    "text": "i"
+   },
+   {
+    "origin": [
+     338.81851,
+     49.3561
+    ],
+    "pdfium": [
+     338.81851,
+     49.3561
+    ],
+    "text": "2"
+   },
+   {
+    "origin": [
+     341.62651,
+     49.3561
+    ],
+    "pdfium": [
+     341.62653,
+     49.3561
+    ],
+    "text": "+"
+   }
+  ],
+  "xml": {
+   "paragraph_text": "f536e9d4d475dc213996b07b4995814b6259e85f102de580364b2fd57d6f1c5f",
+   "raw_base": "Ni",
+   "raw_operand": "2+",
+   "tag": "sup",
+   "xpath": "/article/body/sec[3]/sec[3]/sec[4]/p/sup[5]"
+  }
+ },
+ {
+  "id": "93a0125e135e34bd7e23783e",
+  "pdfminer": [
+   {
+    "origin": [
+     223.90089,
+     288.32819
+    ],
+    "pdfium": [
+     223.90089,
+     288.32819
+    ],
+    "text": "µ"
+   },
+   {
+    "origin": [
+     230.0748,
+     286.9783
+    ],
+    "pdfium": [
+     230.0748,
+     286.9783
+    ],
+    "text": "3"
+   }
+  ],
+  "xml": {
+   "paragraph_text": "2997faf53307d836ca123378b8d1f328ca49d9bfa2ae9e2f82b5ee1868a47855",
+   "raw_base": "μ",
+   "raw_operand": "3",
+   "tag": "msub",
+   "xpath": "/article/body/sec[3]/sec[3]/sec[1]/p[4]/inline-formula[4]/alternatives/mml:math/mml:msub"
+  }
+ },
+ {
+  "id": "93dedbab9c496b38b1790eb2",
+  "pdfminer": [
+   {
+    "origin": [
+     299.186,
+     174.633
+    ],
+    "pdfium": [
+     299.186,
+     174.63297
+    ],
+    "text": "φ"
+   },
+   {
+    "origin": [
+     305.441,
+     173.139
+    ],
+    "pdfium": [
+     305.44101,
+     173.13896
+    ],
+    "text": "p"
+   },
+   {
+    "origin": [
+     309.52966,
+     173.139
+    ],
+    "pdfium": [
+     309.52966,
+     173.13896
+    ],
+    "text": "a"
+   }
+  ],
+  "xml": {
+   "paragraph_text": "a26b653c02b06bc5b52c143a3e4885d2d76f8cf09f06b2d2654e486fbf880caf",
+   "raw_base": "ϕ",
+   "raw_operand": "pa",
+   "tag": "msub",
+   "xpath": "/article/body/sec[3]/sec[3]/sec[1]/p[4]/inline-formula[1]/mml:math/mml:mrow/mml:msub"
+  }
+ },
+ {
+  "id": "9f8fcfe1d2372573f2d9b16b",
+  "pdfminer": [
+   {
+    "origin": [
+     359.9732,
+     245.8382
+    ],
+    "pdfium": [
+     359.97321,
+     245.8382
+    ],
+    "text": "m"
+   },
+   {
+    "origin": [
+     367.3308,
+     248.8982
+    ],
+    "pdfium": [
+     367.33081,
+     248.89819
+    ],
+    "text": "2"
+   }
+  ],
+  "xml": {
+   "paragraph_text": "2c6adc600bd8dfa0b267a0c072b1cde15b89cdcd686ee14c32e26e384cfd4e7b",
+   "raw_base": "m",
+   "raw_operand": "2",
+   "tag": "sup",
+   "xpath": "/article/body/sec[2]/sec[1]/p[8]/sup[3]"
+  }
+ },
+ {
+  "id": "a38ebd1952b30697f929a12c",
+  "pdfminer": [
+   {
+    "origin": [
+     274.0535,
+     148.0252
+    ],
+    "pdfium": [
+     274.0535,
+     148.02521
+    ],
+    "text": "g"
+   },
+   {
+    "origin": [
+     278.6456,
+     152.4472
+    ],
+    "pdfium": [
+     278.6456,
+     152.4472
+    ],
+    "text": "-"
+   },
+   {
+    "origin": [
+     281.30056,
+     152.4472
+    ],
+    "pdfium": [
+     281.30057,
+     152.4472
+    ],
+    "text": "1"
+   }
+  ],
+  "xml": {
+   "paragraph_text": "5859df1f564cd5d91b42d6e20dbb158b4e3b795d8dcb800f6dd28782fd095afd",
+   "raw_base": "g",
+   "raw_operand": "-1",
+   "tag": "sup",
+   "xpath": "/article/body/sec[2]/sec[4]/p[2]/sup[4]"
+  }
+ },
+ {
+  "id": "a5b177fe17fa290bb9a95e4d",
+  "pdfminer": [
+   {
+    "origin": [
+     155.638,
+     116.205
+    ],
+    "pdfium": [
+     155.638,
+     116.20499
+    ],
+    "text": "2"
+   },
+   {
+    "origin": [
+     160.198,
+     116.205
+    ],
+    "pdfium": [
+     160.198,
+     116.20499
+    ],
+    "text": "0"
+   },
+   {
+    "origin": [
+     164.758,
+     116.205
+    ],
+    "pdfium": [
+     164.758,
+     116.20499
+    ],
+    "text": "1"
+   },
+   {
+    "origin": [
+     169.318,
+     116.205
+    ],
+    "pdfium": [
+     169.31799,
+     116.20499
+    ],
+    "text": "5"
+   }
+  ],
+  "xml": {
+   "paragraph_text": "6383db7e368e88a1e93c1de41591cf5b45cf2ef836a9aecfd1d76fd7f513e686",
+   "raw_base": "20",
+   "raw_operand": "15",
+   "tag": "p",
+   "xpath": "/article/body/sec[4]/p[1]"
+  }
+ },
+ {
+  "id": "a6095e255622297fdfff2449",
+  "pdfminer": [
+   {
+    "origin": [
+     389.6801,
+     184.6122
+    ],
+    "pdfium": [
+     389.68008,
+     184.6122
+    ],
+    "text": "P"
+   },
+   {
+    "origin": [
+     395.0286,
+     184.6122
+    ],
+    "pdfium": [
+     395.02859,
+     184.6122
+    ],
+    "text": "M"
+   },
+   {
+    "origin": [
+     403.4935,
+     182.7122
+    ],
+    "pdfium": [
+     403.4935,
+     182.7122
+    ],
+    "text": "1"
+   },
+   {
+    "origin": [
+     406.4575,
+     182.7122
+    ],
+    "pdfium": [
+     406.45749,
+     182.7122
+    ],
+    "text": "0"
+   }
+  ],
+  "xml": {
+   "paragraph_text": "67fb96472f1e9946443a793bc3ff5c78ec354ce9b60dbfe8e9ea124d9ec8e981",
+   "raw_base": "PM",
+   "raw_operand": "10",
+   "tag": "sub",
+   "xpath": "/article/body/sec[5]/p/sub[2]"
+  }
+ },
+ {
+  "id": "a64349c156167d9d3c04e6e3",
+  "pdfminer": [
+   {
+    "origin": [
+     391.57559,
+     568.419
+    ],
+    "pdfium": [
+     391.57559,
+     568.41901
+    ],
+    "text": "C"
+   },
+   {
+    "origin": [
+     398.66026,
+     568.419
+    ],
+    "pdfium": [
+     398.66028,
+     568.41901
+    ],
+    "text": "u"
+   },
+   {
+    "origin": [
+     404.69,
+     572.036
+    ],
+    "pdfium": [
+     404.69,
+     572.03601
+    ],
+    "text": "+"
+   }
+  ],
+  "xml": {
+   "paragraph_text": "939db033dc4b0397c9528d9eb0d976b5cf4f63a6ba59c82d6c16c92446f3cd4c",
+   "raw_base": "Cu",
+   "raw_operand": "+",
+   "tag": "sup",
+   "xpath": "/article/body/sec[5]/p/sup[11]"
+  }
+ },
+ {
+  "id": "a7eaac73485877de1a5516b0",
+  "pdfminer": [
+   {
+    "origin": [
+     214.92265,
+     399.45751
+    ],
+    "pdfium": [
+     214.92264,
+     399.45749
+    ],
+    "text": "D"
+   },
+   {
+    "origin": [
+     222.21272,
+     399.45751
+    ],
+    "pdfium": [
+     222.21272,
+     399.45749
+    ],
+    "text": "8"
+   }
+  ],
+  "xml": {
+   "paragraph_text": "482bbd48cea2d6b1071cb4b598c074a62c48643445cac07fe5dc3bc95e9345a3",
+   "raw_base": "D",
+   "raw_operand": "8",
+   "tag": "p",
+   "xpath": "/article/body/sec[2]/sec[3]/p"
+  }
+ },
+ {
+  "id": "a9e7e1de2382086a8c806d9f",
+  "pdfminer": [
+   {
+    "origin": [
+     76.53505,
+     118.37385
+    ],
+    "pdfium": [
+     76.53505,
+     118.37386
+    ],
+    "text": "x"
+   },
+   {
+    "origin": [
+     80.9575,
+     121.2094
+    ],
+    "pdfium": [
+     80.9575,
+     121.2094
+    ],
+    "text": "1"
+   },
+   {
+    "origin": [
+     84.58429,
+     121.2094
+    ],
+    "pdfium": [
+     84.58429,
+     121.2094
+    ],
+    "text": "/"
+   },
+   {
+    "origin": [
+     87.02235,
+     121.2094
+    ],
+    "pdfium": [
+     87.02235,
+     121.2094
+    ],
+    "text": "2"
+   }
+  ],
+  "xml": {
+   "paragraph_text": "05beb300825ec99ecdf37e491f204874bbbd562bb14c2bc42429b32561cdf5e6",
+   "raw_base": "x",
+   "raw_operand": "1/2",
+   "tag": "sup",
+   "xpath": "/article/body/sec[2]/sec[5]/p[1]/sup[4]"
+  }
+ },
+ {
+  "id": "aac72f1041bac9f64fa14561",
+  "pdfminer": [
+   {
+    "origin": [
+     397.19434,
+     699.64633
+    ],
+    "pdfium": [
+     397.19434,
+     699.64636
+    ],
+    "text": "q"
+   },
+   {
+    "origin": [
+     402.12271,
+     698.00299
+    ],
+    "pdfium": [
+     402.12271,
+     698.00299
+    ],
+    "text": "e"
+   }
+  ],
+  "xml": {
+   "paragraph_text": "6a62f85f4ccfe3947e7db2206ce78ae68104fbfb90829ee5ee5bc20a65e730d3",
+   "raw_base": "q",
+   "raw_operand": "e",
+   "tag": "sub",
+   "xpath": "/article/body/sec[2]/sec[4]/p/sub[3]"
+  }
+ },
+ {
+  "id": "adc53af2601c54ec58c165b6",
+  "pdfminer": [
+   {
+    "origin": [
+     347.07373,
+     541.8707
+    ],
+    "pdfium": [
+     347.07373,
+     541.87073
+    ],
+    "text": "O"
+   },
+   {
+    "origin": [
+     354.444,
+     540.2266
+    ],
+    "pdfium": [
+     354.444,
+     540.22662
+    ],
+    "text": "1"
+   },
+   {
+    "origin": [
+     358.03645,
+     540.2266
+    ],
+    "pdfium": [
+     358.03644,
+     540.22662
+    ],
+    "text": "0"
+   }
+  ],
+  "xml": {
+   "paragraph_text": "f5261689d0595938250bd34d68acdd79aab42ac61581f0da0302d018e80eb765",
+   "raw_base": "O",
+   "raw_operand": "10",
+   "tag": "sub",
+   "xpath": "/article/body/sec[3]/sec[4]/p[2]/sub[11]"
+  }
+ },
+ {
+  "id": "b45f47e50523cc6fcb49bc06",
+  "pdfminer": [
+   {
+    "origin": [
+     533.02471,
+     258.23705
+    ],
+    "pdfium": [
+     533.02472,
+     258.23706
+    ],
+    "text": "T"
+   },
+   {
+    "origin": [
+     538.83598,
+     258.23705
+    ],
+    "pdfium": [
+     538.836,
+     258.23706
+    ],
+    "text": "i"
+   },
+   {
+    "origin": [
+     541.29677,
+     258.23705
+    ],
+    "pdfium": [
+     541.29675,
+     258.23706
+    ],
+    "text": "O"
+   },
+   {
+    "origin": [
+     548.27698,
+     256.70541
+    ],
+    "pdfium": [
+     548.27698,
+     256.70541
+    ],
+    "text": "2"
+   }
+  ],
+  "xml": {
+   "paragraph_text": "2e3af44f57b1cbb25c36a3b6dd44d3fc721796dc11b3c6bed2909dba3c48dfaf",
+   "raw_base": "TiO",
+   "raw_operand": "2",
+   "tag": "sub",
+   "xpath": "/article/body/sec[2]/sec[6]/p[5]/sub[4]"
+  }
+ },
+ {
+  "id": "b7c178b7bbf0266dea880677",
+  "pdfminer": [
+   {
+    "origin": [
+     437.26,
+     174.087
+    ],
+    "pdfium": [
+     437.26001,
+     174.08701
+    ],
+    "text": "d"
+   },
+   {
+    "origin": [
+     442.14167,
+     174.087
+    ],
+    "pdfium": [
+     442.14169,
+     174.08701
+    ],
+    "text": "u"
+   }
+  ],
+  "xml": {
+   "paragraph_text": "5287712fab257e7e1e531a34e5f656915abc39106f7d20cbc776079d760ed0e0",
+   "raw_base": "d",
+   "raw_operand": "u",
+   "tag": "p",
+   "xpath": "/article/body/sec[3]/p[8]"
+  }
+ },
+ {
+  "id": "b9fdda03fb9fcef834f2bc3f",
+  "pdfminer": [
+   {
+    "origin": [
+     547.11067,
+     205.5869
+    ],
+    "pdfium": [
+     547.11066,
+     205.5869
+    ],
+    "text": "r"
+   },
+   {
+    "origin": [
+     550.89941,
+     208.8541
+    ],
+    "pdfium": [
+     550.89941,
+     208.8541
+    ],
+    "text": "h"
+   }
+  ],
+  "xml": {
+   "paragraph_text": "7602e7507cbf4e58f65bcf4ea4274ef62872652b8d0dac3f9c5b8c1768f165ea",
+   "raw_base": "r",
+   "raw_operand": "h",
+   "tag": "msup",
+   "xpath": "/article/body/sec[3]/sec[1]/p[3]/inline-formula[5]/alternatives/mml:math/mml:mrow/mml:msup"
+  }
+ },
+ {
+  "id": "bcffe4cd564cffdbf8cd7442",
+  "pdfminer": [
+   {
+    "origin": [
+     356.69575,
+     210.8672
+    ],
+    "pdfium": [
+     356.69577,
+     210.8672
+    ],
+    "text": "O"
+   },
+   {
+    "origin": [
+     363.8129,
+     208.9622
+    ],
+    "pdfium": [
+     363.8129,
+     208.9622
+    ],
+    "text": "3"
+   }
+  ],
+  "xml": {
+   "paragraph_text": "029d6b77feb86c1f99a6c4bd85b9a89de5ccc6c57b166156f5f1a100577a6465",
+   "raw_base": "O",
+   "raw_operand": "3",
+   "tag": "sub",
+   "xpath": "/article/body/sec[3]/p[4]/sub[16]"
+  }
+ },
+ {
+  "id": "c169b37d9a80fa5bfcf2deae",
+  "pdfminer": [
+   {
+    "origin": [
+     506.89109,
+     526.62042
+    ],
+    "pdfium": [
+     506.89108,
+     526.62042
+    ],
+    "text": "c"
+   },
+   {
+    "origin": [
+     510.46289,
+     525.0329
+    ],
+    "pdfium": [
+     510.46289,
+     525.0329
+    ],
+    "text": "m"
+   },
+   {
+    "origin": [
+     516.00658,
+     525.0329
+    ],
+    "pdfium": [
+     516.00659,
+     525.0329
+    ],
+    "text": "a"
+   },
+   {
+    "origin": [
+     519.4776,
+     525.0329
+    ],
+    "pdfium": [
+     519.4776,
+     525.0329
+    ],
+    "text": "x"
+   }
+  ],
+  "xml": {
+   "paragraph_text": "2fd5934a8d821fe1fb3102b52e08113346e6b3e12995cd85133cbbf9afc8c39a",
+   "raw_base": "c",
+   "raw_operand": "max",
+   "tag": "sub",
+   "xpath": "/article/body/sec[2]/sec[2]/p[1]/sub[3]"
+  }
+ },
+ {
+  "id": "c7675d8bac6d68d9056efcdb",
+  "pdfminer": [
+   {
+    "origin": [
+     105.852,
+     106.755
+    ],
+    "pdfium": [
+     105.852,
+     106.755
+    ],
+    "text": "i"
+   },
+   {
+    "origin": [
+     109.257,
+     105.26
+    ],
+    "pdfium": [
+     109.257,
+     105.25999
+    ],
+    "text": "p"
+   }
+  ],
+  "xml": {
+   "paragraph_text": "676b43e4911051645ff781ffc68a6f4f28892163236fda7cdcda07696b9a66e7",
+   "raw_base": "i",
+   "raw_operand": "p",
+   "tag": "msub",
+   "xpath": "/article/body/sec[3]/sec[3]/sec[1]/p[3]/inline-formula[1]/mml:math/mml:mrow/mml:msub"
+  }
+ },
+ {
+  "id": "cadf4334a3c7bf4956232660",
+  "pdfminer": [
+   {
+    "origin": [
+     418.84702,
+     397.53061
+    ],
+    "pdfium": [
+     418.84702,
+     397.53061
+    ],
+    "text": "1"
+   },
+   {
+    "origin": [
+     423.38057,
+     397.53061
+    ],
+    "pdfium": [
+     423.38055,
+     397.53061
+    ],
+    "text": "0"
+   },
+   {
+    "origin": [
+     427.918,
+     400.3652
+    ],
+    "pdfium": [
+     427.918,
+     400.3652
+    ],
+    "text": "5"
+   }
+  ],
+  "xml": {
+   "paragraph_text": "fbff935fe83b48e987afdd5da1b8ee9902d3211bb309608a4a2c75c2df0d95d6",
+   "raw_base": "10",
+   "raw_operand": "5",
+   "tag": "sup",
+   "xpath": "/article/body/sec[2]/sec[5]/p[6]/sup[3]"
+  }
+ },
+ {
+  "id": "d6696f0c6be37587dea4c5d9",
+  "pdfminer": [
+   {
+    "origin": [
+     330.69663,
+     341.46533
+    ],
+    "pdfium": [
+     330.69666,
+     341.46533
+    ],
+    "text": "q"
+   },
+   {
+    "origin": [
+     335.3385,
+     339.8172
+    ],
+    "pdfium": [
+     335.3385,
+     339.8172
+    ],
+    "text": "e"
+   },
+   {
+    "origin": [
+     338.34291,
+     339.8172
+    ],
+    "pdfium": [
+     338.34293,
+     339.8172
+    ],
+    "text": "q"
+   }
+  ],
+  "xml": {
+   "paragraph_text": "ddcc3be64a0c6cded4735b57e6a1251c07a0e8e57a5728cdd6cc378d5e4538f7",
+   "raw_base": "q",
+   "raw_operand": "eq",
+   "tag": "sub",
+   "xpath": "/article/body/sec[2]/sec[3]/p[5]/sub[1]"
+  }
+ },
+ {
+  "id": "d67113c453ccc9699d6ba430",
+  "pdfminer": [
+   {
+    "origin": [
+     458.98563,
+     524.2959
+    ],
+    "pdfium": [
+     458.98563,
+     524.2959
+    ],
+    "text": "ν"
+   },
+   {
+    "origin": [
+     464.8251,
+     522.65192
+    ],
+    "pdfium": [
+     464.8251,
+     522.65192
+    ],
+    "text": "2"
+   }
+  ],
+  "xml": {
+   "paragraph_text": "301e7c77aa901684b6b552ac3e911a2e51bc16f6062f64ebcb6c284ad1a44543",
+   "raw_base": "ν",
+   "raw_operand": "2",
+   "tag": "sub",
+   "xpath": "/article/body/sec[3]/sec[1]/p[1]/sub[3]"
+  }
+ },
+ {
+  "id": "d91e6277dfc073048e5f6d0e",
+  "pdfminer": [
+   {
+    "origin": [
+     248.77839,
+     142.034
+    ],
+    "pdfium": [
+     248.7784,
+     142.034
+    ],
+    "text": "N"
+   },
+   {
+    "origin": [
+     257.219,
+     140.169
+    ],
+    "pdfium": [
+     257.21899,
+     140.16901
+    ],
+    "text": "2"
+   }
+  ],
+  "xml": {
+   "paragraph_text": "a6cfb35d0a11cc65d886049ea2e249ce5fac84d5ecbf30376205434be19116e4",
+   "raw_base": "N",
+   "raw_operand": "2",
+   "tag": "sub",
+   "xpath": "/article/body/sec[3]/sec[2]/p[4]/sub"
+  }
+ },
+ {
+  "id": "e85a14d5c9e39f39afc35ce7",
+  "pdfminer": [
+   {
+    "origin": [
+     154.46535,
+     497.5377
+    ],
+    "pdfium": [
+     154.46536,
+     497.53772
+    ],
+    "text": "1"
+   },
+   {
+    "origin": [
+     159.50535,
+     497.5377
+    ],
+    "pdfium": [
+     159.50534,
+     497.53772
+    ],
+    "text": "0"
+   },
+   {
+    "origin": [
+     164.5539,
+     501.0331
+    ],
+    "pdfium": [
+     164.55389,
+     501.03311
+    ],
+    "text": "3"
+   }
+  ],
+  "xml": {
+   "paragraph_text": "7d0ed3e3837bb82d6aee0e62e7d1f53d78e66dd405520199b6c444e2b7f90411",
+   "raw_base": "10",
+   "raw_operand": "3",
+   "tag": "sup",
+   "xpath": "/article/body/sec[2]/sec[3]/p[1]/sup[1]"
+  }
+ },
+ {
+  "id": "ed9df50f64817d4c618cf2e8",
+  "pdfminer": [
+   {
+    "origin": [
+     158.17523,
+     128.80593
+    ],
+    "pdfium": [
+     158.17523,
+     128.80592
+    ],
+    "text": "c"
+   },
+   {
+    "origin": [
+     162.1125,
+     128.80593
+    ],
+    "pdfium": [
+     162.11252,
+     128.80592
+    ],
+    "text": "m"
+   },
+   {
+    "origin": [
+     169.7952,
+     131.6976
+    ],
+    "pdfium": [
+     169.7952,
+     131.6976
+    ],
+    "text": "2"
+   }
+  ],
+  "xml": {
+   "paragraph_text": "4133ba684dca2714ef35a646fac1ff27c2cd3ee7e115d27b79e3082ff1f8f169",
+   "raw_base": "cm",
+   "raw_operand": "2",
+   "tag": "sup",
+   "xpath": "/article/body/sec[2]/sec[3]/p[3]/sup[1]"
+  }
+ },
+ {
+  "id": "ef7dcc63759759a150622603",
+  "pdfminer": [
+   {
+    "origin": [
+     269.01,
+     357.629
+    ],
+    "pdfium": [
+     269.01001,
+     357.629
+    ],
+    "text": "j"
+   },
+   {
+    "origin": [
+     271.779,
+     355.764
+    ],
+    "pdfium": [
+     271.77902,
+     355.76401
+    ],
+    "text": "C"
+   }
+  ],
+  "xml": {
+   "paragraph_text": "bbb6d6c28513046e86856be66185e9294d5d01c69795129044d02ea34ab6afdb",
+   "raw_base": "j",
+   "raw_operand": "C",
+   "tag": "sub",
+   "xpath": "/article/body/sec[2]/sec[3]/p[2]/sub[3]"
+  }
+ },
+ {
+  "id": "efa52abd6f9e92bc9349aa73",
+  "pdfminer": [
+   {
+    "origin": [
+     161.9948,
+     156.8642
+    ],
+    "pdfium": [
+     161.99481,
+     156.8642
+    ],
+    "text": "5"
+   },
+   {
+    "origin": [
+     166.3058,
+     156.8642
+    ],
+    "pdfium": [
+     166.3058,
+     156.8642
+    ],
+    "text": "5"
+   },
+   {
+    "origin": [
+     170.6168,
+     156.8642
+    ],
+    "pdfium": [
+     170.61681,
+     156.8642
+    ],
+    "text": "2"
+   }
+  ],
+  "xml": {
+   "paragraph_text": "092d4d5a29bde1625ce197d46b186cc6ccd4e5eaf65692a075eb2d1b1bc2a0fc",
+   "raw_base": "55",
+   "raw_operand": "2",
+   "tag": "p",
+   "xpath": "/article/body/sec[2]/p[6]"
+  }
+ },
+ {
+  "id": "efee6965669aae1a4465c1dc",
+  "pdfminer": [
+   {
+    "origin": [
+     447.53219,
+     276.32143
+    ],
+    "pdfium": [
+     447.53217,
+     276.32144
+    ],
+    "text": "F"
+   },
+   {
+    "origin": [
+     453.03155,
+     276.32143
+    ],
+    "pdfium": [
+     453.03152,
+     276.32144
+    ],
+    "text": "e"
+   },
+   {
+    "origin": [
+     457.51169,
+     274.67709
+    ],
+    "pdfium": [
+     457.51169,
+     274.67709
+    ],
+    "text": "o"
+   },
+   {
+    "origin": [
+     461.24759,
+     274.67709
+    ],
+    "pdfium": [
+     461.24759,
+     274.67709
+    ],
+    "text": "x"
+   }
+  ],
+  "xml": {
+   "paragraph_text": "1855fee91b31e5916e490fc2623f7c7339fd9365c8b517740d9f438a35d249c4",
+   "raw_base": "Fe",
+   "raw_operand": "ox",
+   "tag": "sub",
+   "xpath": "/article/body/sec[3]/sec[3]/p[2]/sub[5]"
+  }
+ },
+ {
+  "id": "f2eab2c9043a4bc1b7de781f",
+  "pdfminer": [
+   {
+    "origin": [
+     200.015,
+     449.746
+    ],
+    "pdfium": [
+     200.01501,
+     449.746
+    ],
+    "text": "1"
+   },
+   {
+    "origin": [
+     204.765,
+     449.746
+    ],
+    "pdfium": [
+     204.76501,
+     449.746
+    ],
+    "text": "0"
+   },
+   {
+    "origin": [
+     209.515,
+     449.746
+    ],
+    "pdfium": [
+     209.51501,
+     449.746
+    ],
+    "text": "0"
+   },
+   {
+    "origin": [
+     214.265,
+     449.746
+    ],
+    "pdfium": [
+     214.26501,
+     449.746
+    ],
+    "text": "0"
+   }
+  ],
+  "xml": {
+   "paragraph_text": "78d16c366c90f83e22dbe22552a336a6e4974bbec8718d1a20a0e53ecb4020e4",
+   "raw_base": "10",
+   "raw_operand": "00",
+   "tag": "p",
+   "xpath": "/article/body/sec[2]/sec[4]/p[1]"
+  }
+ },
+ {
+  "id": "f712e05e21efb2f962e61ea7",
+  "pdfminer": [
+   {
+    "origin": [
+     76.535,
+     273.661
+    ],
+    "pdfium": [
+     76.535,
+     273.66101
+    ],
+    "text": "s"
+   },
+   {
+    "origin": [
+     80.81828,
+     273.661
+    ],
+    "pdfium": [
+     80.81828,
+     273.66101
+    ],
+    "text": "p"
+   },
+   {
+    "origin": [
+     86.89,
+     277.277
+    ],
+    "pdfium": [
+     86.89,
+     277.27701
+    ],
+    "text": "2"
+   }
+  ],
+  "xml": {
+   "paragraph_text": "5b15cdf6a7a916326cb57900b34309d630db02f12721732c42c7829bb32e732d",
+   "raw_base": "sp",
+   "raw_operand": "2",
+   "tag": "sup",
+   "xpath": "/article/body/sec[3]/sec[1]/p[9]/sup[2]"
+  }
+ },
+ {
+  "id": "fcec9d95d43f05e7a2eb4da6",
+  "pdfminer": [
+   {
+    "origin": [
+     272.74958,
+     212.485
+    ],
+    "pdfium": [
+     272.74957,
+     212.485
+    ],
+    "text": "Θ"
+   },
+   {
+    "origin": [
+     279.4393,
+     210.8976
+    ],
+    "pdfium": [
+     279.4393,
+     210.8976
+    ],
+    "text": "m"
+   },
+   {
+    "origin": [
+     285.20304,
+     210.8976
+    ],
+    "pdfium": [
+     285.20303,
+     210.8976
+    ],
+    "text": "a"
+   },
+   {
+    "origin": [
+     288.30495,
+     210.8976
+    ],
+    "pdfium": [
+     288.30496,
+     210.8976
+    ],
+    "text": "x"
+   }
+  ],
+  "xml": {
+   "paragraph_text": "151b5bffedc318c06bcaa9a8ceef83b3d389ca63cf1bd1b4b115144b97780234",
+   "raw_base": "Θ",
+   "raw_operand": "max",
+   "tag": "sub",
+   "xpath": "/article/body/sec[3]/p[9]/sub[1]"
+  }
+ }
+]

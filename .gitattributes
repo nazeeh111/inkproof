@@ -15,3 +15,4 @@ docs/wells.html -diff linguist-generated=true
 *.tif binary
 *.gz binary
 docs/birr.html -diff linguist-generated=true
+*.gray binary
