@@ -1,0 +1,16 @@
+{
+  "benchmarks/attribution/BEFORE_SAMPLE.sha256": "00cd2ff9f04bc9fa17ee02bddcc951215dd460acd0af0cce0ca317092d85b6a8",
+  "benchmarks/attribution/PLAN.md": "257256d29608e1c0af2a34f2d98aefe683e39775901924e6e7da41f929013ed8",
+  "benchmarks/attribution/PROTOCOL.md": "9d2f4b99ac132def500334ea4553351fb9df54dafde92cc1e6f6c850508c30c1",
+  "benchmarks/attribution/predict.py": "53abf47bc40006694237cdd6ba0e5c476d7b717e922455f776117eb9646e3221",
+  "benchmarks/separator/ctc.py": "f87efa0fba0b465c6a127ee8286ed67affb2bf8a551b4f182ff4a6ee9572daf6",
+  "benchmarks/separator/lock.json": "8bf29f5fdb7ea52eda67c7a8bb80cb6b644e79f8a6eebd4bf80287a62632c6cf",
+  "benchmarks/separator/predict.py": "a3226cf5ef3bee07638cd6152e6abbff6df81d85cba8a23e6b1886c7fff4b948",
+  "src/inkproof/contamination.py": "8e1a1d82476454852b6f2eb1651402081306639f61bfae63df997d80fed8c57e",
+  "src/inkproof/disclosure.py": "921a9938e65f8d88f337f7e15eca69023f81944dc1e914ec4fd7b276c9a84a4e",
+  "src/inkproof/exposure.py": "d6df5bbdf3cd53c20a082b1385186f4f9ad75bfc5e6122028360f8014104ceed",
+  "src/inkproof/leading.py": "3e86af343bb9de621df5ce00e6b021db910fcbf9a9a5cf01bc8f26c20e15cf28",
+  "src/inkproof/positions.py": "3b658361357f3c2334530504b8fb2ce1c581d4404c15834a84c843ef695e26dc",
+  "src/inkproof/punctuation.py": "d46a09602335d3c012881f5761284037742258479ff9fe27ec70076bd67a5a26",
+  "src/inkproof/runs.py": "4cbf823d1c501072e6d5659ab13fcff78ba6392683561e4abc0383137846a257"
+}

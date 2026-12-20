@@ -1,0 +1,195 @@
+{
+  "all": {
+    "birr": {
+      "correct": 0,
+      "digits_wrong": 0,
+      "metrics": {
+        "first": {
+          "abstain": 16,
+          "false_on_exact": 0,
+          "flag": 40,
+          "position_right": 40,
+          "reading_right": 40
+        },
+        "first_owner": {
+          "abstain": 16,
+          "false_on_exact": 0,
+          "flag": 40,
+          "position_right": 40,
+          "reading_right": 40
+        },
+        "full": {
+          "abstain": 16,
+          "false_on_exact": 0,
+          "flag": 40,
+          "position_right": 40,
+          "reading_right": 40
+        },
+        "left": {
+          "false_on_exact": 0,
+          "flag": 56,
+          "position_right": 56,
+          "reading_right": 56
+        },
+        "owner": {
+          "abstain": 16,
+          "false_on_exact": 0,
+          "flag": 40,
+          "position_right": 40,
+          "reading_right": 40
+        }
+      },
+      "n": 56,
+      "triple": 15,
+      "triple_high": 0,
+      "true_mark": 56
+    },
+    "gazette": {
+      "correct": 204,
+      "digits_wrong": 1,
+      "metrics": {
+        "first": {
+          "abstain": 186,
+          "false_on_exact": 19,
+          "flag": 19,
+          "position_right": 0,
+          "reading_right": 0
+        },
+        "first_owner": {
+          "abstain": 195,
+          "false_on_exact": 10,
+          "flag": 10,
+          "position_right": 0,
+          "reading_right": 0
+        },
+        "full": {
+          "abstain": 119,
+          "bad_unmarked": 0,
+          "false_on_exact": 3,
+          "flag": 3,
+          "position_right": 0,
+          "reading_right": 0,
+          "unmarked": 83
+        },
+        "left": {
+          "abstain": 191,
+          "false_on_exact": 14,
+          "flag": 14,
+          "position_right": 0,
+          "reading_right": 0
+        },
+        "owner": {
+          "abstain": 132,
+          "bad_unmarked": 0,
+          "unmarked": 73
+        }
+      },
+      "n": 205,
+      "triple": 128,
+      "triple_high": 91,
+      "true_mark": 0
+    },
+    "shared_strings": [
+      "307",
+      "338",
+      "487",
+      "495"
+    ]
+  },
+  "high": {
+    "birr": {
+      "correct": 0,
+      "digits_wrong": 0,
+      "metrics": {
+        "first": {
+          "abstain": 13,
+          "false_on_exact": 0,
+          "flag": 32,
+          "position_right": 32,
+          "reading_right": 32
+        },
+        "first_owner": {
+          "abstain": 13,
+          "false_on_exact": 0,
+          "flag": 32,
+          "position_right": 32,
+          "reading_right": 32
+        },
+        "full": {
+          "abstain": 13,
+          "false_on_exact": 0,
+          "flag": 32,
+          "position_right": 32,
+          "reading_right": 32
+        },
+        "left": {
+          "false_on_exact": 0,
+          "flag": 45,
+          "position_right": 45,
+          "reading_right": 45
+        },
+        "owner": {
+          "abstain": 13,
+          "false_on_exact": 0,
+          "flag": 32,
+          "position_right": 32,
+          "reading_right": 32
+        }
+      },
+      "n": 45,
+      "triple": 11,
+      "triple_high": 0,
+      "true_mark": 45
+    },
+    "gazette": {
+      "correct": 166,
+      "digits_wrong": 0,
+      "metrics": {
+        "first": {
+          "abstain": 158,
+          "false_on_exact": 8,
+          "flag": 8,
+          "position_right": 0,
+          "reading_right": 0
+        },
+        "first_owner": {
+          "abstain": 160,
+          "false_on_exact": 6,
+          "flag": 6,
+          "position_right": 0,
+          "reading_right": 0
+        },
+        "full": {
+          "abstain": 89,
+          "bad_unmarked": 0,
+          "false_on_exact": 1,
+          "flag": 1,
+          "position_right": 0,
+          "reading_right": 0,
+          "unmarked": 76
+        },
+        "left": {
+          "abstain": 154,
+          "false_on_exact": 12,
+          "flag": 12,
+          "position_right": 0,
+          "reading_right": 0
+        },
+        "owner": {
+          "abstain": 96,
+          "bad_unmarked": 0,
+          "unmarked": 70
+        }
+      },
+      "n": 166,
+      "triple": 120,
+      "triple_high": 91,
+      "true_mark": 0
+    },
+    "shared_strings": [
+      "307",
+      "487",
+      "495"
+    ]
+  }
+}
