@@ -273,7 +273,7 @@ def _json_result(result, target, *inputs):
 def main(argv=None):
     args = parser().parse_args(argv)
     try:
-        if args.command in ("evidence", "read-separator"):
+        if args.command in ("evidence", "read-separator", "aperture"):
             from .evidence import run
 
             _json_result(run(args), args.output, args.source, getattr(args, "models", None))

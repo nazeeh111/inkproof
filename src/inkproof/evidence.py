@@ -5,10 +5,10 @@ from __future__ import annotations
 from hashlib import sha256
 from pathlib import Path
 
+from .compact import optimize_first
 from .contamination import border_envelope
 from .exposure import tonal_band
 from .frontier import ordered_pattern
-from .leading import first_run
 from .positions import _contrast, _zones, position_set
 from .runs import force_runs
 from .source import load
@@ -111,7 +111,7 @@ def inspect_evidence(
             if not frame:
                 return dict(result, reason="short")
             body = frame["body"]
-        proof = first_run(crop, body=body, levels=cut, budget=budget)
+        proof = optimize_first(crop, body=body, levels=cut, budget=budget)["receipt"]
     elif kind == "runs":
         proof = force_runs(crop, runs, levels=cut, budget=budget)
     elif kind == "ownership":
@@ -141,18 +141,30 @@ def arguments(commands):
     read = commands.add_parser(
         "read-separator", help="Compare separator positions with local PP-OCRv6."
     )
-    for cmd in (geom, read):
+    edge = commands.add_parser(
+        "aperture", help="Challenge a horizontal crop boundary using the surrounding page"
+    )
+    edge.add_argument("--models", type=Path, help="Also run five PP-OCRv6 controls")
+    edge.add_argument("--claim", help="Read support for this exact claim using the optional reader")
+    edge.add_argument(
+        "--proof",
+        choices=["left", "right"],
+        help="Export a checkable disclosure for a challenged side",
+    )
+    for cmd in (geom, read, edge):
         cmd.add_argument("source", type=Path)
         cmd.add_argument(
             "--box",
             type=int,
+            required=cmd is edge,
             nargs=4,
             metavar=("X", "Y", "R", "B"),
             help="Half-open crop on the upright page",
         )
         cmd.add_argument("--page", type=int, default=1)
         cmd.add_argument("--dpi", type=int, default=180)
-        cmd.add_argument("--digits", type=int, required=cmd is read)
+        if cmd is not edge:
+            cmd.add_argument("--digits", type=int, required=cmd is read)
         cmd.add_argument("-o", "--output", type=Path, help="JSON path (default stdout)")
     geom.add_argument(
         "--kind", choices=["leading", "runs", "pattern", "ownership"], default="leading"
@@ -182,6 +194,22 @@ def run(options):
     kw = vars(options).copy()
     command = kw.pop("command")
     kw.pop("output")
+    if command == "aperture":
+        from .aperture import aperture_test
+        from .aperture_proof import disclose_aperture
+        from .aperture_reader import ApertureReader, source_context
+
+        models, side, claim = kw.pop("models"), kw.pop("proof"), kw.pop("claim")
+        if models is not None:
+            if side:
+                raise ValueError("Use --proof without an OCR model")
+            return ApertureReader(models).read(**kw, claim=claim)
+        if claim is not None:
+            raise ValueError("Pass --models to compare a literal claim")
+        gray, inner, origin = source_context(**kw)
+        if side:
+            return disclose_aperture(gray, inner, side)
+        return {"origin": origin, "geometry": aperture_test(gray, inner)}
     if command == "evidence":
         bare = kw.pop("bare")
         result = inspect_evidence(**kw)
