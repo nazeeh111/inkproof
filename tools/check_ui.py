@@ -158,12 +158,50 @@ def exercise(browser, url, directory, screenshots=None):
     assert expanded == {**match, "origin": expanded["origin"]}
     click("ptWiden")
     assert download("ptSave").read_bytes() == original_bytes
+    # Inspect the cut independently of OCR and export a sparse witness.
+    import check_aperture
+    from PIL import Image
+
+    expect(el("apLine")).to_contain_text("Inspect right edge")
+    click("apToggle")
+    expect(el("apBoard")).to_be_visible()
+    expect(el("apOutcome")).to_contain_text("7,1")
+    expect(el("apRule")).to_contain_text("646 of 9900 samples")
+    expect(el("ptSave")).to_be_hidden()
+    for key, word in [("paper", "7,1"), ("left", "7,1"), ("right", "7,18"), ("wide", "7,18")]:
+        page.locator(f'[data-view="{key}"]').click()
+        expect(el("apOutcome")).to_have_text("PP-OCRv6 reads " + word)
+    expect(el("apScores")).to_contain_text("Window 0.9161")
+    evidence = json.loads(download("apExport").read_bytes())
+    with Image.open(expanded_crop) as im:
+        assert check_aperture.check(evidence, im.tobytes())["minimum_proved"]
+    record_view("aperture-646")
+    click("apRival")
+    expect(el("apKey")).to_contain_text("Remove ink")
+    click("apLeft")
+    expect(el("apExport")).to_be_hidden()
+    expect(el("apSubset")).to_be_disabled()
+    click("apRight")
+    expect(el("apExport")).to_be_visible()
+    page.set_viewport_size({"width": 360, "height": 780})
+    assert el("modal").evaluate("d=>d.scrollWidth<=d.clientWidth+1")
+    page.set_viewport_size({"width": 1440, "height": 930})
+    click("apToggle")
+    expect(el("ptSave")).to_be_visible()
+    expect(el("ptWiden")).to_have_attribute("aria-pressed", "false")
     click("ptNext")
     expect(el("ptContextTitle")).to_contain_text("745,1 · 0.95875")
     click("ptWiden")
     expect(el("ptContextTitle")).to_contain_text("7451 · 0.99984")
     expect(el("ptContextNote")).to_contain_text("Reference 745,1")
     record_view("aperture-counterexample")
+    click("apToggle")
+    expect(el("apOutcome")).to_have_text("PP-OCRv6 reads 7451")
+    for key in ("paper", "left", "right"):
+        page.locator(f'[data-view="{key}"]').click()
+        expect(el("apOutcome")).to_have_text("PP-OCRv6 reads 745,1")
+    expect(el("apExport")).to_be_hidden()
+    click("apToggle")
     page.set_viewport_size({"width": 360, "height": 780})
     assert el("modal").evaluate("d=>d.scrollWidth<=d.clientWidth+1")
     click("ptNext")
@@ -335,6 +373,10 @@ def exercise(browser, url, directory, screenshots=None):
         source, [729, 448, 861, 473], 5
     )
     click("ptWiden")
+    assert download("ptSave").read_bytes() == low_bytes
+    click("apToggle")
+    expect(el("apScores")).to_contain_text("No recognition")
+    click("apToggle")
     assert download("ptSave").read_bytes() == low_bytes
     click("closeModal")
     assert [r for r in requests if not r.startswith(("blob:", "data:"))] == [preview], requests

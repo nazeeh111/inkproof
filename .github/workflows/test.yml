@@ -123,6 +123,8 @@ jobs:
           python -m benchmarks.attribution.predict benchmarks/results/attribution/context/inputs.jsonl runs/wide 03eafd365459d8e8646507ca8a0161062895934096a023d249ff8bc24c8ec614
           python -m benchmarks.attribution.wide_scores --geometry runs/wide/geometry.jsonl
           python -m tools.aperture_cases --check
+          python -B benchmarks/optimization/ctc/check.py src/inkproof/ctc_window.py
+          python -B benchmarks/optimization/ctc/bounds.py
       - name: Test edits and offline reports in Chromium
         if: matrix.python-version == '3.12'
         run: |

@@ -43,6 +43,8 @@ async function makePointTest({focused, getPage, dialog, download, icon, back, in
           <button id="ptNext" class="outline" hidden>Next case ${icon('right',16)}</button>
         </div>
       </div>
+      <div id="apMount" hidden></div>
+      <div id="ptPlacement">
       <div class="ptGrid">
         <section class="ptVisual">
           <div class="ptLabel"><h3>Source</h3><span id="ptCredit"></span></div>
@@ -118,6 +120,7 @@ async function makePointTest({focused, getPage, dialog, download, icon, back, in
           <p class="mono" id="ptLevels"></p>
         </details>
       </div>
+      </div>
     </div>
   </div>`,true);
   $('modal').classList.add('placement');
@@ -151,7 +154,7 @@ async function makePointTest({focused, getPage, dialog, download, icon, back, in
     const gray=new Uint8Array(w*h);
     for(let i=0;i<h;i++)gray.set(pixels.subarray(i*sw+x,i*sw+x+w),i*w);
     cases.push({key,origin,box:origin.box,gray,style:'baseline',budget:2,
-      count,reads,label,credit:'German Imperial Gazette · '+scan.slice(0,4),
+      count,reads,label,controls:rec.controls,credit:'German Imperial Gazette · '+scan.slice(0,4),
       title:'Around '+reads[0].text+' · '+scan.slice(0,4),
       wider:{box:extended,gray:pixels},
       note:'These are recorded PP-OCRv6 readings. Scores are mean greedy glyph scores, not probabilities of correctness. The visual test assumes the published digit count and does not read the digits. On 600 fields, widening the crop reduced exact readings from 570 to 522.'});
@@ -177,6 +180,7 @@ async function makePointTest({focused, getPage, dialog, download, icon, back, in
     if(frame){ctx.fillStyle='#d5dce4';ctx.fillRect(0,0,canvas.width,h);}
     ctx.putImageData(data,pad,0);
   }
+  const setupCut=setupAperturePanel({download,icon,colorImage,error});
   function literal(slot){
     const n=Number($('ptDigits').value);
     const s=input.labels?.length===n?input.labels:'□'.repeat(n);
@@ -369,6 +373,7 @@ async function makePointTest({focused, getPage, dialog, download, icon, back, in
       $('ptBudget').value=String(rec.budget);
     }
     $('modalTitle').textContent=rec.reads?'What’s outside the crop?':'Where can the point go?';
+    setupCut(original,wide);
     $('ptContext').hidden=!rec.wider;
     if(rec.wider){
       const [a,,c]=rec.wider.box,[l,,r0]=original.box;

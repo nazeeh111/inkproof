@@ -17,7 +17,8 @@ from PIL import Image
 from benchmarks.attribution.wide_scores import RESULT, combine, lines, require
 from benchmarks.attribution.widen import DATA
 
-DEST = Path(__file__).resolve().parents[1] / "src/inkproof/web/aperture_cases.js"
+ROOT = Path(__file__).resolve().parents[1]
+DEST = ROOT / "src/inkproof/web/aperture_cases.js"
 CASES = [
     ("f069ac074d9b533d7b520eaa1b251640", "7,1", "7,18", "7,18"),
     ("3771deb5bc7bfa5a94b0c9907f9e097b", "745,1", "7451", "745,1"),
@@ -48,6 +49,26 @@ def build():
             gray = base64.b64encode(crop.tobytes()).decode("ascii")
             inner = crop.crop(c["inner"]).tobytes()
         require(sha256(inner).hexdigest() == ref["pixels_sha256"], "Crop moved")
+        replay = json.loads((ROOT / "examples" / "aperture" / (key + ".json")).read_bytes())
+        require(
+            replay["origin"]["box"] == c["inner"]
+            and replay["origin"]["file_sha256"] == c["sha256"],
+            "Mismatch between crop and intervention",
+        )
+        controls = {}
+        for mode, row in replay["views"].items():
+            with Image.open(RESULT / "context" / ref["image"]) as im:
+                lft, _, right, _ = c["inner"]
+                if mode == "original":
+                    pixels = im.crop(c["inner"]).tobytes()
+                else:
+                    if mode in ("paper", "right"):
+                        im.paste(255, (0, 0, lft, im.height))
+                    if mode in ("paper", "left"):
+                        im.paste(255, (right, 0, im.width, im.height))
+                    pixels = im.tobytes()
+            require(sha256(pixels).hexdigest() == row["sha256"], "Wrong margin treatment")
+            controls[mode] = dict(text=row["greedy"]["text"], support=row["support"])
         cases.append(
             dict(
                 key=f"crop-{i + 1}",
@@ -60,6 +81,7 @@ def build():
                     dpi=180,
                 ),
                 count=ref["n_digits"],
+                controls=controls,
                 gray=gray,
                 extended=c["box"],
                 label=truth,
@@ -76,10 +98,12 @@ def build():
 if __name__ == "__main__":
     p = argparse.ArgumentParser(description=__doc__)
     p.add_argument("--check", action="store_true")
+    p.add_argument("--refresh", action="store_true")
+    args = p.parse_args()
     result = build().encode("ascii")
-    if p.parse_args().check:
+    if args.check:
         require(DEST.read_bytes() == result, "Rebuild aperture_cases.js")
     else:
-        with DEST.open("xb") as f:
+        with DEST.open("wb" if args.refresh else "xb") as f:
             f.write(result)
     print(sha256(result).hexdigest(), DEST.name)

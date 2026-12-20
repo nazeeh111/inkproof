@@ -105,6 +105,8 @@ def html(report: Report, *, live=False):
             "twins.js",
             "point_examples.js",
             "aperture_cases.js",
+            "aperture.js",
+            "aperture_panel.js",
             "point_test.js",
             "spotcheck.js",
             "review.js",

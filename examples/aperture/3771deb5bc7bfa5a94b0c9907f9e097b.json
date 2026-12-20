@@ -1,0 +1,282 @@
+{
+  "caveat": "Five views share one reader. Geometry does not read digits. Check the source before changing the field.",
+  "changed_on_padding": false,
+  "claim": "745,1",
+  "classes": [
+    40,
+    37,
+    38,
+    12,
+    34
+  ],
+  "disagreement": true,
+  "geometry": {
+    "allowance": 5,
+    "distance": 0,
+    "edges": {
+      "left": {
+        "band": [
+          0,
+          0,
+          52,
+          52
+        ],
+        "closest": "gap",
+        "costs": {
+          "gap": 0,
+          "rule": 0,
+          "sparse": 108,
+          "unaligned": 0
+        },
+        "cut": 26,
+        "distance": 0,
+        "flips": [],
+        "free_as_ink": false,
+        "gap": [
+          24,
+          33
+        ],
+        "stripe": [
+          17,
+          20
+        ]
+      },
+      "right": {
+        "band": [
+          149,
+          0,
+          201,
+          52
+        ],
+        "closest": "rule",
+        "costs": {
+          "gap": 20,
+          "rule": 0,
+          "sparse": 139,
+          "unaligned": 9
+        },
+        "cut": 175,
+        "distance": 0,
+        "flips": [],
+        "free_as_ink": true,
+        "gap": [
+          166,
+          175
+        ],
+        "stripe": [
+          172,
+          175
+        ]
+      }
+    },
+    "inner": [
+      26,
+      0,
+      175,
+      52
+    ],
+    "levels": [
+      140,
+      177
+    ],
+    "policy": {
+      "body_rows": 26,
+      "gap_width": 9,
+      "radius": 26,
+      "shared_rows": 13,
+      "stripe_rows": 47,
+      "stripe_width": 3
+    },
+    "reason": "alternative_possible",
+    "schema": "inkproof.aperture/1",
+    "sha256": "a3ea38ad4a44b68c7fd717e2e5c04b10cc3fd758a251654447e875c753c36c57",
+    "size": [
+      201,
+      52
+    ],
+    "status": "no_signal"
+  },
+  "matches": {
+    "left": true,
+    "original": true,
+    "paper": true,
+    "right": true,
+    "wide": false
+  },
+  "origin": {
+    "box": [
+      26,
+      0,
+      175,
+      52
+    ],
+    "context_box": [
+      0,
+      0,
+      201,
+      52
+    ],
+    "dpi": 180,
+    "file_sha256": "9a561c2713efae3cbdb9c042ea49870615b09fa8fcbb29abb92682e027b719e9",
+    "kind": "image",
+    "page": 1,
+    "page_sha256": "a3ea38ad4a44b68c7fd717e2e5c04b10cc3fd758a251654447e875c753c36c57"
+  },
+  "schema": "inkproof.aperture-reader/1",
+  "settings": {
+    "decoder": "float64 log CTC, integer recheck for close scores, all frames, blank 0, ASCII digits, zero or one internal mark, strict argmax, entropy in nats",
+    "execution": "CPU, one thread, batch 1",
+    "greedy": "all classes, merge repeats then remove blanks, 5-decimal scores",
+    "marks": ",.\u00b7",
+    "model": "PP-OCRv6_rec_small.onnx",
+    "model_sha256": "6f327246b50388f3c176ae304bd95767ea6dc0c9ae92153ef8cbe210b3c14884",
+    "numpy": "2.5.2",
+    "opencv": "5.1.0",
+    "pillow": "12.3.0",
+    "preprocess": "RGB on white, BGR integer bilinear v1 (centered, clamp, half up) resize to 48 high, float32 [-1,1], zero pad right to at least 320 wide",
+    "providers": [
+      "CPUExecutionProvider"
+    ],
+    "python": "3.13.2",
+    "version": "PP-OCRv6 small (RapidAI v3.10.0), ONNX Runtime 1.29.0"
+  },
+  "sufficient_margins": [
+    "both"
+  ],
+  "views": {
+    "left": {
+      "cuts": [
+        3,
+        20
+      ],
+      "frames": 40,
+      "greedy": {
+        "confidence": 0.98129,
+        "glyph_scores": [
+          0.99998,
+          0.99998,
+          0.99997,
+          0.90656,
+          0.99994
+        ],
+        "text": "745,1"
+      },
+      "sha256": "95eaea55f533833abff8d532c7bd753ba36bb2042dbe0ee236f513d5c90090b9",
+      "size": [
+        201,
+        52
+      ],
+      "support": {
+        "literal": 0.9037356438658545,
+        "substring": 0.9060717879055309,
+        "window": 0.9040262602729469
+      }
+    },
+    "original": {
+      "cuts": null,
+      "frames": 40,
+      "greedy": {
+        "confidence": 0.95857,
+        "glyph_scores": [
+          0.99999,
+          0.99999,
+          0.99998,
+          0.79295,
+          0.99996
+        ],
+        "text": "745,1"
+      },
+      "sha256": "25430dc6047ada14e3af9ffdc5d38921f2b84f8f45cd772cc2c4c5663980078b",
+      "size": [
+        149,
+        52
+      ],
+      "support": {
+        "literal": 0.7927842192107933
+      }
+    },
+    "paper": {
+      "cuts": [
+        3,
+        20
+      ],
+      "frames": 40,
+      "greedy": {
+        "confidence": 0.99448,
+        "glyph_scores": [
+          0.99998,
+          0.99998,
+          0.99998,
+          0.97251,
+          0.99993
+        ],
+        "text": "745,1"
+      },
+      "sha256": "a145740d9d270aac3aa28eec34593a272a6a1740bff4c97159a9f77c4bc7e992",
+      "size": [
+        201,
+        52
+      ],
+      "support": {
+        "literal": 0.9717548234650305,
+        "substring": 0.9722008367051848,
+        "window": 0.9720899566090748
+      }
+    },
+    "right": {
+      "cuts": [
+        3,
+        20
+      ],
+      "frames": 40,
+      "greedy": {
+        "confidence": 0.93948,
+        "glyph_scores": [
+          0.99991,
+          0.99991,
+          0.99986,
+          0.69814,
+          0.99958
+        ],
+        "text": "745,1"
+      },
+      "sha256": "6ae0ca9cdc85f72b3b720b3389dae0192eafdd782c1cf0170cfa11196ea00082",
+      "size": [
+        201,
+        52
+      ],
+      "support": {
+        "literal": 0.6426984989523463,
+        "substring": 0.6968517421301283,
+        "window": 0.6851497420178597
+      }
+    },
+    "wide": {
+      "cuts": [
+        3,
+        20
+      ],
+      "frames": 40,
+      "greedy": {
+        "confidence": 0.99984,
+        "glyph_scores": [
+          0.99992,
+          0.99988,
+          0.9998,
+          0.99978
+        ],
+        "text": "7451"
+      },
+      "sha256": "a3ea38ad4a44b68c7fd717e2e5c04b10cc3fd758a251654447e875c753c36c57",
+      "size": [
+        201,
+        52
+      ],
+      "support": {
+        "literal": 0.1833582158458154,
+        "substring": 0.19519657128676562,
+        "window": 0.18897347849811408
+      }
+    }
+  }
+}

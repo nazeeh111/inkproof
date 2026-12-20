@@ -1,0 +1,314 @@
+{
+  "caveat": "Five views share one reader. Geometry does not read digits. Check the source before changing the field.",
+  "changed_on_padding": false,
+  "claim": "7,1",
+  "classes": [
+    40,
+    12,
+    34
+  ],
+  "disagreement": true,
+  "geometry": {
+    "allowance": 5,
+    "distance": 10,
+    "edges": {
+      "left": {
+        "band": [
+          0,
+          0,
+          54,
+          55
+        ],
+        "closest": "gap",
+        "costs": {
+          "gap": 0,
+          "rule": 0,
+          "sparse": 121,
+          "unaligned": 0
+        },
+        "cut": 27,
+        "distance": 0,
+        "flips": [],
+        "free_as_ink": false,
+        "gap": [
+          17,
+          27
+        ],
+        "stripe": [
+          2,
+          5
+        ]
+      },
+      "right": {
+        "band": [
+          126,
+          0,
+          180,
+          55
+        ],
+        "closest": "gap",
+        "costs": {
+          "gap": 10,
+          "rule": 10,
+          "sparse": 104,
+          "unaligned": 104
+        },
+        "cut": 153,
+        "distance": 10,
+        "flips": [
+          [
+            156,
+            31
+          ],
+          [
+            156,
+            32
+          ],
+          [
+            156,
+            33
+          ],
+          [
+            156,
+            34
+          ],
+          [
+            156,
+            35
+          ],
+          [
+            147,
+            40
+          ],
+          [
+            148,
+            40
+          ],
+          [
+            147,
+            41
+          ],
+          [
+            148,
+            41
+          ],
+          [
+            147,
+            42
+          ]
+        ],
+        "free_as_ink": false,
+        "gap": [
+          147,
+          157
+        ],
+        "stripe": [
+          141,
+          144
+        ]
+      }
+    },
+    "inner": [
+      27,
+      0,
+      153,
+      55
+    ],
+    "levels": [
+      121,
+      166
+    ],
+    "policy": {
+      "body_rows": 28,
+      "gap_width": 10,
+      "radius": 27,
+      "shared_rows": 14,
+      "stripe_rows": 50,
+      "stripe_width": 3
+    },
+    "reason": "boundary_conflict",
+    "schema": "inkproof.aperture/1",
+    "sha256": "e5a2ced283059ddaace5e5e33d912466863ea10b516eaf5472a929435e5c527b",
+    "size": [
+      180,
+      55
+    ],
+    "status": "inspect"
+  },
+  "matches": {
+    "left": true,
+    "original": true,
+    "paper": true,
+    "right": false,
+    "wide": false
+  },
+  "origin": {
+    "box": [
+      27,
+      0,
+      153,
+      55
+    ],
+    "context_box": [
+      0,
+      0,
+      180,
+      55
+    ],
+    "dpi": 180,
+    "file_sha256": "c1eea565ebda063fcfd475dc84bdd816efab8ab5708c844716035354e42b3a09",
+    "kind": "image",
+    "page": 1,
+    "page_sha256": "e5a2ced283059ddaace5e5e33d912466863ea10b516eaf5472a929435e5c527b"
+  },
+  "schema": "inkproof.aperture-reader/1",
+  "settings": {
+    "decoder": "float64 log CTC, integer recheck for close scores, all frames, blank 0, ASCII digits, zero or one internal mark, strict argmax, entropy in nats",
+    "execution": "CPU, one thread, batch 1",
+    "greedy": "all classes, merge repeats then remove blanks, 5-decimal scores",
+    "marks": ",.\u00b7",
+    "model": "PP-OCRv6_rec_small.onnx",
+    "model_sha256": "6f327246b50388f3c176ae304bd95767ea6dc0c9ae92153ef8cbe210b3c14884",
+    "numpy": "2.5.2",
+    "opencv": "5.1.0",
+    "pillow": "12.3.0",
+    "preprocess": "RGB on white, BGR integer bilinear v1 (centered, clamp, half up) resize to 48 high, float32 [-1,1], zero pad right to at least 320 wide",
+    "providers": [
+      "CPUExecutionProvider"
+    ],
+    "python": "3.13.2",
+    "version": "PP-OCRv6 small (RapidAI v3.10.0), ONNX Runtime 1.29.0"
+  },
+  "sufficient_margins": [
+    "right"
+  ],
+  "views": {
+    "left": {
+      "cuts": [
+        3,
+        17
+      ],
+      "frames": 40,
+      "greedy": {
+        "confidence": 0.93115,
+        "glyph_scores": [
+          0.99479,
+          0.79947,
+          0.99918
+        ],
+        "text": "7,1"
+      },
+      "sha256": "77bafdd2f3c36cf88a8fbea24af5a12f356f669f66d3415d9165a29b1c1d5388",
+      "size": [
+        180,
+        55
+      ],
+      "support": {
+        "literal": 0.5910360603251317,
+        "substring": 0.8202273122502968,
+        "window": 0.7094735971807504
+      }
+    },
+    "original": {
+      "cuts": null,
+      "frames": 40,
+      "greedy": {
+        "confidence": 0.99267,
+        "glyph_scores": [
+          0.99518,
+          0.98311,
+          0.99972
+        ],
+        "text": "7,1"
+      },
+      "sha256": "116a4c6b44ad1c3ff2504f0b09fa0e1af32129290b067d5c299718d062e8e098",
+      "size": [
+        126,
+        55
+      ],
+      "support": {
+        "literal": 0.922560085101108
+      }
+    },
+    "paper": {
+      "cuts": [
+        3,
+        17
+      ],
+      "frames": 40,
+      "greedy": {
+        "confidence": 0.98333,
+        "glyph_scores": [
+          0.99273,
+          0.95756,
+          0.99971
+        ],
+        "text": "7,1"
+      },
+      "sha256": "decfb51bffdadc47a0b383caa99aaf2e6d8cadb05c9d68896fd1f08703433c6e",
+      "size": [
+        180,
+        55
+      ],
+      "support": {
+        "literal": 0.9025195370946885,
+        "substring": 0.9569337720786071,
+        "window": 0.9035915174406776
+      }
+    },
+    "right": {
+      "cuts": [
+        3,
+        17
+      ],
+      "frames": 40,
+      "greedy": {
+        "confidence": 0.99862,
+        "glyph_scores": [
+          0.99912,
+          0.99541,
+          0.99998,
+          0.99997
+        ],
+        "text": "7,18"
+      },
+      "sha256": "eb58cab786f042a4237523c58e64717005ca663066713005594d112f0ae91596",
+      "size": [
+        180,
+        55
+      ],
+      "support": {
+        "literal": 5.896390419211563e-07,
+        "substring": 0.9944176638534967,
+        "window": 0.9864592153390802
+      }
+    },
+    "wide": {
+      "cuts": [
+        3,
+        17
+      ],
+      "frames": 40,
+      "greedy": {
+        "confidence": 0.99551,
+        "glyph_scores": [
+          0.99974,
+          0.98244,
+          0.99994,
+          0.9999
+        ],
+        "text": "7,18"
+      },
+      "sha256": "e5a2ced283059ddaace5e5e33d912466863ea10b516eaf5472a929435e5c527b",
+      "size": [
+        180,
+        55
+      ],
+      "support": {
+        "literal": 8.28643014382548e-06,
+        "substring": 0.9819218463790048,
+        "window": 0.9161191226707676
+      }
+    }
+  }
+}
