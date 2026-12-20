@@ -1,0 +1,550 @@
+{
+  "all": {
+    "extended_literal": 522,
+    "methods": {
+      "clip": {
+        "changed": 33,
+        "distinct_decisions": 15,
+        "tally": {
+          "right": 535,
+          "withheld": 29,
+          "wrong": 36
+        },
+        "transitions": {
+          "right_right": 520,
+          "right_withheld": 9,
+          "right_wrong": 5,
+          "withheld_right": 5,
+          "withheld_withheld": 17,
+          "withheld_wrong": 1,
+          "wrong_right": 10,
+          "wrong_withheld": 3,
+          "wrong_wrong": 30
+        }
+      },
+      "conditional": {
+        "changed": 5,
+        "distinct_decisions": 5,
+        "tally": {
+          "right": 597,
+          "wrong": 3
+        },
+        "transitions": {
+          "right_right": 595,
+          "right_wrong": 3,
+          "wrong_right": 2
+        }
+      },
+      "connected": {
+        "changed": 151,
+        "distinct_decisions": 18,
+        "tally": {
+          "right": 184,
+          "withheld": 371,
+          "wrong": 45
+        },
+        "transitions": {
+          "right_right": 148,
+          "right_withheld": 79,
+          "right_wrong": 13,
+          "withheld_right": 31,
+          "withheld_withheld": 286,
+          "withheld_wrong": 17,
+          "wrong_right": 5,
+          "wrong_withheld": 6,
+          "wrong_wrong": 15
+        }
+      },
+      "greedy": {
+        "changed": 58,
+        "distinct_decisions": 4,
+        "tally": {
+          "right": 535,
+          "withheld": 61,
+          "wrong": 4
+        },
+        "transitions": {
+          "right_right": 532,
+          "right_withheld": 51,
+          "right_wrong": 4,
+          "withheld_right": 3,
+          "withheld_withheld": 10
+        }
+      },
+      "margin": {
+        "changed": 111,
+        "distinct_decisions": 51,
+        "tally": {
+          "right": 402,
+          "withheld": 60,
+          "wrong": 138
+        },
+        "transitions": {
+          "right_right": 380,
+          "right_withheld": 27,
+          "right_wrong": 39,
+          "withheld_right": 15,
+          "withheld_withheld": 23,
+          "withheld_wrong": 8,
+          "wrong_right": 7,
+          "wrong_withheld": 10,
+          "wrong_wrong": 91
+        }
+      },
+      "outer": {
+        "changed": 95,
+        "distinct_decisions": 52,
+        "tally": {
+          "right": 493,
+          "withheld": 40,
+          "wrong": 67
+        },
+        "transitions": {
+          "right_right": 478,
+          "right_withheld": 24,
+          "right_wrong": 50,
+          "withheld_right": 13,
+          "withheld_withheld": 15,
+          "withheld_wrong": 5,
+          "wrong_right": 2,
+          "wrong_withheld": 1,
+          "wrong_wrong": 12
+        }
+      },
+      "ownership": {
+        "changed": 70,
+        "distinct_decisions": 0,
+        "tally": {
+          "right": 15,
+          "withheld": 584,
+          "wrong": 1
+        },
+        "transitions": {
+          "right_right": 15,
+          "right_withheld": 69,
+          "withheld_withheld": 514,
+          "wrong_withheld": 1,
+          "wrong_wrong": 1
+        }
+      },
+      "projection": {
+        "changed": 238,
+        "distinct_decisions": 25,
+        "tally": {
+          "right": 95,
+          "withheld": 453,
+          "wrong": 52
+        },
+        "transitions": {
+          "right_right": 70,
+          "right_withheld": 161,
+          "right_wrong": 20,
+          "withheld_right": 22,
+          "withheld_withheld": 276,
+          "withheld_wrong": 14,
+          "wrong_right": 3,
+          "wrong_withheld": 16,
+          "wrong_wrong": 18
+        }
+      },
+      "raw": {
+        "changed": 136,
+        "distinct_decisions": 2,
+        "tally": {
+          "right": 75,
+          "withheld": 503,
+          "wrong": 22
+        },
+        "transitions": {
+          "right_right": 38,
+          "right_withheld": 69,
+          "right_wrong": 1,
+          "withheld_right": 36,
+          "withheld_withheld": 411,
+          "withheld_wrong": 6,
+          "wrong_right": 1,
+          "wrong_withheld": 23,
+          "wrong_wrong": 15
+        }
+      },
+      "thin": {
+        "changed": 76,
+        "distinct_decisions": 46,
+        "tally": {
+          "right": 512,
+          "withheld": 34,
+          "wrong": 54
+        },
+        "transitions": {
+          "right_right": 495,
+          "right_withheld": 18,
+          "right_wrong": 37,
+          "withheld_right": 8,
+          "withheld_withheld": 14,
+          "withheld_wrong": 2,
+          "wrong_right": 9,
+          "wrong_withheld": 2,
+          "wrong_wrong": 15
+        }
+      }
+    },
+    "n": 600,
+    "original_literal": 570
+  },
+  "clip_note": {
+    "extended_literal": 41,
+    "methods": {
+      "clip": {
+        "changed": 14,
+        "distinct_decisions": 9,
+        "tally": {
+          "right": 17,
+          "withheld": 7,
+          "wrong": 25
+        },
+        "transitions": {
+          "right_right": 7,
+          "withheld_right": 1,
+          "withheld_withheld": 4,
+          "withheld_wrong": 1,
+          "wrong_right": 9,
+          "wrong_withheld": 3,
+          "wrong_wrong": 24
+        }
+      },
+      "conditional": {
+        "changed": 3,
+        "distinct_decisions": 3,
+        "tally": {
+          "right": 47,
+          "wrong": 2
+        },
+        "transitions": {
+          "right_right": 46,
+          "right_wrong": 2,
+          "wrong_right": 1
+        }
+      },
+      "connected": {
+        "changed": 14,
+        "distinct_decisions": 1,
+        "tally": {
+          "right": 10,
+          "withheld": 35,
+          "wrong": 4
+        },
+        "transitions": {
+          "right_right": 9,
+          "right_withheld": 9,
+          "right_wrong": 1,
+          "withheld_right": 1,
+          "withheld_withheld": 25,
+          "withheld_wrong": 2,
+          "wrong_withheld": 1,
+          "wrong_wrong": 1
+        }
+      },
+      "greedy": {
+        "changed": 5,
+        "distinct_decisions": 2,
+        "tally": {
+          "right": 44,
+          "withheld": 3,
+          "wrong": 2
+        },
+        "transitions": {
+          "right_right": 43,
+          "right_withheld": 2,
+          "right_wrong": 2,
+          "withheld_right": 1,
+          "withheld_withheld": 1
+        }
+      },
+      "margin": {
+        "changed": 12,
+        "distinct_decisions": 6,
+        "tally": {
+          "right": 18,
+          "withheld": 6,
+          "wrong": 25
+        },
+        "transitions": {
+          "right_right": 17,
+          "right_withheld": 1,
+          "right_wrong": 5,
+          "withheld_right": 1,
+          "withheld_withheld": 3,
+          "withheld_wrong": 2,
+          "wrong_withheld": 2,
+          "wrong_wrong": 18
+        }
+      },
+      "outer": {
+        "changed": 15,
+        "distinct_decisions": 7,
+        "tally": {
+          "right": 26,
+          "withheld": 6,
+          "wrong": 17
+        },
+        "transitions": {
+          "right_right": 23,
+          "right_withheld": 1,
+          "right_wrong": 6,
+          "withheld_right": 2,
+          "withheld_withheld": 4,
+          "withheld_wrong": 4,
+          "wrong_right": 1,
+          "wrong_withheld": 1,
+          "wrong_wrong": 7
+        }
+      },
+      "ownership": {
+        "changed": 1,
+        "distinct_decisions": 0,
+        "tally": {
+          "withheld": 49
+        },
+        "transitions": {
+          "right_withheld": 1,
+          "withheld_withheld": 48
+        }
+      },
+      "projection": {
+        "changed": 25,
+        "distinct_decisions": 2,
+        "tally": {
+          "right": 6,
+          "withheld": 39,
+          "wrong": 4
+        },
+        "transitions": {
+          "right_right": 5,
+          "right_withheld": 16,
+          "withheld_withheld": 19,
+          "withheld_wrong": 3,
+          "wrong_right": 1,
+          "wrong_withheld": 4,
+          "wrong_wrong": 1
+        }
+      },
+      "raw": {
+        "changed": 14,
+        "distinct_decisions": 0,
+        "tally": {
+          "withheld": 46,
+          "wrong": 3
+        },
+        "transitions": {
+          "right_withheld": 4,
+          "withheld_withheld": 35,
+          "withheld_wrong": 3,
+          "wrong_withheld": 7
+        }
+      },
+      "thin": {
+        "changed": 17,
+        "distinct_decisions": 11,
+        "tally": {
+          "right": 27,
+          "withheld": 7,
+          "wrong": 15
+        },
+        "transitions": {
+          "right_right": 18,
+          "right_withheld": 1,
+          "right_wrong": 3,
+          "withheld_right": 1,
+          "withheld_withheld": 4,
+          "withheld_wrong": 2,
+          "wrong_right": 8,
+          "wrong_withheld": 2,
+          "wrong_wrong": 10
+        }
+      }
+    },
+    "n": 49,
+    "original_literal": 42
+  },
+  "screened": {
+    "extended_literal": 453,
+    "methods": {
+      "clip": {
+        "changed": 17,
+        "distinct_decisions": 5,
+        "tally": {
+          "right": 483,
+          "withheld": 19,
+          "wrong": 8
+        },
+        "transitions": {
+          "right_right": 479,
+          "right_withheld": 8,
+          "right_wrong": 5,
+          "withheld_right": 4,
+          "withheld_withheld": 11,
+          "wrong_wrong": 3
+        }
+      },
+      "conditional": {
+        "changed": 1,
+        "distinct_decisions": 1,
+        "tally": {
+          "right": 509,
+          "wrong": 1
+        },
+        "transitions": {
+          "right_right": 509,
+          "right_wrong": 1
+        }
+      },
+      "connected": {
+        "changed": 129,
+        "distinct_decisions": 16,
+        "tally": {
+          "right": 163,
+          "withheld": 309,
+          "wrong": 38
+        },
+        "transitions": {
+          "right_right": 131,
+          "right_withheld": 67,
+          "right_wrong": 11,
+          "withheld_right": 27,
+          "withheld_withheld": 237,
+          "withheld_wrong": 14,
+          "wrong_right": 5,
+          "wrong_withheld": 5,
+          "wrong_wrong": 13
+        }
+      },
+      "greedy": {
+        "changed": 50,
+        "distinct_decisions": 1,
+        "tally": {
+          "right": 456,
+          "withheld": 53,
+          "wrong": 1
+        },
+        "transitions": {
+          "right_right": 455,
+          "right_withheld": 48,
+          "right_wrong": 1,
+          "withheld_right": 1,
+          "withheld_withheld": 5
+        }
+      },
+      "margin": {
+        "changed": 89,
+        "distinct_decisions": 37,
+        "tally": {
+          "right": 366,
+          "withheld": 48,
+          "wrong": 96
+        },
+        "transitions": {
+          "right_right": 346,
+          "right_withheld": 25,
+          "right_wrong": 27,
+          "withheld_right": 13,
+          "withheld_withheld": 15,
+          "withheld_wrong": 6,
+          "wrong_right": 7,
+          "wrong_withheld": 8,
+          "wrong_wrong": 63
+        }
+      },
+      "outer": {
+        "changed": 72,
+        "distinct_decisions": 40,
+        "tally": {
+          "right": 436,
+          "withheld": 31,
+          "wrong": 43
+        },
+        "transitions": {
+          "right_right": 426,
+          "right_withheld": 21,
+          "right_wrong": 40,
+          "withheld_right": 10,
+          "withheld_withheld": 10,
+          "withheld_wrong": 1,
+          "wrong_wrong": 2
+        }
+      },
+      "ownership": {
+        "changed": 63,
+        "distinct_decisions": 0,
+        "tally": {
+          "right": 14,
+          "withheld": 496
+        },
+        "transitions": {
+          "right_right": 14,
+          "right_withheld": 62,
+          "withheld_withheld": 433,
+          "wrong_withheld": 1
+        }
+      },
+      "projection": {
+        "changed": 190,
+        "distinct_decisions": 22,
+        "tally": {
+          "right": 81,
+          "withheld": 385,
+          "wrong": 44
+        },
+        "transitions": {
+          "right_right": 62,
+          "right_withheld": 132,
+          "right_wrong": 19,
+          "withheld_right": 17,
+          "withheld_withheld": 243,
+          "withheld_wrong": 9,
+          "wrong_right": 2,
+          "wrong_withheld": 10,
+          "wrong_wrong": 16
+        }
+      },
+      "raw": {
+        "changed": 113,
+        "distinct_decisions": 2,
+        "tally": {
+          "right": 69,
+          "withheld": 424,
+          "wrong": 17
+        },
+        "transitions": {
+          "right_right": 34,
+          "right_withheld": 60,
+          "right_wrong": 1,
+          "withheld_right": 34,
+          "withheld_withheld": 349,
+          "withheld_wrong": 2,
+          "wrong_right": 1,
+          "wrong_withheld": 15,
+          "wrong_wrong": 14
+        }
+      },
+      "thin": {
+        "changed": 55,
+        "distinct_decisions": 33,
+        "tally": {
+          "right": 450,
+          "withheld": 25,
+          "wrong": 35
+        },
+        "transitions": {
+          "right_right": 444,
+          "right_withheld": 16,
+          "right_wrong": 33,
+          "withheld_right": 6,
+          "withheld_withheld": 9,
+          "wrong_wrong": 2
+        }
+      }
+    },
+    "n": 510,
+    "original_literal": 498
+  }
+}

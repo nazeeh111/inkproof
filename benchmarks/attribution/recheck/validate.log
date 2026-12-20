@@ -1,0 +1,124 @@
+Frame {'scan_unavailable': 3360, 'earlier_intersection': 321, 'earlier_draw': 600, 'not_drawn': 1673, 'sample': 600} covered slots {0: 1060, 2: 194, 3: 235, 1: 781, 4: 3}
+Single stratum, identical weighted rates. Pi and joint Pi: 600/2273 44925/645532
+Full
+Fields 600 scan counts Counter({'1900_160_0099': 195, '1918_72_0794': 146, '1910_299_0335': 108, '1883_55_0044': 34, '1876_158_0491': 28, '1906_260_0025': 27, '1924_1_0006': 22, '1875_2_0020': 18, '1885_120_0249': 15, '1920_147_0606': 4, '1877_7_0059': 1, '1916_169_0087': 1, '1887_52_0313': 1})
+clip {'plain': 267, 'right_plain': 264, 'right': 534, 'marked': 333, 'right_marked': 270, 'unresolved': 23, 'omitted': 40, 'leading': 0, 'wrong': 43, 'invented': 1, 'moved': 2}
+connected {'plain': 267, 'invented': 17, 'leading': 0, 'wrong': 26, 'marked': 333, 'unresolved': 334, 'right_marked': 135, 'right': 240, 'right_plain': 105, 'moved': 3, 'omitted': 6}
+margin {'plain': 267, 'right_plain': 259, 'right': 446, 'marked': 333, 'moved': 17, 'leading': 0, 'wrong': 108, 'right_marked': 187, 'omitted': 90, 'unresolved': 46, 'invented': 1}
+outer {'plain': 267, 'right_plain': 257, 'right': 552, 'marked': 333, 'right_marked': 295, 'unresolved': 33, 'omitted': 12, 'leading': 0, 'wrong': 15, 'invented': 1, 'moved': 2}
+ownership {'plain': 267, 'right_plain': 50, 'right': 84, 'marked': 333, 'unresolved': 514, 'right_marked': 34, 'moved': 1, 'leading': 1, 'wrong': 2, 'omitted': 1}
+projection {'plain': 267, 'right_plain': 79, 'right': 251, 'marked': 333, 'unresolved': 312, 'right_marked': 172, 'omitted': 24, 'leading': 0, 'wrong': 37, 'invented': 11, 'moved': 2}
+raw {'plain': 267, 'right_plain': 67, 'right': 108, 'marked': 333, 'unresolved': 453, 'right_marked': 41, 'omitted': 26, 'leading': 5, 'wrong': 39, 'moved': 10, 'invented': 3}
+thin {'plain': 267, 'right_plain': 262, 'right': 550, 'marked': 333, 'right_marked': 288, 'unresolved': 24, 'omitted': 23, 'leading': 0, 'wrong': 26, 'invented': 1, 'moved': 2}
+ctc {'plain': 267, 'right_plain': 267, 'right': 598, 'marked': 333, 'right_marked': 331, 'moved': 2, 'leading': 0, 'wrong': 2}
+greedy {'plain': 267, 'right_plain': 263, 'right': 587, 'marked': 333, 'unresolved': 13, 'right_marked': 324}
+FAIL {'primary_evaluable': True, 'retain': True, 'remove': True, 'selective': False, 'coverage': False, 'ten_each': True}
+FAIL {'gain': True, 'exact': True, 'selective': False, 'classes': True}
+Bad owner 206812a468d55d16758b30440f8860cb 5,27 5,27 ef {'clip': 1, 'connected': 1, 'margin': None, 'outer': 1, 'ownership': 0, 'projection': None, 'raw': 0, 'thin': 1, 'ctc': 1, 'greedy': 1} 1918_72_0794
+Bad owner d2f4d8c14c4cfc5ff91f89713706ace7 8,35 8,35  {'clip': None, 'connected': -1, 'margin': None, 'outer': None, 'ownership': -1, 'projection': -1, 'raw': -1, 'thin': None, 'ctc': 1, 'greedy': 1} 1918_72_0794
+Screened only
+Fields 510 scan counts Counter({'1900_160_0099': 178, '1910_299_0335': 104, '1918_72_0794': 89, '1883_55_0044': 32, '1876_158_0491': 28, '1906_260_0025': 24, '1924_1_0006': 20, '1875_2_0020': 17, '1885_120_0249': 12, '1920_147_0606': 4, '1877_7_0059': 1, '1916_169_0087': 1})
+clip {'plain': 251, 'right_plain': 249, 'right': 492, 'marked': 259, 'right_marked': 243, 'unresolved': 15, 'omitted': 2, 'leading': 0, 'wrong': 3, 'moved': 1}
+connected {'plain': 251, 'invented': 16, 'leading': 0, 'wrong': 23, 'marked': 259, 'unresolved': 278, 'right_marked': 108, 'right': 209, 'right_plain': 101, 'moved': 2, 'omitted': 5}
+margin {'plain': 251, 'right_plain': 245, 'right': 398, 'marked': 259, 'moved': 13, 'leading': 0, 'wrong': 78, 'right_marked': 153, 'omitted': 65, 'unresolved': 34}
+outer {'plain': 251, 'right_plain': 243, 'right': 487, 'marked': 259, 'right_marked': 244, 'unresolved': 21, 'omitted': 2, 'leading': 0, 'wrong': 2}
+ownership {'plain': 251, 'right_plain': 45, 'right': 76, 'marked': 259, 'unresolved': 433, 'right_marked': 31, 'omitted': 1, 'leading': 0, 'wrong': 1}
+projection {'plain': 251, 'right_plain': 75, 'right': 213, 'marked': 259, 'unresolved': 269, 'right_marked': 138, 'invented': 10, 'leading': 0, 'wrong': 28, 'omitted': 17, 'moved': 1}
+raw {'plain': 251, 'right_plain': 61, 'right': 95, 'marked': 259, 'unresolved': 385, 'right_marked': 34, 'omitted': 20, 'leading': 4, 'wrong': 30, 'moved': 7, 'invented': 3}
+thin {'plain': 251, 'right_plain': 248, 'right': 493, 'marked': 259, 'right_marked': 245, 'unresolved': 15, 'omitted': 2, 'leading': 0, 'wrong': 2}
+ctc {'plain': 251, 'right_plain': 251, 'right': 510, 'marked': 259, 'right_marked': 259}
+greedy {'plain': 251, 'right_plain': 249, 'right': 504, 'marked': 259, 'unresolved': 6, 'right_marked': 255}
+FAIL {'primary_evaluable': True, 'retain': True, 'remove': True, 'selective': False, 'coverage': True, 'ten_each': True}
+PASS {'gain': True, 'exact': True, 'selective': True, 'classes': True}
+Bad owner d2f4d8c14c4cfc5ff91f89713706ace7 8,35 8,35  {'clip': None, 'connected': -1, 'margin': None, 'outer': None, 'ownership': -1, 'projection': -1, 'raw': -1, 'thin': None, 'ctc': 1, 'greedy': 1} 1918_72_0794
+LOO       retention         13: 0.724138 0.864865
+LOO       removal           13: 0.923077 1.000000
+LOO       selective         13: 0.969231 1.000000
+LOO       coverage          13: 0.113636 0.167401
+LOO       marked            13: 18.000000 34.000000
+LOO       plain             13: 29.000000 50.000000
+LOO       gain              13: 0.094714 0.246914
+LOO       thin              13: 0.891358 0.975771
+LOO       thin_sel          13: 0.937662 0.991051
+LOO       thin_mark         13: 0.819672 0.958549
+LOO       thin_plain        13: 0.976923 0.988506
+LOO       pp                13: 0.995062 1.000000
+LOO       thin_minus_pp     13: -0.103704 -0.024229
+bootstrap retention       4000: 0.636364 0.948054
+bootstrap removal         3999: 0.904762 1.000000
+bootstrap selective       4000: 0.914894 1.000000
+bootstrap coverage        4000: 0.084837 0.300363
+bootstrap marked          4000: 1.000000 72.000000
+bootstrap plain           4000: 14.000000 100.000000
+bootstrap gain            4000: 0.039029 0.332572
+bootstrap thin            4000: 0.814403 0.987047
+bootstrap thin_sel        4000: 0.886433 0.996469
+bootstrap thin_mark       4000: 0.759249 0.981311
+bootstrap thin_plain      4000: 0.944444 1.000000
+bootstrap pp              4000: 0.990929 1.000000
+bootstrap thin_minus_pp   4000: -0.176747 -0.012953
+scan N raw+ raw- kept+ kept- marked+ thin+ thin- ctc+ ctc-
+'1875_2_0020' 18 3 1 3 0 0 18 0 18 0
+'1876_158_0491' 28 21 0 21 0 0 28 0 28 0
+'1877_7_0059' 1 0 0 0 0 0 0 1 1 0
+'1883_55_0044' 34 14 1 14 0 0 34 0 34 0
+'1885_120_0249' 15 1 0 0 0 0 15 0 15 0
+'1887_52_0313' 1 1 0 1 0 1 1 0 1 0
+'1900_160_0099' 195 34 2 20 0 16 189 2 195 0
+'1906_260_0025' 27 0 13 0 0 0 25 1 27 0
+'1910_299_0335' 108 17 2 13 0 10 107 0 108 0
+'1916_169_0087' 1 0 1 0 0 0 1 0 1 0
+'1918_72_0794' 146 11 19 8 2 7 107 22 144 2
+'1920_147_0606' 4 3 0 3 0 0 4 0 4 0
+'1924_1_0006' 22 3 0 1 0 0 21 0 22 0
+n_digits N raw+ raw- kept+ kept- marked+ thin+ thin- ctc+ ctc-
+2 199 56 8 42 0 16 186 7 199 0
+3 221 43 15 37 2 15 188 18 219 2
+4 125 4 15 2 0 1 122 1 125 0
+5 36 2 1 2 0 2 35 0 36 0
+6 19 3 0 1 0 0 19 0 19 0
+mark N raw+ raw- kept+ kept- marked+ thin+ thin- ctc+ ctc-
+0 267 67 3 50 0 0 262 1 267 0
+1 229 34 20 29 2 29 191 21 227 2
+2 45 5 3 3 0 3 39 3 45 0
+3 59 2 13 2 0 2 58 1 59 0
+flags N raw+ raw- kept+ kept- marked+ thin+ thin- ctc+ ctc-
+'' 219 54 1 54 1 21 213 0 219 0
+'c' 15 3 0 0 0 0 10 3 15 0
+'ce' 11 0 3 0 0 0 1 7 11 0
+'cre' 1 0 0 0 0 0 0 0 1 0
+'d' 18 6 0 6 0 1 16 1 18 0
+'du' 1 0 0 0 0 0 0 1 1 0
+'e' 125 21 15 21 0 9 118 2 124 1
+'ec' 3 0 0 0 0 0 1 2 2 1
+'ed' 9 1 0 1 0 1 8 1 9 0
+'ef' 5 1 1 0 1 0 5 0 5 0
+'pd' 1 0 0 0 0 0 1 0 1 0
+'r' 81 17 10 0 0 0 78 0 81 0
+'rc' 16 1 3 1 0 1 10 5 16 0
+'rce' 2 0 1 0 0 0 0 2 2 0
+'rd' 2 1 0 0 0 0 2 0 2 0
+'re' 88 3 5 1 0 1 86 1 88 0
+'rec' 1 0 0 0 0 0 0 1 1 0
+'ref' 1 0 0 0 0 0 1 0 1 0
+'rp' 1 0 0 0 0 0 0 0 1 0
+screen N raw+ raw- kept+ kept- marked+ thin+ thin- ctc+ ctc-
+'disagreement' 3 0 1 0 0 0 2 1 2 1
+'flagged' 76 12 7 7 1 2 51 16 76 0
+'flagged_disagreement' 11 1 1 1 0 1 4 7 10 1
+'retain' 510 95 30 76 1 31 493 2 510 0
+ownership wrong where CTC right 2 right where CTC wrong 0
+thin wrong where CTC right 24 right where CTC wrong 0
+raw wrong where CTC right 39 right where CTC wrong 0
+ctc wrong where CTC right 0 right where CTC wrong 0
+Greedy exact string 570
+Greedy after folding marks 575
+Greedy right site but wrong digits 12 of which owner decided 3
+Owner and greedy agree on position but not reference digits ('211e1cf4da5494c049a28bac073740f2', '500', '600', 'd', -1)
+Owner and greedy agree on position but not reference digits ('6e021344e548f26f179e76506ec9792c', '300', '800', 'd', -1)
+Owner and greedy agree on position but not reference digits ('faf8104e1d435ebb7cb71d4a354b9c5f', '12', '19', 'd', -1)
+Clip flags 49 of which thin incorrect 20
+Unique raw crops 600
+New positive-area intersections 68 touching 127
+Conditional PP wrong 8e31c404c44e2b9b4752d887805aa9ff 4,28 4,2 4,2 0.47313574192695373
+Conditional PP wrong f069ac074d9b533d7b520eaa1b251640 7,18 7,1 7,1 0.6515754380509379

@@ -50,6 +50,8 @@ All four are on 1918_72_0794. The wider views are an exploratory check after uns
 
 The first two are geometric false suggestions with correct OCR. The last two are readings of an incomplete view. Both geometry checks abstained on them. See the [independent interval reconstruction](../../attribution/recheck/cases.log) and [complete field ledger](fields.jsonl). The location labels never identify the missing digits.
 
+The [wider-crop experiment](wider/) reruns all 600 fields. It recovers both missing digits and introduces three new location errors with conditional PP. Literal matches fall from 570 to 522 under unconstrained recognition. The extra context is useful for review, yet a blanket expansion has a substantial cost.
+
 ## Two different uncertainties
 
 Every covered position has inclusion probability 600/2,273. Equal weights make weighted rates the same as the unweighted ones. For a fixed population of N fields with M errors, the number x of errors in a simple random draw of n has mass
