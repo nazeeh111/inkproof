@@ -1,0 +1,212 @@
+{
+  "examples": {
+    "02330cb1c359cc045c28fe4fa0a779b4": {
+      "different_channels": 0,
+      "different_pixels": 0,
+      "fixed": {
+        "greedy": {
+          "confidence": 0.99998,
+          "glyph_scores": [
+            1.0,
+            0.99999,
+            0.99998,
+            0.99996,
+            0.99996
+          ],
+          "text": "27930"
+        },
+        "slot": 0,
+        "tensor_sha256": "64303398fe714da71bb95b9c17f11ecc56b4a379e63b19fa3ea897a8c3e6fc07",
+        "top_mass": 0.9999912637708862
+      },
+      "max_difference": 0,
+      "native": {
+        "greedy": {
+          "confidence": 0.99998,
+          "glyph_scores": [
+            1.0,
+            0.99999,
+            0.99998,
+            0.99996,
+            0.99996
+          ],
+          "text": "27930"
+        },
+        "slot": 0,
+        "tensor_sha256": "64303398fe714da71bb95b9c17f11ecc56b4a379e63b19fa3ea897a8c3e6fc07",
+        "top_mass": 0.9999912637708862
+      },
+      "reason": "first greedy score",
+      "study": "first"
+    },
+    "2bc5e0d4a2c7774694398c524e1c3a69": {
+      "different_channels": 0,
+      "different_pixels": 0,
+      "fixed": {
+        "greedy": {
+          "confidence": 0.8889,
+          "glyph_scores": [
+            0.97952,
+            0.71012,
+            0.97707
+          ],
+          "text": "1.1"
+        },
+        "slot": 1,
+        "tensor_sha256": "db075693e5ccf13beb8e663ffb441c4da2f77af243d004489c8320618d649175",
+        "top_mass": 0.8148933507442095
+      },
+      "max_difference": 0,
+      "native": {
+        "greedy": {
+          "confidence": 0.8889,
+          "glyph_scores": [
+            0.97952,
+            0.71012,
+            0.97707
+          ],
+          "text": "1.1"
+        },
+        "slot": 1,
+        "tensor_sha256": "db075693e5ccf13beb8e663ffb441c4da2f77af243d004489c8320618d649175",
+        "top_mass": 0.8148933507442095
+      },
+      "reason": "disjoint mass",
+      "study": "disjoint"
+    },
+    "8a2d95948503faf7901f0e937a48ccd8": {
+      "different_channels": 0,
+      "different_pixels": 0,
+      "fixed": {
+        "greedy": {
+          "confidence": 0.79395,
+          "glyph_scores": [
+            0.99895,
+            0.99446,
+            0.38843
+          ],
+          "text": "1.7"
+        },
+        "slot": 1,
+        "tensor_sha256": "56938a1464bf4ed70933709bf49be063f5390104819e30c9df53839ed2958180",
+        "top_mass": 0.9962947968970387
+      },
+      "max_difference": 0,
+      "native": {
+        "greedy": {
+          "confidence": 0.79395,
+          "glyph_scores": [
+            0.99895,
+            0.99446,
+            0.38843
+          ],
+          "text": "1.7"
+        },
+        "slot": 1,
+        "tensor_sha256": "56938a1464bf4ed70933709bf49be063f5390104819e30c9df53839ed2958180",
+        "top_mass": 0.9962947968970387
+      },
+      "reason": "changed string",
+      "study": "disjoint"
+    },
+    "da6cb9d72642f66f53127b4c0a62881b": {
+      "different_channels": 0,
+      "different_pixels": 0,
+      "fixed": {
+        "greedy": {
+          "confidence": 0.21811,
+          "glyph_scores": [
+            0.21811
+          ],
+          "text": "\u5dee"
+        },
+        "slot": 0,
+        "tensor_sha256": "a65bdea2ae83f2cd3a18c1aef098f9a354bf8bbe48eb1ec7f3e08c581cd10a62",
+        "top_mass": 0.8823174066453049
+      },
+      "max_difference": 0,
+      "native": {
+        "greedy": {
+          "confidence": 0.21811,
+          "glyph_scores": [
+            0.21811
+          ],
+          "text": "\u5dee"
+        },
+        "slot": 0,
+        "tensor_sha256": "a65bdea2ae83f2cd3a18c1aef098f9a354bf8bbe48eb1ec7f3e08c581cd10a62",
+        "top_mass": 0.8823174066453049
+      },
+      "reason": "first mass",
+      "study": "first"
+    },
+    "fe3ca3a99a700ce3a9761e450c14a711": {
+      "different_channels": 0,
+      "different_pixels": 0,
+      "fixed": {
+        "greedy": {
+          "confidence": 0.85488,
+          "glyph_scores": [
+            0.99998,
+            0.56471,
+            0.99996
+          ],
+          "text": "1.1"
+        },
+        "slot": 1,
+        "tensor_sha256": "0fd17b8810933dca12ef8130d12896f92c32551ea849d82d855f104994debafa",
+        "top_mass": 0.9999111565819561
+      },
+      "max_difference": 0,
+      "native": {
+        "greedy": {
+          "confidence": 0.85488,
+          "glyph_scores": [
+            0.99998,
+            0.56471,
+            0.99996
+          ],
+          "text": "1.1"
+        },
+        "slot": 1,
+        "tensor_sha256": "0fd17b8810933dca12ef8130d12896f92c32551ea849d82d855f104994debafa",
+        "top_mass": 0.9999111565819561
+      },
+      "reason": "disjoint greedy score",
+      "study": "disjoint"
+    }
+  },
+  "platform": [
+    "Darwin",
+    "arm64"
+  ],
+  "settings": {
+    "decoder": "float64 log CTC, integer recheck for close scores, all frames, blank 0, ASCII digits, zero or one internal mark, strict argmax, entropy in nats",
+    "execution": "CPU, one thread, batch 1",
+    "greedy": "all classes, merge repeats then remove blanks, 5-decimal scores",
+    "marks": ",.\u00b7",
+    "model": "PP-OCRv6_rec_small.onnx",
+    "model_sha256": "6f327246b50388f3c176ae304bd95767ea6dc0c9ae92153ef8cbe210b3c14884",
+    "numpy": "2.5.2",
+    "opencv": "5.1.0",
+    "pillow": "12.3.0",
+    "preprocess": "RGB on white, BGR linear resize to 48 high, float32 [-1,1], zero pad right to at least 320 wide",
+    "providers": [
+      "CPUExecutionProvider"
+    ],
+    "python": "3.13.2",
+    "version": "PP-OCRv6 small (RapidAI v3.10.0), ONNX Runtime 1.29.0"
+  },
+  "studies": {
+    "disjoint": {
+      "n": 600,
+      "resized_sha256": "63b24616b6f329d94a4d3eef60b55db358d02ba94012b160de08099f477b4cc4",
+      "unequal_channels": 1
+    },
+    "first": {
+      "n": 504,
+      "resized_sha256": "d3be8c87394780b692c901b7839ddcbae0a9fc0268925532546e591061f965c7",
+      "unequal_channels": 0
+    }
+  }
+}

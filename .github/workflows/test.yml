@@ -169,7 +169,12 @@ jobs:
           python -m pip install '.[reader]'
           python benchmarks/extractors/fetch_models.py runs/weights --engine ppocr
       - name: Re-infer all 1,104 original Gazette crops on CPU
-        run: python -m benchmarks.attribution.replay_reader runs/weights runs/reader
+        run: python -m benchmarks.attribution.replay_reader runs/weights runs/reader --known-variant
+      - name: Compare native inputs and identical resized tensors on CPU
+        if: always() && hashFiles('runs/weights/PP-OCRv6_rec_small.onnx') != ''
+        run: |
+          mkdir -p runs/reader
+          python -m benchmarks.attribution.reader_drift runs/weights runs/reader/drift.json
       - uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
         if: always()
         with:

@@ -30,6 +30,7 @@ def read(path):
 def compare(source, expected, latest):
     changed_slot = []
     changed_text = []
+    examples = []
     sdk_withheld = []
     maximum = 0.0
     maximum_log = 0.0
@@ -49,6 +50,7 @@ def compare(source, expected, latest):
             sdk_withheld.append(new["id"])
         if old["greedy"]["text"] != new["greedy"]["text"]:
             changed_text.append(new["id"])
+            examples.append([new["id"], old["greedy"]["text"], new["greedy"]["text"]])
         if old["top_mass"] is not None and new["top_mass"] is not None:
             maximum = max(maximum, abs(old["top_mass"] - new["top_mass"]))
         for x, y in zip(old["log_mass"], new["log_mass"], strict=True):
@@ -60,6 +62,7 @@ def compare(source, expected, latest):
         original_sha256=sha256(source.read_bytes()).hexdigest(),
         changed_winner=changed_slot,
         changed_greedy=changed_text,
+        greedy_examples=examples,
         sdk_withheld=sdk_withheld,
         max_top_delta=maximum,
         max_log_mass_delta=maximum_log,
@@ -67,7 +70,29 @@ def compare(source, expected, latest):
     )
 
 
-def run(models, out):
+# Only this exact, separately documented pair differed in the first Linux
+# replay. The primary separator decision is strict even on this image.
+OBSERVED = ("8a2d95948503faf7901f0e937a48ccd8", "1.7", "1.8")
+
+
+def require_replay(report, known_variant=False):
+    for name, g in report["studies"].items():
+        if g["changed_winner"] or g["sdk_withheld"]:
+            raise ValueError(f"Separator decision changed on {name}, inspect the fresh report")
+        drift = g["changed_greedy"]
+        if drift:
+            if (
+                known_variant
+                and name == "disjoint"
+                and drift == [OBSERVED[0]]
+                and g["greedy_examples"] == [list(OBSERVED)]
+            ):
+                print("Recorded cross-platform greedy difference, see reader-linux-initial.json")
+                continue
+            raise ValueError(f"Greedy text changed on {name}, inspect the fresh report")
+
+
+def run(models, out, known_variant=False):
     out.mkdir(exist_ok=False, parents=True)
     begin = perf_counter()
     engine = SeparatorReader(models)
@@ -97,20 +122,25 @@ def run(models, out):
         src = ROOT / "benchmarks/results" / key / "ctc.jsonl"
         fresh = read(out / (name + ".jsonl"))
         block = compare(src, read(src), fresh)
-        report["studies"][name] = dict(count=count, **block)
+        report["studies"][name] = dict(
+            count=count,
+            fresh_sha256=sha256((out / (name + ".jsonl")).read_bytes()).hexdigest(),
+            **block,
+        )
         report["settings"] = fresh[0]["settings"]
     encoded = json.dumps(report, sort_keys=True, indent=2, allow_nan=False)
     (out / "report.json").write_text(encoded + "\n")
     print(encoded)
-    if any(
-        g["changed_winner"] or g["changed_greedy"] or g["sdk_withheld"]
-        for g in report["studies"].values()
-    ):
-        raise ValueError("Reader decisions changed, inspect the fresh report")
+    require_replay(report, known_variant)
 
 
 if __name__ == "__main__":
     p = argparse.ArgumentParser(description=__doc__)
     p.add_argument("models", type=Path)
     p.add_argument("out", type=Path)
+    p.add_argument(
+        "--known-variant",
+        action="store_true",
+        help="Also accept the documented 1.7 to 1.8 unrestricted reading, with unchanged separator",
+    )
     run(**vars(p.parse_args()))
