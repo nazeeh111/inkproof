@@ -1,0 +1,1747 @@
+{
+  "arch": "arm64",
+  "captures": {
+    "ppocr": "0b99f7d4f3a67d146b520a472bff314ca361b647e5ba3e287341198584c73cb4",
+    "tesseract": "13f1339e21d09a39c6c5ba7fb2dee968253a890396c8b2de06ccad8b6b20141f"
+  },
+  "catalog": "7363967867e1b615608a7c85972293297def05fd288432e8e25e29ec17b2a8df",
+  "code": "208d99d03abea10782c2b6b645f3c8759a5d783dc16defe09d9ef9d9a052c65e",
+  "exclusions": [],
+  "exploratory": true,
+  "field_sha256": "95bec1d1b837e8f1b89b433addd4dd96796261dd2daca4e06b7cb9acdd552b55",
+  "fields": 2160,
+  "numpy": "2.5.5",
+  "opencv": "5.1.0",
+  "os": "Darwin",
+  "python": "3.12.13",
+  "timings": {
+    "synthetic-Bitter-fax": {
+      "clean/table": {
+        "cpu_s": 1.299244999999999,
+        "fields": 90,
+        "wall_s": 28.474930707976455
+      },
+      "clean/visual": {
+        "cpu_s": 0.338438,
+        "fields": 90,
+        "wall_s": 8.27810908399988
+      },
+      "controlled/no_additional_digits": {
+        "cpu_s": 1.320164000000002,
+        "fields": 90,
+        "wall_s": 30.286219874978997
+      },
+      "controlled/no_points": {
+        "cpu_s": 0.7462450000000018,
+        "fields": 90,
+        "wall_s": 19.418944042001385
+      },
+      "controlled/table": {
+        "cpu_s": 1.323447999999999,
+        "fields": 90,
+        "wall_s": 29.708068500010995
+      },
+      "controlled/visual": {
+        "cpu_s": 0.49607099999999704,
+        "fields": 90,
+        "wall_s": 8.711366666015238
+      },
+      "omission/gap": {
+        "cpu_s": 1.476272999999999,
+        "fields": 90,
+        "wall_s": 33.13854762498522
+      },
+      "omission/row": {
+        "cpu_s": 1.316126999999998,
+        "fields": 90,
+        "wall_s": 29.01027112500742
+      },
+      "omission/table": {
+        "cpu_s": 1.4289799999999993,
+        "fields": 90,
+        "wall_s": 33.815185707993805
+      },
+      "omission/visual": {
+        "cpu_s": 0.3683589999999981,
+        "fields": 90,
+        "wall_s": 8.513545041991165
+      },
+      "ppocr/table": {
+        "cpu_s": 1.3889810000000011,
+        "fields": 90,
+        "wall_s": 29.807102957973257
+      },
+      "ppocr/visual": {
+        "cpu_s": 0.36943700000000135,
+        "fields": 90,
+        "wall_s": 8.495409916999051
+      },
+      "tesseract/table": {
+        "cpu_s": 1.371936999999999,
+        "fields": 90,
+        "wall_s": 32.681206042005215
+      },
+      "tesseract/visual": {
+        "cpu_s": 0.3611070000000005,
+        "fields": 90,
+        "wall_s": 6.774214374978328
+      }
+    },
+    "synthetic-Bitter-micro": {
+      "clean/table": {
+        "cpu_s": 0.7993670000000037,
+        "fields": 90,
+        "wall_s": 16.478267625003355
+      },
+      "clean/visual": {
+        "cpu_s": 0.31096399999999846,
+        "fields": 90,
+        "wall_s": 6.929752083000494
+      },
+      "controlled/no_additional_digits": {
+        "cpu_s": 0.8125110000000006,
+        "fields": 90,
+        "wall_s": 20.420499041007133
+      },
+      "controlled/no_points": {
+        "cpu_s": 0.6504029999999972,
+        "fields": 90,
+        "wall_s": 14.758698332996573
+      },
+      "controlled/table": {
+        "cpu_s": 0.8558049999999966,
+        "fields": 90,
+        "wall_s": 19.112316749989986
+      },
+      "controlled/visual": {
+        "cpu_s": 0.34546000000000276,
+        "fields": 90,
+        "wall_s": 5.218331250012852
+      },
+      "omission/gap": {
+        "cpu_s": 0.8464019999999977,
+        "fields": 90,
+        "wall_s": 20.95862316698185
+      },
+      "omission/row": {
+        "cpu_s": 0.8585940000000036,
+        "fields": 90,
+        "wall_s": 21.437315415998455
+      },
+      "omission/table": {
+        "cpu_s": 0.8420190000000005,
+        "fields": 90,
+        "wall_s": 18.981197540997528
+      },
+      "omission/visual": {
+        "cpu_s": 0.3123989999999992,
+        "fields": 90,
+        "wall_s": 6.0425538340059575
+      },
+      "ppocr/table": {
+        "cpu_s": 0.9390889999999956,
+        "fields": 90,
+        "wall_s": 23.32216170799802
+      },
+      "ppocr/visual": {
+        "cpu_s": 0.4402740000000023,
+        "fields": 90,
+        "wall_s": 7.8379928749927785
+      },
+      "tesseract/table": {
+        "cpu_s": 0.5892300000000006,
+        "fields": 90,
+        "wall_s": 9.749433625023812
+      },
+      "tesseract/visual": {
+        "cpu_s": 0.7541110000000018,
+        "fields": 90,
+        "wall_s": 15.811973375006346
+      }
+    },
+    "synthetic-Bitter-print": {
+      "clean/table": {
+        "cpu_s": 1.6307789999999986,
+        "fields": 90,
+        "wall_s": 37.23042308399454
+      },
+      "clean/visual": {
+        "cpu_s": 0.32910799999999973,
+        "fields": 90,
+        "wall_s": 7.369163584022317
+      },
+      "controlled/no_additional_digits": {
+        "cpu_s": 1.5629850000000003,
+        "fields": 90,
+        "wall_s": 36.64007358398521
+      },
+      "controlled/no_points": {
+        "cpu_s": 0.6996919999999998,
+        "fields": 90,
+        "wall_s": 13.441588999994565
+      },
+      "controlled/table": {
+        "cpu_s": 1.625886,
+        "fields": 90,
+        "wall_s": 37.029962583008455
+      },
+      "controlled/visual": {
+        "cpu_s": 0.42017099999999985,
+        "fields": 90,
+        "wall_s": 7.879439499985892
+      },
+      "omission/gap": {
+        "cpu_s": 1.6349039999999988,
+        "fields": 90,
+        "wall_s": 34.53035825002007
+      },
+      "omission/row": {
+        "cpu_s": 1.5821700000000014,
+        "fields": 90,
+        "wall_s": 33.36542504199315
+      },
+      "omission/table": {
+        "cpu_s": 1.563535,
+        "fields": 90,
+        "wall_s": 35.8461556659895
+      },
+      "omission/visual": {
+        "cpu_s": 0.3726850000000006,
+        "fields": 90,
+        "wall_s": 7.365643833996728
+      },
+      "ppocr/table": {
+        "cpu_s": 1.6311360000000006,
+        "fields": 90,
+        "wall_s": 36.93828625002061
+      },
+      "ppocr/visual": {
+        "cpu_s": 0.3928769999999995,
+        "fields": 90,
+        "wall_s": 8.874980624997988
+      },
+      "tesseract/table": {
+        "cpu_s": 1.6798280000000005,
+        "fields": 90,
+        "wall_s": 32.94144479100942
+      },
+      "tesseract/visual": {
+        "cpu_s": 0.8403020000000012,
+        "fields": 90,
+        "wall_s": 17.09488533399417
+      }
+    },
+    "synthetic-EBGaramond-fax": {
+      "clean/table": {
+        "cpu_s": 1.1675009999999872,
+        "fields": 90,
+        "wall_s": 33.85273779199997
+      },
+      "clean/visual": {
+        "cpu_s": 0.3093139999999721,
+        "fields": 90,
+        "wall_s": 7.9589238749995275
+      },
+      "controlled/no_additional_digits": {
+        "cpu_s": 1.184363000000019,
+        "fields": 90,
+        "wall_s": 33.3632081249998
+      },
+      "controlled/no_points": {
+        "cpu_s": 0.6230510000000038,
+        "fields": 90,
+        "wall_s": 15.933625166000638
+      },
+      "controlled/table": {
+        "cpu_s": 1.2608989999999949,
+        "fields": 90,
+        "wall_s": 37.597539833000155
+      },
+      "controlled/visual": {
+        "cpu_s": 0.2934010000000171,
+        "fields": 90,
+        "wall_s": 6.756905458999427
+      },
+      "omission/gap": {
+        "cpu_s": 1.1763899999999978,
+        "fields": 90,
+        "wall_s": 33.456019958999605
+      },
+      "omission/row": {
+        "cpu_s": 1.2484809999999982,
+        "fields": 90,
+        "wall_s": 34.422602040999664
+      },
+      "omission/table": {
+        "cpu_s": 1.110791000000006,
+        "fields": 90,
+        "wall_s": 26.88275891699959
+      },
+      "omission/visual": {
+        "cpu_s": 0.29220000000000823,
+        "fields": 90,
+        "wall_s": 6.948383333000493
+      },
+      "ppocr/table": {
+        "cpu_s": 1.1593980000000101,
+        "fields": 90,
+        "wall_s": 30.73839954200048
+      },
+      "ppocr/visual": {
+        "cpu_s": 0.25626499999998487,
+        "fields": 90,
+        "wall_s": 5.183933750000506
+      },
+      "tesseract/table": {
+        "cpu_s": 1.162396000000001,
+        "fields": 90,
+        "wall_s": 31.53651600000012
+      },
+      "tesseract/visual": {
+        "cpu_s": 0.2660709999999824,
+        "fields": 90,
+        "wall_s": 5.097367999999733
+      }
+    },
+    "synthetic-EBGaramond-micro": {
+      "clean/table": {
+        "cpu_s": 0.9428789999999765,
+        "fields": 90,
+        "wall_s": 27.919946125000024
+      },
+      "clean/visual": {
+        "cpu_s": 0.3012920000000179,
+        "fields": 90,
+        "wall_s": 10.093025292000675
+      },
+      "controlled/no_additional_digits": {
+        "cpu_s": 0.8842400000000055,
+        "fields": 90,
+        "wall_s": 25.95103908300007
+      },
+      "controlled/no_points": {
+        "cpu_s": 0.5279569999999865,
+        "fields": 90,
+        "wall_s": 12.06804883299992
+      },
+      "controlled/table": {
+        "cpu_s": 0.8698930000000189,
+        "fields": 90,
+        "wall_s": 23.096103667000534
+      },
+      "controlled/visual": {
+        "cpu_s": 0.2603729999999871,
+        "fields": 90,
+        "wall_s": 6.187079291999908
+      },
+      "omission/gap": {
+        "cpu_s": 1.1305090000000177,
+        "fields": 90,
+        "wall_s": 35.626106333999815
+      },
+      "omission/row": {
+        "cpu_s": 0.8937020000000189,
+        "fields": 90,
+        "wall_s": 27.047416209000403
+      },
+      "omission/table": {
+        "cpu_s": 0.9154629999999884,
+        "fields": 90,
+        "wall_s": 25.98516245799965
+      },
+      "omission/visual": {
+        "cpu_s": 0.2954029999999932,
+        "fields": 90,
+        "wall_s": 8.36274958299964
+      },
+      "ppocr/table": {
+        "cpu_s": 0.9864179999999863,
+        "fields": 90,
+        "wall_s": 31.069632000000638
+      },
+      "ppocr/visual": {
+        "cpu_s": 0.24981399999998644,
+        "fields": 90,
+        "wall_s": 5.956515916999706
+      },
+      "tesseract/table": {
+        "cpu_s": 0.9075380000000166,
+        "fields": 90,
+        "wall_s": 26.90025499999956
+      },
+      "tesseract/visual": {
+        "cpu_s": 0.32822400000000584,
+        "fields": 90,
+        "wall_s": 9.903929832999893
+      }
+    },
+    "synthetic-EBGaramond-print": {
+      "clean/table": {
+        "cpu_s": 1.6857080000000053,
+        "fields": 90,
+        "wall_s": 68.15672562500004
+      },
+      "clean/visual": {
+        "cpu_s": 0.4063409999999976,
+        "fields": 90,
+        "wall_s": 12.855818499999259
+      },
+      "controlled/no_additional_digits": {
+        "cpu_s": 1.6440589999999986,
+        "fields": 90,
+        "wall_s": 53.17397383400021
+      },
+      "controlled/no_points": {
+        "cpu_s": 0.8229249999999979,
+        "fields": 90,
+        "wall_s": 26.200215333000415
+      },
+      "controlled/table": {
+        "cpu_s": 1.818444999999997,
+        "fields": 90,
+        "wall_s": 65.72937249999995
+      },
+      "controlled/visual": {
+        "cpu_s": 0.3760599999999954,
+        "fields": 90,
+        "wall_s": 8.909434334000252
+      },
+      "omission/gap": {
+        "cpu_s": 1.6105340000000012,
+        "fields": 90,
+        "wall_s": 61.88986729200042
+      },
+      "omission/row": {
+        "cpu_s": 1.8877239999999915,
+        "fields": 90,
+        "wall_s": 66.61201958299989
+      },
+      "omission/table": {
+        "cpu_s": 1.6385329999999954,
+        "fields": 90,
+        "wall_s": 55.81272783300028
+      },
+      "omission/visual": {
+        "cpu_s": 0.42057099999999537,
+        "fields": 90,
+        "wall_s": 14.969364083000073
+      },
+      "ppocr/table": {
+        "cpu_s": 1.754490000000004,
+        "fields": 90,
+        "wall_s": 68.60943983299967
+      },
+      "ppocr/visual": {
+        "cpu_s": 0.3711439999999868,
+        "fields": 90,
+        "wall_s": 10.104680333000033
+      },
+      "tesseract/table": {
+        "cpu_s": 1.7616919999999823,
+        "fields": 90,
+        "wall_s": 64.06327337499988
+      },
+      "tesseract/visual": {
+        "cpu_s": 0.4232960000000219,
+        "fields": 90,
+        "wall_s": 11.203724167000473
+      }
+    },
+    "synthetic-LibreBaskerville-fax": {
+      "clean/table": {
+        "cpu_s": 1.024749,
+        "fields": 90,
+        "wall_s": 27.90440383300006
+      },
+      "clean/visual": {
+        "cpu_s": 0.20617200000000047,
+        "fields": 90,
+        "wall_s": 4.564411000000064
+      },
+      "controlled/no_additional_digits": {
+        "cpu_s": 0.9662290000000002,
+        "fields": 90,
+        "wall_s": 23.366012499999897
+      },
+      "controlled/no_points": {
+        "cpu_s": 0.49062299999999937,
+        "fields": 90,
+        "wall_s": 10.852056833000006
+      },
+      "controlled/table": {
+        "cpu_s": 0.9273870000000013,
+        "fields": 90,
+        "wall_s": 21.53056608399993
+      },
+      "controlled/visual": {
+        "cpu_s": 0.23313399999999973,
+        "fields": 90,
+        "wall_s": 5.526399916999935
+      },
+      "omission/gap": {
+        "cpu_s": 0.907782000000001,
+        "fields": 90,
+        "wall_s": 22.575509916999863
+      },
+      "omission/row": {
+        "cpu_s": 0.9414650000000009,
+        "fields": 90,
+        "wall_s": 27.048236875000157
+      },
+      "omission/table": {
+        "cpu_s": 1.0038069999999983,
+        "fields": 90,
+        "wall_s": 25.46213095899998
+      },
+      "omission/visual": {
+        "cpu_s": 0.2650900000000007,
+        "fields": 90,
+        "wall_s": 7.746046125000021
+      },
+      "ppocr/table": {
+        "cpu_s": 0.8806009999999986,
+        "fields": 90,
+        "wall_s": 19.261304499999824
+      },
+      "ppocr/visual": {
+        "cpu_s": 0.21317399999999864,
+        "fields": 90,
+        "wall_s": 3.870768791000046
+      },
+      "tesseract/table": {
+        "cpu_s": 1.0885859999999994,
+        "fields": 90,
+        "wall_s": 33.604426832999934
+      },
+      "tesseract/visual": {
+        "cpu_s": 0.2386689999999998,
+        "fields": 90,
+        "wall_s": 5.915915000000041
+      }
+    },
+    "synthetic-LibreBaskerville-micro": {
+      "clean/table": {
+        "cpu_s": 0.7991710000000012,
+        "fields": 90,
+        "wall_s": 22.544202125000083
+      },
+      "clean/visual": {
+        "cpu_s": 0.21003400000000028,
+        "fields": 90,
+        "wall_s": 4.444271750000098
+      },
+      "controlled/no_additional_digits": {
+        "cpu_s": 0.7814999999999976,
+        "fields": 90,
+        "wall_s": 24.60587020800017
+      },
+      "controlled/no_points": {
+        "cpu_s": 0.5049439999999983,
+        "fields": 90,
+        "wall_s": 13.006419124999866
+      },
+      "controlled/table": {
+        "cpu_s": 0.7578510000000023,
+        "fields": 90,
+        "wall_s": 18.19219662499995
+      },
+      "controlled/visual": {
+        "cpu_s": 0.23678499999999758,
+        "fields": 90,
+        "wall_s": 6.350904625000112
+      },
+      "omission/gap": {
+        "cpu_s": 0.7281949999999995,
+        "fields": 90,
+        "wall_s": 16.75974854099968
+      },
+      "omission/row": {
+        "cpu_s": 0.8492379999999997,
+        "fields": 90,
+        "wall_s": 20.073867208000138
+      },
+      "omission/table": {
+        "cpu_s": 0.8351509999999998,
+        "fields": 90,
+        "wall_s": 23.256980542000292
+      },
+      "omission/visual": {
+        "cpu_s": 0.2695469999999993,
+        "fields": 90,
+        "wall_s": 7.811149208000188
+      },
+      "ppocr/table": {
+        "cpu_s": 0.7549770000000002,
+        "fields": 90,
+        "wall_s": 20.208031209000183
+      },
+      "ppocr/visual": {
+        "cpu_s": 0.25006799999999885,
+        "fields": 90,
+        "wall_s": 4.986927417000061
+      },
+      "tesseract/table": {
+        "cpu_s": 0.7681240000000003,
+        "fields": 90,
+        "wall_s": 19.59236212499991
+      },
+      "tesseract/visual": {
+        "cpu_s": 0.23725199999999802,
+        "fields": 90,
+        "wall_s": 5.899765083000148
+      }
+    },
+    "synthetic-LibreBaskerville-print": {
+      "clean/table": {
+        "cpu_s": 1.060593,
+        "fields": 90,
+        "wall_s": 31.149419750000106
+      },
+      "clean/visual": {
+        "cpu_s": 0.25590200000000074,
+        "fields": 90,
+        "wall_s": 5.6162678339999275
+      },
+      "controlled/no_additional_digits": {
+        "cpu_s": 0.8963580000000002,
+        "fields": 90,
+        "wall_s": 15.254074041999957
+      },
+      "controlled/no_points": {
+        "cpu_s": 0.46057099999999984,
+        "fields": 90,
+        "wall_s": 7.48261116599997
+      },
+      "controlled/table": {
+        "cpu_s": 0.883426,
+        "fields": 90,
+        "wall_s": 13.108981374999985
+      },
+      "controlled/visual": {
+        "cpu_s": 0.25520699999999996,
+        "fields": 90,
+        "wall_s": 3.6222680419998596
+      },
+      "omission/gap": {
+        "cpu_s": 1.004066,
+        "fields": 90,
+        "wall_s": 22.958107333000044
+      },
+      "omission/row": {
+        "cpu_s": 1.0867440000000013,
+        "fields": 90,
+        "wall_s": 32.98150375
+      },
+      "omission/table": {
+        "cpu_s": 1.149620999999999,
+        "fields": 90,
+        "wall_s": 36.8809228340001
+      },
+      "omission/visual": {
+        "cpu_s": 0.2618229999999997,
+        "fields": 90,
+        "wall_s": 7.948961832999885
+      },
+      "ppocr/table": {
+        "cpu_s": 0.8696590000000004,
+        "fields": 90,
+        "wall_s": 13.54346462500007
+      },
+      "ppocr/visual": {
+        "cpu_s": 0.20961700000000016,
+        "fields": 90,
+        "wall_s": 3.3287557500000275
+      },
+      "tesseract/table": {
+        "cpu_s": 0.905621,
+        "fields": 90,
+        "wall_s": 15.847358791000033
+      },
+      "tesseract/visual": {
+        "cpu_s": 0.21295600000000015,
+        "fields": 90,
+        "wall_s": 2.5890091669998583
+      }
+    },
+    "synthetic-NotoSans-fax": {
+      "clean/table": {
+        "cpu_s": 1.4122810000000072,
+        "fields": 90,
+        "wall_s": 45.82814970900017
+      },
+      "clean/visual": {
+        "cpu_s": 0.3743829999999946,
+        "fields": 90,
+        "wall_s": 13.410071209000307
+      },
+      "controlled/no_additional_digits": {
+        "cpu_s": 1.2781049999999965,
+        "fields": 90,
+        "wall_s": 35.040063624999675
+      },
+      "controlled/no_points": {
+        "cpu_s": 0.6778559999999914,
+        "fields": 90,
+        "wall_s": 20.57860908299972
+      },
+      "controlled/table": {
+        "cpu_s": 1.3694230000000118,
+        "fields": 90,
+        "wall_s": 41.98436733399967
+      },
+      "controlled/visual": {
+        "cpu_s": 0.4426899999999989,
+        "fields": 90,
+        "wall_s": 14.398231791999933
+      },
+      "omission/gap": {
+        "cpu_s": 1.4339669999999956,
+        "fields": 90,
+        "wall_s": 44.385237541999686
+      },
+      "omission/row": {
+        "cpu_s": 1.2587199999999967,
+        "fields": 90,
+        "wall_s": 41.724103333999665
+      },
+      "omission/table": {
+        "cpu_s": 1.3517159999999961,
+        "fields": 90,
+        "wall_s": 46.425348332999874
+      },
+      "omission/visual": {
+        "cpu_s": 0.3266189999999938,
+        "fields": 90,
+        "wall_s": 10.006659583000328
+      },
+      "ppocr/table": {
+        "cpu_s": 1.3518830000000008,
+        "fields": 90,
+        "wall_s": 41.68044208299989
+      },
+      "ppocr/visual": {
+        "cpu_s": 0.33419000000000665,
+        "fields": 90,
+        "wall_s": 6.483128040999873
+      },
+      "tesseract/table": {
+        "cpu_s": 1.401920000000004,
+        "fields": 90,
+        "wall_s": 47.829317833000005
+      },
+      "tesseract/visual": {
+        "cpu_s": 0.33996299999999735,
+        "fields": 90,
+        "wall_s": 9.133702167000138
+      }
+    },
+    "synthetic-NotoSans-micro": {
+      "clean/table": {
+        "cpu_s": 1.2580070000000063,
+        "fields": 90,
+        "wall_s": 41.34813112499978
+      },
+      "clean/visual": {
+        "cpu_s": 0.32878900000000044,
+        "fields": 90,
+        "wall_s": 9.915854999999738
+      },
+      "controlled/no_additional_digits": {
+        "cpu_s": 1.1957129999999978,
+        "fields": 90,
+        "wall_s": 39.26863474999982
+      },
+      "controlled/no_points": {
+        "cpu_s": 0.6441640000000035,
+        "fields": 90,
+        "wall_s": 18.35415708299979
+      },
+      "controlled/table": {
+        "cpu_s": 1.201318999999998,
+        "fields": 90,
+        "wall_s": 41.07266233399969
+      },
+      "controlled/visual": {
+        "cpu_s": 0.31262000000000967,
+        "fields": 90,
+        "wall_s": 9.348907541999779
+      },
+      "omission/gap": {
+        "cpu_s": 1.1552369999999996,
+        "fields": 90,
+        "wall_s": 30.845870957999978
+      },
+      "omission/row": {
+        "cpu_s": 1.1390460000000076,
+        "fields": 90,
+        "wall_s": 37.89453349999985
+      },
+      "omission/table": {
+        "cpu_s": 1.224681000000004,
+        "fields": 90,
+        "wall_s": 38.51941608299967
+      },
+      "omission/visual": {
+        "cpu_s": 0.31564299999999434,
+        "fields": 90,
+        "wall_s": 7.710527166999782
+      },
+      "ppocr/table": {
+        "cpu_s": 1.0823129999999992,
+        "fields": 90,
+        "wall_s": 30.267931832999693
+      },
+      "ppocr/visual": {
+        "cpu_s": 0.29650999999999783,
+        "fields": 90,
+        "wall_s": 8.342458665999857
+      },
+      "tesseract/table": {
+        "cpu_s": 1.2622329999999948,
+        "fields": 90,
+        "wall_s": 40.86788337500002
+      },
+      "tesseract/visual": {
+        "cpu_s": 0.34884200000000476,
+        "fields": 90,
+        "wall_s": 8.737806666999859
+      }
+    },
+    "synthetic-NotoSans-print": {
+      "clean/table": {
+        "cpu_s": 1.4631749999999926,
+        "fields": 90,
+        "wall_s": 44.728432041999895
+      },
+      "clean/visual": {
+        "cpu_s": 0.3661869999999965,
+        "fields": 90,
+        "wall_s": 10.06052954100005
+      },
+      "controlled/no_additional_digits": {
+        "cpu_s": 1.3014260000000064,
+        "fields": 90,
+        "wall_s": 36.94430733299987
+      },
+      "controlled/no_points": {
+        "cpu_s": 0.6440400000000039,
+        "fields": 90,
+        "wall_s": 14.74194604100012
+      },
+      "controlled/table": {
+        "cpu_s": 1.334178999999999,
+        "fields": 90,
+        "wall_s": 29.8820287919998
+      },
+      "controlled/visual": {
+        "cpu_s": 0.29098199999999963,
+        "fields": 90,
+        "wall_s": 5.740672750000158
+      },
+      "omission/gap": {
+        "cpu_s": 1.501806000000002,
+        "fields": 90,
+        "wall_s": 44.00393362499972
+      },
+      "omission/row": {
+        "cpu_s": 1.4542830000000038,
+        "fields": 90,
+        "wall_s": 43.92470424999965
+      },
+      "omission/table": {
+        "cpu_s": 1.4137010000000032,
+        "fields": 90,
+        "wall_s": 39.87762004199976
+      },
+      "omission/visual": {
+        "cpu_s": 0.3718640000000022,
+        "fields": 90,
+        "wall_s": 9.79887537500008
+      },
+      "ppocr/table": {
+        "cpu_s": 1.3767239999999958,
+        "fields": 90,
+        "wall_s": 39.46216008299962
+      },
+      "ppocr/visual": {
+        "cpu_s": 0.3156800000000004,
+        "fields": 90,
+        "wall_s": 7.360388707999846
+      },
+      "tesseract/table": {
+        "cpu_s": 1.5158100000000019,
+        "fields": 90,
+        "wall_s": 41.010604666999825
+      },
+      "tesseract/visual": {
+        "cpu_s": 0.3986289999999997,
+        "fields": 90,
+        "wall_s": 9.854917874999956
+      }
+    },
+    "synthetic-Oswald-fax": {
+      "clean/table": {
+        "cpu_s": 1.2654490000000038,
+        "fields": 90,
+        "wall_s": 32.202661207993515
+      },
+      "clean/visual": {
+        "cpu_s": 0.3697090000000003,
+        "fields": 90,
+        "wall_s": 8.807697207987076
+      },
+      "controlled/no_additional_digits": {
+        "cpu_s": 1.2392850000000024,
+        "fields": 90,
+        "wall_s": 29.84298787501757
+      },
+      "controlled/no_points": {
+        "cpu_s": 0.7270469999999989,
+        "fields": 90,
+        "wall_s": 16.80833395800437
+      },
+      "controlled/table": {
+        "cpu_s": 1.3202739999999977,
+        "fields": 90,
+        "wall_s": 31.523931333009386
+      },
+      "controlled/visual": {
+        "cpu_s": 0.32497400000000454,
+        "fields": 90,
+        "wall_s": 6.625754000007873
+      },
+      "omission/gap": {
+        "cpu_s": 1.3000770000000017,
+        "fields": 90,
+        "wall_s": 33.71957570899394
+      },
+      "omission/row": {
+        "cpu_s": 1.3032209999999935,
+        "fields": 90,
+        "wall_s": 28.588547791994642
+      },
+      "omission/table": {
+        "cpu_s": 1.2219609999999932,
+        "fields": 90,
+        "wall_s": 29.96905958399293
+      },
+      "omission/visual": {
+        "cpu_s": 0.3632860000000022,
+        "fields": 90,
+        "wall_s": 8.440272207983071
+      },
+      "ppocr/table": {
+        "cpu_s": 1.2786429999999953,
+        "fields": 90,
+        "wall_s": 35.5575260000187
+      },
+      "ppocr/visual": {
+        "cpu_s": 0.5125930000000025,
+        "fields": 90,
+        "wall_s": 12.610362958017504
+      },
+      "tesseract/table": {
+        "cpu_s": 1.3162249999999958,
+        "fields": 90,
+        "wall_s": 35.59076150000328
+      },
+      "tesseract/visual": {
+        "cpu_s": 0.4216040000000021,
+        "fields": 90,
+        "wall_s": 8.32555058298749
+      }
+    },
+    "synthetic-Oswald-micro": {
+      "clean/table": {
+        "cpu_s": 0.9010580000000061,
+        "fields": 90,
+        "wall_s": 18.25101445900509
+      },
+      "clean/visual": {
+        "cpu_s": 0.3327069999999992,
+        "fields": 90,
+        "wall_s": 7.40672783300397
+      },
+      "controlled/no_additional_digits": {
+        "cpu_s": 0.9544920000000019,
+        "fields": 90,
+        "wall_s": 20.76335475000087
+      },
+      "controlled/no_points": {
+        "cpu_s": 0.7439159999999987,
+        "fields": 90,
+        "wall_s": 21.814333332993556
+      },
+      "controlled/table": {
+        "cpu_s": 0.9871059999999972,
+        "fields": 90,
+        "wall_s": 23.589688250009203
+      },
+      "controlled/visual": {
+        "cpu_s": 0.3230530000000016,
+        "fields": 90,
+        "wall_s": 6.885146542015718
+      },
+      "omission/gap": {
+        "cpu_s": 0.952818999999991,
+        "fields": 90,
+        "wall_s": 24.491434875002597
+      },
+      "omission/row": {
+        "cpu_s": 0.9230919999999969,
+        "fields": 90,
+        "wall_s": 22.193095667025773
+      },
+      "omission/table": {
+        "cpu_s": 0.9725179999999938,
+        "fields": 90,
+        "wall_s": 22.06572541600326
+      },
+      "omission/visual": {
+        "cpu_s": 0.3035149999999902,
+        "fields": 90,
+        "wall_s": 4.7986281249905005
+      },
+      "ppocr/table": {
+        "cpu_s": 1.1725330000000014,
+        "fields": 90,
+        "wall_s": 27.047365665988764
+      },
+      "ppocr/visual": {
+        "cpu_s": 0.31593200000000365,
+        "fields": 90,
+        "wall_s": 7.422335084003862
+      },
+      "tesseract/table": {
+        "cpu_s": 0.9783429999999953,
+        "fields": 90,
+        "wall_s": 22.347261499991873
+      },
+      "tesseract/visual": {
+        "cpu_s": 0.35205299999999795,
+        "fields": 90,
+        "wall_s": 6.976171125017572
+      }
+    },
+    "synthetic-Oswald-print": {
+      "clean/table": {
+        "cpu_s": 1.5470760000000041,
+        "fields": 90,
+        "wall_s": 37.96160266699735
+      },
+      "clean/visual": {
+        "cpu_s": 0.4227550000000022,
+        "fields": 90,
+        "wall_s": 9.57811358300387
+      },
+      "controlled/no_additional_digits": {
+        "cpu_s": 1.4505449999999982,
+        "fields": 90,
+        "wall_s": 33.32805295899743
+      },
+      "controlled/no_points": {
+        "cpu_s": 0.8159939999999963,
+        "fields": 90,
+        "wall_s": 19.641111542005092
+      },
+      "controlled/table": {
+        "cpu_s": 1.5072159999999997,
+        "fields": 90,
+        "wall_s": 35.979525041009765
+      },
+      "controlled/visual": {
+        "cpu_s": 0.39700500000000005,
+        "fields": 90,
+        "wall_s": 8.441726457996992
+      },
+      "omission/gap": {
+        "cpu_s": 1.352015999999999,
+        "fields": 90,
+        "wall_s": 31.94183999998495
+      },
+      "omission/row": {
+        "cpu_s": 1.405189,
+        "fields": 90,
+        "wall_s": 35.68219720799243
+      },
+      "omission/table": {
+        "cpu_s": 1.3666320000000027,
+        "fields": 90,
+        "wall_s": 31.358398832991952
+      },
+      "omission/visual": {
+        "cpu_s": 0.4033330000000035,
+        "fields": 90,
+        "wall_s": 8.50354120801785
+      },
+      "ppocr/table": {
+        "cpu_s": 1.5901879999999977,
+        "fields": 90,
+        "wall_s": 37.12739070900716
+      },
+      "ppocr/visual": {
+        "cpu_s": 0.3749790000000033,
+        "fields": 90,
+        "wall_s": 8.66116904199589
+      },
+      "tesseract/table": {
+        "cpu_s": 1.5359519999999947,
+        "fields": 90,
+        "wall_s": 35.14955445801024
+      },
+      "tesseract/visual": {
+        "cpu_s": 0.3867570000000029,
+        "fields": 90,
+        "wall_s": 7.979375083988998
+      }
+    },
+    "synthetic-SourceCodePro-fax": {
+      "clean/table": {
+        "cpu_s": 1.1243649999999974,
+        "fields": 90,
+        "wall_s": 26.44445987500012
+      },
+      "clean/visual": {
+        "cpu_s": 0.2768999999999977,
+        "fields": 90,
+        "wall_s": 6.594812124999862
+      },
+      "controlled/no_additional_digits": {
+        "cpu_s": 1.2405159999999995,
+        "fields": 90,
+        "wall_s": 32.22275641599981
+      },
+      "controlled/no_points": {
+        "cpu_s": 0.5750010000000003,
+        "fields": 90,
+        "wall_s": 14.437936415999957
+      },
+      "controlled/table": {
+        "cpu_s": 1.106628999999998,
+        "fields": 90,
+        "wall_s": 24.30226741699971
+      },
+      "controlled/visual": {
+        "cpu_s": 0.2488740000000007,
+        "fields": 90,
+        "wall_s": 4.79733379199979
+      },
+      "omission/gap": {
+        "cpu_s": 1.1001970000000014,
+        "fields": 90,
+        "wall_s": 25.386251542000082
+      },
+      "omission/row": {
+        "cpu_s": 1.099351999999996,
+        "fields": 90,
+        "wall_s": 26.01309050000009
+      },
+      "omission/table": {
+        "cpu_s": 1.120194000000005,
+        "fields": 90,
+        "wall_s": 27.19824725000035
+      },
+      "omission/visual": {
+        "cpu_s": 0.3098400000000012,
+        "fields": 90,
+        "wall_s": 7.228592875000231
+      },
+      "ppocr/table": {
+        "cpu_s": 1.1402469999999951,
+        "fields": 90,
+        "wall_s": 27.100550791999922
+      },
+      "ppocr/visual": {
+        "cpu_s": 0.30694700000000097,
+        "fields": 90,
+        "wall_s": 8.13638683299996
+      },
+      "tesseract/table": {
+        "cpu_s": 1.144986000000003,
+        "fields": 90,
+        "wall_s": 23.114105624999866
+      },
+      "tesseract/visual": {
+        "cpu_s": 0.42378200000000277,
+        "fields": 90,
+        "wall_s": 7.70634520800013
+      }
+    },
+    "synthetic-SourceCodePro-micro": {
+      "clean/table": {
+        "cpu_s": 0.7908400000000029,
+        "fields": 90,
+        "wall_s": 15.395320957999957
+      },
+      "clean/visual": {
+        "cpu_s": 0.2620629999999977,
+        "fields": 90,
+        "wall_s": 5.261303249999855
+      },
+      "controlled/no_additional_digits": {
+        "cpu_s": 0.8574249999999992,
+        "fields": 90,
+        "wall_s": 17.66220050000038
+      },
+      "controlled/no_points": {
+        "cpu_s": 0.5631629999999959,
+        "fields": 90,
+        "wall_s": 12.631657874999746
+      },
+      "controlled/table": {
+        "cpu_s": 0.9190860000000001,
+        "fields": 90,
+        "wall_s": 22.595782708000115
+      },
+      "controlled/visual": {
+        "cpu_s": 0.3850170000000048,
+        "fields": 90,
+        "wall_s": 8.761543416999757
+      },
+      "omission/gap": {
+        "cpu_s": 0.8910249999999991,
+        "fields": 90,
+        "wall_s": 22.675598165999872
+      },
+      "omission/row": {
+        "cpu_s": 0.8856399999999951,
+        "fields": 90,
+        "wall_s": 18.42638924999983
+      },
+      "omission/table": {
+        "cpu_s": 0.8356600000000043,
+        "fields": 90,
+        "wall_s": 16.89456937499972
+      },
+      "omission/visual": {
+        "cpu_s": 0.24204700000000656,
+        "fields": 90,
+        "wall_s": 4.58003804100008
+      },
+      "ppocr/table": {
+        "cpu_s": 0.9000190000000003,
+        "fields": 90,
+        "wall_s": 20.272061333999773
+      },
+      "ppocr/visual": {
+        "cpu_s": 0.3297290000000004,
+        "fields": 90,
+        "wall_s": 7.7019534579999345
+      },
+      "tesseract/table": {
+        "cpu_s": 0.8458639999999988,
+        "fields": 90,
+        "wall_s": 19.23530079200009
+      },
+      "tesseract/visual": {
+        "cpu_s": 0.6256029999999981,
+        "fields": 90,
+        "wall_s": 11.851095250000071
+      }
+    },
+    "synthetic-SourceCodePro-print": {
+      "clean/table": {
+        "cpu_s": 1.284113000000005,
+        "fields": 90,
+        "wall_s": 31.868687582999883
+      },
+      "clean/visual": {
+        "cpu_s": 0.2778999999999954,
+        "fields": 90,
+        "wall_s": 6.2300660420000895
+      },
+      "controlled/no_additional_digits": {
+        "cpu_s": 1.15822,
+        "fields": 90,
+        "wall_s": 26.28247070799989
+      },
+      "controlled/no_points": {
+        "cpu_s": 0.5878360000000029,
+        "fields": 90,
+        "wall_s": 12.2796968749999
+      },
+      "controlled/table": {
+        "cpu_s": 1.2324079999999995,
+        "fields": 90,
+        "wall_s": 28.60892054199985
+      },
+      "controlled/visual": {
+        "cpu_s": 0.25027299999999997,
+        "fields": 90,
+        "wall_s": 5.452135250000083
+      },
+      "omission/gap": {
+        "cpu_s": 1.287706,
+        "fields": 90,
+        "wall_s": 26.43813795899996
+      },
+      "omission/row": {
+        "cpu_s": 1.349338000000003,
+        "fields": 90,
+        "wall_s": 32.89506141599986
+      },
+      "omission/table": {
+        "cpu_s": 1.285624999999996,
+        "fields": 90,
+        "wall_s": 31.916900666999936
+      },
+      "omission/visual": {
+        "cpu_s": 0.28446300000000235,
+        "fields": 90,
+        "wall_s": 7.017695832999834
+      },
+      "ppocr/table": {
+        "cpu_s": 1.1842819999999996,
+        "fields": 90,
+        "wall_s": 26.3869638340002
+      },
+      "ppocr/visual": {
+        "cpu_s": 0.27892399999999995,
+        "fields": 90,
+        "wall_s": 6.106881291999798
+      },
+      "tesseract/table": {
+        "cpu_s": 1.3988370000000003,
+        "fields": 90,
+        "wall_s": 37.61397137499989
+      },
+      "tesseract/visual": {
+        "cpu_s": 0.9099509999999995,
+        "fields": 90,
+        "wall_s": 20.530964125000082
+      }
+    },
+    "synthetic-Vollkorn-fax": {
+      "clean/table": {
+        "cpu_s": 1.4697319999999934,
+        "fields": 90,
+        "wall_s": 39.76270566600033
+      },
+      "clean/visual": {
+        "cpu_s": 0.37901399999999796,
+        "fields": 90,
+        "wall_s": 8.474646416000724
+      },
+      "controlled/no_additional_digits": {
+        "cpu_s": 1.5292189999999977,
+        "fields": 90,
+        "wall_s": 45.73521562499991
+      },
+      "controlled/no_points": {
+        "cpu_s": 0.741927000000004,
+        "fields": 90,
+        "wall_s": 17.912520083000345
+      },
+      "controlled/table": {
+        "cpu_s": 1.5862249999999989,
+        "fields": 90,
+        "wall_s": 49.63786549999986
+      },
+      "controlled/visual": {
+        "cpu_s": 0.5099720000000048,
+        "fields": 90,
+        "wall_s": 10.42800945900035
+      },
+      "omission/gap": {
+        "cpu_s": 1.7738769999999988,
+        "fields": 90,
+        "wall_s": 52.83716866600025
+      },
+      "omission/row": {
+        "cpu_s": 1.5845000000000198,
+        "fields": 90,
+        "wall_s": 45.16956754199964
+      },
+      "omission/table": {
+        "cpu_s": 1.6181959999999975,
+        "fields": 90,
+        "wall_s": 54.26489775000027
+      },
+      "omission/visual": {
+        "cpu_s": 0.397081,
+        "fields": 90,
+        "wall_s": 10.75998916699973
+      },
+      "ppocr/table": {
+        "cpu_s": 1.7165339999999958,
+        "fields": 90,
+        "wall_s": 52.40438724999967
+      },
+      "ppocr/visual": {
+        "cpu_s": 0.4792230000000046,
+        "fields": 90,
+        "wall_s": 13.722431457999846
+      },
+      "tesseract/table": {
+        "cpu_s": 1.5629160000000013,
+        "fields": 90,
+        "wall_s": 41.96840770799918
+      },
+      "tesseract/visual": {
+        "cpu_s": 0.48366300000000706,
+        "fields": 90,
+        "wall_s": 6.36226649999935
+      }
+    },
+    "synthetic-Vollkorn-micro": {
+      "clean/table": {
+        "cpu_s": 1.230813999999981,
+        "fields": 90,
+        "wall_s": 32.69943349999994
+      },
+      "clean/visual": {
+        "cpu_s": 0.30719299999998384,
+        "fields": 90,
+        "wall_s": 8.311519666000095
+      },
+      "controlled/no_additional_digits": {
+        "cpu_s": 1.2400159999999971,
+        "fields": 90,
+        "wall_s": 36.1765410830003
+      },
+      "controlled/no_points": {
+        "cpu_s": 0.7036410000000046,
+        "fields": 90,
+        "wall_s": 21.171670665999955
+      },
+      "controlled/table": {
+        "cpu_s": 1.296118999999976,
+        "fields": 90,
+        "wall_s": 41.75479912500032
+      },
+      "controlled/visual": {
+        "cpu_s": 0.2831520000000012,
+        "fields": 90,
+        "wall_s": 7.303671666999435
+      },
+      "omission/gap": {
+        "cpu_s": 1.3189230000000123,
+        "fields": 90,
+        "wall_s": 40.982879582999885
+      },
+      "omission/row": {
+        "cpu_s": 1.4144740000000127,
+        "fields": 90,
+        "wall_s": 42.63133137499972
+      },
+      "omission/table": {
+        "cpu_s": 1.3007800000000032,
+        "fields": 90,
+        "wall_s": 43.49717429199973
+      },
+      "omission/visual": {
+        "cpu_s": 0.3539570000000083,
+        "fields": 90,
+        "wall_s": 10.755554624999604
+      },
+      "ppocr/table": {
+        "cpu_s": 1.1732649999999865,
+        "fields": 90,
+        "wall_s": 32.42780191700058
+      },
+      "ppocr/visual": {
+        "cpu_s": 0.33700300000000993,
+        "fields": 90,
+        "wall_s": 8.551246291000098
+      },
+      "tesseract/table": {
+        "cpu_s": 1.3054260000000113,
+        "fields": 90,
+        "wall_s": 41.32204287500008
+      },
+      "tesseract/visual": {
+        "cpu_s": 0.44659599999999955,
+        "fields": 90,
+        "wall_s": 10.02846716699969
+      }
+    },
+    "synthetic-Vollkorn-print": {
+      "clean/table": {
+        "cpu_s": 1.4814229999999924,
+        "fields": 90,
+        "wall_s": 39.67387370899996
+      },
+      "clean/visual": {
+        "cpu_s": 0.39573900000000606,
+        "fields": 90,
+        "wall_s": 9.764229000000341
+      },
+      "controlled/no_additional_digits": {
+        "cpu_s": 1.6368999999999971,
+        "fields": 90,
+        "wall_s": 46.654357541000536
+      },
+      "controlled/no_points": {
+        "cpu_s": 0.7842739999999964,
+        "fields": 90,
+        "wall_s": 20.364792540999588
+      },
+      "controlled/table": {
+        "cpu_s": 1.6324579999999997,
+        "fields": 90,
+        "wall_s": 48.6027637090001
+      },
+      "controlled/visual": {
+        "cpu_s": 0.4042440000000056,
+        "fields": 90,
+        "wall_s": 11.085597250000319
+      },
+      "omission/gap": {
+        "cpu_s": 1.5577450000000113,
+        "fields": 90,
+        "wall_s": 37.82791966700006
+      },
+      "omission/row": {
+        "cpu_s": 1.692446000000004,
+        "fields": 90,
+        "wall_s": 46.930832250000094
+      },
+      "omission/table": {
+        "cpu_s": 1.5354070000000064,
+        "fields": 90,
+        "wall_s": 38.51041737499963
+      },
+      "omission/visual": {
+        "cpu_s": 0.3568620000000067,
+        "fields": 90,
+        "wall_s": 8.99362604199996
+      },
+      "ppocr/table": {
+        "cpu_s": 1.5731839999999977,
+        "fields": 90,
+        "wall_s": 43.64414562499951
+      },
+      "ppocr/visual": {
+        "cpu_s": 0.43010299999998836,
+        "fields": 90,
+        "wall_s": 11.864540333999685
+      },
+      "tesseract/table": {
+        "cpu_s": 1.6852420000000023,
+        "fields": 90,
+        "wall_s": 52.568756499999836
+      },
+      "tesseract/visual": {
+        "cpu_s": 0.5728439999999893,
+        "fields": 90,
+        "wall_s": 15.773812499999622
+      }
+    },
+    "synthetic-WorkSans-fax": {
+      "clean/table": {
+        "cpu_s": 1.7944339999999954,
+        "fields": 90,
+        "wall_s": 48.74546479200944
+      },
+      "clean/visual": {
+        "cpu_s": 0.4451080000000047,
+        "fields": 90,
+        "wall_s": 13.21075812500203
+      },
+      "controlled/no_additional_digits": {
+        "cpu_s": 1.9327949999999987,
+        "fields": 90,
+        "wall_s": 48.164109124976676
+      },
+      "controlled/no_points": {
+        "cpu_s": 0.7883779999999945,
+        "fields": 90,
+        "wall_s": 16.92156033302308
+      },
+      "controlled/table": {
+        "cpu_s": 1.7585600000000028,
+        "fields": 90,
+        "wall_s": 42.559844792005606
+      },
+      "controlled/visual": {
+        "cpu_s": 0.39027199999999596,
+        "fields": 90,
+        "wall_s": 7.93641320898314
+      },
+      "omission/gap": {
+        "cpu_s": 1.9000190000000003,
+        "fields": 90,
+        "wall_s": 56.61346412502462
+      },
+      "omission/row": {
+        "cpu_s": 1.8986440000000044,
+        "fields": 90,
+        "wall_s": 52.85515429201769
+      },
+      "omission/table": {
+        "cpu_s": 1.7531970000000001,
+        "fields": 90,
+        "wall_s": 45.15143712499412
+      },
+      "omission/visual": {
+        "cpu_s": 0.39047899999999913,
+        "fields": 90,
+        "wall_s": 8.236763833003351
+      },
+      "ppocr/table": {
+        "cpu_s": 1.8572599999999966,
+        "fields": 90,
+        "wall_s": 44.745919125009095
+      },
+      "ppocr/visual": {
+        "cpu_s": 0.37185800000000313,
+        "fields": 90,
+        "wall_s": 9.129121667006984
+      },
+      "tesseract/table": {
+        "cpu_s": 1.8078119999999984,
+        "fields": 90,
+        "wall_s": 49.38212320799357
+      },
+      "tesseract/visual": {
+        "cpu_s": 0.593954999999994,
+        "fields": 90,
+        "wall_s": 12.204332416993566
+      }
+    },
+    "synthetic-WorkSans-micro": {
+      "clean/table": {
+        "cpu_s": 1.5003039999999999,
+        "fields": 90,
+        "wall_s": 42.40113595899311
+      },
+      "clean/visual": {
+        "cpu_s": 0.3865030000000047,
+        "fields": 90,
+        "wall_s": 11.03685254100128
+      },
+      "controlled/no_additional_digits": {
+        "cpu_s": 1.2833559999999977,
+        "fields": 90,
+        "wall_s": 34.63790229198639
+      },
+      "controlled/no_points": {
+        "cpu_s": 0.8013499999999993,
+        "fields": 90,
+        "wall_s": 21.185168374999193
+      },
+      "controlled/table": {
+        "cpu_s": 1.3733569999999986,
+        "fields": 90,
+        "wall_s": 37.23565745900851
+      },
+      "controlled/visual": {
+        "cpu_s": 0.3654520000000048,
+        "fields": 90,
+        "wall_s": 8.632032542023808
+      },
+      "omission/gap": {
+        "cpu_s": 1.4482440000000167,
+        "fields": 90,
+        "wall_s": 38.169675875018584
+      },
+      "omission/row": {
+        "cpu_s": 1.4521739999999994,
+        "fields": 90,
+        "wall_s": 41.92686249999679
+      },
+      "omission/table": {
+        "cpu_s": 1.4687020000000075,
+        "fields": 90,
+        "wall_s": 41.227538083010586
+      },
+      "omission/visual": {
+        "cpu_s": 0.3892900000000026,
+        "fields": 90,
+        "wall_s": 9.951656415971229
+      },
+      "ppocr/table": {
+        "cpu_s": 1.7124620000000021,
+        "fields": 90,
+        "wall_s": 44.86475008400157
+      },
+      "ppocr/visual": {
+        "cpu_s": 0.36629399999999634,
+        "fields": 90,
+        "wall_s": 8.893690541997785
+      },
+      "tesseract/table": {
+        "cpu_s": 1.405941999999996,
+        "fields": 90,
+        "wall_s": 36.77512508298969
+      },
+      "tesseract/visual": {
+        "cpu_s": 0.528702999999993,
+        "fields": 90,
+        "wall_s": 12.093618333019549
+      }
+    },
+    "synthetic-WorkSans-print": {
+      "clean/table": {
+        "cpu_s": 1.859650000000002,
+        "fields": 90,
+        "wall_s": 42.462479749985505
+      },
+      "clean/visual": {
+        "cpu_s": 0.3757970000000057,
+        "fields": 90,
+        "wall_s": 7.040795250009978
+      },
+      "controlled/no_additional_digits": {
+        "cpu_s": 1.8270280000000128,
+        "fields": 90,
+        "wall_s": 47.27203824999742
+      },
+      "controlled/no_points": {
+        "cpu_s": 0.7689459999999997,
+        "fields": 90,
+        "wall_s": 15.906150541006355
+      },
+      "controlled/table": {
+        "cpu_s": 1.7400999999999982,
+        "fields": 90,
+        "wall_s": 39.4680029170122
+      },
+      "controlled/visual": {
+        "cpu_s": 0.4195530000000076,
+        "fields": 90,
+        "wall_s": 7.5791983749950305
+      },
+      "omission/gap": {
+        "cpu_s": 1.8596279999999865,
+        "fields": 90,
+        "wall_s": 43.472274125000695
+      },
+      "omission/row": {
+        "cpu_s": 1.8880379999999946,
+        "fields": 90,
+        "wall_s": 46.5950010419765
+      },
+      "omission/table": {
+        "cpu_s": 1.7644189999999895,
+        "fields": 90,
+        "wall_s": 39.40102074999595
+      },
+      "omission/visual": {
+        "cpu_s": 0.4000730000000061,
+        "fields": 90,
+        "wall_s": 8.185248375026276
+      },
+      "ppocr/table": {
+        "cpu_s": 1.8219660000000033,
+        "fields": 90,
+        "wall_s": 43.05469712501508
+      },
+      "ppocr/visual": {
+        "cpu_s": 0.39619000000000426,
+        "fields": 90,
+        "wall_s": 9.92429945798358
+      },
+      "tesseract/table": {
+        "cpu_s": 2.0998340000000013,
+        "fields": 90,
+        "wall_s": 48.494495541002834
+      },
+      "tesseract/visual": {
+        "cpu_s": 0.584967000000006,
+        "fields": 90,
+        "wall_s": 12.312464375019772
+      }
+    }
+  }
+}
