@@ -274,6 +274,41 @@ def exercise(browser, url, directory, screenshots=None):
     expect(el("rankMessage")).to_contain_text("different numeric strings")
     assert el("rankSet").inner_text() == ""
     click("closeModal")
+    # Check an actual random reservation before revealing its claim. A
+    # retry must keep the same pending field. Use unknown, never a scripted
+    # claim of independent human review.
+    from inkproof.spotcheck import SpotCheck
+
+    click("spotButton")
+    el("tolerance").fill("1")
+    expect(el("estimate")).to_contain_text("19 of 24")
+    click("lockPlan")
+    expect(el("revealSpot")).to_be_enabled()
+    assert not el("spotLiteral").count()
+    snapshot = Report.read(download("saveSpot"))
+    snapshot.replay(SOURCE)
+    first_draw = SpotCheck(snapshot).status()["pending"]
+    assert first_draw["action"] == "random"
+    click("closeModal")
+    click("spotButton")
+    expect(el("revealSpot")).to_be_enabled()
+    assert SpotCheck(Report.read(download("saveSpot"))).status()["pending"] == first_draw
+    click("revealSpot")
+    expected = next(w["text"] for w in snapshot["pages"][0]["words"] if w["id"] == first_draw["id"])
+    expect(el("spotLiteral")).to_have_text(expected)
+    page.locator('[data-verdict="unclear"]').click()
+    expect(el("spotStatus")).to_contain_text("in progress")
+    record_view("spot-check")
+    judged = Report.read(download("saveSpot"))
+    assert SpotCheck(judged).status()["unclear"] == 1
+    click("drawNext")
+    second = Report.read(download("saveSpot"))
+    assert SpotCheck(second).status()["pending"]["id"] != first_draw["id"]
+    page.set_viewport_size({"width": 360, "height": 790})
+    click("revealSpot")
+    assert el("modal").evaluate("d=>d.scrollWidth<=d.clientWidth+1")
+    click("closeModal")
+    page.set_viewport_size({"width": 1440, "height": 940})
     # Exercise an actual high-confidence omission, its controlled fading
     # experiment, and both a path witness and its matching barrier.
     page.goto(url)

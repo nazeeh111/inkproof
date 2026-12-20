@@ -61,6 +61,8 @@ inkproof window proof.json r3c2 --certificate-only -o window.json
 inkproof verify benchmarks/extractors/relay/relay.png benchmarks/extractors/relay/claims.json -o fields.html
 ```
 
+To test your own readings, select **Rank alternative readings** in the local workbench. To plan human inspection with a fixed tolerance for unseen errors, use [**Spot check**](docs/review.md). It can combine targeted review, random draws and unresolved judgments. [Inspect the workload calculations](benchmarks/review/) and [the stopping rule](benchmarks/review/COUPLING.md).
+
 ### Python
 
 ```python

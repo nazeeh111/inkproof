@@ -1,0 +1,162 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://nazeeh111.github.io/inkproof/api/spotcheck.schema.json",
+  "title": "One locked inspection plan and its field history",
+  "description": "Use the SDK to validate the queue, ordered actions and stopping condition. Reviewer labels and the source of randomness must be trusted.",
+  "type": "object",
+  "required": [
+    "schema",
+    "source",
+    "size",
+    "scope",
+    "review_count",
+    "tolerance",
+    "pages",
+    "excluded",
+    "events"
+  ],
+  "additionalProperties": false,
+  "properties": {
+    "schema": {
+      "const": "inkproof.spotcheck/1"
+    },
+    "source": {
+      "$ref": "types.schema.json#/$defs/sha256"
+    },
+    "size": {
+      "type": "integer",
+      "minimum": 1,
+      "maximum": 200000
+    },
+    "scope": {
+      "enum": [
+        "all",
+        "unreviewed"
+      ]
+    },
+    "review_count": {
+      "$ref": "types.schema.json#/$defs/count"
+    },
+    "tolerance": {
+      "$ref": "types.schema.json#/$defs/count"
+    },
+    "pages": {
+      "type": "array",
+      "minItems": 1,
+      "maxItems": 50,
+      "items": {
+        "type": "array",
+        "minItems": 3,
+        "maxItems": 3,
+        "prefixItems": [
+          {
+            "$ref": "types.schema.json#/$defs/positive"
+          },
+          {
+            "$ref": "types.schema.json#/$defs/sha256"
+          },
+          {
+            "$ref": "types.schema.json#/$defs/sha256"
+          }
+        ]
+      }
+    },
+    "excluded": {
+      "type": "array",
+      "minItems": 0,
+      "maxItems": 200000,
+      "items": {
+        "type": "array",
+        "minItems": 2,
+        "maxItems": 2,
+        "prefixItems": [
+          {
+            "$ref": "types.schema.json#/$defs/positive"
+          },
+          {
+            "$ref": "types.schema.json#/$defs/id"
+          }
+        ]
+      }
+    },
+    "events": {
+      "type": "array",
+      "minItems": 0,
+      "maxItems": 600000,
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "minProperties": 4,
+        "maxProperties": 4,
+        "required": [
+          "action",
+          "page",
+          "id"
+        ],
+        "properties": {
+          "action": {
+            "enum": [
+              "random",
+              "target",
+              "label",
+              "resolve"
+            ]
+          },
+          "page": {
+            "$ref": "types.schema.json#/$defs/positive"
+          },
+          "id": {
+            "$ref": "types.schema.json#/$defs/id"
+          },
+          "index": {
+            "$ref": "types.schema.json#/$defs/count"
+          },
+          "label": {
+            "enum": [
+              "match",
+              "error",
+              "unclear"
+            ]
+          }
+        },
+        "if": {
+          "properties": {
+            "action": {
+              "enum": [
+                "random",
+                "target"
+              ]
+            }
+          }
+        },
+        "then": {
+          "required": [
+            "index"
+          ]
+        },
+        "else": {
+          "required": [
+            "label"
+          ],
+          "if": {
+            "properties": {
+              "action": {
+                "const": "resolve"
+              }
+            }
+          },
+          "then": {
+            "properties": {
+              "label": {
+                "enum": [
+                  "match",
+                  "error"
+                ]
+              }
+            }
+          }
+        }
+      }
+    }
+  }
+}

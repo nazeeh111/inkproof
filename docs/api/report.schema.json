@@ -41,6 +41,7 @@
       "items": {"$ref": "#/$defs/page"}
     },
     "reviews": {"type": "array", "items": {"$ref": "#/$defs/review"}},
+    "spotcheck": {"$ref": "spotcheck.schema.json"},
     "summary": {"$ref": "types.schema.json#/$defs/summary"},
     "example": {
       "description": "Supplemental demonstration metadata attached after verification. Replay and refit do not check it.",

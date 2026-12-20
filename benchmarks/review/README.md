@@ -51,6 +51,9 @@ The terms are disjoint because they count first stops. Choose the earliest nonde
 
 ### Interleaved targeting
 
+The following simpler bound is a baseline. The [chronological rule](COUPLING.md) used by the [workbench](../../docs/review.md) can retain evidence from different valid stopping prefixes even when a targeted case is unresolved. It agrees with the computation above for fully observed uniform draws. See the [independent calibration check](audit.py), [tiny-history verifier](coupling_check.py) and [implementation](../../src/inkproof/spotcheck.py).
+
+
 The workload tables switch once from targeted screening to random audit. A conservative extension also supports interleaving. After the initial freeze let **d** count random removals plus confirmed targeted errors. Let **s** count all confirmed errors and all unknowns. Accept when d reaches m[s] or the physical remainder is at most B. Targeted clean reviews add no statistical progress.
 
 To verify this rule, imagine an independent hidden uniform permutation. Each random draw takes its first still-available field. The first d positions contain no more true errors than all physical reviews. If those positions are all reviewed, this follows by inclusion. Otherwise all random draws lie in that prefix and the extra positions number exactly the confirmed targeted errors. In either case the prefix contains at most s errors. Thus an unsafe physical pass implies an unsafe pass in the uniform permutation. This argument permits adaptive targeting and selective truthful resolution of unknowns.
@@ -77,6 +80,8 @@ From the repository root, Python 3.10+ suffices for the exact calculations. The 
 
 ~~~sh
 python -B benchmarks/review/check.py
+python -B benchmarks/review/audit.py
+python -B benchmarks/review/coupling_check.py
 python -B benchmarks/review/run.py --out runs/review --simulate
 diff -u benchmarks/review/data/control.csv runs/review/control.csv
 diff -u benchmarks/review/data/simulation.csv runs/review/simulation.csv

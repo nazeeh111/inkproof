@@ -185,3 +185,18 @@ def test_invalid_receipts(name, field, replacement):
     record[field] = replacement
     with pytest.raises(ValidationError):
         validate(name, record)
+
+
+def test_optional_inspection_binding():
+    from inkproof.spotcheck import SpotCheck
+
+    p = Report(_api(CROP))
+    survey = SpotCheck.start(p, 0)
+    item = survey.draw()
+    validate("report", p)
+    survey.judge(item["page"], item["id"], "unclear")
+    validate("report", p)
+    broken = deepcopy(p)
+    broken["spotcheck"]["events"][0]["action"] = "resolve"
+    with pytest.raises(ValidationError):
+        validate("report", broken)

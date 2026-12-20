@@ -283,3 +283,8 @@ In a closed comparison every supplied hypothesis may be wrong. The [example](../
 On [Birr](../../examples/birr/rank.json) the generic font fit favors the three bare digits, but fails both the alignment and stability requirements. The separate table comparison uses the page’s raised points and flags a possible omission. Both results should remain visible to the reviewer. Selecting only the more confident result after looking at the answer would invalidate an evaluation.
 
 For `POST /api/rank` send the usual JSON base64 source and header, one `box` and `readings`. Optional `context_boxes` may specify up to 400 additional boxes, without labels. Each rectangle must fit a 512-pixel side and 16,384-pixel area. The total limit is 2 megapixels. Use `page` and `dpi` for multi-page inputs. `adapt=false` disables document adaptation. `detail=false` omits the proof rasters, like the CLI’s `--compact`. The CLI returns 2 on abstention and 1 on invalid input. [Request](rank-request.schema.json) · [Response](rank.schema.json) · [Sample proof](samples.schema.json)
+
+
+## Auditing the unreviewed set
+
+Use [Spot check](../review.md) to lock a tolerated number of unseen discrepancies before random sampling. The [optional report property](spotcheck.schema.json) stores the scope, original page and claim digests, selected IDs, draw indices and outcomes. Use `inkproof spotcheck report.json` or `inkproof.spotcheck.check_review(report)` to validate the history. The general `Report.replay` method covers the earlier pixel evidence and ordinary edit history. It leaves supplemental spot checks to the dedicated verifier.

@@ -7,6 +7,7 @@ pristine.querySelector('#payload').textContent='';
 const $ = id => document.getElementById(id);
 const esc = s => String(s ?? '').replace(/[&<>"']/g, c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const paths = {
+  spot:'M21 12a9 9 0 11-18 0 9 9 0 0118 0M7 12l3 3 7-7',
   list:'M4 6h16M4 12h16M4 18h16',file:'M6 2h8l5 5v15H5V2zM14 2v6h5M9 12h6M9 16h5',
   folder:'M3 6V4h7l2 3h9v3M3 6v13h16l3-9H6l-3 9',
   undo:'M9 5l-6 6 6 6M3 11h11a6 6 0 016 6v2',redo:'M15 5l6 6-6 6m6-6H10a6 6 0 00-6 6v2',
@@ -90,6 +91,7 @@ function validate(r){
        (event.action==='keep'&&fields.get(key)!==event.text))throw new Error('Invalid review decision.');
   }
   reviewState(r.reviews);
+  if("spotcheck" in r)InkCheck.resume(r);
 }
 function activate(r){
   validate(r);
@@ -97,6 +99,8 @@ function activate(r){
   rowByKey=new Map();
   for(const p of r.pages)for(const w of p.words)rowByKey.set(reviewKey(p.page,w.id),w);
   all=r.pages.flatMap(p=>p.findings).sort((a,b)=>rank[a.status]-rank[b.status]||score(b)-score(a)||a.page-b.page);
+  $('spotButton').hidden=!InkCheck.pool(r).length;
+  $('spotButton').lastChild.textContent=r.spotcheck?'Resume spot check':'Spot check';
   $('title').textContent=r.title;
   document.title=String(r.title)+' · InkProof';
   $('sample').hidden=!r.example?.intervention && !['archive','wells','birr'].includes(r.example?.kind);
@@ -584,7 +588,7 @@ function record(action){
   say(action==='edit'?'Correction saved':action==='keep'?'Kept the original entry':action==='undo'?'Undone':'Redone');
 }
 function modal(title,body,wide=false){
-  $('modal').classList.remove('challenge','forecast','wells','sampling','tournament');
+  $('modal').classList.remove('challenge','forecast','wells','sampling','tournament','spot');
   $('modalTitle').textContent=title;
   $('modalContent').innerHTML=body;
   $('modal').classList.toggle('wide',wide);
@@ -951,6 +955,7 @@ function help(){
   modal('Review against the source',`<p>Select a field in the transcription or on the page. <b>Source</b> shows the original. <b>Text</b> replaces cited regions with the transcription. <b>Overlay</b> puts the fitted type over the scan. The <b>Heatmap</b> shows absolute disagreement.</p>
     <p>In the magnifier, black marks overlap. Blue is source ink and red is reconstructed ink. <b>Dispute</b> isolates pixels that favor a specific reading. Click a candidate to change the preview.</p>
     <p>A flag invites review. Undecided means the evidence is weak. Support applies only to the tested comparisons. The verifier cannot establish factual correctness.</p>
+    <p>Choose <b>Spot check</b> under the transcription list for a random review of original word claims. The plan is separate from corrections. Save your whole report to resume without losing a draw.</p>
     <div class="small">${fact('Next / previous','J / K')}${fact('Find a field','/')}${fact('Focus / fit','F')}${fact('Keep / edit','A / E')}${fact('Undo / redo','⌘ or Ctrl Z / Shift Z')}</div>
     <p class="small">Edits stay in memory until you export. A saved report contains the immutable source and review history. Use corrected claims as new input to check edits.</p>
     <p class="small">InkProof ${esc(report.version)} · ${live?'Local workbench':'Offline report'}</p>`);
@@ -1005,6 +1010,19 @@ $('evidence').onclick=e=>{
 };
 $('edit').onclick=()=>edit(true);$('cancelEdit').onclick=()=>edit(false);$('saveEdit').onclick=()=>record('edit');
 $('keep').onclick=()=>record('keep');$('undo').onclick=()=>record('undo');$('redo').onclick=()=>record('redo');
+$('spotButton').onclick=()=>{
+  showRail(false);
+  try{
+    openSpotCheck({report,current:focus,modal,esc,icon,readImage:p=>pages.get(p)||getImage(p.image),
+      jump:row=>{
+        const item=all.find(v=>v.page===row.page&&v.text!==undefined&&v.ids[0]===row.id);
+        if(item){$('modal').close();selectItem(item,true);}
+      },
+      changed:()=>{pending=true;$('spotButton').lastChild.textContent='Resume spot check';},
+      download:(...args)=>{download(...args);pending=false;}
+    });
+  }catch(error){fail(error);}
+};
 $('open').onclick=openDialog;$('export').onclick=exportMenu;$('help').onclick=help;
 $('closeModal').onclick=()=>$('modal').close();
 window.addEventListener('beforeunload',e=>{if(pending){e.preventDefault();e.returnValue=true;}});

@@ -34,6 +34,9 @@ def parser():
     )
     app.add_argument("--version", action="version", version="%(prog)s " + __version__)
     commands = app.add_subparsers(dest="command", required=True)
+    from .checklog import arguments
+
+    arguments(commands)
     scan = commands.add_parser(
         "verify", help="Check a PDF text layer or a transcription against an image."
     )
@@ -266,6 +269,11 @@ def _json_result(result, target, *inputs):
 def main(argv=None):
     args = parser().parse_args(argv)
     try:
+        if args.command == "spotcheck":
+            from .checklog import run
+
+            run(args)
+            return 0
         if args.command == "verify":
             from .guard import verify_guarded
 
@@ -398,6 +406,10 @@ def main(argv=None):
             _write(sample, args.output or [Path("inkproof-demo.html")], [])
         elif args.command == "replay":
             data = Report.read(args.report)
+            if "spotcheck" in data:
+                from .spotcheck import SpotCheck
+
+                SpotCheck(data)
             if args.refit:
                 from .refit import refit
 

@@ -61,7 +61,9 @@ jobs:
           python -c "from benchmarks.boundary.generate import check; check()"
           python -B benchmarks/pressure/audit.py
           python -B benchmarks/atmosphere/audit.py
-          python -BS -m unittest benchmarks.reproduction.test_boundary
+          python -BS -m unittest benchmarks.reproduction.test_boundary benchmarks.reproduction.test_decimal
+          python -BS -m benchmarks.reproduction.decimal --inputs-only
+          python -B benchmarks/review/coupling_check.py
           (cd benchmarks/extractors/vision && python -B -S -m unittest test_evaluate)
           python -B -S -m benchmarks.extractors.vision.agreements > "$RUNNER_TEMP/agreement.json"
           diff benchmarks/results/vision/agreements.json "$RUNNER_TEMP/agreement.json"

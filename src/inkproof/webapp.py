@@ -99,6 +99,8 @@ def html(report: Report, *, live=False):
             "wells.js",
             "birr.js",
             "rank.js",
+            "spotcheck.js",
+            "review.js",
             "challenges.js",
             "app.js",
         )
