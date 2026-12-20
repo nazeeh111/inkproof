@@ -1,0 +1,91 @@
+name: Score a public panel with OpenBMB Jev
+on:
+  workflow_dispatch:
+    inputs:
+      panel:
+        description: Released study
+        type: choice
+        options:
+          - primary
+          - pilot
+        required: true
+      start:
+        description: First field, zero-based
+        type: string
+        required: true
+        default: '0'
+      count:
+        description: Fields per runner, from 1 through 240
+        type: string
+        required: true
+        default: '234'
+      jobs:
+        description: Number of adjacent slices, from 1 through 8
+        type: string
+        required: true
+        default: '1'
+
+permissions:
+  contents: read
+
+env:
+  JEV: benchmarks/jev
+  PANEL: ${{ inputs.panel }}
+  PYTHONDONTWRITEBYTECODE: '1'
+
+jobs:
+  plan:
+    if: github.event.repository.visibility == 'public'
+    runs-on: ubuntu-24.04
+    timeout-minutes: 5
+    outputs:
+      slices: ${{ steps.plan.outputs.slices }}
+    steps:
+      - uses: actions/checkout@fbc6f3992d24b796d5a048ff273f7fcc4a7b6c09 # v5
+        with:
+          persist-credentials: false
+          sparse-checkout: benchmarks/jev
+      - id: plan
+        env:
+          START: ${{ inputs.start }}
+          COUNT: ${{ inputs.count }}
+          JOBS: ${{ inputs.jobs }}
+        run: |
+          slices=$(python3 "$JEV/plan.py")
+          printf 'slices=%s\n' "$slices" >> "$GITHUB_OUTPUT"
+
+  score:
+    needs: plan
+    runs-on: ubuntu-24.04
+    timeout-minutes: 150
+    strategy:
+      fail-fast: false
+      max-parallel: 3
+      matrix:
+        include: ${{ fromJSON(needs.plan.outputs.slices) }}
+    env:
+      START: ${{ matrix.start }}
+      COUNT: ${{ matrix.count }}
+    steps:
+      - uses: actions/checkout@fbc6f3992d24b796d5a048ff273f7fcc4a7b6c09 # v5
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@ece7cb06caefa5fff74198d8649806c4678c61a1 # v6
+        with:
+          python-version: '3.12'
+      - name: Check projection and test the score interface
+        run: |
+          python -m pip install --no-cache-dir --only-binary=:all: --no-deps --require-hashes -r "$JEV/requirements-linux.txt"
+          python "$JEV/project.py" "$PANEL" runs/jev/queries.jsonl
+          python "$JEV/test_jev.py" -v
+      - name: Verify the public release, projector, weights and probe images
+        timeout-minutes: 15
+        run: python -u "$JEV/assets.py" --download "$RUNNER_TEMP/jev"
+      - name: Require reference parity, then emit up to eight score blocks
+        timeout-minutes: 130
+        run: |
+          python -u "$JEV/score.py" "$PANEL" runs/jev/queries.jsonl "$RUNNER_TEMP/jev" runs/jev/results \
+            --start "$START" --count "$COUNT" --seconds 6900
+      - name: Check saved blocks
+        if: always() && hashFiles('runs/jev/results/notices.txt') != ''
+        run: python "$JEV/recover.py" "$PANEL" runs/jev/queries.jsonl runs/jev/results/notices.txt --partial
