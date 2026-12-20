@@ -30,3 +30,14 @@ Keep benchmarks/scripts-panel/sealed/ATTRIBUTION.md with those excerpts.
 See benchmarks/scripts-panel/sealed/reference.jsonl to identify each one.
 The archived Birr Castle crops retain the British Meteorological Office
 and scan archive credits in benchmarks/birr-pairs/PROVENANCE.md.
+
+The transfer study includes selected published article fragments. Retain
+the original author, license and modification records in
+benchmarks/placement-panel/sealed/ATTRIBUTION.md with these excerpts.
+
+The German sample uses the Mannheim University Library digital edition
+and adapted labels from Reichsanzeiger-GT 1.0.0 by Thomas Schmidt, Jan
+Kamlah, Stefan Weil and Renat Shigapov (doi:10.5281/zenodo.10144428).
+CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Keep the attribution and changes in benchmarks/gazette/NOTICE.md and
+src/inkproof/demo/NOTICE.md with redistributed samples.

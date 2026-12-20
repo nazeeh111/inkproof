@@ -430,6 +430,44 @@ const PositionEngine = (() => {
     return record;
   }
 
-  return Object.freeze({solve, receipt, band, contrast});
+  // The exact union over all partial releases of edge-connected ink.
+  // Keep the original frame. A released dark sample becomes optional on
+  // the union, whereas the far endpoint treats all suspects as paper.
+  function ownership(record,rim=1){
+    check(record.zones&&record.levels&&record.schema==='inkproof.positions/1',
+      'Check an independent-pixel fit first.');
+    check(integer(rim,0,256),'Invalid rim width.');
+    const [w,h]=record.size, [lo,hi]=record.levels;
+    const gray=Uint8Array.from(atob(record.source),c=>c.charCodeAt(0));
+    const queue=[],mask=new Uint8Array(w*h);
+    const add=i=>{
+      if(!mask[i]&&gray[i]<hi){mask[i]=1;queue.push(i);}
+    };
+    for(let y=0;y<h;y++)for(let x=0;x<w;x++){
+      if(x<rim||w-1-x<rim||y<rim||h-1-y<rim)add(x+y*w);
+    }
+    for(let i=0;i<queue.length;i++){
+      const x=queue[i]%w,y=Math.floor(queue[i]/w);
+      for(let r=Math.max(0,y-1);r<=Math.min(h-1,y+1);r++)
+        for(let col=Math.max(0,x-1);col<=Math.min(w-1,x+1);col++)add(col+r*w);
+    }
+    function run(away){
+      const samples=gray.map((v,i)=>mask[i]?(away?255:128):v<=lo?0:v>=hi?255:128);
+      const trials=fitter(samples,w,h,record.digits,record.zones)(80,176);
+      const compatible=[];
+      for(const trial of trials){
+        if(trial.distance===null)continue;
+        if(trial.distance<=record.budget)compatible.push(trial.position);
+        trial.mask=witness(samples,w,h,record.zones,trial,80,176);
+      }
+      return {compatible,trials};
+    }
+    const flexible=run(false),removed=run(true);
+    const position=record.compatible.length===1&&flexible.compatible.length===1&&
+      removed.compatible.length===1?flexible.compatible[0]:null;
+    return {flexible,removed,mask,affected:queue.filter(i=>gray[i]<=lo).length,position};
+  }
+
+  return Object.freeze({solve, receipt, band, contrast, register, ownership});
 })();
 if (typeof module !== 'undefined' && module.exports) module.exports = PositionEngine;

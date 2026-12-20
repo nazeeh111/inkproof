@@ -107,6 +107,9 @@ jobs:
           python -m benchmarks.separator.predict benchmarks/gazette/blind/inputs.jsonl runs/gazette
           python -m benchmarks.matched.edge --negative benchmarks/gazette/blind/inputs.jsonl --save benchmarks/results/separator/edge.jsonl
           python -m benchmarks.separator.evaluate --geometry runs/gazette/geometry.jsonl
+          python -m benchmarks.separator.stress
+          python -m benchmarks.separator.agreements
+          python tools/paired_demo.py --check
       - name: Test edits and offline reports in Chromium
         if: matrix.python-version == '3.12'
         run: |

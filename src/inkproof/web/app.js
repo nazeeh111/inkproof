@@ -590,7 +590,7 @@ function record(action){
   say(action==='edit'?'Correction saved':action==='keep'?'Kept the original entry':action==='undo'?'Undone':'Redone');
 }
 function modal(title,body,wide=false){
-  $('modal').classList.remove('challenge','forecast','wells','sampling','tournament','spot','placement');
+  $('modal').classList.remove('challenge','forecast','wells','sampling','tournament','spot','placement','twins');
   $('modalTitle').textContent=title;
   $('modalContent').innerHTML=body;
   $('modal').classList.toggle('wide',wide);
@@ -871,7 +871,18 @@ function pointTest(fromField=true){
   makePointTest({focused,getPage:()=>pages.get(here)||getImage(here.image),
     dialog:modal,download,icon}).catch(fail);
 }
+function comparePair(){
+  function tryField(r,labels){
+    const values={gray:r.gray,labels,style:r.style,box:r.origin.box,budget:2,tone:'auto',
+      credit:r.credit+' · '+r.origin.box.join(', '),
+      origin:{box:r.origin.box,page:1,dpi:180,file_sha256:r.origin.source_sha256,page_sha256:r.origin.page_sha256},
+      note:'The 487 test uses standard paper. The placement check adds a digit count and a point style. Change either to challenge the fit.'};
+    makePointTest({focused:values,getPage:null,dialog:modal,download,icon,back:()=>comparePair()}).catch(fail);
+  }
+  openPair({dialog:modal,icon,download,tryField,esc});
+}
 function route(){
+  if(location.hash==='#twins'){comparePair();return;}
   if(location.hash==='#challenge')challenge();
   else if(location.hash==='#positions')pointTest(false);
   else if(location.hash==='#field')pointTest(true);
@@ -886,6 +897,8 @@ function openDialog(){
     <div class="line group"><span class="small">${live?'Processed on this device':'Offline report'}</span><button id="submitFile" class="dark">${live?'Open and verify':'Open report'}</button></div>`);
   $('modalContent').insertAdjacentHTML('beforeend','<div class="group"><button id="ptQuick" class="option">Test a decimal on any image '+icon('right')+'</button><p class="small">Crop a number and compare all point positions directly in your browser.</p></div>');
   $('ptQuick').onclick=()=>pointTest(false);
+  $('ptQuick').parentElement.insertAdjacentHTML('beforeend','<button id="twQuick" class="option">Compare two readings of 487 '+icon('right')+'</button>');
+  $('twQuick').onclick=comparePair;
   if(location.origin==='https://nazeeh111.github.io' && !live){
     $('modalContent').insertAdjacentHTML('beforeend','<div class="group"><h3>Try another example</h3><p><a href="./birr.html#challenge">Three readers and one raised point</a> · <a href="./wells.html#challenge">A tenfold error in a well record</a> · <a href="./aberdeen.html#challenge">A masked cell from 1922</a> · <a href="./#challenge">The missing decimal</a> · <a href="./science.html">Scientific notation and layout</a></p><p class="small"><a href="https://github.com/nazeeh111/inkproof">Get the local workbench</a> to verify your own scans.</p></div>');
   }
@@ -985,6 +998,7 @@ function help(){
 }
 $('order').onclick=()=>{bySource=!bySource;renderQueue();scrollToRow();};
 $('sample').onclick=challenge;
+$('pairTry').onclick=comparePair;
 $('search').oninput=renderQueue;$('filter').onchange=renderQueue;
 $('menu').onclick=()=>showRail(true);$('closeRail').onclick=$('veil').onclick=()=>showRail(false);
 $('queue').onclick=$('links').onclick=e=>{const el=e.target.closest('[data-key]');if(el)selectItem(all.find(f=>f.key===el.dataset.key));};

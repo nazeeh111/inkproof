@@ -1,0 +1,24 @@
+{
+  "body": [
+    15,
+    38
+  ],
+  "budget": 2,
+  "distance": 0,
+  "edits": [],
+  "interval": [
+    37,
+    46
+  ],
+  "levels": [
+    126,
+    173
+  ],
+  "schema": "inkproof.leading/1",
+  "sha256": "c884f9e9794afaa344f1327075cf8371c7c302f091d6b04b2db356a0a6b6c355",
+  "size": [
+    126,
+    55
+  ],
+  "status": "insufficient"
+}

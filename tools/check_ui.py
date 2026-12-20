@@ -67,6 +67,53 @@ def exercise(browser, url, directory, screenshots=None):
         item.save_as(target)
         return target
 
+    # Exercise the pair anonymously before reviewing the normal report.
+    import check_leading
+
+    page.goto(url + "#twins")
+    expect(el("twMain")).to_contain_text("Which 487")
+    expect(el("twMain")).to_contain_text("0.99984")
+    expect(el("twMain")).to_contain_text("0.99971")
+    record_view("twins-choice")
+    page.get_by_role("button", name="Reopen B").click()
+    expect(el("twMain")).to_contain_text("B has a leading point")
+    expect(el("twMain")).to_contain_text("4 conflicts")
+    record_view("twins-fields")
+    click("twNext")
+    expect(el("twVerdict")).to_contain_text("126")
+    first = json.loads(download("twExport").read_text())
+    assert check_leading.check(first, (ROOT / "examples/487/crop-B.gray").read_bytes())[
+        "minimum_checked"
+    ]
+    el("twSlider").fill("4")
+    expect(el("twVerdict")).to_contain_text("A digit can fit")
+    el("twSlider").fill("2")
+    el("twCollapse").check()
+    expect(el("twVerdict")).to_contain_text("A digit can fit")
+    el("twCollapse").uncheck()
+    expect(el("twVerdict")).to_contain_text("126")
+    record_view("twins-minimum")
+    click("twNext")
+    expect(el("twAlert")).to_contain_text("75,07")
+    click("twOwnership")
+    expect(el("twAlert")).to_contain_text("Abstain")
+    expect(el("twTable").locator(".inside")).to_have_count(3)
+    record_view("twins-ownership")
+    for width in (390, 320):
+        page.set_viewport_size({"width": width, "height": 844})
+        for step in range(4):
+            page.locator(f"[data-tw-step='{step}']").click()
+            assert el("modal").evaluate("d=>d.scrollWidth<=d.clientWidth+1"), (width, step)
+    page.set_viewport_size({"width": 1440, "height": 930})
+    page.locator("[data-tw-step='1']").click()
+    click("twField1")
+    expect(el("ptStatus")).to_contain_text("·487")
+    export = json.loads(download("ptSave").read_text())
+    assert export["origin"]["box"] == [799, 848, 855, 880] and export["position"] == 0
+    page.get_by_role("button", name="Back to 487").click()
+    expect(el("twMain")).to_contain_text("Which 487")
+    click("closeModal")
+
     page.goto(url + "#challenge")
     expect(el("modal")).to_be_visible()
     expect(el("modalContent")).to_contain_text("Apple Vision")

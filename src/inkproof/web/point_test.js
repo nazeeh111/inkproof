@@ -1,7 +1,7 @@
 'use strict';
 // In-browser inspection uses only the displayed gray samples. A digit count
 // is supplied as a condition. Characters are placeholders for the slot labels.
-async function makePointTest({focused, getPage, dialog, download, icon}) {
+async function makePointTest({focused, getPage, dialog, download, icon, back}) {
   const $=id=>document.getElementById(id);
   const plane=(w,h)=>{
     const c=document.createElement('canvas');
@@ -94,6 +94,11 @@ async function makePointTest({focused, getPage, dialog, download, icon}) {
   </div>`,true);
   $('modal').classList.add('placement');
   const root=$('pointTest');
+  if(back){
+    const button=document.createElement('button');
+    button.type='button';button.textContent='Back to 487';button.onclick=back;
+    root.querySelector('.ptTop').prepend(button);
+  }
   const fields=['ptDigits','ptStyle','ptTone','ptMethod','ptBudget'];
   const options=$('ptCase');
   const cases=PointExamples.map(d=>({...d,gray:Uint8Array.from(atob(d.gray),c=>c.charCodeAt(0))}));
@@ -231,7 +236,7 @@ async function makePointTest({focused, getPage, dialog, download, icon}) {
     $('ptDigits').value=String(rec.labels?.length||3);
     $('ptStyle').value=rec.style;
     $('ptMethod').value=rec.key==='quarter'?'soft':'free';
-    $('ptTone').value=rec.style==='raised'?'pale':'auto';
+    $('ptTone').value=rec.tone||(rec.style==='raised'?'pale':'auto');
     $('ptBudget').value=String(rec.budget);
     const measureAt=e=>{
       const rect=e.target.getBoundingClientRect();
@@ -255,6 +260,7 @@ async function makePointTest({focused, getPage, dialog, download, icon}) {
     if(key==='local')return show(local);
     if(key!=='selected')return show(cases.find(c=>c.key===key));
     try{
+      if(focused.gray)return show({...focused,key});
       const im=await getPage();
       if(!root.isConnected||currentJob!==job)return;
       const [x,y,r,b]=focused.box;

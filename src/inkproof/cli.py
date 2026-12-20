@@ -35,10 +35,12 @@ def parser():
     app.add_argument("--version", action="version", version="%(prog)s " + __version__)
     commands = app.add_subparsers(dest="command", required=True)
     from .checklog import arguments
+    from .evidence import arguments as evidence_arguments
     from .inspection import arguments as position_arguments
 
     arguments(commands)
     position_arguments(commands)
+    evidence_arguments(commands)
     scan = commands.add_parser(
         "verify", help="Check a PDF text layer or a transcription against an image."
     )
@@ -271,6 +273,11 @@ def _json_result(result, target, *inputs):
 def main(argv=None):
     args = parser().parse_args(argv)
     try:
+        if args.command in ("evidence", "read-separator"):
+            from .evidence import run
+
+            _json_result(run(args), args.output, args.source, getattr(args, "models", None))
+            return 0
         if args.command in ("positions", "script"):
             from .inspection import run
 

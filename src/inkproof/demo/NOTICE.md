@@ -35,5 +35,19 @@ Coordinates, grayscale bytes and source hashes travel with each window.
 
 Supplemental consistency scores in judge.json were measured after the
 original evaluation. They use OpenBMB MiniCPM-OCR Jev, F16 GGUF, with
-Tinos 48 and the original cropped scans. InkProof does not load model
+Tinos 48 and the original cropped scans. The demonstration does not load model
 weights. [Scores, controls and runtime](https://github.com/nazeeh111/inkproof/tree/main/benchmarks/results/jev)
+
+The 487 test and rule example use cropped grayscale pixels from the
+British Meteorological Office's 1873 Birr Castle table (page 20, 5 May)
+and the Mannheim University Library digital edition of the German Imperial
+Gazette (scans 1918_72_0794 and 1906_260_0025). The source scans are
+historical public-domain material. The German table labels derive from
+[Reichsanzeiger-GT 1.0.0](https://doi.org/10.5281/zenodo.10144428) by
+Thomas Schmidt, Jan Kamlah, Stefan Weil and Renat Shigapov, distributed
+with [CC BY 4.0 attribution](https://creativecommons.org/licenses/by/4.0/).
+The review hides and enlarges parts of these scans. Alternative masks and
+colored highlights are computed separately. Source credits, crop boxes and
+changes are documented in the [two-field example](https://github.com/nazeeh111/inkproof/tree/main/examples/487)
+and [German sample notice](https://github.com/nazeeh111/inkproof/blob/main/benchmarks/gazette/NOTICE.md).
+No institution named here endorses this work.

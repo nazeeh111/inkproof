@@ -30,6 +30,7 @@ Source = "https://github.com/nazeeh111/inkproof"
 Issues = "https://github.com/nazeeh111/inkproof/issues"
 
 [project.optional-dependencies]
+reader = ["onnxruntime>=1.20,<2"]
 dev = ["pytest>=8", "reportlab>=4", "ruff>=0.11", "jsonschema>=4.21"]
 
 [project.scripts]
