@@ -1,0 +1,216 @@
+{
+ "8c61d1daf068766a8f287d14": {
+  "reason": "the script applies to the full mm unit"
+ },
+ "aa80a000772a2e93c3d60f6f": {
+  "reason": "partial decimal base"
+ },
+ "bb37bc19e927ebb11ce586b4": {
+  "reason": "partial decimal base"
+ },
+ "e88f032e9bae1994545a01f6": {
+  "reason": "partial decimal base"
+ },
+ "3d3018f6b4aee0196f1598a0": {
+  "reason": "accent over vector base outside the crop"
+ },
+ "af9f5dd0702db508f59f7699": {
+  "reason": "accent over vector base outside the crop"
+ },
+ "b48b967738d4bee8b8c93c5b": {
+  "reason": "identical crop",
+  "first": "32f4707ea6f9696dabbaac74",
+  "pixels": "2c34e4189128dde047a3d0a9871744b44f9756a7a76cc664d5b456b516614608",
+  "crop": [
+   1186,
+   1539,
+   1220,
+   1567
+  ]
+ },
+ "f99531e8e9861bda3dc3dfdf": {
+  "reason": "identical crop",
+  "first": "58857ffaf10d1c502c82eb6d",
+  "pixels": "d0879da62ae4d2f2cedfcbcdc679efc66e592b6e89b2aeb2fedd3be93637507b",
+  "crop": [
+   670,
+   208,
+   700,
+   236
+  ]
+ },
+ "3bf079212b944717b6148283": {
+  "reason": "identical crop",
+  "first": "940b483fba39165f5772f40c",
+  "pixels": "a6a02f0af98b7d487527c643f34d2744f4082e30aad4ada83ae0c5420490d4b6",
+  "crop": [
+   768,
+   1648,
+   838,
+   1676
+  ]
+ },
+ "920b004bf6c7c23a061521ad": {
+  "reason": "identical crop",
+  "first": "30bac5167d9758c226d0a013",
+  "pixels": "bedb2c703b39f0e4ee0d4b35cbef0bfd5d4ec2776eaaf93396bb3f1c7c810056",
+  "crop": [
+   1296,
+   1181,
+   1346,
+   1213
+  ]
+ },
+ "9126e8e5e7fc4e829a8d3773": {
+  "reason": "identical crop",
+  "first": "73a4744b0b14f4e6b333d0e3",
+  "pixels": "34d22d988529dc3bfc0e200aca5b8f813e9fbad713a6d6978924a4d8c966c127",
+  "crop": [
+   675,
+   1654,
+   725,
+   1686
+  ]
+ },
+ "9a82a8e2f3e17fe95106e97e": {
+  "reason": "identical crop",
+  "first": "692fdde6520ac359efe67edd",
+  "pixels": "6ebf61b6e5b6e81823d8a19ef931671a7f79ada842fd6abca1b7fa3225f94c55",
+  "crop": [
+   1250,
+   610,
+   1300,
+   642
+  ]
+ },
+ "c8537574b4942fc7bd473fc9": {
+  "reason": "identical crop",
+  "first": "692fdde6520ac359efe67edd",
+  "pixels": "6ebf61b6e5b6e81823d8a19ef931671a7f79ada842fd6abca1b7fa3225f94c55",
+  "crop": [
+   745,
+   1987,
+   795,
+   2019
+  ]
+ },
+ "bfc0d9eef0df152834ed9239": {
+  "reason": "identical crop",
+  "first": "01def6f12fc6bf1dfbe8481a",
+  "pixels": "1075f38968dc6fdda5a670673be5ec2f8a3a0d8b8dbbd7bf20eae339d2723438",
+  "crop": [
+   721,
+   1957,
+   769,
+   1989
+  ]
+ },
+ "bcce9f0d937bd98a68acf8ea": {
+  "reason": "partial decimal base"
+ },
+ "86686b4f29c969fafa64bf04": {
+  "reason": "identical crop",
+  "first": "6a6937db30aabe5737a8edb4",
+  "pixels": "b084ea9fd1960970363d8aa60355eca2abed0b119efc566f89d9f475288b20de",
+  "crop": [
+   760,
+   1018,
+   789,
+   1046
+  ]
+ },
+ "2f7ec7e8b0e1f7814b631252": {
+  "reason": "identical crop",
+  "first": "70ea0cc6863c6a92e0f1ad27",
+  "pixels": "ea557ad330aac94ad3702550223737316c9e315fe551d3fcc90ca8c588b1205b",
+  "crop": [
+   1052,
+   517,
+   1082,
+   549
+  ]
+ },
+ "bc50d0c6b1998a48277af902": {
+  "reason": "accent over base outside the crop"
+ },
+ "5f22f910caee4603c8c81cb1": {
+  "reason": "identical crop",
+  "first": "3690b3740b9ec4b3cc3b793d",
+  "pixels": "da17a600a257b7c8a8bfa3089f6ae6239859cca406ddf36004a8d8d357a4eeba",
+  "crop": [
+   968,
+   281,
+   1001,
+   313
+  ]
+ },
+ "870c695c15b65e4f1af6a710": {
+  "reason": "accent over base outside the crop"
+ },
+ "075498809680526f45bd59c9": {
+  "reason": "identical crop",
+  "first": "f5dfcd3c20e8901718fbfab4",
+  "pixels": "95eba7439d1b2f82984f63c66a44b14dead8f00d37a14835e61f562df363681c",
+  "crop": [
+   709,
+   1111,
+   750,
+   1143
+  ]
+ },
+ "1ee6f37ed6689b8bd235f34c": {
+  "reason": "identical crop",
+  "first": "70ea0cc6863c6a92e0f1ad27",
+  "pixels": "ea557ad330aac94ad3702550223737316c9e315fe551d3fcc90ca8c588b1205b",
+  "crop": [
+   749,
+   788,
+   779,
+   820
+  ]
+ },
+ "a1a73c7d69eb2315c5f7f478": {
+  "reason": "identical crop",
+  "first": "3690b3740b9ec4b3cc3b793d",
+  "pixels": "da17a600a257b7c8a8bfa3089f6ae6239859cca406ddf36004a8d8d357a4eeba",
+  "crop": [
+   968,
+   370,
+   1001,
+   402
+  ]
+ },
+ "0e9cf22a6ae3e6da21e3a165": {
+  "reason": "identical crop",
+  "first": "f5dfcd3c20e8901718fbfab4",
+  "pixels": "95eba7439d1b2f82984f63c66a44b14dead8f00d37a14835e61f562df363681c",
+  "crop": [
+   1011,
+   1924,
+   1052,
+   1956
+  ]
+ },
+ "11557474b06b1b757a02b956": {
+  "reason": "identical crop",
+  "first": "018724c2f633a708d11a2f02",
+  "pixels": "42fdfa35b8af94b75c3803f31aab5ed2938178a7019bcfe55257e03a684cf48d",
+  "crop": [
+   993,
+   664,
+   1034,
+   696
+  ]
+ },
+ "6d5cdefe458e6d763e4407e6": {
+  "reason": "identical crop",
+  "first": "f5dfcd3c20e8901718fbfab4",
+  "pixels": "95eba7439d1b2f82984f63c66a44b14dead8f00d37a14835e61f562df363681c",
+  "crop": [
+   1032,
+   333,
+   1073,
+   365
+  ]
+ }
+}

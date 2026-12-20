@@ -62,7 +62,14 @@ jobs:
           python -B benchmarks/pressure/audit.py
           python -B benchmarks/atmosphere/audit.py
           python -BS -m unittest benchmarks.reproduction.test_boundary benchmarks.reproduction.test_decimal
-          python -BS -m benchmarks.reproduction.decimal --inputs-only
+          python -BS -m benchmarks.reproduction.decimal
+          python -BS -m benchmarks.reproduction.boundary
+          (cd benchmarks/scripts-panel && sha256sum -c SHA256SUMS --quiet)
+          python -m benchmarks.scripts.predict benchmarks/scripts-panel/sealed runs/script-replay
+          python -m benchmarks.scripts.analyze benchmarks/scripts-panel/sealed runs/script-replay --replica
+          python -m benchmarks.scripts.perturb
+          python benchmarks/jev/test_panel.py
+          python -m unittest benchmarks.scribe.test_scribe
           python -B benchmarks/review/coupling_check.py
           (cd benchmarks/extractors/vision && python -B -S -m unittest test_evaluate)
           python -B -S -m benchmarks.extractors.vision.agreements > "$RUNNER_TEMP/agreement.json"

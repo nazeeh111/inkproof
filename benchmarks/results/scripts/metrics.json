@@ -1,0 +1,4716 @@
+{
+  "blind": {
+    "by_family": {
+      "journal": {
+        "bottom": {
+          "abstain": 0,
+          "accuracy": 1.0,
+          "complete": 9,
+          "correct": 27,
+          "coverage": 1.0,
+          "false_flags": 0,
+          "false_support": 0,
+          "flattened": 0,
+          "invented": 0,
+          "matrix": {
+            "baseline": {
+              "baseline": 9
+            },
+            "sub": {
+              "sub": 9
+            },
+            "super": {
+              "super": 9
+            }
+          },
+          "n": 27,
+          "per_class": {
+            "baseline": 1.0,
+            "sub": 1.0,
+            "super": 1.0
+          },
+          "selective_accuracy": 1.0,
+          "true_flags": 54,
+          "true_support": 27,
+          "wrong": 0
+        },
+        "box": {
+          "abstain": 0,
+          "accuracy": 0.3333333333333333,
+          "complete": 0,
+          "correct": 9,
+          "coverage": 1.0,
+          "false_flags": 18,
+          "false_support": 18,
+          "flattened": 18,
+          "invented": 0,
+          "matrix": {
+            "baseline": {
+              "baseline": 9
+            },
+            "sub": {
+              "baseline": 9
+            },
+            "super": {
+              "baseline": 9
+            }
+          },
+          "n": 27,
+          "per_class": {
+            "baseline": 1.0,
+            "sub": 0.0,
+            "super": 0.0
+          },
+          "selective_accuracy": 0.3333333333333333,
+          "true_flags": 36,
+          "true_support": 9,
+          "wrong": 18
+        },
+        "centroid": {
+          "abstain": 0,
+          "accuracy": 1.0,
+          "complete": 9,
+          "correct": 27,
+          "coverage": 1.0,
+          "false_flags": 0,
+          "false_support": 0,
+          "flattened": 0,
+          "invented": 0,
+          "matrix": {
+            "baseline": {
+              "baseline": 9
+            },
+            "sub": {
+              "sub": 9
+            },
+            "super": {
+              "super": 9
+            }
+          },
+          "n": 27,
+          "per_class": {
+            "baseline": 1.0,
+            "sub": 1.0,
+            "super": 1.0
+          },
+          "selective_accuracy": 1.0,
+          "true_flags": 54,
+          "true_support": 27,
+          "wrong": 0
+        },
+        "edits": {
+          "abstain": 0,
+          "accuracy": 1.0,
+          "complete": 9,
+          "correct": 27,
+          "coverage": 1.0,
+          "false_flags": 0,
+          "false_support": 0,
+          "flattened": 0,
+          "invented": 0,
+          "matrix": {
+            "baseline": {
+              "baseline": 9
+            },
+            "sub": {
+              "sub": 9
+            },
+            "super": {
+              "super": 9
+            }
+          },
+          "n": 27,
+          "per_class": {
+            "baseline": 1.0,
+            "sub": 1.0,
+            "super": 1.0
+          },
+          "selective_accuracy": 1.0,
+          "true_flags": 54,
+          "true_support": 27,
+          "wrong": 0
+        },
+        "layout": {
+          "abstain": 0,
+          "accuracy": 1.0,
+          "complete": 9,
+          "correct": 27,
+          "coverage": 1.0,
+          "false_flags": 0,
+          "false_support": 0,
+          "flattened": 0,
+          "invented": 0,
+          "matrix": {
+            "baseline": {
+              "baseline": 9
+            },
+            "sub": {
+              "sub": 9
+            },
+            "super": {
+              "super": 9
+            }
+          },
+          "n": 27,
+          "per_class": {
+            "baseline": 1.0,
+            "sub": 1.0,
+            "super": 1.0
+          },
+          "selective_accuracy": 1.0,
+          "true_flags": 54,
+          "true_support": 27,
+          "wrong": 0
+        },
+        "midpoint": {
+          "abstain": 0,
+          "accuracy": 1.0,
+          "complete": 9,
+          "correct": 27,
+          "coverage": 1.0,
+          "false_flags": 0,
+          "false_support": 0,
+          "flattened": 0,
+          "invented": 0,
+          "matrix": {
+            "baseline": {
+              "baseline": 9
+            },
+            "sub": {
+              "sub": 9
+            },
+            "super": {
+              "super": 9
+            }
+          },
+          "n": 27,
+          "per_class": {
+            "baseline": 1.0,
+            "sub": 1.0,
+            "super": 1.0
+          },
+          "selective_accuracy": 1.0,
+          "true_flags": 54,
+          "true_support": 27,
+          "wrong": 0
+        },
+        "nominal": {
+          "abstain": 0,
+          "accuracy": 1.0,
+          "complete": 9,
+          "correct": 27,
+          "coverage": 1.0,
+          "false_flags": 0,
+          "false_support": 0,
+          "flattened": 0,
+          "invented": 0,
+          "matrix": {
+            "baseline": {
+              "baseline": 9
+            },
+            "sub": {
+              "sub": 9
+            },
+            "super": {
+              "super": 9
+            }
+          },
+          "n": 27,
+          "per_class": {
+            "baseline": 1.0,
+            "sub": 1.0,
+            "super": 1.0
+          },
+          "selective_accuracy": 1.0,
+          "true_flags": 54,
+          "true_support": 27,
+          "wrong": 0
+        },
+        "order": {
+          "abstain": 0,
+          "accuracy": 1.0,
+          "complete": 9,
+          "correct": 27,
+          "coverage": 1.0,
+          "false_flags": 0,
+          "false_support": 0,
+          "flattened": 0,
+          "invented": 0,
+          "matrix": {
+            "baseline": {
+              "baseline": 9
+            },
+            "sub": {
+              "sub": 9
+            },
+            "super": {
+              "super": 9
+            }
+          },
+          "n": 27,
+          "per_class": {
+            "baseline": 1.0,
+            "sub": 1.0,
+            "super": 1.0
+          },
+          "selective_accuracy": 1.0,
+          "true_flags": 54,
+          "true_support": 27,
+          "wrong": 0
+        },
+        "thresholds": {
+          "abstain": 0,
+          "accuracy": 1.0,
+          "complete": 9,
+          "correct": 27,
+          "coverage": 1.0,
+          "false_flags": 0,
+          "false_support": 0,
+          "flattened": 0,
+          "invented": 0,
+          "matrix": {
+            "baseline": {
+              "baseline": 9
+            },
+            "sub": {
+              "sub": 9
+            },
+            "super": {
+              "super": 9
+            }
+          },
+          "n": 27,
+          "per_class": {
+            "baseline": 1.0,
+            "sub": 1.0,
+            "super": 1.0
+          },
+          "selective_accuracy": 1.0,
+          "true_flags": 54,
+          "true_support": 27,
+          "wrong": 0
+        }
+      },
+      "math": {
+        "bottom": {
+          "abstain": 0,
+          "accuracy": 1.0,
+          "complete": 24,
+          "correct": 72,
+          "coverage": 1.0,
+          "false_flags": 0,
+          "false_support": 0,
+          "flattened": 0,
+          "invented": 0,
+          "matrix": {
+            "baseline": {
+              "baseline": 24
+            },
+            "sub": {
+              "sub": 24
+            },
+            "super": {
+              "super": 24
+            }
+          },
+          "n": 72,
+          "per_class": {
+            "baseline": 1.0,
+            "sub": 1.0,
+            "super": 1.0
+          },
+          "selective_accuracy": 1.0,
+          "true_flags": 144,
+          "true_support": 72,
+          "wrong": 0
+        },
+        "box": {
+          "abstain": 0,
+          "accuracy": 0.3333333333333333,
+          "complete": 0,
+          "correct": 24,
+          "coverage": 1.0,
+          "false_flags": 48,
+          "false_support": 48,
+          "flattened": 48,
+          "invented": 0,
+          "matrix": {
+            "baseline": {
+              "baseline": 24
+            },
+            "sub": {
+              "baseline": 24
+            },
+            "super": {
+              "baseline": 24
+            }
+          },
+          "n": 72,
+          "per_class": {
+            "baseline": 1.0,
+            "sub": 0.0,
+            "super": 0.0
+          },
+          "selective_accuracy": 0.3333333333333333,
+          "true_flags": 96,
+          "true_support": 24,
+          "wrong": 48
+        },
+        "centroid": {
+          "abstain": 0,
+          "accuracy": 0.9861111111111112,
+          "complete": 23,
+          "correct": 71,
+          "coverage": 1.0,
+          "false_flags": 1,
+          "false_support": 1,
+          "flattened": 0,
+          "invented": 1,
+          "matrix": {
+            "baseline": {
+              "baseline": 23,
+              "sub": 1
+            },
+            "sub": {
+              "sub": 24
+            },
+            "super": {
+              "super": 24
+            }
+          },
+          "n": 72,
+          "per_class": {
+            "baseline": 0.9583333333333334,
+            "sub": 1.0,
+            "super": 1.0
+          },
+          "selective_accuracy": 0.9861111111111112,
+          "true_flags": 143,
+          "true_support": 71,
+          "wrong": 1
+        },
+        "edits": {
+          "abstain": 2,
+          "accuracy": 0.9722222222222222,
+          "complete": 22,
+          "correct": 70,
+          "coverage": 0.9722222222222222,
+          "false_flags": 0,
+          "false_support": 0,
+          "flattened": 0,
+          "invented": 0,
+          "matrix": {
+            "baseline": {
+              "abstain": 2,
+              "baseline": 22
+            },
+            "sub": {
+              "sub": 24
+            },
+            "super": {
+              "super": 24
+            }
+          },
+          "n": 72,
+          "per_class": {
+            "baseline": 0.9166666666666666,
+            "sub": 1.0,
+            "super": 1.0
+          },
+          "selective_accuracy": 1.0,
+          "true_flags": 140,
+          "true_support": 70,
+          "wrong": 0
+        },
+        "layout": {
+          "abstain": 29,
+          "accuracy": 0.5972222222222222,
+          "complete": 7,
+          "correct": 43,
+          "coverage": 0.5972222222222222,
+          "false_flags": 0,
+          "false_support": 0,
+          "flattened": 0,
+          "invented": 0,
+          "matrix": {
+            "baseline": {
+              "baseline": 24
+            },
+            "sub": {
+              "abstain": 16,
+              "sub": 8
+            },
+            "super": {
+              "abstain": 13,
+              "super": 11
+            }
+          },
+          "n": 72,
+          "per_class": {
+            "baseline": 1.0,
+            "sub": 0.3333333333333333,
+            "super": 0.4583333333333333
+          },
+          "selective_accuracy": 1.0,
+          "true_flags": 86,
+          "true_support": 43,
+          "wrong": 0
+        },
+        "midpoint": {
+          "abstain": 0,
+          "accuracy": 1.0,
+          "complete": 24,
+          "correct": 72,
+          "coverage": 1.0,
+          "false_flags": 0,
+          "false_support": 0,
+          "flattened": 0,
+          "invented": 0,
+          "matrix": {
+            "baseline": {
+              "baseline": 24
+            },
+            "sub": {
+              "sub": 24
+            },
+            "super": {
+              "super": 24
+            }
+          },
+          "n": 72,
+          "per_class": {
+            "baseline": 1.0,
+            "sub": 1.0,
+            "super": 1.0
+          },
+          "selective_accuracy": 1.0,
+          "true_flags": 144,
+          "true_support": 72,
+          "wrong": 0
+        },
+        "nominal": {
+          "abstain": 1,
+          "accuracy": 0.9722222222222222,
+          "complete": 22,
+          "correct": 70,
+          "coverage": 0.9861111111111112,
+          "false_flags": 1,
+          "false_support": 1,
+          "flattened": 0,
+          "invented": 1,
+          "matrix": {
+            "baseline": {
+              "abstain": 1,
+              "baseline": 22,
+              "sub": 1
+            },
+            "sub": {
+              "sub": 24
+            },
+            "super": {
+              "super": 24
+            }
+          },
+          "n": 72,
+          "per_class": {
+            "baseline": 0.9166666666666666,
+            "sub": 1.0,
+            "super": 1.0
+          },
+          "selective_accuracy": 0.9859154929577465,
+          "true_flags": 141,
+          "true_support": 70,
+          "wrong": 1
+        },
+        "order": {
+          "abstain": 4,
+          "accuracy": 0.9444444444444444,
+          "complete": 21,
+          "correct": 68,
+          "coverage": 0.9444444444444444,
+          "false_flags": 0,
+          "false_support": 0,
+          "flattened": 0,
+          "invented": 0,
+          "matrix": {
+            "baseline": {
+              "abstain": 3,
+              "baseline": 21
+            },
+            "sub": {
+              "sub": 24
+            },
+            "super": {
+              "abstain": 1,
+              "super": 23
+            }
+          },
+          "n": 72,
+          "per_class": {
+            "baseline": 0.875,
+            "sub": 1.0,
+            "super": 0.9583333333333334
+          },
+          "selective_accuracy": 1.0,
+          "true_flags": 136,
+          "true_support": 68,
+          "wrong": 0
+        },
+        "thresholds": {
+          "abstain": 2,
+          "accuracy": 0.9722222222222222,
+          "complete": 22,
+          "correct": 70,
+          "coverage": 0.9722222222222222,
+          "false_flags": 0,
+          "false_support": 0,
+          "flattened": 0,
+          "invented": 0,
+          "matrix": {
+            "baseline": {
+              "abstain": 2,
+              "baseline": 22
+            },
+            "sub": {
+              "sub": 24
+            },
+            "super": {
+              "super": 24
+            }
+          },
+          "n": 72,
+          "per_class": {
+            "baseline": 0.9166666666666666,
+            "sub": 1.0,
+            "super": 1.0
+          },
+          "selective_accuracy": 1.0,
+          "true_flags": 140,
+          "true_support": 70,
+          "wrong": 0
+        }
+      },
+      "physics": {
+        "bottom": {
+          "abstain": 0,
+          "accuracy": 0.8333333333333334,
+          "complete": 12,
+          "correct": 60,
+          "coverage": 1.0,
+          "false_flags": 12,
+          "false_support": 12,
+          "flattened": 12,
+          "invented": 0,
+          "matrix": {
+            "baseline": {
+              "baseline": 24
+            },
+            "sub": {
+              "baseline": 12,
+              "sub": 12
+            },
+            "super": {
+              "super": 24
+            }
+          },
+          "n": 72,
+          "per_class": {
+            "baseline": 1.0,
+            "sub": 0.5,
+            "super": 1.0
+          },
+          "selective_accuracy": 0.8333333333333334,
+          "true_flags": 132,
+          "true_support": 60,
+          "wrong": 12
+        },
+        "box": {
+          "abstain": 0,
+          "accuracy": 0.3333333333333333,
+          "complete": 0,
+          "correct": 24,
+          "coverage": 1.0,
+          "false_flags": 48,
+          "false_support": 48,
+          "flattened": 48,
+          "invented": 0,
+          "matrix": {
+            "baseline": {
+              "baseline": 24
+            },
+            "sub": {
+              "baseline": 24
+            },
+            "super": {
+              "baseline": 24
+            }
+          },
+          "n": 72,
+          "per_class": {
+            "baseline": 1.0,
+            "sub": 0.0,
+            "super": 0.0
+          },
+          "selective_accuracy": 0.3333333333333333,
+          "true_flags": 96,
+          "true_support": 24,
+          "wrong": 48
+        },
+        "centroid": {
+          "abstain": 0,
+          "accuracy": 1.0,
+          "complete": 24,
+          "correct": 72,
+          "coverage": 1.0,
+          "false_flags": 0,
+          "false_support": 0,
+          "flattened": 0,
+          "invented": 0,
+          "matrix": {
+            "baseline": {
+              "baseline": 24
+            },
+            "sub": {
+              "sub": 24
+            },
+            "super": {
+              "super": 24
+            }
+          },
+          "n": 72,
+          "per_class": {
+            "baseline": 1.0,
+            "sub": 1.0,
+            "super": 1.0
+          },
+          "selective_accuracy": 1.0,
+          "true_flags": 144,
+          "true_support": 72,
+          "wrong": 0
+        },
+        "edits": {
+          "abstain": 3,
+          "accuracy": 0.9583333333333334,
+          "complete": 21,
+          "correct": 69,
+          "coverage": 0.9583333333333334,
+          "false_flags": 0,
+          "false_support": 0,
+          "flattened": 0,
+          "invented": 0,
+          "matrix": {
+            "baseline": {
+              "abstain": 2,
+              "baseline": 22
+            },
+            "sub": {
+              "sub": 24
+            },
+            "super": {
+              "abstain": 1,
+              "super": 23
+            }
+          },
+          "n": 72,
+          "per_class": {
+            "baseline": 0.9166666666666666,
+            "sub": 1.0,
+            "super": 0.9583333333333334
+          },
+          "selective_accuracy": 1.0,
+          "true_flags": 138,
+          "true_support": 69,
+          "wrong": 0
+        },
+        "layout": {
+          "abstain": 3,
+          "accuracy": 0.9583333333333334,
+          "complete": 21,
+          "correct": 69,
+          "coverage": 0.9583333333333334,
+          "false_flags": 0,
+          "false_support": 0,
+          "flattened": 0,
+          "invented": 0,
+          "matrix": {
+            "baseline": {
+              "baseline": 24
+            },
+            "sub": {
+              "abstain": 3,
+              "sub": 21
+            },
+            "super": {
+              "super": 24
+            }
+          },
+          "n": 72,
+          "per_class": {
+            "baseline": 1.0,
+            "sub": 0.875,
+            "super": 1.0
+          },
+          "selective_accuracy": 1.0,
+          "true_flags": 138,
+          "true_support": 69,
+          "wrong": 0
+        },
+        "midpoint": {
+          "abstain": 0,
+          "accuracy": 1.0,
+          "complete": 24,
+          "correct": 72,
+          "coverage": 1.0,
+          "false_flags": 0,
+          "false_support": 0,
+          "flattened": 0,
+          "invented": 0,
+          "matrix": {
+            "baseline": {
+              "baseline": 24
+            },
+            "sub": {
+              "sub": 24
+            },
+            "super": {
+              "super": 24
+            }
+          },
+          "n": 72,
+          "per_class": {
+            "baseline": 1.0,
+            "sub": 1.0,
+            "super": 1.0
+          },
+          "selective_accuracy": 1.0,
+          "true_flags": 144,
+          "true_support": 72,
+          "wrong": 0
+        },
+        "nominal": {
+          "abstain": 2,
+          "accuracy": 0.9722222222222222,
+          "complete": 22,
+          "correct": 70,
+          "coverage": 0.9722222222222222,
+          "false_flags": 0,
+          "false_support": 0,
+          "flattened": 0,
+          "invented": 0,
+          "matrix": {
+            "baseline": {
+              "abstain": 2,
+              "baseline": 22
+            },
+            "sub": {
+              "sub": 24
+            },
+            "super": {
+              "super": 24
+            }
+          },
+          "n": 72,
+          "per_class": {
+            "baseline": 0.9166666666666666,
+            "sub": 1.0,
+            "super": 1.0
+          },
+          "selective_accuracy": 1.0,
+          "true_flags": 140,
+          "true_support": 70,
+          "wrong": 0
+        },
+        "order": {
+          "abstain": 4,
+          "accuracy": 0.9444444444444444,
+          "complete": 20,
+          "correct": 68,
+          "coverage": 0.9444444444444444,
+          "false_flags": 0,
+          "false_support": 0,
+          "flattened": 0,
+          "invented": 0,
+          "matrix": {
+            "baseline": {
+              "abstain": 3,
+              "baseline": 21
+            },
+            "sub": {
+              "sub": 24
+            },
+            "super": {
+              "abstain": 1,
+              "super": 23
+            }
+          },
+          "n": 72,
+          "per_class": {
+            "baseline": 0.875,
+            "sub": 1.0,
+            "super": 0.9583333333333334
+          },
+          "selective_accuracy": 1.0,
+          "true_flags": 136,
+          "true_support": 68,
+          "wrong": 0
+        },
+        "thresholds": {
+          "abstain": 4,
+          "accuracy": 0.9444444444444444,
+          "complete": 20,
+          "correct": 68,
+          "coverage": 0.9444444444444444,
+          "false_flags": 0,
+          "false_support": 0,
+          "flattened": 0,
+          "invented": 0,
+          "matrix": {
+            "baseline": {
+              "abstain": 3,
+              "baseline": 21
+            },
+            "sub": {
+              "sub": 24
+            },
+            "super": {
+              "abstain": 1,
+              "super": 23
+            }
+          },
+          "n": 72,
+          "per_class": {
+            "baseline": 0.875,
+            "sub": 1.0,
+            "super": 0.9583333333333334
+          },
+          "selective_accuracy": 1.0,
+          "true_flags": 136,
+          "true_support": 68,
+          "wrong": 0
+        }
+      }
+    },
+    "matched": {
+      "bottom": {
+        "abstain": 0,
+        "accuracy": 0.9298245614035088,
+        "complete": 45,
+        "correct": 159,
+        "coverage": 1.0,
+        "false_flags": 12,
+        "false_support": 12,
+        "flattened": 12,
+        "invented": 0,
+        "matrix": {
+          "baseline": {
+            "baseline": 57
+          },
+          "sub": {
+            "baseline": 12,
+            "sub": 45
+          },
+          "super": {
+            "super": 57
+          }
+        },
+        "n": 171,
+        "per_class": {
+          "baseline": 1.0,
+          "sub": 0.7894736842105263,
+          "super": 1.0
+        },
+        "selective_accuracy": 0.9298245614035088,
+        "true_flags": 330,
+        "true_support": 159,
+        "wrong": 12
+      },
+      "box": {
+        "abstain": 0,
+        "accuracy": 0.3333333333333333,
+        "complete": 0,
+        "correct": 57,
+        "coverage": 1.0,
+        "false_flags": 114,
+        "false_support": 114,
+        "flattened": 114,
+        "invented": 0,
+        "matrix": {
+          "baseline": {
+            "baseline": 57
+          },
+          "sub": {
+            "baseline": 57
+          },
+          "super": {
+            "baseline": 57
+          }
+        },
+        "n": 171,
+        "per_class": {
+          "baseline": 1.0,
+          "sub": 0.0,
+          "super": 0.0
+        },
+        "selective_accuracy": 0.3333333333333333,
+        "true_flags": 228,
+        "true_support": 57,
+        "wrong": 114
+      },
+      "centroid": {
+        "abstain": 0,
+        "accuracy": 0.9941520467836257,
+        "complete": 56,
+        "correct": 170,
+        "coverage": 1.0,
+        "false_flags": 1,
+        "false_support": 1,
+        "flattened": 0,
+        "invented": 1,
+        "matrix": {
+          "baseline": {
+            "baseline": 56,
+            "sub": 1
+          },
+          "sub": {
+            "sub": 57
+          },
+          "super": {
+            "super": 57
+          }
+        },
+        "n": 171,
+        "per_class": {
+          "baseline": 0.9824561403508771,
+          "sub": 1.0,
+          "super": 1.0
+        },
+        "selective_accuracy": 0.9941520467836257,
+        "true_flags": 341,
+        "true_support": 170,
+        "wrong": 1
+      },
+      "edits": {
+        "abstain": 5,
+        "accuracy": 0.9707602339181286,
+        "complete": 52,
+        "correct": 166,
+        "coverage": 0.9707602339181286,
+        "false_flags": 0,
+        "false_support": 0,
+        "flattened": 0,
+        "invented": 0,
+        "matrix": {
+          "baseline": {
+            "abstain": 4,
+            "baseline": 53
+          },
+          "sub": {
+            "sub": 57
+          },
+          "super": {
+            "abstain": 1,
+            "super": 56
+          }
+        },
+        "n": 171,
+        "per_class": {
+          "baseline": 0.9298245614035088,
+          "sub": 1.0,
+          "super": 0.9824561403508771
+        },
+        "selective_accuracy": 1.0,
+        "true_flags": 332,
+        "true_support": 166,
+        "wrong": 0
+      },
+      "layout": {
+        "abstain": 32,
+        "accuracy": 0.8128654970760234,
+        "complete": 37,
+        "correct": 139,
+        "coverage": 0.8128654970760234,
+        "false_flags": 0,
+        "false_support": 0,
+        "flattened": 0,
+        "invented": 0,
+        "matrix": {
+          "baseline": {
+            "baseline": 57
+          },
+          "sub": {
+            "abstain": 19,
+            "sub": 38
+          },
+          "super": {
+            "abstain": 13,
+            "super": 44
+          }
+        },
+        "n": 171,
+        "per_class": {
+          "baseline": 1.0,
+          "sub": 0.6666666666666666,
+          "super": 0.7719298245614035
+        },
+        "selective_accuracy": 1.0,
+        "true_flags": 278,
+        "true_support": 139,
+        "wrong": 0
+      },
+      "midpoint": {
+        "abstain": 0,
+        "accuracy": 1.0,
+        "complete": 57,
+        "correct": 171,
+        "coverage": 1.0,
+        "false_flags": 0,
+        "false_support": 0,
+        "flattened": 0,
+        "invented": 0,
+        "matrix": {
+          "baseline": {
+            "baseline": 57
+          },
+          "sub": {
+            "sub": 57
+          },
+          "super": {
+            "super": 57
+          }
+        },
+        "n": 171,
+        "per_class": {
+          "baseline": 1.0,
+          "sub": 1.0,
+          "super": 1.0
+        },
+        "selective_accuracy": 1.0,
+        "true_flags": 342,
+        "true_support": 171,
+        "wrong": 0
+      },
+      "nominal": {
+        "abstain": 3,
+        "accuracy": 0.9766081871345029,
+        "complete": 53,
+        "correct": 167,
+        "coverage": 0.9824561403508771,
+        "false_flags": 1,
+        "false_support": 1,
+        "flattened": 0,
+        "invented": 1,
+        "matrix": {
+          "baseline": {
+            "abstain": 3,
+            "baseline": 53,
+            "sub": 1
+          },
+          "sub": {
+            "sub": 57
+          },
+          "super": {
+            "super": 57
+          }
+        },
+        "n": 171,
+        "per_class": {
+          "baseline": 0.9298245614035088,
+          "sub": 1.0,
+          "super": 1.0
+        },
+        "selective_accuracy": 0.9940476190476191,
+        "true_flags": 335,
+        "true_support": 167,
+        "wrong": 1
+      },
+      "order": {
+        "abstain": 8,
+        "accuracy": 0.9532163742690059,
+        "complete": 50,
+        "correct": 163,
+        "coverage": 0.9532163742690059,
+        "false_flags": 0,
+        "false_support": 0,
+        "flattened": 0,
+        "invented": 0,
+        "matrix": {
+          "baseline": {
+            "abstain": 6,
+            "baseline": 51
+          },
+          "sub": {
+            "sub": 57
+          },
+          "super": {
+            "abstain": 2,
+            "super": 55
+          }
+        },
+        "n": 171,
+        "per_class": {
+          "baseline": 0.8947368421052632,
+          "sub": 1.0,
+          "super": 0.9649122807017544
+        },
+        "selective_accuracy": 1.0,
+        "true_flags": 326,
+        "true_support": 163,
+        "wrong": 0
+      },
+      "thresholds": {
+        "abstain": 6,
+        "accuracy": 0.9649122807017544,
+        "complete": 51,
+        "correct": 165,
+        "coverage": 0.9649122807017544,
+        "false_flags": 0,
+        "false_support": 0,
+        "flattened": 0,
+        "invented": 0,
+        "matrix": {
+          "baseline": {
+            "abstain": 5,
+            "baseline": 52
+          },
+          "sub": {
+            "sub": 57
+          },
+          "super": {
+            "abstain": 1,
+            "super": 56
+          }
+        },
+        "n": 171,
+        "per_class": {
+          "baseline": 0.9122807017543859,
+          "sub": 1.0,
+          "super": 0.9824561403508771
+        },
+        "selective_accuracy": 1.0,
+        "true_flags": 330,
+        "true_support": 165,
+        "wrong": 0
+      }
+    },
+    "matched_result": "met",
+    "omit_family": {
+      "journal": {
+        "bottom": {
+          "abstain": 0,
+          "accuracy": 0.9166666666666666,
+          "complete": 36,
+          "correct": 132,
+          "coverage": 1.0,
+          "false_flags": 12,
+          "false_support": 12,
+          "flattened": 12,
+          "invented": 0,
+          "matrix": {
+            "baseline": {
+              "baseline": 48
+            },
+            "sub": {
+              "baseline": 12,
+              "sub": 36
+            },
+            "super": {
+              "super": 48
+            }
+          },
+          "n": 144,
+          "per_class": {
+            "baseline": 1.0,
+            "sub": 0.75,
+            "super": 1.0
+          },
+          "selective_accuracy": 0.9166666666666666,
+          "true_flags": 276,
+          "true_support": 132,
+          "wrong": 12
+        },
+        "box": {
+          "abstain": 0,
+          "accuracy": 0.3333333333333333,
+          "complete": 0,
+          "correct": 48,
+          "coverage": 1.0,
+          "false_flags": 96,
+          "false_support": 96,
+          "flattened": 96,
+          "invented": 0,
+          "matrix": {
+            "baseline": {
+              "baseline": 48
+            },
+            "sub": {
+              "baseline": 48
+            },
+            "super": {
+              "baseline": 48
+            }
+          },
+          "n": 144,
+          "per_class": {
+            "baseline": 1.0,
+            "sub": 0.0,
+            "super": 0.0
+          },
+          "selective_accuracy": 0.3333333333333333,
+          "true_flags": 192,
+          "true_support": 48,
+          "wrong": 96
+        },
+        "centroid": {
+          "abstain": 0,
+          "accuracy": 0.9930555555555556,
+          "complete": 47,
+          "correct": 143,
+          "coverage": 1.0,
+          "false_flags": 1,
+          "false_support": 1,
+          "flattened": 0,
+          "invented": 1,
+          "matrix": {
+            "baseline": {
+              "baseline": 47,
+              "sub": 1
+            },
+            "sub": {
+              "sub": 48
+            },
+            "super": {
+              "super": 48
+            }
+          },
+          "n": 144,
+          "per_class": {
+            "baseline": 0.9791666666666666,
+            "sub": 1.0,
+            "super": 1.0
+          },
+          "selective_accuracy": 0.9930555555555556,
+          "true_flags": 287,
+          "true_support": 143,
+          "wrong": 1
+        },
+        "edits": {
+          "abstain": 5,
+          "accuracy": 0.9652777777777778,
+          "complete": 43,
+          "correct": 139,
+          "coverage": 0.9652777777777778,
+          "false_flags": 0,
+          "false_support": 0,
+          "flattened": 0,
+          "invented": 0,
+          "matrix": {
+            "baseline": {
+              "abstain": 4,
+              "baseline": 44
+            },
+            "sub": {
+              "sub": 48
+            },
+            "super": {
+              "abstain": 1,
+              "super": 47
+            }
+          },
+          "n": 144,
+          "per_class": {
+            "baseline": 0.9166666666666666,
+            "sub": 1.0,
+            "super": 0.9791666666666666
+          },
+          "selective_accuracy": 1.0,
+          "true_flags": 278,
+          "true_support": 139,
+          "wrong": 0
+        },
+        "layout": {
+          "abstain": 32,
+          "accuracy": 0.7777777777777778,
+          "complete": 28,
+          "correct": 112,
+          "coverage": 0.7777777777777778,
+          "false_flags": 0,
+          "false_support": 0,
+          "flattened": 0,
+          "invented": 0,
+          "matrix": {
+            "baseline": {
+              "baseline": 48
+            },
+            "sub": {
+              "abstain": 19,
+              "sub": 29
+            },
+            "super": {
+              "abstain": 13,
+              "super": 35
+            }
+          },
+          "n": 144,
+          "per_class": {
+            "baseline": 1.0,
+            "sub": 0.6041666666666666,
+            "super": 0.7291666666666666
+          },
+          "selective_accuracy": 1.0,
+          "true_flags": 224,
+          "true_support": 112,
+          "wrong": 0
+        },
+        "midpoint": {
+          "abstain": 0,
+          "accuracy": 1.0,
+          "complete": 48,
+          "correct": 144,
+          "coverage": 1.0,
+          "false_flags": 0,
+          "false_support": 0,
+          "flattened": 0,
+          "invented": 0,
+          "matrix": {
+            "baseline": {
+              "baseline": 48
+            },
+            "sub": {
+              "sub": 48
+            },
+            "super": {
+              "super": 48
+            }
+          },
+          "n": 144,
+          "per_class": {
+            "baseline": 1.0,
+            "sub": 1.0,
+            "super": 1.0
+          },
+          "selective_accuracy": 1.0,
+          "true_flags": 288,
+          "true_support": 144,
+          "wrong": 0
+        },
+        "nominal": {
+          "abstain": 3,
+          "accuracy": 0.9722222222222222,
+          "complete": 44,
+          "correct": 140,
+          "coverage": 0.9791666666666666,
+          "false_flags": 1,
+          "false_support": 1,
+          "flattened": 0,
+          "invented": 1,
+          "matrix": {
+            "baseline": {
+              "abstain": 3,
+              "baseline": 44,
+              "sub": 1
+            },
+            "sub": {
+              "sub": 48
+            },
+            "super": {
+              "super": 48
+            }
+          },
+          "n": 144,
+          "per_class": {
+            "baseline": 0.9166666666666666,
+            "sub": 1.0,
+            "super": 1.0
+          },
+          "selective_accuracy": 0.9929078014184397,
+          "true_flags": 281,
+          "true_support": 140,
+          "wrong": 1
+        },
+        "order": {
+          "abstain": 8,
+          "accuracy": 0.9444444444444444,
+          "complete": 41,
+          "correct": 136,
+          "coverage": 0.9444444444444444,
+          "false_flags": 0,
+          "false_support": 0,
+          "flattened": 0,
+          "invented": 0,
+          "matrix": {
+            "baseline": {
+              "abstain": 6,
+              "baseline": 42
+            },
+            "sub": {
+              "sub": 48
+            },
+            "super": {
+              "abstain": 2,
+              "super": 46
+            }
+          },
+          "n": 144,
+          "per_class": {
+            "baseline": 0.875,
+            "sub": 1.0,
+            "super": 0.9583333333333334
+          },
+          "selective_accuracy": 1.0,
+          "true_flags": 272,
+          "true_support": 136,
+          "wrong": 0
+        },
+        "thresholds": {
+          "abstain": 6,
+          "accuracy": 0.9583333333333334,
+          "complete": 42,
+          "correct": 138,
+          "coverage": 0.9583333333333334,
+          "false_flags": 0,
+          "false_support": 0,
+          "flattened": 0,
+          "invented": 0,
+          "matrix": {
+            "baseline": {
+              "abstain": 5,
+              "baseline": 43
+            },
+            "sub": {
+              "sub": 48
+            },
+            "super": {
+              "abstain": 1,
+              "super": 47
+            }
+          },
+          "n": 144,
+          "per_class": {
+            "baseline": 0.8958333333333334,
+            "sub": 1.0,
+            "super": 0.9791666666666666
+          },
+          "selective_accuracy": 1.0,
+          "true_flags": 276,
+          "true_support": 138,
+          "wrong": 0
+        }
+      },
+      "math": {
+        "bottom": {
+          "abstain": 0,
+          "accuracy": 0.8787878787878788,
+          "complete": 21,
+          "correct": 87,
+          "coverage": 1.0,
+          "false_flags": 12,
+          "false_support": 12,
+          "flattened": 12,
+          "invented": 0,
+          "matrix": {
+            "baseline": {
+              "baseline": 33
+            },
+            "sub": {
+              "baseline": 12,
+              "sub": 21
+            },
+            "super": {
+              "super": 33
+            }
+          },
+          "n": 99,
+          "per_class": {
+            "baseline": 1.0,
+            "sub": 0.6363636363636364,
+            "super": 1.0
+          },
+          "selective_accuracy": 0.8787878787878788,
+          "true_flags": 186,
+          "true_support": 87,
+          "wrong": 12
+        },
+        "box": {
+          "abstain": 0,
+          "accuracy": 0.3333333333333333,
+          "complete": 0,
+          "correct": 33,
+          "coverage": 1.0,
+          "false_flags": 66,
+          "false_support": 66,
+          "flattened": 66,
+          "invented": 0,
+          "matrix": {
+            "baseline": {
+              "baseline": 33
+            },
+            "sub": {
+              "baseline": 33
+            },
+            "super": {
+              "baseline": 33
+            }
+          },
+          "n": 99,
+          "per_class": {
+            "baseline": 1.0,
+            "sub": 0.0,
+            "super": 0.0
+          },
+          "selective_accuracy": 0.3333333333333333,
+          "true_flags": 132,
+          "true_support": 33,
+          "wrong": 66
+        },
+        "centroid": {
+          "abstain": 0,
+          "accuracy": 1.0,
+          "complete": 33,
+          "correct": 99,
+          "coverage": 1.0,
+          "false_flags": 0,
+          "false_support": 0,
+          "flattened": 0,
+          "invented": 0,
+          "matrix": {
+            "baseline": {
+              "baseline": 33
+            },
+            "sub": {
+              "sub": 33
+            },
+            "super": {
+              "super": 33
+            }
+          },
+          "n": 99,
+          "per_class": {
+            "baseline": 1.0,
+            "sub": 1.0,
+            "super": 1.0
+          },
+          "selective_accuracy": 1.0,
+          "true_flags": 198,
+          "true_support": 99,
+          "wrong": 0
+        },
+        "edits": {
+          "abstain": 3,
+          "accuracy": 0.9696969696969697,
+          "complete": 30,
+          "correct": 96,
+          "coverage": 0.9696969696969697,
+          "false_flags": 0,
+          "false_support": 0,
+          "flattened": 0,
+          "invented": 0,
+          "matrix": {
+            "baseline": {
+              "abstain": 2,
+              "baseline": 31
+            },
+            "sub": {
+              "sub": 33
+            },
+            "super": {
+              "abstain": 1,
+              "super": 32
+            }
+          },
+          "n": 99,
+          "per_class": {
+            "baseline": 0.9393939393939394,
+            "sub": 1.0,
+            "super": 0.9696969696969697
+          },
+          "selective_accuracy": 1.0,
+          "true_flags": 192,
+          "true_support": 96,
+          "wrong": 0
+        },
+        "layout": {
+          "abstain": 3,
+          "accuracy": 0.9696969696969697,
+          "complete": 30,
+          "correct": 96,
+          "coverage": 0.9696969696969697,
+          "false_flags": 0,
+          "false_support": 0,
+          "flattened": 0,
+          "invented": 0,
+          "matrix": {
+            "baseline": {
+              "baseline": 33
+            },
+            "sub": {
+              "abstain": 3,
+              "sub": 30
+            },
+            "super": {
+              "super": 33
+            }
+          },
+          "n": 99,
+          "per_class": {
+            "baseline": 1.0,
+            "sub": 0.9090909090909091,
+            "super": 1.0
+          },
+          "selective_accuracy": 1.0,
+          "true_flags": 192,
+          "true_support": 96,
+          "wrong": 0
+        },
+        "midpoint": {
+          "abstain": 0,
+          "accuracy": 1.0,
+          "complete": 33,
+          "correct": 99,
+          "coverage": 1.0,
+          "false_flags": 0,
+          "false_support": 0,
+          "flattened": 0,
+          "invented": 0,
+          "matrix": {
+            "baseline": {
+              "baseline": 33
+            },
+            "sub": {
+              "sub": 33
+            },
+            "super": {
+              "super": 33
+            }
+          },
+          "n": 99,
+          "per_class": {
+            "baseline": 1.0,
+            "sub": 1.0,
+            "super": 1.0
+          },
+          "selective_accuracy": 1.0,
+          "true_flags": 198,
+          "true_support": 99,
+          "wrong": 0
+        },
+        "nominal": {
+          "abstain": 2,
+          "accuracy": 0.9797979797979798,
+          "complete": 31,
+          "correct": 97,
+          "coverage": 0.9797979797979798,
+          "false_flags": 0,
+          "false_support": 0,
+          "flattened": 0,
+          "invented": 0,
+          "matrix": {
+            "baseline": {
+              "abstain": 2,
+              "baseline": 31
+            },
+            "sub": {
+              "sub": 33
+            },
+            "super": {
+              "super": 33
+            }
+          },
+          "n": 99,
+          "per_class": {
+            "baseline": 0.9393939393939394,
+            "sub": 1.0,
+            "super": 1.0
+          },
+          "selective_accuracy": 1.0,
+          "true_flags": 194,
+          "true_support": 97,
+          "wrong": 0
+        },
+        "order": {
+          "abstain": 4,
+          "accuracy": 0.9595959595959596,
+          "complete": 29,
+          "correct": 95,
+          "coverage": 0.9595959595959596,
+          "false_flags": 0,
+          "false_support": 0,
+          "flattened": 0,
+          "invented": 0,
+          "matrix": {
+            "baseline": {
+              "abstain": 3,
+              "baseline": 30
+            },
+            "sub": {
+              "sub": 33
+            },
+            "super": {
+              "abstain": 1,
+              "super": 32
+            }
+          },
+          "n": 99,
+          "per_class": {
+            "baseline": 0.9090909090909091,
+            "sub": 1.0,
+            "super": 0.9696969696969697
+          },
+          "selective_accuracy": 1.0,
+          "true_flags": 190,
+          "true_support": 95,
+          "wrong": 0
+        },
+        "thresholds": {
+          "abstain": 4,
+          "accuracy": 0.9595959595959596,
+          "complete": 29,
+          "correct": 95,
+          "coverage": 0.9595959595959596,
+          "false_flags": 0,
+          "false_support": 0,
+          "flattened": 0,
+          "invented": 0,
+          "matrix": {
+            "baseline": {
+              "abstain": 3,
+              "baseline": 30
+            },
+            "sub": {
+              "sub": 33
+            },
+            "super": {
+              "abstain": 1,
+              "super": 32
+            }
+          },
+          "n": 99,
+          "per_class": {
+            "baseline": 0.9090909090909091,
+            "sub": 1.0,
+            "super": 0.9696969696969697
+          },
+          "selective_accuracy": 1.0,
+          "true_flags": 190,
+          "true_support": 95,
+          "wrong": 0
+        }
+      },
+      "physics": {
+        "bottom": {
+          "abstain": 0,
+          "accuracy": 1.0,
+          "complete": 33,
+          "correct": 99,
+          "coverage": 1.0,
+          "false_flags": 0,
+          "false_support": 0,
+          "flattened": 0,
+          "invented": 0,
+          "matrix": {
+            "baseline": {
+              "baseline": 33
+            },
+            "sub": {
+              "sub": 33
+            },
+            "super": {
+              "super": 33
+            }
+          },
+          "n": 99,
+          "per_class": {
+            "baseline": 1.0,
+            "sub": 1.0,
+            "super": 1.0
+          },
+          "selective_accuracy": 1.0,
+          "true_flags": 198,
+          "true_support": 99,
+          "wrong": 0
+        },
+        "box": {
+          "abstain": 0,
+          "accuracy": 0.3333333333333333,
+          "complete": 0,
+          "correct": 33,
+          "coverage": 1.0,
+          "false_flags": 66,
+          "false_support": 66,
+          "flattened": 66,
+          "invented": 0,
+          "matrix": {
+            "baseline": {
+              "baseline": 33
+            },
+            "sub": {
+              "baseline": 33
+            },
+            "super": {
+              "baseline": 33
+            }
+          },
+          "n": 99,
+          "per_class": {
+            "baseline": 1.0,
+            "sub": 0.0,
+            "super": 0.0
+          },
+          "selective_accuracy": 0.3333333333333333,
+          "true_flags": 132,
+          "true_support": 33,
+          "wrong": 66
+        },
+        "centroid": {
+          "abstain": 0,
+          "accuracy": 0.98989898989899,
+          "complete": 32,
+          "correct": 98,
+          "coverage": 1.0,
+          "false_flags": 1,
+          "false_support": 1,
+          "flattened": 0,
+          "invented": 1,
+          "matrix": {
+            "baseline": {
+              "baseline": 32,
+              "sub": 1
+            },
+            "sub": {
+              "sub": 33
+            },
+            "super": {
+              "super": 33
+            }
+          },
+          "n": 99,
+          "per_class": {
+            "baseline": 0.9696969696969697,
+            "sub": 1.0,
+            "super": 1.0
+          },
+          "selective_accuracy": 0.98989898989899,
+          "true_flags": 197,
+          "true_support": 98,
+          "wrong": 1
+        },
+        "edits": {
+          "abstain": 2,
+          "accuracy": 0.9797979797979798,
+          "complete": 31,
+          "correct": 97,
+          "coverage": 0.9797979797979798,
+          "false_flags": 0,
+          "false_support": 0,
+          "flattened": 0,
+          "invented": 0,
+          "matrix": {
+            "baseline": {
+              "abstain": 2,
+              "baseline": 31
+            },
+            "sub": {
+              "sub": 33
+            },
+            "super": {
+              "super": 33
+            }
+          },
+          "n": 99,
+          "per_class": {
+            "baseline": 0.9393939393939394,
+            "sub": 1.0,
+            "super": 1.0
+          },
+          "selective_accuracy": 1.0,
+          "true_flags": 194,
+          "true_support": 97,
+          "wrong": 0
+        },
+        "layout": {
+          "abstain": 29,
+          "accuracy": 0.7070707070707071,
+          "complete": 16,
+          "correct": 70,
+          "coverage": 0.7070707070707071,
+          "false_flags": 0,
+          "false_support": 0,
+          "flattened": 0,
+          "invented": 0,
+          "matrix": {
+            "baseline": {
+              "baseline": 33
+            },
+            "sub": {
+              "abstain": 16,
+              "sub": 17
+            },
+            "super": {
+              "abstain": 13,
+              "super": 20
+            }
+          },
+          "n": 99,
+          "per_class": {
+            "baseline": 1.0,
+            "sub": 0.5151515151515151,
+            "super": 0.6060606060606061
+          },
+          "selective_accuracy": 1.0,
+          "true_flags": 140,
+          "true_support": 70,
+          "wrong": 0
+        },
+        "midpoint": {
+          "abstain": 0,
+          "accuracy": 1.0,
+          "complete": 33,
+          "correct": 99,
+          "coverage": 1.0,
+          "false_flags": 0,
+          "false_support": 0,
+          "flattened": 0,
+          "invented": 0,
+          "matrix": {
+            "baseline": {
+              "baseline": 33
+            },
+            "sub": {
+              "sub": 33
+            },
+            "super": {
+              "super": 33
+            }
+          },
+          "n": 99,
+          "per_class": {
+            "baseline": 1.0,
+            "sub": 1.0,
+            "super": 1.0
+          },
+          "selective_accuracy": 1.0,
+          "true_flags": 198,
+          "true_support": 99,
+          "wrong": 0
+        },
+        "nominal": {
+          "abstain": 1,
+          "accuracy": 0.9797979797979798,
+          "complete": 31,
+          "correct": 97,
+          "coverage": 0.98989898989899,
+          "false_flags": 1,
+          "false_support": 1,
+          "flattened": 0,
+          "invented": 1,
+          "matrix": {
+            "baseline": {
+              "abstain": 1,
+              "baseline": 31,
+              "sub": 1
+            },
+            "sub": {
+              "sub": 33
+            },
+            "super": {
+              "super": 33
+            }
+          },
+          "n": 99,
+          "per_class": {
+            "baseline": 0.9393939393939394,
+            "sub": 1.0,
+            "super": 1.0
+          },
+          "selective_accuracy": 0.9897959183673469,
+          "true_flags": 195,
+          "true_support": 97,
+          "wrong": 1
+        },
+        "order": {
+          "abstain": 4,
+          "accuracy": 0.9595959595959596,
+          "complete": 30,
+          "correct": 95,
+          "coverage": 0.9595959595959596,
+          "false_flags": 0,
+          "false_support": 0,
+          "flattened": 0,
+          "invented": 0,
+          "matrix": {
+            "baseline": {
+              "abstain": 3,
+              "baseline": 30
+            },
+            "sub": {
+              "sub": 33
+            },
+            "super": {
+              "abstain": 1,
+              "super": 32
+            }
+          },
+          "n": 99,
+          "per_class": {
+            "baseline": 0.9090909090909091,
+            "sub": 1.0,
+            "super": 0.9696969696969697
+          },
+          "selective_accuracy": 1.0,
+          "true_flags": 190,
+          "true_support": 95,
+          "wrong": 0
+        },
+        "thresholds": {
+          "abstain": 2,
+          "accuracy": 0.9797979797979798,
+          "complete": 31,
+          "correct": 97,
+          "coverage": 0.9797979797979798,
+          "false_flags": 0,
+          "false_support": 0,
+          "flattened": 0,
+          "invented": 0,
+          "matrix": {
+            "baseline": {
+              "abstain": 2,
+              "baseline": 31
+            },
+            "sub": {
+              "sub": 33
+            },
+            "super": {
+              "super": 33
+            }
+          },
+          "n": 99,
+          "per_class": {
+            "baseline": 0.9393939393939394,
+            "sub": 1.0,
+            "super": 1.0
+          },
+          "selective_accuracy": 1.0,
+          "true_flags": 194,
+          "true_support": 97,
+          "wrong": 0
+        }
+      }
+    },
+    "sensitivity": {
+      "accuracy": [
+        0.9122807017543859,
+        0.9824561403508771
+      ],
+      "delta_best": [
+        -0.08771929824561403,
+        -0.017543859649122806
+      ],
+      "delta_layout": [
+        0.05847953216374269,
+        0.2222222222222222
+      ]
+    },
+    "supplemental": {
+      "bottom": {
+        "abstain": 0,
+        "accuracy": 1.0,
+        "correct": 46,
+        "coverage": 1.0,
+        "false_flags": 0,
+        "false_support": 0,
+        "flattened": 0,
+        "invented": 0,
+        "matrix": {
+          "baseline": {},
+          "sub": {},
+          "super": {
+            "super": 46
+          }
+        },
+        "n": 46,
+        "per_class": {
+          "baseline": null,
+          "sub": null,
+          "super": 1.0
+        },
+        "selective_accuracy": 1.0,
+        "true_flags": 92,
+        "true_support": 46,
+        "wrong": 0
+      },
+      "box": {
+        "abstain": 0,
+        "accuracy": 0.0,
+        "correct": 0,
+        "coverage": 1.0,
+        "false_flags": 46,
+        "false_support": 46,
+        "flattened": 46,
+        "invented": 0,
+        "matrix": {
+          "baseline": {},
+          "sub": {},
+          "super": {
+            "baseline": 46
+          }
+        },
+        "n": 46,
+        "per_class": {
+          "baseline": null,
+          "sub": null,
+          "super": 0.0
+        },
+        "selective_accuracy": 0.0,
+        "true_flags": 46,
+        "true_support": 0,
+        "wrong": 46
+      },
+      "centroid": {
+        "abstain": 0,
+        "accuracy": 1.0,
+        "correct": 46,
+        "coverage": 1.0,
+        "false_flags": 0,
+        "false_support": 0,
+        "flattened": 0,
+        "invented": 0,
+        "matrix": {
+          "baseline": {},
+          "sub": {},
+          "super": {
+            "super": 46
+          }
+        },
+        "n": 46,
+        "per_class": {
+          "baseline": null,
+          "sub": null,
+          "super": 1.0
+        },
+        "selective_accuracy": 1.0,
+        "true_flags": 92,
+        "true_support": 46,
+        "wrong": 0
+      },
+      "edits": {
+        "abstain": 0,
+        "accuracy": 1.0,
+        "correct": 46,
+        "coverage": 1.0,
+        "false_flags": 0,
+        "false_support": 0,
+        "flattened": 0,
+        "invented": 0,
+        "matrix": {
+          "baseline": {},
+          "sub": {},
+          "super": {
+            "super": 46
+          }
+        },
+        "n": 46,
+        "per_class": {
+          "baseline": null,
+          "sub": null,
+          "super": 1.0
+        },
+        "selective_accuracy": 1.0,
+        "true_flags": 92,
+        "true_support": 46,
+        "wrong": 0
+      },
+      "layout": {
+        "abstain": 0,
+        "accuracy": 1.0,
+        "correct": 46,
+        "coverage": 1.0,
+        "false_flags": 0,
+        "false_support": 0,
+        "flattened": 0,
+        "invented": 0,
+        "matrix": {
+          "baseline": {},
+          "sub": {},
+          "super": {
+            "super": 46
+          }
+        },
+        "n": 46,
+        "per_class": {
+          "baseline": null,
+          "sub": null,
+          "super": 1.0
+        },
+        "selective_accuracy": 1.0,
+        "true_flags": 92,
+        "true_support": 46,
+        "wrong": 0
+      },
+      "midpoint": {
+        "abstain": 0,
+        "accuracy": 1.0,
+        "correct": 46,
+        "coverage": 1.0,
+        "false_flags": 0,
+        "false_support": 0,
+        "flattened": 0,
+        "invented": 0,
+        "matrix": {
+          "baseline": {},
+          "sub": {},
+          "super": {
+            "super": 46
+          }
+        },
+        "n": 46,
+        "per_class": {
+          "baseline": null,
+          "sub": null,
+          "super": 1.0
+        },
+        "selective_accuracy": 1.0,
+        "true_flags": 92,
+        "true_support": 46,
+        "wrong": 0
+      },
+      "nominal": {
+        "abstain": 0,
+        "accuracy": 1.0,
+        "correct": 46,
+        "coverage": 1.0,
+        "false_flags": 0,
+        "false_support": 0,
+        "flattened": 0,
+        "invented": 0,
+        "matrix": {
+          "baseline": {},
+          "sub": {},
+          "super": {
+            "super": 46
+          }
+        },
+        "n": 46,
+        "per_class": {
+          "baseline": null,
+          "sub": null,
+          "super": 1.0
+        },
+        "selective_accuracy": 1.0,
+        "true_flags": 92,
+        "true_support": 46,
+        "wrong": 0
+      },
+      "order": {
+        "abstain": 0,
+        "accuracy": 1.0,
+        "correct": 46,
+        "coverage": 1.0,
+        "false_flags": 0,
+        "false_support": 0,
+        "flattened": 0,
+        "invented": 0,
+        "matrix": {
+          "baseline": {},
+          "sub": {},
+          "super": {
+            "super": 46
+          }
+        },
+        "n": 46,
+        "per_class": {
+          "baseline": null,
+          "sub": null,
+          "super": 1.0
+        },
+        "selective_accuracy": 1.0,
+        "true_flags": 92,
+        "true_support": 46,
+        "wrong": 0
+      },
+      "thresholds": {
+        "abstain": 0,
+        "accuracy": 1.0,
+        "correct": 46,
+        "coverage": 1.0,
+        "false_flags": 0,
+        "false_support": 0,
+        "flattened": 0,
+        "invented": 0,
+        "matrix": {
+          "baseline": {},
+          "sub": {},
+          "super": {
+            "super": 46
+          }
+        },
+        "n": 46,
+        "per_class": {
+          "baseline": null,
+          "sub": null,
+          "super": 1.0
+        },
+        "selective_accuracy": 1.0,
+        "true_flags": 92,
+        "true_support": 46,
+        "wrong": 0
+      }
+    },
+    "supplemental_result": "met",
+    "triples": 57
+  },
+  "native": {
+    "by_family": {
+      "journal": {
+        "bottom": {
+          "abstain": 0,
+          "accuracy": 1.0,
+          "complete": 9,
+          "correct": 27,
+          "coverage": 1.0,
+          "false_flags": 0,
+          "false_support": 0,
+          "flattened": 0,
+          "invented": 0,
+          "matrix": {
+            "baseline": {
+              "baseline": 9
+            },
+            "sub": {
+              "sub": 9
+            },
+            "super": {
+              "super": 9
+            }
+          },
+          "n": 27,
+          "per_class": {
+            "baseline": 1.0,
+            "sub": 1.0,
+            "super": 1.0
+          },
+          "selective_accuracy": 1.0,
+          "true_flags": 54,
+          "true_support": 27,
+          "wrong": 0
+        },
+        "box": {
+          "abstain": 0,
+          "accuracy": 1.0,
+          "complete": 9,
+          "correct": 27,
+          "coverage": 1.0,
+          "false_flags": 0,
+          "false_support": 0,
+          "flattened": 0,
+          "invented": 0,
+          "matrix": {
+            "baseline": {
+              "baseline": 9
+            },
+            "sub": {
+              "sub": 9
+            },
+            "super": {
+              "super": 9
+            }
+          },
+          "n": 27,
+          "per_class": {
+            "baseline": 1.0,
+            "sub": 1.0,
+            "super": 1.0
+          },
+          "selective_accuracy": 1.0,
+          "true_flags": 54,
+          "true_support": 27,
+          "wrong": 0
+        },
+        "centroid": {
+          "abstain": 0,
+          "accuracy": 1.0,
+          "complete": 9,
+          "correct": 27,
+          "coverage": 1.0,
+          "false_flags": 0,
+          "false_support": 0,
+          "flattened": 0,
+          "invented": 0,
+          "matrix": {
+            "baseline": {
+              "baseline": 9
+            },
+            "sub": {
+              "sub": 9
+            },
+            "super": {
+              "super": 9
+            }
+          },
+          "n": 27,
+          "per_class": {
+            "baseline": 1.0,
+            "sub": 1.0,
+            "super": 1.0
+          },
+          "selective_accuracy": 1.0,
+          "true_flags": 54,
+          "true_support": 27,
+          "wrong": 0
+        },
+        "edits": {
+          "abstain": 0,
+          "accuracy": 1.0,
+          "complete": 9,
+          "correct": 27,
+          "coverage": 1.0,
+          "false_flags": 0,
+          "false_support": 0,
+          "flattened": 0,
+          "invented": 0,
+          "matrix": {
+            "baseline": {
+              "baseline": 9
+            },
+            "sub": {
+              "sub": 9
+            },
+            "super": {
+              "super": 9
+            }
+          },
+          "n": 27,
+          "per_class": {
+            "baseline": 1.0,
+            "sub": 1.0,
+            "super": 1.0
+          },
+          "selective_accuracy": 1.0,
+          "true_flags": 54,
+          "true_support": 27,
+          "wrong": 0
+        },
+        "layout": {
+          "abstain": 0,
+          "accuracy": 1.0,
+          "complete": 9,
+          "correct": 27,
+          "coverage": 1.0,
+          "false_flags": 0,
+          "false_support": 0,
+          "flattened": 0,
+          "invented": 0,
+          "matrix": {
+            "baseline": {
+              "baseline": 9
+            },
+            "sub": {
+              "sub": 9
+            },
+            "super": {
+              "super": 9
+            }
+          },
+          "n": 27,
+          "per_class": {
+            "baseline": 1.0,
+            "sub": 1.0,
+            "super": 1.0
+          },
+          "selective_accuracy": 1.0,
+          "true_flags": 54,
+          "true_support": 27,
+          "wrong": 0
+        },
+        "midpoint": {
+          "abstain": 0,
+          "accuracy": 1.0,
+          "complete": 9,
+          "correct": 27,
+          "coverage": 1.0,
+          "false_flags": 0,
+          "false_support": 0,
+          "flattened": 0,
+          "invented": 0,
+          "matrix": {
+            "baseline": {
+              "baseline": 9
+            },
+            "sub": {
+              "sub": 9
+            },
+            "super": {
+              "super": 9
+            }
+          },
+          "n": 27,
+          "per_class": {
+            "baseline": 1.0,
+            "sub": 1.0,
+            "super": 1.0
+          },
+          "selective_accuracy": 1.0,
+          "true_flags": 54,
+          "true_support": 27,
+          "wrong": 0
+        },
+        "nominal": {
+          "abstain": 0,
+          "accuracy": 1.0,
+          "complete": 9,
+          "correct": 27,
+          "coverage": 1.0,
+          "false_flags": 0,
+          "false_support": 0,
+          "flattened": 0,
+          "invented": 0,
+          "matrix": {
+            "baseline": {
+              "baseline": 9
+            },
+            "sub": {
+              "sub": 9
+            },
+            "super": {
+              "super": 9
+            }
+          },
+          "n": 27,
+          "per_class": {
+            "baseline": 1.0,
+            "sub": 1.0,
+            "super": 1.0
+          },
+          "selective_accuracy": 1.0,
+          "true_flags": 54,
+          "true_support": 27,
+          "wrong": 0
+        },
+        "order": {
+          "abstain": 0,
+          "accuracy": 1.0,
+          "complete": 9,
+          "correct": 27,
+          "coverage": 1.0,
+          "false_flags": 0,
+          "false_support": 0,
+          "flattened": 0,
+          "invented": 0,
+          "matrix": {
+            "baseline": {
+              "baseline": 9
+            },
+            "sub": {
+              "sub": 9
+            },
+            "super": {
+              "super": 9
+            }
+          },
+          "n": 27,
+          "per_class": {
+            "baseline": 1.0,
+            "sub": 1.0,
+            "super": 1.0
+          },
+          "selective_accuracy": 1.0,
+          "true_flags": 54,
+          "true_support": 27,
+          "wrong": 0
+        },
+        "thresholds": {
+          "abstain": 0,
+          "accuracy": 1.0,
+          "complete": 9,
+          "correct": 27,
+          "coverage": 1.0,
+          "false_flags": 0,
+          "false_support": 0,
+          "flattened": 0,
+          "invented": 0,
+          "matrix": {
+            "baseline": {
+              "baseline": 9
+            },
+            "sub": {
+              "sub": 9
+            },
+            "super": {
+              "super": 9
+            }
+          },
+          "n": 27,
+          "per_class": {
+            "baseline": 1.0,
+            "sub": 1.0,
+            "super": 1.0
+          },
+          "selective_accuracy": 1.0,
+          "true_flags": 54,
+          "true_support": 27,
+          "wrong": 0
+        }
+      },
+      "math": {
+        "bottom": {
+          "abstain": 0,
+          "accuracy": 1.0,
+          "complete": 24,
+          "correct": 72,
+          "coverage": 1.0,
+          "false_flags": 0,
+          "false_support": 0,
+          "flattened": 0,
+          "invented": 0,
+          "matrix": {
+            "baseline": {
+              "baseline": 24
+            },
+            "sub": {
+              "sub": 24
+            },
+            "super": {
+              "super": 24
+            }
+          },
+          "n": 72,
+          "per_class": {
+            "baseline": 1.0,
+            "sub": 1.0,
+            "super": 1.0
+          },
+          "selective_accuracy": 1.0,
+          "true_flags": 144,
+          "true_support": 72,
+          "wrong": 0
+        },
+        "box": {
+          "abstain": 0,
+          "accuracy": 1.0,
+          "complete": 24,
+          "correct": 72,
+          "coverage": 1.0,
+          "false_flags": 0,
+          "false_support": 0,
+          "flattened": 0,
+          "invented": 0,
+          "matrix": {
+            "baseline": {
+              "baseline": 24
+            },
+            "sub": {
+              "sub": 24
+            },
+            "super": {
+              "super": 24
+            }
+          },
+          "n": 72,
+          "per_class": {
+            "baseline": 1.0,
+            "sub": 1.0,
+            "super": 1.0
+          },
+          "selective_accuracy": 1.0,
+          "true_flags": 144,
+          "true_support": 72,
+          "wrong": 0
+        },
+        "centroid": {
+          "abstain": 0,
+          "accuracy": 0.9861111111111112,
+          "complete": 23,
+          "correct": 71,
+          "coverage": 1.0,
+          "false_flags": 1,
+          "false_support": 1,
+          "flattened": 0,
+          "invented": 1,
+          "matrix": {
+            "baseline": {
+              "baseline": 23,
+              "sub": 1
+            },
+            "sub": {
+              "sub": 24
+            },
+            "super": {
+              "super": 24
+            }
+          },
+          "n": 72,
+          "per_class": {
+            "baseline": 0.9583333333333334,
+            "sub": 1.0,
+            "super": 1.0
+          },
+          "selective_accuracy": 0.9861111111111112,
+          "true_flags": 143,
+          "true_support": 71,
+          "wrong": 1
+        },
+        "edits": {
+          "abstain": 2,
+          "accuracy": 0.9722222222222222,
+          "complete": 22,
+          "correct": 70,
+          "coverage": 0.9722222222222222,
+          "false_flags": 0,
+          "false_support": 0,
+          "flattened": 0,
+          "invented": 0,
+          "matrix": {
+            "baseline": {
+              "abstain": 2,
+              "baseline": 22
+            },
+            "sub": {
+              "sub": 24
+            },
+            "super": {
+              "super": 24
+            }
+          },
+          "n": 72,
+          "per_class": {
+            "baseline": 0.9166666666666666,
+            "sub": 1.0,
+            "super": 1.0
+          },
+          "selective_accuracy": 1.0,
+          "true_flags": 140,
+          "true_support": 70,
+          "wrong": 0
+        },
+        "layout": {
+          "abstain": 29,
+          "accuracy": 0.5972222222222222,
+          "complete": 7,
+          "correct": 43,
+          "coverage": 0.5972222222222222,
+          "false_flags": 0,
+          "false_support": 0,
+          "flattened": 0,
+          "invented": 0,
+          "matrix": {
+            "baseline": {
+              "baseline": 24
+            },
+            "sub": {
+              "abstain": 16,
+              "sub": 8
+            },
+            "super": {
+              "abstain": 13,
+              "super": 11
+            }
+          },
+          "n": 72,
+          "per_class": {
+            "baseline": 1.0,
+            "sub": 0.3333333333333333,
+            "super": 0.4583333333333333
+          },
+          "selective_accuracy": 1.0,
+          "true_flags": 86,
+          "true_support": 43,
+          "wrong": 0
+        },
+        "midpoint": {
+          "abstain": 0,
+          "accuracy": 1.0,
+          "complete": 24,
+          "correct": 72,
+          "coverage": 1.0,
+          "false_flags": 0,
+          "false_support": 0,
+          "flattened": 0,
+          "invented": 0,
+          "matrix": {
+            "baseline": {
+              "baseline": 24
+            },
+            "sub": {
+              "sub": 24
+            },
+            "super": {
+              "super": 24
+            }
+          },
+          "n": 72,
+          "per_class": {
+            "baseline": 1.0,
+            "sub": 1.0,
+            "super": 1.0
+          },
+          "selective_accuracy": 1.0,
+          "true_flags": 144,
+          "true_support": 72,
+          "wrong": 0
+        },
+        "nominal": {
+          "abstain": 1,
+          "accuracy": 0.9722222222222222,
+          "complete": 22,
+          "correct": 70,
+          "coverage": 0.9861111111111112,
+          "false_flags": 1,
+          "false_support": 1,
+          "flattened": 0,
+          "invented": 1,
+          "matrix": {
+            "baseline": {
+              "abstain": 1,
+              "baseline": 22,
+              "sub": 1
+            },
+            "sub": {
+              "sub": 24
+            },
+            "super": {
+              "super": 24
+            }
+          },
+          "n": 72,
+          "per_class": {
+            "baseline": 0.9166666666666666,
+            "sub": 1.0,
+            "super": 1.0
+          },
+          "selective_accuracy": 0.9859154929577465,
+          "true_flags": 141,
+          "true_support": 70,
+          "wrong": 1
+        },
+        "order": {
+          "abstain": 3,
+          "accuracy": 0.9583333333333334,
+          "complete": 21,
+          "correct": 69,
+          "coverage": 0.9583333333333334,
+          "false_flags": 0,
+          "false_support": 0,
+          "flattened": 0,
+          "invented": 0,
+          "matrix": {
+            "baseline": {
+              "abstain": 3,
+              "baseline": 21
+            },
+            "sub": {
+              "sub": 24
+            },
+            "super": {
+              "super": 24
+            }
+          },
+          "n": 72,
+          "per_class": {
+            "baseline": 0.875,
+            "sub": 1.0,
+            "super": 1.0
+          },
+          "selective_accuracy": 1.0,
+          "true_flags": 138,
+          "true_support": 69,
+          "wrong": 0
+        },
+        "thresholds": {
+          "abstain": 2,
+          "accuracy": 0.9722222222222222,
+          "complete": 22,
+          "correct": 70,
+          "coverage": 0.9722222222222222,
+          "false_flags": 0,
+          "false_support": 0,
+          "flattened": 0,
+          "invented": 0,
+          "matrix": {
+            "baseline": {
+              "abstain": 2,
+              "baseline": 22
+            },
+            "sub": {
+              "sub": 24
+            },
+            "super": {
+              "super": 24
+            }
+          },
+          "n": 72,
+          "per_class": {
+            "baseline": 0.9166666666666666,
+            "sub": 1.0,
+            "super": 1.0
+          },
+          "selective_accuracy": 1.0,
+          "true_flags": 140,
+          "true_support": 70,
+          "wrong": 0
+        }
+      },
+      "physics": {
+        "bottom": {
+          "abstain": 0,
+          "accuracy": 0.8333333333333334,
+          "complete": 12,
+          "correct": 60,
+          "coverage": 1.0,
+          "false_flags": 12,
+          "false_support": 12,
+          "flattened": 12,
+          "invented": 0,
+          "matrix": {
+            "baseline": {
+              "baseline": 24
+            },
+            "sub": {
+              "baseline": 12,
+              "sub": 12
+            },
+            "super": {
+              "super": 24
+            }
+          },
+          "n": 72,
+          "per_class": {
+            "baseline": 1.0,
+            "sub": 0.5,
+            "super": 1.0
+          },
+          "selective_accuracy": 0.8333333333333334,
+          "true_flags": 132,
+          "true_support": 60,
+          "wrong": 12
+        },
+        "box": {
+          "abstain": 0,
+          "accuracy": 1.0,
+          "complete": 24,
+          "correct": 72,
+          "coverage": 1.0,
+          "false_flags": 0,
+          "false_support": 0,
+          "flattened": 0,
+          "invented": 0,
+          "matrix": {
+            "baseline": {
+              "baseline": 24
+            },
+            "sub": {
+              "sub": 24
+            },
+            "super": {
+              "super": 24
+            }
+          },
+          "n": 72,
+          "per_class": {
+            "baseline": 1.0,
+            "sub": 1.0,
+            "super": 1.0
+          },
+          "selective_accuracy": 1.0,
+          "true_flags": 144,
+          "true_support": 72,
+          "wrong": 0
+        },
+        "centroid": {
+          "abstain": 0,
+          "accuracy": 1.0,
+          "complete": 24,
+          "correct": 72,
+          "coverage": 1.0,
+          "false_flags": 0,
+          "false_support": 0,
+          "flattened": 0,
+          "invented": 0,
+          "matrix": {
+            "baseline": {
+              "baseline": 24
+            },
+            "sub": {
+              "sub": 24
+            },
+            "super": {
+              "super": 24
+            }
+          },
+          "n": 72,
+          "per_class": {
+            "baseline": 1.0,
+            "sub": 1.0,
+            "super": 1.0
+          },
+          "selective_accuracy": 1.0,
+          "true_flags": 144,
+          "true_support": 72,
+          "wrong": 0
+        },
+        "edits": {
+          "abstain": 3,
+          "accuracy": 0.9583333333333334,
+          "complete": 21,
+          "correct": 69,
+          "coverage": 0.9583333333333334,
+          "false_flags": 0,
+          "false_support": 0,
+          "flattened": 0,
+          "invented": 0,
+          "matrix": {
+            "baseline": {
+              "abstain": 2,
+              "baseline": 22
+            },
+            "sub": {
+              "sub": 24
+            },
+            "super": {
+              "abstain": 1,
+              "super": 23
+            }
+          },
+          "n": 72,
+          "per_class": {
+            "baseline": 0.9166666666666666,
+            "sub": 1.0,
+            "super": 0.9583333333333334
+          },
+          "selective_accuracy": 1.0,
+          "true_flags": 138,
+          "true_support": 69,
+          "wrong": 0
+        },
+        "layout": {
+          "abstain": 2,
+          "accuracy": 0.9722222222222222,
+          "complete": 22,
+          "correct": 70,
+          "coverage": 0.9722222222222222,
+          "false_flags": 0,
+          "false_support": 0,
+          "flattened": 0,
+          "invented": 0,
+          "matrix": {
+            "baseline": {
+              "baseline": 24
+            },
+            "sub": {
+              "abstain": 2,
+              "sub": 22
+            },
+            "super": {
+              "super": 24
+            }
+          },
+          "n": 72,
+          "per_class": {
+            "baseline": 1.0,
+            "sub": 0.9166666666666666,
+            "super": 1.0
+          },
+          "selective_accuracy": 1.0,
+          "true_flags": 140,
+          "true_support": 70,
+          "wrong": 0
+        },
+        "midpoint": {
+          "abstain": 0,
+          "accuracy": 1.0,
+          "complete": 24,
+          "correct": 72,
+          "coverage": 1.0,
+          "false_flags": 0,
+          "false_support": 0,
+          "flattened": 0,
+          "invented": 0,
+          "matrix": {
+            "baseline": {
+              "baseline": 24
+            },
+            "sub": {
+              "sub": 24
+            },
+            "super": {
+              "super": 24
+            }
+          },
+          "n": 72,
+          "per_class": {
+            "baseline": 1.0,
+            "sub": 1.0,
+            "super": 1.0
+          },
+          "selective_accuracy": 1.0,
+          "true_flags": 144,
+          "true_support": 72,
+          "wrong": 0
+        },
+        "nominal": {
+          "abstain": 2,
+          "accuracy": 0.9722222222222222,
+          "complete": 22,
+          "correct": 70,
+          "coverage": 0.9722222222222222,
+          "false_flags": 0,
+          "false_support": 0,
+          "flattened": 0,
+          "invented": 0,
+          "matrix": {
+            "baseline": {
+              "abstain": 2,
+              "baseline": 22
+            },
+            "sub": {
+              "sub": 24
+            },
+            "super": {
+              "super": 24
+            }
+          },
+          "n": 72,
+          "per_class": {
+            "baseline": 0.9166666666666666,
+            "sub": 1.0,
+            "super": 1.0
+          },
+          "selective_accuracy": 1.0,
+          "true_flags": 140,
+          "true_support": 70,
+          "wrong": 0
+        },
+        "order": {
+          "abstain": 4,
+          "accuracy": 0.9444444444444444,
+          "complete": 20,
+          "correct": 68,
+          "coverage": 0.9444444444444444,
+          "false_flags": 0,
+          "false_support": 0,
+          "flattened": 0,
+          "invented": 0,
+          "matrix": {
+            "baseline": {
+              "abstain": 3,
+              "baseline": 21
+            },
+            "sub": {
+              "sub": 24
+            },
+            "super": {
+              "abstain": 1,
+              "super": 23
+            }
+          },
+          "n": 72,
+          "per_class": {
+            "baseline": 0.875,
+            "sub": 1.0,
+            "super": 0.9583333333333334
+          },
+          "selective_accuracy": 1.0,
+          "true_flags": 136,
+          "true_support": 68,
+          "wrong": 0
+        },
+        "thresholds": {
+          "abstain": 4,
+          "accuracy": 0.9444444444444444,
+          "complete": 20,
+          "correct": 68,
+          "coverage": 0.9444444444444444,
+          "false_flags": 0,
+          "false_support": 0,
+          "flattened": 0,
+          "invented": 0,
+          "matrix": {
+            "baseline": {
+              "abstain": 3,
+              "baseline": 21
+            },
+            "sub": {
+              "sub": 24
+            },
+            "super": {
+              "abstain": 1,
+              "super": 23
+            }
+          },
+          "n": 72,
+          "per_class": {
+            "baseline": 0.875,
+            "sub": 1.0,
+            "super": 0.9583333333333334
+          },
+          "selective_accuracy": 1.0,
+          "true_flags": 136,
+          "true_support": 68,
+          "wrong": 0
+        }
+      }
+    },
+    "matched": {
+      "bottom": {
+        "abstain": 0,
+        "accuracy": 0.9298245614035088,
+        "complete": 45,
+        "correct": 159,
+        "coverage": 1.0,
+        "false_flags": 12,
+        "false_support": 12,
+        "flattened": 12,
+        "invented": 0,
+        "matrix": {
+          "baseline": {
+            "baseline": 57
+          },
+          "sub": {
+            "baseline": 12,
+            "sub": 45
+          },
+          "super": {
+            "super": 57
+          }
+        },
+        "n": 171,
+        "per_class": {
+          "baseline": 1.0,
+          "sub": 0.7894736842105263,
+          "super": 1.0
+        },
+        "selective_accuracy": 0.9298245614035088,
+        "true_flags": 330,
+        "true_support": 159,
+        "wrong": 12
+      },
+      "box": {
+        "abstain": 0,
+        "accuracy": 1.0,
+        "complete": 57,
+        "correct": 171,
+        "coverage": 1.0,
+        "false_flags": 0,
+        "false_support": 0,
+        "flattened": 0,
+        "invented": 0,
+        "matrix": {
+          "baseline": {
+            "baseline": 57
+          },
+          "sub": {
+            "sub": 57
+          },
+          "super": {
+            "super": 57
+          }
+        },
+        "n": 171,
+        "per_class": {
+          "baseline": 1.0,
+          "sub": 1.0,
+          "super": 1.0
+        },
+        "selective_accuracy": 1.0,
+        "true_flags": 342,
+        "true_support": 171,
+        "wrong": 0
+      },
+      "centroid": {
+        "abstain": 0,
+        "accuracy": 0.9941520467836257,
+        "complete": 56,
+        "correct": 170,
+        "coverage": 1.0,
+        "false_flags": 1,
+        "false_support": 1,
+        "flattened": 0,
+        "invented": 1,
+        "matrix": {
+          "baseline": {
+            "baseline": 56,
+            "sub": 1
+          },
+          "sub": {
+            "sub": 57
+          },
+          "super": {
+            "super": 57
+          }
+        },
+        "n": 171,
+        "per_class": {
+          "baseline": 0.9824561403508771,
+          "sub": 1.0,
+          "super": 1.0
+        },
+        "selective_accuracy": 0.9941520467836257,
+        "true_flags": 341,
+        "true_support": 170,
+        "wrong": 1
+      },
+      "edits": {
+        "abstain": 5,
+        "accuracy": 0.9707602339181286,
+        "complete": 52,
+        "correct": 166,
+        "coverage": 0.9707602339181286,
+        "false_flags": 0,
+        "false_support": 0,
+        "flattened": 0,
+        "invented": 0,
+        "matrix": {
+          "baseline": {
+            "abstain": 4,
+            "baseline": 53
+          },
+          "sub": {
+            "sub": 57
+          },
+          "super": {
+            "abstain": 1,
+            "super": 56
+          }
+        },
+        "n": 171,
+        "per_class": {
+          "baseline": 0.9298245614035088,
+          "sub": 1.0,
+          "super": 0.9824561403508771
+        },
+        "selective_accuracy": 1.0,
+        "true_flags": 332,
+        "true_support": 166,
+        "wrong": 0
+      },
+      "layout": {
+        "abstain": 31,
+        "accuracy": 0.8187134502923976,
+        "complete": 38,
+        "correct": 140,
+        "coverage": 0.8187134502923976,
+        "false_flags": 0,
+        "false_support": 0,
+        "flattened": 0,
+        "invented": 0,
+        "matrix": {
+          "baseline": {
+            "baseline": 57
+          },
+          "sub": {
+            "abstain": 18,
+            "sub": 39
+          },
+          "super": {
+            "abstain": 13,
+            "super": 44
+          }
+        },
+        "n": 171,
+        "per_class": {
+          "baseline": 1.0,
+          "sub": 0.6842105263157895,
+          "super": 0.7719298245614035
+        },
+        "selective_accuracy": 1.0,
+        "true_flags": 280,
+        "true_support": 140,
+        "wrong": 0
+      },
+      "midpoint": {
+        "abstain": 0,
+        "accuracy": 1.0,
+        "complete": 57,
+        "correct": 171,
+        "coverage": 1.0,
+        "false_flags": 0,
+        "false_support": 0,
+        "flattened": 0,
+        "invented": 0,
+        "matrix": {
+          "baseline": {
+            "baseline": 57
+          },
+          "sub": {
+            "sub": 57
+          },
+          "super": {
+            "super": 57
+          }
+        },
+        "n": 171,
+        "per_class": {
+          "baseline": 1.0,
+          "sub": 1.0,
+          "super": 1.0
+        },
+        "selective_accuracy": 1.0,
+        "true_flags": 342,
+        "true_support": 171,
+        "wrong": 0
+      },
+      "nominal": {
+        "abstain": 3,
+        "accuracy": 0.9766081871345029,
+        "complete": 53,
+        "correct": 167,
+        "coverage": 0.9824561403508771,
+        "false_flags": 1,
+        "false_support": 1,
+        "flattened": 0,
+        "invented": 1,
+        "matrix": {
+          "baseline": {
+            "abstain": 3,
+            "baseline": 53,
+            "sub": 1
+          },
+          "sub": {
+            "sub": 57
+          },
+          "super": {
+            "super": 57
+          }
+        },
+        "n": 171,
+        "per_class": {
+          "baseline": 0.9298245614035088,
+          "sub": 1.0,
+          "super": 1.0
+        },
+        "selective_accuracy": 0.9940476190476191,
+        "true_flags": 335,
+        "true_support": 167,
+        "wrong": 1
+      },
+      "order": {
+        "abstain": 7,
+        "accuracy": 0.9590643274853801,
+        "complete": 50,
+        "correct": 164,
+        "coverage": 0.9590643274853801,
+        "false_flags": 0,
+        "false_support": 0,
+        "flattened": 0,
+        "invented": 0,
+        "matrix": {
+          "baseline": {
+            "abstain": 6,
+            "baseline": 51
+          },
+          "sub": {
+            "sub": 57
+          },
+          "super": {
+            "abstain": 1,
+            "super": 56
+          }
+        },
+        "n": 171,
+        "per_class": {
+          "baseline": 0.8947368421052632,
+          "sub": 1.0,
+          "super": 0.9824561403508771
+        },
+        "selective_accuracy": 1.0,
+        "true_flags": 328,
+        "true_support": 164,
+        "wrong": 0
+      },
+      "thresholds": {
+        "abstain": 6,
+        "accuracy": 0.9649122807017544,
+        "complete": 51,
+        "correct": 165,
+        "coverage": 0.9649122807017544,
+        "false_flags": 0,
+        "false_support": 0,
+        "flattened": 0,
+        "invented": 0,
+        "matrix": {
+          "baseline": {
+            "abstain": 5,
+            "baseline": 52
+          },
+          "sub": {
+            "sub": 57
+          },
+          "super": {
+            "abstain": 1,
+            "super": 56
+          }
+        },
+        "n": 171,
+        "per_class": {
+          "baseline": 0.9122807017543859,
+          "sub": 1.0,
+          "super": 0.9824561403508771
+        },
+        "selective_accuracy": 1.0,
+        "true_flags": 330,
+        "true_support": 165,
+        "wrong": 0
+      }
+    },
+    "matched_result": "met",
+    "omit_family": {
+      "journal": {
+        "bottom": {
+          "abstain": 0,
+          "accuracy": 0.9166666666666666,
+          "complete": 36,
+          "correct": 132,
+          "coverage": 1.0,
+          "false_flags": 12,
+          "false_support": 12,
+          "flattened": 12,
+          "invented": 0,
+          "matrix": {
+            "baseline": {
+              "baseline": 48
+            },
+            "sub": {
+              "baseline": 12,
+              "sub": 36
+            },
+            "super": {
+              "super": 48
+            }
+          },
+          "n": 144,
+          "per_class": {
+            "baseline": 1.0,
+            "sub": 0.75,
+            "super": 1.0
+          },
+          "selective_accuracy": 0.9166666666666666,
+          "true_flags": 276,
+          "true_support": 132,
+          "wrong": 12
+        },
+        "box": {
+          "abstain": 0,
+          "accuracy": 1.0,
+          "complete": 48,
+          "correct": 144,
+          "coverage": 1.0,
+          "false_flags": 0,
+          "false_support": 0,
+          "flattened": 0,
+          "invented": 0,
+          "matrix": {
+            "baseline": {
+              "baseline": 48
+            },
+            "sub": {
+              "sub": 48
+            },
+            "super": {
+              "super": 48
+            }
+          },
+          "n": 144,
+          "per_class": {
+            "baseline": 1.0,
+            "sub": 1.0,
+            "super": 1.0
+          },
+          "selective_accuracy": 1.0,
+          "true_flags": 288,
+          "true_support": 144,
+          "wrong": 0
+        },
+        "centroid": {
+          "abstain": 0,
+          "accuracy": 0.9930555555555556,
+          "complete": 47,
+          "correct": 143,
+          "coverage": 1.0,
+          "false_flags": 1,
+          "false_support": 1,
+          "flattened": 0,
+          "invented": 1,
+          "matrix": {
+            "baseline": {
+              "baseline": 47,
+              "sub": 1
+            },
+            "sub": {
+              "sub": 48
+            },
+            "super": {
+              "super": 48
+            }
+          },
+          "n": 144,
+          "per_class": {
+            "baseline": 0.9791666666666666,
+            "sub": 1.0,
+            "super": 1.0
+          },
+          "selective_accuracy": 0.9930555555555556,
+          "true_flags": 287,
+          "true_support": 143,
+          "wrong": 1
+        },
+        "edits": {
+          "abstain": 5,
+          "accuracy": 0.9652777777777778,
+          "complete": 43,
+          "correct": 139,
+          "coverage": 0.9652777777777778,
+          "false_flags": 0,
+          "false_support": 0,
+          "flattened": 0,
+          "invented": 0,
+          "matrix": {
+            "baseline": {
+              "abstain": 4,
+              "baseline": 44
+            },
+            "sub": {
+              "sub": 48
+            },
+            "super": {
+              "abstain": 1,
+              "super": 47
+            }
+          },
+          "n": 144,
+          "per_class": {
+            "baseline": 0.9166666666666666,
+            "sub": 1.0,
+            "super": 0.9791666666666666
+          },
+          "selective_accuracy": 1.0,
+          "true_flags": 278,
+          "true_support": 139,
+          "wrong": 0
+        },
+        "layout": {
+          "abstain": 31,
+          "accuracy": 0.7847222222222222,
+          "complete": 29,
+          "correct": 113,
+          "coverage": 0.7847222222222222,
+          "false_flags": 0,
+          "false_support": 0,
+          "flattened": 0,
+          "invented": 0,
+          "matrix": {
+            "baseline": {
+              "baseline": 48
+            },
+            "sub": {
+              "abstain": 18,
+              "sub": 30
+            },
+            "super": {
+              "abstain": 13,
+              "super": 35
+            }
+          },
+          "n": 144,
+          "per_class": {
+            "baseline": 1.0,
+            "sub": 0.625,
+            "super": 0.7291666666666666
+          },
+          "selective_accuracy": 1.0,
+          "true_flags": 226,
+          "true_support": 113,
+          "wrong": 0
+        },
+        "midpoint": {
+          "abstain": 0,
+          "accuracy": 1.0,
+          "complete": 48,
+          "correct": 144,
+          "coverage": 1.0,
+          "false_flags": 0,
+          "false_support": 0,
+          "flattened": 0,
+          "invented": 0,
+          "matrix": {
+            "baseline": {
+              "baseline": 48
+            },
+            "sub": {
+              "sub": 48
+            },
+            "super": {
+              "super": 48
+            }
+          },
+          "n": 144,
+          "per_class": {
+            "baseline": 1.0,
+            "sub": 1.0,
+            "super": 1.0
+          },
+          "selective_accuracy": 1.0,
+          "true_flags": 288,
+          "true_support": 144,
+          "wrong": 0
+        },
+        "nominal": {
+          "abstain": 3,
+          "accuracy": 0.9722222222222222,
+          "complete": 44,
+          "correct": 140,
+          "coverage": 0.9791666666666666,
+          "false_flags": 1,
+          "false_support": 1,
+          "flattened": 0,
+          "invented": 1,
+          "matrix": {
+            "baseline": {
+              "abstain": 3,
+              "baseline": 44,
+              "sub": 1
+            },
+            "sub": {
+              "sub": 48
+            },
+            "super": {
+              "super": 48
+            }
+          },
+          "n": 144,
+          "per_class": {
+            "baseline": 0.9166666666666666,
+            "sub": 1.0,
+            "super": 1.0
+          },
+          "selective_accuracy": 0.9929078014184397,
+          "true_flags": 281,
+          "true_support": 140,
+          "wrong": 1
+        },
+        "order": {
+          "abstain": 7,
+          "accuracy": 0.9513888888888888,
+          "complete": 41,
+          "correct": 137,
+          "coverage": 0.9513888888888888,
+          "false_flags": 0,
+          "false_support": 0,
+          "flattened": 0,
+          "invented": 0,
+          "matrix": {
+            "baseline": {
+              "abstain": 6,
+              "baseline": 42
+            },
+            "sub": {
+              "sub": 48
+            },
+            "super": {
+              "abstain": 1,
+              "super": 47
+            }
+          },
+          "n": 144,
+          "per_class": {
+            "baseline": 0.875,
+            "sub": 1.0,
+            "super": 0.9791666666666666
+          },
+          "selective_accuracy": 1.0,
+          "true_flags": 274,
+          "true_support": 137,
+          "wrong": 0
+        },
+        "thresholds": {
+          "abstain": 6,
+          "accuracy": 0.9583333333333334,
+          "complete": 42,
+          "correct": 138,
+          "coverage": 0.9583333333333334,
+          "false_flags": 0,
+          "false_support": 0,
+          "flattened": 0,
+          "invented": 0,
+          "matrix": {
+            "baseline": {
+              "abstain": 5,
+              "baseline": 43
+            },
+            "sub": {
+              "sub": 48
+            },
+            "super": {
+              "abstain": 1,
+              "super": 47
+            }
+          },
+          "n": 144,
+          "per_class": {
+            "baseline": 0.8958333333333334,
+            "sub": 1.0,
+            "super": 0.9791666666666666
+          },
+          "selective_accuracy": 1.0,
+          "true_flags": 276,
+          "true_support": 138,
+          "wrong": 0
+        }
+      },
+      "math": {
+        "bottom": {
+          "abstain": 0,
+          "accuracy": 0.8787878787878788,
+          "complete": 21,
+          "correct": 87,
+          "coverage": 1.0,
+          "false_flags": 12,
+          "false_support": 12,
+          "flattened": 12,
+          "invented": 0,
+          "matrix": {
+            "baseline": {
+              "baseline": 33
+            },
+            "sub": {
+              "baseline": 12,
+              "sub": 21
+            },
+            "super": {
+              "super": 33
+            }
+          },
+          "n": 99,
+          "per_class": {
+            "baseline": 1.0,
+            "sub": 0.6363636363636364,
+            "super": 1.0
+          },
+          "selective_accuracy": 0.8787878787878788,
+          "true_flags": 186,
+          "true_support": 87,
+          "wrong": 12
+        },
+        "box": {
+          "abstain": 0,
+          "accuracy": 1.0,
+          "complete": 33,
+          "correct": 99,
+          "coverage": 1.0,
+          "false_flags": 0,
+          "false_support": 0,
+          "flattened": 0,
+          "invented": 0,
+          "matrix": {
+            "baseline": {
+              "baseline": 33
+            },
+            "sub": {
+              "sub": 33
+            },
+            "super": {
+              "super": 33
+            }
+          },
+          "n": 99,
+          "per_class": {
+            "baseline": 1.0,
+            "sub": 1.0,
+            "super": 1.0
+          },
+          "selective_accuracy": 1.0,
+          "true_flags": 198,
+          "true_support": 99,
+          "wrong": 0
+        },
+        "centroid": {
+          "abstain": 0,
+          "accuracy": 1.0,
+          "complete": 33,
+          "correct": 99,
+          "coverage": 1.0,
+          "false_flags": 0,
+          "false_support": 0,
+          "flattened": 0,
+          "invented": 0,
+          "matrix": {
+            "baseline": {
+              "baseline": 33
+            },
+            "sub": {
+              "sub": 33
+            },
+            "super": {
+              "super": 33
+            }
+          },
+          "n": 99,
+          "per_class": {
+            "baseline": 1.0,
+            "sub": 1.0,
+            "super": 1.0
+          },
+          "selective_accuracy": 1.0,
+          "true_flags": 198,
+          "true_support": 99,
+          "wrong": 0
+        },
+        "edits": {
+          "abstain": 3,
+          "accuracy": 0.9696969696969697,
+          "complete": 30,
+          "correct": 96,
+          "coverage": 0.9696969696969697,
+          "false_flags": 0,
+          "false_support": 0,
+          "flattened": 0,
+          "invented": 0,
+          "matrix": {
+            "baseline": {
+              "abstain": 2,
+              "baseline": 31
+            },
+            "sub": {
+              "sub": 33
+            },
+            "super": {
+              "abstain": 1,
+              "super": 32
+            }
+          },
+          "n": 99,
+          "per_class": {
+            "baseline": 0.9393939393939394,
+            "sub": 1.0,
+            "super": 0.9696969696969697
+          },
+          "selective_accuracy": 1.0,
+          "true_flags": 192,
+          "true_support": 96,
+          "wrong": 0
+        },
+        "layout": {
+          "abstain": 2,
+          "accuracy": 0.9797979797979798,
+          "complete": 31,
+          "correct": 97,
+          "coverage": 0.9797979797979798,
+          "false_flags": 0,
+          "false_support": 0,
+          "flattened": 0,
+          "invented": 0,
+          "matrix": {
+            "baseline": {
+              "baseline": 33
+            },
+            "sub": {
+              "abstain": 2,
+              "sub": 31
+            },
+            "super": {
+              "super": 33
+            }
+          },
+          "n": 99,
+          "per_class": {
+            "baseline": 1.0,
+            "sub": 0.9393939393939394,
+            "super": 1.0
+          },
+          "selective_accuracy": 1.0,
+          "true_flags": 194,
+          "true_support": 97,
+          "wrong": 0
+        },
+        "midpoint": {
+          "abstain": 0,
+          "accuracy": 1.0,
+          "complete": 33,
+          "correct": 99,
+          "coverage": 1.0,
+          "false_flags": 0,
+          "false_support": 0,
+          "flattened": 0,
+          "invented": 0,
+          "matrix": {
+            "baseline": {
+              "baseline": 33
+            },
+            "sub": {
+              "sub": 33
+            },
+            "super": {
+              "super": 33
+            }
+          },
+          "n": 99,
+          "per_class": {
+            "baseline": 1.0,
+            "sub": 1.0,
+            "super": 1.0
+          },
+          "selective_accuracy": 1.0,
+          "true_flags": 198,
+          "true_support": 99,
+          "wrong": 0
+        },
+        "nominal": {
+          "abstain": 2,
+          "accuracy": 0.9797979797979798,
+          "complete": 31,
+          "correct": 97,
+          "coverage": 0.9797979797979798,
+          "false_flags": 0,
+          "false_support": 0,
+          "flattened": 0,
+          "invented": 0,
+          "matrix": {
+            "baseline": {
+              "abstain": 2,
+              "baseline": 31
+            },
+            "sub": {
+              "sub": 33
+            },
+            "super": {
+              "super": 33
+            }
+          },
+          "n": 99,
+          "per_class": {
+            "baseline": 0.9393939393939394,
+            "sub": 1.0,
+            "super": 1.0
+          },
+          "selective_accuracy": 1.0,
+          "true_flags": 194,
+          "true_support": 97,
+          "wrong": 0
+        },
+        "order": {
+          "abstain": 4,
+          "accuracy": 0.9595959595959596,
+          "complete": 29,
+          "correct": 95,
+          "coverage": 0.9595959595959596,
+          "false_flags": 0,
+          "false_support": 0,
+          "flattened": 0,
+          "invented": 0,
+          "matrix": {
+            "baseline": {
+              "abstain": 3,
+              "baseline": 30
+            },
+            "sub": {
+              "sub": 33
+            },
+            "super": {
+              "abstain": 1,
+              "super": 32
+            }
+          },
+          "n": 99,
+          "per_class": {
+            "baseline": 0.9090909090909091,
+            "sub": 1.0,
+            "super": 0.9696969696969697
+          },
+          "selective_accuracy": 1.0,
+          "true_flags": 190,
+          "true_support": 95,
+          "wrong": 0
+        },
+        "thresholds": {
+          "abstain": 4,
+          "accuracy": 0.9595959595959596,
+          "complete": 29,
+          "correct": 95,
+          "coverage": 0.9595959595959596,
+          "false_flags": 0,
+          "false_support": 0,
+          "flattened": 0,
+          "invented": 0,
+          "matrix": {
+            "baseline": {
+              "abstain": 3,
+              "baseline": 30
+            },
+            "sub": {
+              "sub": 33
+            },
+            "super": {
+              "abstain": 1,
+              "super": 32
+            }
+          },
+          "n": 99,
+          "per_class": {
+            "baseline": 0.9090909090909091,
+            "sub": 1.0,
+            "super": 0.9696969696969697
+          },
+          "selective_accuracy": 1.0,
+          "true_flags": 190,
+          "true_support": 95,
+          "wrong": 0
+        }
+      },
+      "physics": {
+        "bottom": {
+          "abstain": 0,
+          "accuracy": 1.0,
+          "complete": 33,
+          "correct": 99,
+          "coverage": 1.0,
+          "false_flags": 0,
+          "false_support": 0,
+          "flattened": 0,
+          "invented": 0,
+          "matrix": {
+            "baseline": {
+              "baseline": 33
+            },
+            "sub": {
+              "sub": 33
+            },
+            "super": {
+              "super": 33
+            }
+          },
+          "n": 99,
+          "per_class": {
+            "baseline": 1.0,
+            "sub": 1.0,
+            "super": 1.0
+          },
+          "selective_accuracy": 1.0,
+          "true_flags": 198,
+          "true_support": 99,
+          "wrong": 0
+        },
+        "box": {
+          "abstain": 0,
+          "accuracy": 1.0,
+          "complete": 33,
+          "correct": 99,
+          "coverage": 1.0,
+          "false_flags": 0,
+          "false_support": 0,
+          "flattened": 0,
+          "invented": 0,
+          "matrix": {
+            "baseline": {
+              "baseline": 33
+            },
+            "sub": {
+              "sub": 33
+            },
+            "super": {
+              "super": 33
+            }
+          },
+          "n": 99,
+          "per_class": {
+            "baseline": 1.0,
+            "sub": 1.0,
+            "super": 1.0
+          },
+          "selective_accuracy": 1.0,
+          "true_flags": 198,
+          "true_support": 99,
+          "wrong": 0
+        },
+        "centroid": {
+          "abstain": 0,
+          "accuracy": 0.98989898989899,
+          "complete": 32,
+          "correct": 98,
+          "coverage": 1.0,
+          "false_flags": 1,
+          "false_support": 1,
+          "flattened": 0,
+          "invented": 1,
+          "matrix": {
+            "baseline": {
+              "baseline": 32,
+              "sub": 1
+            },
+            "sub": {
+              "sub": 33
+            },
+            "super": {
+              "super": 33
+            }
+          },
+          "n": 99,
+          "per_class": {
+            "baseline": 0.9696969696969697,
+            "sub": 1.0,
+            "super": 1.0
+          },
+          "selective_accuracy": 0.98989898989899,
+          "true_flags": 197,
+          "true_support": 98,
+          "wrong": 1
+        },
+        "edits": {
+          "abstain": 2,
+          "accuracy": 0.9797979797979798,
+          "complete": 31,
+          "correct": 97,
+          "coverage": 0.9797979797979798,
+          "false_flags": 0,
+          "false_support": 0,
+          "flattened": 0,
+          "invented": 0,
+          "matrix": {
+            "baseline": {
+              "abstain": 2,
+              "baseline": 31
+            },
+            "sub": {
+              "sub": 33
+            },
+            "super": {
+              "super": 33
+            }
+          },
+          "n": 99,
+          "per_class": {
+            "baseline": 0.9393939393939394,
+            "sub": 1.0,
+            "super": 1.0
+          },
+          "selective_accuracy": 1.0,
+          "true_flags": 194,
+          "true_support": 97,
+          "wrong": 0
+        },
+        "layout": {
+          "abstain": 29,
+          "accuracy": 0.7070707070707071,
+          "complete": 16,
+          "correct": 70,
+          "coverage": 0.7070707070707071,
+          "false_flags": 0,
+          "false_support": 0,
+          "flattened": 0,
+          "invented": 0,
+          "matrix": {
+            "baseline": {
+              "baseline": 33
+            },
+            "sub": {
+              "abstain": 16,
+              "sub": 17
+            },
+            "super": {
+              "abstain": 13,
+              "super": 20
+            }
+          },
+          "n": 99,
+          "per_class": {
+            "baseline": 1.0,
+            "sub": 0.5151515151515151,
+            "super": 0.6060606060606061
+          },
+          "selective_accuracy": 1.0,
+          "true_flags": 140,
+          "true_support": 70,
+          "wrong": 0
+        },
+        "midpoint": {
+          "abstain": 0,
+          "accuracy": 1.0,
+          "complete": 33,
+          "correct": 99,
+          "coverage": 1.0,
+          "false_flags": 0,
+          "false_support": 0,
+          "flattened": 0,
+          "invented": 0,
+          "matrix": {
+            "baseline": {
+              "baseline": 33
+            },
+            "sub": {
+              "sub": 33
+            },
+            "super": {
+              "super": 33
+            }
+          },
+          "n": 99,
+          "per_class": {
+            "baseline": 1.0,
+            "sub": 1.0,
+            "super": 1.0
+          },
+          "selective_accuracy": 1.0,
+          "true_flags": 198,
+          "true_support": 99,
+          "wrong": 0
+        },
+        "nominal": {
+          "abstain": 1,
+          "accuracy": 0.9797979797979798,
+          "complete": 31,
+          "correct": 97,
+          "coverage": 0.98989898989899,
+          "false_flags": 1,
+          "false_support": 1,
+          "flattened": 0,
+          "invented": 1,
+          "matrix": {
+            "baseline": {
+              "abstain": 1,
+              "baseline": 31,
+              "sub": 1
+            },
+            "sub": {
+              "sub": 33
+            },
+            "super": {
+              "super": 33
+            }
+          },
+          "n": 99,
+          "per_class": {
+            "baseline": 0.9393939393939394,
+            "sub": 1.0,
+            "super": 1.0
+          },
+          "selective_accuracy": 0.9897959183673469,
+          "true_flags": 195,
+          "true_support": 97,
+          "wrong": 1
+        },
+        "order": {
+          "abstain": 3,
+          "accuracy": 0.9696969696969697,
+          "complete": 30,
+          "correct": 96,
+          "coverage": 0.9696969696969697,
+          "false_flags": 0,
+          "false_support": 0,
+          "flattened": 0,
+          "invented": 0,
+          "matrix": {
+            "baseline": {
+              "abstain": 3,
+              "baseline": 30
+            },
+            "sub": {
+              "sub": 33
+            },
+            "super": {
+              "super": 33
+            }
+          },
+          "n": 99,
+          "per_class": {
+            "baseline": 0.9090909090909091,
+            "sub": 1.0,
+            "super": 1.0
+          },
+          "selective_accuracy": 1.0,
+          "true_flags": 192,
+          "true_support": 96,
+          "wrong": 0
+        },
+        "thresholds": {
+          "abstain": 2,
+          "accuracy": 0.9797979797979798,
+          "complete": 31,
+          "correct": 97,
+          "coverage": 0.9797979797979798,
+          "false_flags": 0,
+          "false_support": 0,
+          "flattened": 0,
+          "invented": 0,
+          "matrix": {
+            "baseline": {
+              "abstain": 2,
+              "baseline": 31
+            },
+            "sub": {
+              "sub": 33
+            },
+            "super": {
+              "super": 33
+            }
+          },
+          "n": 99,
+          "per_class": {
+            "baseline": 0.9393939393939394,
+            "sub": 1.0,
+            "super": 1.0
+          },
+          "selective_accuracy": 1.0,
+          "true_flags": 194,
+          "true_support": 97,
+          "wrong": 0
+        }
+      }
+    },
+    "sensitivity": {
+      "accuracy": [
+        0.9298245614035088,
+        0.9883040935672515
+      ],
+      "delta_best": [
+        -0.07017543859649122,
+        -0.011695906432748537
+      ],
+      "delta_layout": [
+        0.06432748538011696,
+        0.21637426900584794
+      ]
+    },
+    "supplemental": {
+      "bottom": {
+        "abstain": 0,
+        "accuracy": 1.0,
+        "correct": 46,
+        "coverage": 1.0,
+        "false_flags": 0,
+        "false_support": 0,
+        "flattened": 0,
+        "invented": 0,
+        "matrix": {
+          "baseline": {},
+          "sub": {},
+          "super": {
+            "super": 46
+          }
+        },
+        "n": 46,
+        "per_class": {
+          "baseline": null,
+          "sub": null,
+          "super": 1.0
+        },
+        "selective_accuracy": 1.0,
+        "true_flags": 92,
+        "true_support": 46,
+        "wrong": 0
+      },
+      "box": {
+        "abstain": 0,
+        "accuracy": 1.0,
+        "correct": 46,
+        "coverage": 1.0,
+        "false_flags": 0,
+        "false_support": 0,
+        "flattened": 0,
+        "invented": 0,
+        "matrix": {
+          "baseline": {},
+          "sub": {},
+          "super": {
+            "super": 46
+          }
+        },
+        "n": 46,
+        "per_class": {
+          "baseline": null,
+          "sub": null,
+          "super": 1.0
+        },
+        "selective_accuracy": 1.0,
+        "true_flags": 92,
+        "true_support": 46,
+        "wrong": 0
+      },
+      "centroid": {
+        "abstain": 0,
+        "accuracy": 1.0,
+        "correct": 46,
+        "coverage": 1.0,
+        "false_flags": 0,
+        "false_support": 0,
+        "flattened": 0,
+        "invented": 0,
+        "matrix": {
+          "baseline": {},
+          "sub": {},
+          "super": {
+            "super": 46
+          }
+        },
+        "n": 46,
+        "per_class": {
+          "baseline": null,
+          "sub": null,
+          "super": 1.0
+        },
+        "selective_accuracy": 1.0,
+        "true_flags": 92,
+        "true_support": 46,
+        "wrong": 0
+      },
+      "edits": {
+        "abstain": 0,
+        "accuracy": 1.0,
+        "correct": 46,
+        "coverage": 1.0,
+        "false_flags": 0,
+        "false_support": 0,
+        "flattened": 0,
+        "invented": 0,
+        "matrix": {
+          "baseline": {},
+          "sub": {},
+          "super": {
+            "super": 46
+          }
+        },
+        "n": 46,
+        "per_class": {
+          "baseline": null,
+          "sub": null,
+          "super": 1.0
+        },
+        "selective_accuracy": 1.0,
+        "true_flags": 92,
+        "true_support": 46,
+        "wrong": 0
+      },
+      "layout": {
+        "abstain": 0,
+        "accuracy": 1.0,
+        "correct": 46,
+        "coverage": 1.0,
+        "false_flags": 0,
+        "false_support": 0,
+        "flattened": 0,
+        "invented": 0,
+        "matrix": {
+          "baseline": {},
+          "sub": {},
+          "super": {
+            "super": 46
+          }
+        },
+        "n": 46,
+        "per_class": {
+          "baseline": null,
+          "sub": null,
+          "super": 1.0
+        },
+        "selective_accuracy": 1.0,
+        "true_flags": 92,
+        "true_support": 46,
+        "wrong": 0
+      },
+      "midpoint": {
+        "abstain": 0,
+        "accuracy": 1.0,
+        "correct": 46,
+        "coverage": 1.0,
+        "false_flags": 0,
+        "false_support": 0,
+        "flattened": 0,
+        "invented": 0,
+        "matrix": {
+          "baseline": {},
+          "sub": {},
+          "super": {
+            "super": 46
+          }
+        },
+        "n": 46,
+        "per_class": {
+          "baseline": null,
+          "sub": null,
+          "super": 1.0
+        },
+        "selective_accuracy": 1.0,
+        "true_flags": 92,
+        "true_support": 46,
+        "wrong": 0
+      },
+      "nominal": {
+        "abstain": 0,
+        "accuracy": 1.0,
+        "correct": 46,
+        "coverage": 1.0,
+        "false_flags": 0,
+        "false_support": 0,
+        "flattened": 0,
+        "invented": 0,
+        "matrix": {
+          "baseline": {},
+          "sub": {},
+          "super": {
+            "super": 46
+          }
+        },
+        "n": 46,
+        "per_class": {
+          "baseline": null,
+          "sub": null,
+          "super": 1.0
+        },
+        "selective_accuracy": 1.0,
+        "true_flags": 92,
+        "true_support": 46,
+        "wrong": 0
+      },
+      "order": {
+        "abstain": 0,
+        "accuracy": 1.0,
+        "correct": 46,
+        "coverage": 1.0,
+        "false_flags": 0,
+        "false_support": 0,
+        "flattened": 0,
+        "invented": 0,
+        "matrix": {
+          "baseline": {},
+          "sub": {},
+          "super": {
+            "super": 46
+          }
+        },
+        "n": 46,
+        "per_class": {
+          "baseline": null,
+          "sub": null,
+          "super": 1.0
+        },
+        "selective_accuracy": 1.0,
+        "true_flags": 92,
+        "true_support": 46,
+        "wrong": 0
+      },
+      "thresholds": {
+        "abstain": 0,
+        "accuracy": 1.0,
+        "correct": 46,
+        "coverage": 1.0,
+        "false_flags": 0,
+        "false_support": 0,
+        "flattened": 0,
+        "invented": 0,
+        "matrix": {
+          "baseline": {},
+          "sub": {},
+          "super": {
+            "super": 46
+          }
+        },
+        "n": 46,
+        "per_class": {
+          "baseline": null,
+          "sub": null,
+          "super": 1.0
+        },
+        "selective_accuracy": 1.0,
+        "true_flags": 92,
+        "true_support": 46,
+        "wrong": 0
+      }
+    },
+    "supplemental_result": "met",
+    "triples": 57
+  }
+}

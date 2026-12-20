@@ -1,0 +1,471 @@
+[
+  {
+    "path": "physics/README.md",
+    "url": "https://raw.githubusercontent.com/OSTP/PhysicsArtofModelling/0f855aea4ab07beafe56413fe9f35c1f37c4c469/README.md",
+    "status": "ok",
+    "bytes": 4697,
+    "sha256": "f55078120206a9fdd09dcc712f4472d979c3c2f0705f42dd7d2946266cddf333"
+  },
+  {
+    "path": "physics/tex/BuildingModelsToDescribeOurWorld.pdf",
+    "url": "https://raw.githubusercontent.com/OSTP/PhysicsArtofModelling/0f855aea4ab07beafe56413fe9f35c1f37c4c469/tex/BuildingModelsToDescribeOurWorld.pdf",
+    "status": "ok",
+    "bytes": 23528546,
+    "sha256": "19d4b7410a7995e13f0d42af4c9c195b051e215a58ba3c6c0afd2f5ecca164f4"
+  },
+  {
+    "path": "physics/tex/TextbookPreamble.tex",
+    "url": "https://raw.githubusercontent.com/OSTP/PhysicsArtofModelling/0f855aea4ab07beafe56413fe9f35c1f37c4c469/tex/TextbookPreamble.tex",
+    "status": "ok",
+    "bytes": 15656,
+    "sha256": "a4678059fbf072e89693bcf43a9bd70a23e338bb44576dbb5ab83d257c8e4218"
+  },
+  {
+    "path": "physics/tex/BuildingModelsToDescribeOurWorld.tex",
+    "url": "https://raw.githubusercontent.com/OSTP/PhysicsArtofModelling/0f855aea4ab07beafe56413fe9f35c1f37c4c469/tex/BuildingModelsToDescribeOurWorld.tex",
+    "status": "ok",
+    "bytes": 1449,
+    "sha256": "5346a025ac6b4ded6843ad9f27f43a678c895f5a3aabf1bef348731fc7d20052"
+  },
+  {
+    "path": "physics/tex/ChargesFields.tex",
+    "url": "https://raw.githubusercontent.com/OSTP/PhysicsArtofModelling/0f855aea4ab07beafe56413fe9f35c1f37c4c469/tex/ChargesFields.tex",
+    "status": "ok",
+    "bytes": 74340,
+    "sha256": "cb5613c6cfb8026fe0455c87a6a8a26e7f6bcc57ce455e7e1c13b53d0a17c106"
+  },
+  {
+    "path": "physics/tex/Gravity.tex",
+    "url": "https://raw.githubusercontent.com/OSTP/PhysicsArtofModelling/0f855aea4ab07beafe56413fe9f35c1f37c4c469/tex/Gravity.tex",
+    "status": "ok",
+    "bytes": 76501,
+    "sha256": "966e44e49bf7247e202a8556157d6d2a0030655cb4a5e4b60097faeede499067"
+  },
+  {
+    "path": "physics/tex/MagneticForce.tex",
+    "url": "https://raw.githubusercontent.com/OSTP/PhysicsArtofModelling/0f855aea4ab07beafe56413fe9f35c1f37c4c469/tex/MagneticForce.tex",
+    "status": "ok",
+    "bytes": 59818,
+    "sha256": "31ab0bb544348961988be19f31bbc6639015a338e8998fd2c86ff71dd212647f"
+  },
+  {
+    "path": "physics/tex/Current.tex",
+    "url": "https://raw.githubusercontent.com/OSTP/PhysicsArtofModelling/0f855aea4ab07beafe56413fe9f35c1f37c4c469/tex/Current.tex",
+    "status": "ok",
+    "bytes": 60610,
+    "sha256": "9bd174995b3d682251d9e58b0a9c64584a4ed67d0bee0ab1f3a07578cadd99d0"
+  },
+  {
+    "path": "physics/tex/SpecialRelativity.tex",
+    "url": "https://raw.githubusercontent.com/OSTP/PhysicsArtofModelling/0f855aea4ab07beafe56413fe9f35c1f37c4c469/tex/SpecialRelativity.tex",
+    "status": "ok",
+    "bytes": 98679,
+    "sha256": "8a49af7adce5b5d7ad89b3a2c188eb55a1142cba55a87ac40fa7962e1b6896a2"
+  },
+  {
+    "path": "physics/tex/Gauss.tex",
+    "url": "https://raw.githubusercontent.com/OSTP/PhysicsArtofModelling/0f855aea4ab07beafe56413fe9f35c1f37c4c469/tex/Gauss.tex",
+    "status": "ok",
+    "bytes": 66586,
+    "sha256": "6b2816a1353b9194ce46756f210e54e76051de4bef74299a55485cfa5df466da"
+  },
+  {
+    "path": "physics/tex/Induction.tex",
+    "url": "https://raw.githubusercontent.com/OSTP/PhysicsArtofModelling/0f855aea4ab07beafe56413fe9f35c1f37c4c469/tex/Induction.tex",
+    "status": "ok",
+    "bytes": 63232,
+    "sha256": "16e468cfd4cb6c318eac8eab95984d9c9254eac66568c4aa63fbb52914d984fc"
+  },
+  {
+    "path": "physics/tex/Circuits.tex",
+    "url": "https://raw.githubusercontent.com/OSTP/PhysicsArtofModelling/0f855aea4ab07beafe56413fe9f35c1f37c4c469/tex/Circuits.tex",
+    "status": "ok",
+    "bytes": 74053,
+    "sha256": "477b90f9828dc49491a1fc1e82438d16a765ff9992bc4663003636a833441ac2"
+  },
+  {
+    "path": "physics/tex/Potential.tex",
+    "url": "https://raw.githubusercontent.com/OSTP/PhysicsArtofModelling/0f855aea4ab07beafe56413fe9f35c1f37c4c469/tex/Potential.tex",
+    "status": "ok",
+    "bytes": 77889,
+    "sha256": "e6acfaa3e0d9ea2517b816b632acb47d4109611576d28e42783e2894ded5d0f5"
+  },
+  {
+    "path": "physics/tex/FluidMechanics.tex",
+    "url": "https://raw.githubusercontent.com/OSTP/PhysicsArtofModelling/0f855aea4ab07beafe56413fe9f35c1f37c4c469/tex/FluidMechanics.tex",
+    "status": "ok",
+    "bytes": 78300,
+    "sha256": "d926021ebca503677ce8545ad94b10f96d85408523dd953f9af16138c61db5ed"
+  },
+  {
+    "path": "physics/tex/DescribingMotionIn1D.tex",
+    "url": "https://raw.githubusercontent.com/OSTP/PhysicsArtofModelling/0f855aea4ab07beafe56413fe9f35c1f37c4c469/tex/DescribingMotionIn1D.tex",
+    "status": "ok",
+    "bytes": 48592,
+    "sha256": "cf6ec9f28fbc7b73e9070de9e8699e0f61f1a94bf62dd54aad674654d211298b"
+  },
+  {
+    "path": "math/README.md",
+    "url": "https://raw.githubusercontent.com/pelegs/maths_book/ec8fafcda113946734e11b3eb2b621af70898a23/README.md",
+    "status": "ok",
+    "bytes": 500,
+    "sha256": "00c2b85b6c34f0cb25cb20a2eff3b68322a0061eb41deb87fa0276fced11c2e2"
+  },
+  {
+    "path": "math/LICENSE",
+    "url": "https://raw.githubusercontent.com/pelegs/maths_book/ec8fafcda113946734e11b3eb2b621af70898a23/LICENSE",
+    "status": "ok",
+    "bytes": 7048,
+    "sha256": "a2010f343487d3f7618affe54f789f5487602331c0a8d03f49e9a7c547cf0499"
+  },
+  {
+    "path": "math/bookmain.pdf",
+    "url": "https://raw.githubusercontent.com/pelegs/maths_book/ec8fafcda113946734e11b3eb2b621af70898a23/bookmain.pdf",
+    "status": "ok",
+    "bytes": 2908231,
+    "sha256": "bbf30f64a85a3b242c47ebc0e8f6abf6976e92891f5949177ae3b2c75789622f"
+  },
+  {
+    "path": "math/bookmain.tex",
+    "url": "https://raw.githubusercontent.com/pelegs/maths_book/ec8fafcda113946734e11b3eb2b621af70898a23/bookmain.tex",
+    "status": "ok",
+    "bytes": 2124,
+    "sha256": "da3172d3dcdba23e6c44ad2dad97da7871ff55263f2a5d4fe5c70ea69877082d"
+  },
+  {
+    "path": "math/chapters/intro/exponentials_logarithms.tex",
+    "url": "https://raw.githubusercontent.com/pelegs/maths_book/ec8fafcda113946734e11b3eb2b621af70898a23/chapters/intro/exponentials_logarithms.tex",
+    "status": "ok",
+    "bytes": 9860,
+    "sha256": "95916e70b9896437f6df0e94e480096e3040eeed8a796caf279d4e0525b2697e"
+  },
+  {
+    "path": "math/chapters/intro/complex_numbers.tex",
+    "url": "https://raw.githubusercontent.com/pelegs/maths_book/ec8fafcda113946734e11b3eb2b621af70898a23/chapters/intro/complex_numbers.tex",
+    "status": "ok",
+    "bytes": 24010,
+    "sha256": "39107106a095fb4a662d92d007ee49dc8826c94a1574b5d21b6b4f21abb8999c"
+  },
+  {
+    "path": "math/chapters/intro/polynomials.tex",
+    "url": "https://raw.githubusercontent.com/pelegs/maths_book/ec8fafcda113946734e11b3eb2b621af70898a23/chapters/intro/polynomials.tex",
+    "status": "ok",
+    "bytes": 8445,
+    "sha256": "8b83aca5449ac957a8eb9a33db0c32b75c1458c602a95073bf360333cad5b634"
+  },
+  {
+    "path": "math/chapters/intro/combinatorics.tex",
+    "url": "https://raw.githubusercontent.com/pelegs/maths_book/ec8fafcda113946734e11b3eb2b621af70898a23/chapters/intro/combinatorics.tex",
+    "status": "ok",
+    "bytes": 13270,
+    "sha256": "a9bbcff672e2358199b84fc6bc6468d74b026ed8dee0f4a8466ed171de2c381a"
+  },
+  {
+    "path": "math/chapters/intro/relations_functions.tex",
+    "url": "https://raw.githubusercontent.com/pelegs/maths_book/ec8fafcda113946734e11b3eb2b621af70898a23/chapters/intro/relations_functions.tex",
+    "status": "ok",
+    "bytes": 23928,
+    "sha256": "8e53ecc4953ad70c3cfb4a47f744678115cf350679e9d55d6cdd10f12f5031b8"
+  },
+  {
+    "path": "math/chapters/intro/math_symbols_sets.tex",
+    "url": "https://raw.githubusercontent.com/pelegs/maths_book/ec8fafcda113946734e11b3eb2b621af70898a23/chapters/intro/math_symbols_sets.tex",
+    "status": "ok",
+    "bytes": 32040,
+    "sha256": "034a7d94eb11e317f106e1593c38e91904f8260505476a3d038599b05f94d91b"
+  },
+  {
+    "path": "math/chapters/intro/trigonomentry.tex",
+    "url": "https://raw.githubusercontent.com/pelegs/maths_book/ec8fafcda113946734e11b3eb2b621af70898a23/chapters/intro/trigonomentry.tex",
+    "status": "ok",
+    "bytes": 26241,
+    "sha256": "435793c280f37923d721de0bf57cd4c3f1d974aa95724890df6858407e7ff5a6"
+  },
+  {
+    "path": "math/chapters/intro/exercises.tex",
+    "url": "https://raw.githubusercontent.com/pelegs/maths_book/ec8fafcda113946734e11b3eb2b621af70898a23/chapters/intro/exercises.tex",
+    "status": "ok",
+    "bytes": 26393,
+    "sha256": "26d5d9027fb52c2e0b34e2e913cda11d8c0daed42a16621e63ad0bd258693bb3"
+  },
+  {
+    "path": "math/chapters/calculus_1D/sequences.tex",
+    "url": "https://raw.githubusercontent.com/pelegs/maths_book/ec8fafcda113946734e11b3eb2b621af70898a23/chapters/calculus_1D/sequences.tex",
+    "status": "ok",
+    "bytes": 37097,
+    "sha256": "d1f94de29909fee75091088a8dc14bc9c93f5db303a984dfd6bba840c9d3f932"
+  },
+  {
+    "path": "math/chapters/calculus_1D/derivatives.tex",
+    "url": "https://raw.githubusercontent.com/pelegs/maths_book/ec8fafcda113946734e11b3eb2b621af70898a23/chapters/calculus_1D/derivatives.tex",
+    "status": "ok",
+    "bytes": 28517,
+    "sha256": "a30a0dc9681da276783694bbaa92bf1f26ce96fd5a0897ca9f66fb063f25c087"
+  },
+  {
+    "path": "math/chapters/calculus_1D/taylor_series.tex",
+    "url": "https://raw.githubusercontent.com/pelegs/maths_book/ec8fafcda113946734e11b3eb2b621af70898a23/chapters/calculus_1D/taylor_series.tex",
+    "status": "ok",
+    "bytes": 27163,
+    "sha256": "bcfd7acb9ff387875338952f0070badba13a8e1f21183c7aa397aa0555c33b4d"
+  },
+  {
+    "path": "math/chapters/linear_algebra_intuitive/vectors.tex",
+    "url": "https://raw.githubusercontent.com/pelegs/maths_book/ec8fafcda113946734e11b3eb2b621af70898a23/chapters/linear_algebra_intuitive/vectors.tex",
+    "status": "ok",
+    "bytes": 20196,
+    "sha256": "af503b9f63869cdc8882c3b255776b8753878613bdc8a8f04cca16fa62289dae"
+  },
+  {
+    "path": "math/chapters/linear_algebra_intuitive/matrices.tex",
+    "url": "https://raw.githubusercontent.com/pelegs/maths_book/ec8fafcda113946734e11b3eb2b621af70898a23/chapters/linear_algebra_intuitive/matrices.tex",
+    "status": "ok",
+    "bytes": 98883,
+    "sha256": "635b51c45996949dd027e60555311b2b38e0a83f047347ab0e0bf4b3bd80b111"
+  },
+  {
+    "path": "math/chapters/linear_algebra_intuitive/linear_systems.tex",
+    "url": "https://raw.githubusercontent.com/pelegs/maths_book/ec8fafcda113946734e11b3eb2b621af70898a23/chapters/linear_algebra_intuitive/linear_systems.tex",
+    "status": "ok",
+    "bytes": 30436,
+    "sha256": "3f8ac8004dd6561c587a2e0fb5f2d45be6567f1e2306d6af66bdad953338e92f"
+  },
+  {
+    "path": "math/chapters/linear_algebra_intuitive/eigenvectors.tex",
+    "url": "https://raw.githubusercontent.com/pelegs/maths_book/ec8fafcda113946734e11b3eb2b621af70898a23/chapters/linear_algebra_intuitive/eigenvectors.tex",
+    "status": "ok",
+    "bytes": 30242,
+    "sha256": "569cb4b660266bf8bd667a2e8a003a528eb1b274ee0515a39b7dd52c4f0e9b14"
+  },
+  {
+    "path": "journal/LICENSE",
+    "url": "https://raw.githubusercontent.com/openjournals/joss-papers/bb380e77c05cfffe2b612a2f1a9a2ea6060db173/LICENSE",
+    "status": "ok",
+    "bytes": 18650,
+    "sha256": "7e7170e3cebf88a9f60c7b8421418323c09304da1af4d5e90f4da1dc1c8a2661"
+  },
+  {
+    "path": "journal/joss.04383/10.21105.joss.04383.jats",
+    "url": "https://raw.githubusercontent.com/openjournals/joss-papers/bb380e77c05cfffe2b612a2f1a9a2ea6060db173/joss.04383/10.21105.joss.04383.jats",
+    "status": "ok",
+    "bytes": 19662,
+    "sha256": "0b2c6a2bd166c908bc77c1fd9a5a748ba1bc7bb1ab7434600c30850ff51f6441"
+  },
+  {
+    "path": "journal/joss.04383/10.21105.joss.04383.pdf",
+    "url": "https://raw.githubusercontent.com/openjournals/joss-papers/bb380e77c05cfffe2b612a2f1a9a2ea6060db173/joss.04383/10.21105.joss.04383.pdf",
+    "status": "ok",
+    "bytes": 270350,
+    "sha256": "a37a9f87c6a4a894aa0857f0db37414d3762d8af9b97e1dccbaf369b627d323e"
+  },
+  {
+    "path": "journal/joss.04992/10.21105.joss.04992.jats",
+    "url": "https://raw.githubusercontent.com/openjournals/joss-papers/bb380e77c05cfffe2b612a2f1a9a2ea6060db173/joss.04992/10.21105.joss.04992.jats",
+    "status": "ok",
+    "bytes": 33855,
+    "sha256": "9400538b1a181f00568f4bf1f254b22b1db5339aa51338d23d9992e5a2e23e1d"
+  },
+  {
+    "path": "journal/joss.04992/10.21105.joss.04992.pdf",
+    "url": "https://raw.githubusercontent.com/openjournals/joss-papers/bb380e77c05cfffe2b612a2f1a9a2ea6060db173/joss.04992/10.21105.joss.04992.pdf",
+    "status": "ok",
+    "bytes": 317527,
+    "sha256": "d1347a50c44a8f45f3ec91949fe86bd023d5b80f91c258b01ebbf7582b16b550"
+  },
+  {
+    "path": "journal/joss.06003/10.21105.joss.06003.jats",
+    "url": "https://raw.githubusercontent.com/openjournals/joss-papers/bb380e77c05cfffe2b612a2f1a9a2ea6060db173/joss.06003/paper.jats/10.21105.joss.06003.jats",
+    "status": "ok",
+    "bytes": 165239,
+    "sha256": "94fbe1d26c2b900fbd0a9de09618a99641f368438485fd5ccd367a52061e90e0"
+  },
+  {
+    "path": "journal/joss.06003/10.21105.joss.06003.pdf",
+    "url": "https://raw.githubusercontent.com/openjournals/joss-papers/bb380e77c05cfffe2b612a2f1a9a2ea6060db173/joss.06003/10.21105.joss.06003.pdf",
+    "status": "ok",
+    "bytes": 444956,
+    "sha256": "9a0cdda475773caa2b5a05b0519e74f350a4beba68ce6e4798d661231aaa52e8"
+  },
+  {
+    "path": "journal/joss.06393/10.21105.joss.06393.jats",
+    "url": "https://raw.githubusercontent.com/openjournals/joss-papers/bb380e77c05cfffe2b612a2f1a9a2ea6060db173/joss.06393/10.21105.joss.06393.jats",
+    "status": "ok",
+    "bytes": 15749,
+    "sha256": "edbfa80886202a3d7ffeacded2b54b2e456c5b3a2a0f895736f4e8055461cbef"
+  },
+  {
+    "path": "journal/joss.06393/10.21105.joss.06393.pdf",
+    "url": "https://raw.githubusercontent.com/openjournals/joss-papers/bb380e77c05cfffe2b612a2f1a9a2ea6060db173/joss.06393/10.21105.joss.06393.pdf",
+    "status": "ok",
+    "bytes": 203293,
+    "sha256": "fccdaeca9497ad9418689464c5ae999ecfe3805cebd57a69d86a3978914e6d3e"
+  },
+  {
+    "path": "journal/joss.06481/10.21105.joss.06481.jats",
+    "url": "https://raw.githubusercontent.com/openjournals/joss-papers/bb380e77c05cfffe2b612a2f1a9a2ea6060db173/joss.06481/10.21105.joss.06481.jats",
+    "status": "ok",
+    "bytes": 50863,
+    "sha256": "beec0a081f5d97a7de568127311f90c52518bcc14066baf62d14a9091b1cfeec"
+  },
+  {
+    "path": "journal/joss.06481/10.21105.joss.06481.pdf",
+    "url": "https://raw.githubusercontent.com/openjournals/joss-papers/bb380e77c05cfffe2b612a2f1a9a2ea6060db173/joss.06481/10.21105.joss.06481.pdf",
+    "status": "ok",
+    "bytes": 283026,
+    "sha256": "52df0f3ed34b3c27d0e80c7caf655af500db25e77bb400a1f8d1bea38a8ca5bb"
+  },
+  {
+    "path": "journal/joss.06644/10.21105.joss.06644.jats",
+    "url": "https://raw.githubusercontent.com/openjournals/joss-papers/bb380e77c05cfffe2b612a2f1a9a2ea6060db173/joss.06644/paper.jats/10.21105.joss.06644.jats",
+    "status": "ok",
+    "bytes": 30607,
+    "sha256": "3d345737e6ec2ffda2716c2b54b353f3fdd8a66f3aac2eac5dcec7956597bc7b"
+  },
+  {
+    "path": "journal/joss.06644/10.21105.joss.06644.pdf",
+    "url": "https://raw.githubusercontent.com/openjournals/joss-papers/bb380e77c05cfffe2b612a2f1a9a2ea6060db173/joss.06644/10.21105.joss.06644.pdf",
+    "status": "ok",
+    "bytes": 698606,
+    "sha256": "cf3f8b587d4ffe2cde00cbc3e16251c8fe69f6fb973966099b7693351f6f6a99"
+  },
+  {
+    "path": "journal/joss.06737/10.21105.joss.06737.jats",
+    "url": "https://raw.githubusercontent.com/openjournals/joss-papers/bb380e77c05cfffe2b612a2f1a9a2ea6060db173/joss.06737/paper.jats/10.21105.joss.06737.jats",
+    "status": "ok",
+    "bytes": 39883,
+    "sha256": "77297e7b8f51f2a4f92a26bd27efce894cabba2124af57c2c40db3232cf16dc3"
+  },
+  {
+    "path": "journal/joss.06737/10.21105.joss.06737.pdf",
+    "url": "https://raw.githubusercontent.com/openjournals/joss-papers/bb380e77c05cfffe2b612a2f1a9a2ea6060db173/joss.06737/10.21105.joss.06737.pdf",
+    "status": "ok",
+    "bytes": 225876,
+    "sha256": "0156087a2afca03879dd5adeb64cdbb8708ab57fc00775fb25707adc1ce50c58"
+  },
+  {
+    "path": "journal/joss.07009/10.21105.joss.07009.jats",
+    "url": "https://raw.githubusercontent.com/openjournals/joss-papers/bb380e77c05cfffe2b612a2f1a9a2ea6060db173/joss.07009/paper.jats/10.21105.joss.07009.jats",
+    "status": "ok",
+    "bytes": 37215,
+    "sha256": "f748c12a1feb5c63dfa6dc0d5e13f95250983e3bc5497d424cc6d8996501f2da"
+  },
+  {
+    "path": "journal/joss.07009/10.21105.joss.07009.pdf",
+    "url": "https://raw.githubusercontent.com/openjournals/joss-papers/bb380e77c05cfffe2b612a2f1a9a2ea6060db173/joss.07009/10.21105.joss.07009.pdf",
+    "status": "ok",
+    "bytes": 387388,
+    "sha256": "12fe534e65c605bdf00897abb36010877e55e3f0403b3b0755e11931dcc161fe"
+  },
+  {
+    "path": "journal/joss.07357/10.21105.joss.07357.jats",
+    "url": "https://raw.githubusercontent.com/openjournals/joss-papers/bb380e77c05cfffe2b612a2f1a9a2ea6060db173/joss.07357/paper.jats/10.21105.joss.07357.jats",
+    "status": "ok",
+    "bytes": 36912,
+    "sha256": "fcaecace26ec8312f2d92613d7c3dde24ea4d2782c339cc8a9027e11c8d663ed"
+  },
+  {
+    "path": "journal/joss.07357/10.21105.joss.07357.pdf",
+    "url": "https://raw.githubusercontent.com/openjournals/joss-papers/bb380e77c05cfffe2b612a2f1a9a2ea6060db173/joss.07357/10.21105.joss.07357.pdf",
+    "status": "ok",
+    "bytes": 345200,
+    "sha256": "51e4533e108d677decf881b1fc04cda792f3e44b6ba0674b149087e186358610"
+  },
+  {
+    "path": "journal/joss.08028/10.21105.joss.08028.jats",
+    "url": "https://raw.githubusercontent.com/openjournals/joss-papers/bb380e77c05cfffe2b612a2f1a9a2ea6060db173/joss.08028/paper.jats/10.21105.joss.08028.jats",
+    "status": "ok",
+    "bytes": 113598,
+    "sha256": "81aeca75194ef8ed619c6c325cb50018e54f7273b7db11bca84134101f473633"
+  },
+  {
+    "path": "journal/joss.08028/10.21105.joss.08028.pdf",
+    "url": "https://raw.githubusercontent.com/openjournals/joss-papers/bb380e77c05cfffe2b612a2f1a9a2ea6060db173/joss.08028/10.21105.joss.08028.pdf",
+    "status": "ok",
+    "bytes": 719513,
+    "sha256": "e002caad9534ac692b8bdcfcee1f2e886e124342d32f2047d02718b5c3963902"
+  },
+  {
+    "path": "journal/joss.08448/10.21105.joss.08448.jats",
+    "url": "https://raw.githubusercontent.com/openjournals/joss-papers/bb380e77c05cfffe2b612a2f1a9a2ea6060db173/joss.08448/paper.jats/10.21105.joss.08448.jats",
+    "status": "ok",
+    "bytes": 58294,
+    "sha256": "5f7d18b056f4c8412d19867ea3b367246d1564d3643e9d58bf6ec96dee7fc9e1"
+  },
+  {
+    "path": "journal/joss.08448/10.21105.joss.08448.pdf",
+    "url": "https://raw.githubusercontent.com/openjournals/joss-papers/bb380e77c05cfffe2b612a2f1a9a2ea6060db173/joss.08448/10.21105.joss.08448.pdf",
+    "status": "ok",
+    "bytes": 906696,
+    "sha256": "db9f63bea2b252fdb809fc52a188e92853594e0bf29fd3280313e3be070c1709"
+  },
+  {
+    "path": "journal/joss.08817/10.21105.joss.08817.jats",
+    "url": "https://raw.githubusercontent.com/openjournals/joss-papers/bb380e77c05cfffe2b612a2f1a9a2ea6060db173/joss.08817/paper.jats/10.21105.joss.08817.jats",
+    "status": "ok",
+    "bytes": 34031,
+    "sha256": "4c4c3deeb77f48b13f91a9772a61930c63ad2e5cab0f53d615ea4506e8626e24"
+  },
+  {
+    "path": "journal/joss.08817/10.21105.joss.08817.pdf",
+    "url": "https://raw.githubusercontent.com/openjournals/joss-papers/bb380e77c05cfffe2b612a2f1a9a2ea6060db173/joss.08817/10.21105.joss.08817.pdf",
+    "status": "ok",
+    "bytes": 201000,
+    "sha256": "9fa365a1935608a3df0de0494ed5d891e298d2016a3f6583fb829027f7bd6e6f"
+  },
+  {
+    "path": "journal/joss.09344/10.21105.joss.09344.jats",
+    "url": "https://raw.githubusercontent.com/openjournals/joss-papers/bb380e77c05cfffe2b612a2f1a9a2ea6060db173/joss.09344/paper.jats/10.21105.joss.09344.jats",
+    "status": "ok",
+    "bytes": 38571,
+    "sha256": "95f9940aafdb3ffba98c0888c88fc8f77c8ac5332fc3f04f7a5912116f7e41b3"
+  },
+  {
+    "path": "journal/joss.09344/10.21105.joss.09344.pdf",
+    "url": "https://raw.githubusercontent.com/openjournals/joss-papers/bb380e77c05cfffe2b612a2f1a9a2ea6060db173/joss.09344/10.21105.joss.09344.pdf",
+    "status": "ok",
+    "bytes": 271353,
+    "sha256": "31e835ddaeff4716275b731923f509754c31557ede04d4a0d4f3cef62a356332"
+  },
+  {
+    "path": "journal/joss.09386/10.21105.joss.09386.jats",
+    "url": "https://raw.githubusercontent.com/openjournals/joss-papers/bb380e77c05cfffe2b612a2f1a9a2ea6060db173/joss.09386/paper.jats/10.21105.joss.09386.jats",
+    "status": "ok",
+    "bytes": 87168,
+    "sha256": "7c1a57ff8ead2e6c5281ff73f3f123970ffe126770a6a148ec73456e97890298"
+  },
+  {
+    "path": "journal/joss.09386/10.21105.joss.09386.pdf",
+    "url": "https://raw.githubusercontent.com/openjournals/joss-papers/bb380e77c05cfffe2b612a2f1a9a2ea6060db173/joss.09386/10.21105.joss.09386.pdf",
+    "status": "ok",
+    "bytes": 644554,
+    "sha256": "5e4210f32c46f50a56e75a9714b1587849509358ece7501933856c26f81827aa"
+  },
+  {
+    "path": "journal/joss.10605/10.21105.joss.10605.jats",
+    "url": "https://raw.githubusercontent.com/openjournals/joss-papers/bb380e77c05cfffe2b612a2f1a9a2ea6060db173/joss.10605/paper.jats/10.21105.joss.10605.jats",
+    "status": "ok",
+    "bytes": 38296,
+    "sha256": "33b498502134d74fbe1ad7d14756ea8d2a5316f21892507f5d8d9fa0ddd0a6d1"
+  },
+  {
+    "path": "journal/joss.10605/10.21105.joss.10605.pdf",
+    "url": "https://raw.githubusercontent.com/openjournals/joss-papers/bb380e77c05cfffe2b612a2f1a9a2ea6060db173/joss.10605/10.21105.joss.10605.pdf",
+    "status": "ok",
+    "bytes": 1682185,
+    "sha256": "32369490364c9687d2c882fe02dfe6fab3c09e90c15d8f3be2ab9e9f6fda7eaf"
+  },
+  {
+    "path": "journal/joss.10833/10.21105.joss.10833.jats",
+    "url": "https://raw.githubusercontent.com/openjournals/joss-papers/bb380e77c05cfffe2b612a2f1a9a2ea6060db173/joss.10833/paper.jats/10.21105.joss.10833.jats",
+    "status": "ok",
+    "bytes": 75540,
+    "sha256": "e2add30af10d7a8066cb434e6afcafbc5e41e80fbb9aa535730491e5e082ca56"
+  },
+  {
+    "path": "journal/joss.10833/10.21105.joss.10833.pdf",
+    "url": "https://raw.githubusercontent.com/openjournals/joss-papers/bb380e77c05cfffe2b612a2f1a9a2ea6060db173/joss.10833/10.21105.joss.10833.pdf",
+    "status": "ok",
+    "bytes": 1453947,
+    "sha256": "36c2be1b62aa9a07dbd6f1f5aedffedfd84f163f7c908ea7e945d6a1ea15fb41"
+  }
+]

@@ -23,3 +23,10 @@ Ed Hawkins, the University of Reading and the Weather Rescue volunteers.
 The adjacent integer and decimal fields derive from U.S. Standard
 Atmosphere, 1976. Credit NOAA, NASA and the U.S. Air Force. Source,
 page mapping and adaptations are in benchmarks/atmosphere/README.md.
+
+The script-position benchmark contains excerpts of two textbooks and
+thirteen journal articles under separate Creative Commons terms.
+Keep benchmarks/scripts-panel/sealed/ATTRIBUTION.md with those excerpts.
+See benchmarks/scripts-panel/sealed/reference.jsonl to identify each one.
+The archived Birr Castle crops retain the British Meteorological Office
+and scan archive credits in benchmarks/birr-pairs/PROVENANCE.md.
