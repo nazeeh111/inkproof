@@ -190,7 +190,7 @@ def exercise(browser, url, directory, screenshots=None):
     expect(el("ptMask")).to_have_attribute("aria-pressed", "true")
     click("ptDelta")
     el("ptRows").get_by_role("button", name="No point", exact=False).click()
-    expect(el("ptDetail")).to_contain_text("Remove 4")
+    expect(el("ptDetail")).to_contain_text("Remove 0 · Add 4 · No separate point")
     low = json.loads(download("ptSave").read_bytes())
     from inkproof.inspection import inspect_point
 

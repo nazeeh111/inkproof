@@ -77,7 +77,7 @@ async function makePointTest({focused, getPage, dialog, download, icon}) {
             <option value="soft">Shared ± drift</option>
           </select>
         </label>
-        <label class="ptBudget">Allow <output id="ptNumber" for="ptBudget">2</output> conflicts
+        <label class="ptBudget">Allow <output id="ptNumber" for="ptBudget">2</output> <span id="ptUnit">conflicts</span>
           <input type="range" min="0" max="16" step="1" value="2" id="ptBudget" aria-label="Allowed pixel conflicts">
         </label>
       </div>
@@ -86,7 +86,7 @@ async function makePointTest({focused, getPage, dialog, download, icon}) {
         <details><summary>How to interpret this test</summary>
           <p>It assumes one uninterrupted horizontal span for each digit, separated by blank columns, and at most one point before or between digits. It checks every legal split. The digit names are placeholders. Confirm the count and type style separately.</p>
           <p>Each disagreement with certain ink or paper costs one stored pixel. A faint pixel can go either way. The shared model requires one cutoff for the whole crop. Drift permits a small local variation around it. All cutoffs use a single fixed vertical frame.</p>
-          <p>Inspect a row to see a closest mask. Alternative masks can tie. A unique position holds only under these assumptions. Changing the allowance after seeing a result is exploratory. A stain can look just like a mark. Repeated source samples can count several times.</p>
+          <p>Inspect a row to see a closest mask. An integer layout can absorb a spot into a digit by adding ink between them. Alternative masks can tie. A unique position holds only under these assumptions. Changing the allowance after seeing a result is exploratory. A stain can look just like a mark. Repeated source samples can count several times.</p>
           <p class="mono" id="ptLevels"></p>
         </details>
       </div>
@@ -148,7 +148,7 @@ async function makePointTest({focused, getPage, dialog, download, icon}) {
     });
     $('ptFit').setAttribute('aria-label',`${literal(picked)}. Remove ${removed} ink pixels and add ${added}.`);
     $('ptDetail').textContent=`Remove ${removed} · Add ${added}${row.threshold==null?'':' · Cutoff '+row.threshold}`+
-      (span?' · Mark in columns '+(input.box[0]+span[0])+'–'+(input.box[0]+span[1]-1):' · No mark');
+      (span?' · Mark in columns '+(input.box[0]+span[0])+'–'+(input.box[0]+span[1]-1):' · No separate point');
     $('ptLevels').textContent=`Ink ≤ ${result.levels[0]} · Paper ≥ ${result.levels[1]} · ${result.uncertain} uncertain pixels`+
       (result.thresholds?` · Shared ${result.thresholds.join('–')} ± ${result.drift}`:'');
   }
@@ -200,6 +200,7 @@ async function makePointTest({focused, getPage, dialog, download, icon}) {
     const budget=Number($('ptBudget').value),digits=Number($('ptDigits').value);
     const style=$('ptStyle').value,method=$('ptMethod').value;
     $('ptNumber').textContent=String(budget);
+    $('ptUnit').textContent=budget===1?'conflict':'conflicts';
     $('ptLevels').textContent='';
     const levels=($('ptTone').value==='pale'?PositionEngine.band(input.gray):null)||PositionEngine.contrast(input.gray);
     const drift=method==='free'?null:(method==='soft'&&levels?Math.floor((levels[1]-levels[0])/8):0);
