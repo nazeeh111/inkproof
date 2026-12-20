@@ -1,0 +1,124 @@
+name: Jev on original aperture claims
+on:
+  workflow_dispatch:
+    inputs:
+      panel:
+        type: choice
+        description: One locked claim projection
+        options: [development, line]
+        required: true
+      lock:
+        type: string
+        description: Published SHA-256 of this panel's lock.json
+        required: true
+      start:
+        type: string
+        description: First zero-based index for a recovery slice
+        default: '0'
+        required: true
+      count:
+        type: string
+        description: Both zeros for the full panel, or one recovery range of 1–600
+        default: '0'
+        required: true
+
+permissions:
+  contents: read
+
+env:
+  JUDGE: benchmarks/aperture/judge.py
+  JEV: benchmarks/jev
+  PANEL: ${{ inputs.panel }}
+  LOCK: ${{ inputs.lock }}
+  PYTHONDONTWRITEBYTECODE: '1'
+
+jobs:
+  plan:
+    if: github.event.repository.visibility == 'public'
+    runs-on: ubuntu-24.04
+    timeout-minutes: 12
+    outputs:
+      slices: ${{ steps.plan.outputs.slices }}
+    steps:
+      - uses: actions/checkout@fbc6f3992d24b796d5a048ff273f7fcc4a7b6c09 # v5
+        with:
+          persist-credentials: false
+          sparse-checkout-cone-mode: false
+          sparse-checkout: |
+            /benchmarks/jev/*.py
+            /benchmarks/jev/requirements-linux.txt
+            /benchmarks/aperture/judge.py
+            /benchmarks/aperture/test_judge.py
+            /benchmarks/aperture/predict.py
+            /src/inkproof/assets/Tinos.ttf
+            /benchmarks/results/aperture/jev/${{ inputs.panel == 'line' && 'line' || 'development' }}/input/
+            /benchmarks/${{ inputs.panel == 'line' && 'gazette-lines/blind' || 'results/attribution/context/images' }}/
+            /benchmarks/${{ inputs.panel == 'line' && 'gazette-lines/BLIND.sha256' || 'results/attribution/context/coordinates.jsonl' }}
+      - uses: actions/setup-python@ece7cb06caefa5fff74198d8649806c4678c61a1 # v6
+        with:
+          python-version: '3.12'
+      - id: plan
+        name: Check the complete public projection before loading any weights
+        env:
+          START: ${{ inputs.start }}
+          COUNT: ${{ inputs.count }}
+        run: |
+          python -m pip install --only-binary=:all: --no-deps --require-hashes -r "$JEV/requirements-linux.txt"
+          python benchmarks/aperture/test_judge.py -v
+          python "$JUDGE" --panel "$PANEL" verify --lock "$LOCK" --render
+          slices=$(python "$JUDGE" --panel "$PANEL" plan --start "$START" --count "$COUNT")
+          printf 'slices=%s\n' "$slices" >> "$GITHUB_OUTPUT"
+
+  score:
+    needs: plan
+    runs-on: ubuntu-24.04
+    timeout-minutes: 215
+    strategy:
+      fail-fast: false
+      max-parallel: 3
+      matrix:
+        include: ${{ fromJSON(needs.plan.outputs.slices) }}
+    env:
+      START: ${{ matrix.start }}
+      COUNT: ${{ matrix.count }}
+    steps:
+      - uses: actions/checkout@fbc6f3992d24b796d5a048ff273f7fcc4a7b6c09 # v5
+        with:
+          persist-credentials: false
+          sparse-checkout-cone-mode: false
+          sparse-checkout: |
+            /benchmarks/jev/*.py
+            /benchmarks/jev/requirements-linux.txt
+            /benchmarks/aperture/judge.py
+            /benchmarks/aperture/predict.py
+            /src/inkproof/assets/Tinos.ttf
+            /benchmarks/results/aperture/jev/${{ inputs.panel == 'line' && 'line' || 'development' }}/input/
+            /benchmarks/${{ inputs.panel == 'line' && 'gazette-lines/blind' || 'results/attribution/context/images' }}/
+            /benchmarks/${{ inputs.panel == 'line' && 'gazette-lines/BLIND.sha256' || 'results/attribution/context/coordinates.jsonl' }}
+      - uses: actions/setup-python@ece7cb06caefa5fff74198d8649806c4678c61a1 # v6
+        with:
+          python-version: '3.12'
+      - name: Verify the pinned public model, projector and reference probes
+        timeout-minutes: 25
+        run: |
+          python -m pip install --only-binary=:all: --no-deps --require-hashes -r "$JEV/requirements-linux.txt"
+          python "$JUDGE" --panel "$PANEL" verify --lock "$LOCK"
+          python -u "$JEV/assets.py" --download "$RUNNER_TEMP/jev"
+      - name: Run the probes then score one contiguous slice on four CPU threads
+        timeout-minutes: 180
+        run: |
+          python -u "$JUDGE" --panel "$PANEL" score --lock "$LOCK" --assets "$RUNNER_TEMP/jev" \
+            --start "$START" --count "$COUNT" --seconds 10200 --out runs/jev-aperture
+      - uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
+        if: always()
+        with:
+          name: aperture-jev-${{ inputs.panel }}-${{ matrix.start }}-${{ github.run_id }}-${{ github.run_attempt }}
+          if-no-files-found: warn
+          retention-days: 14
+          path: |
+            runs/jev-aperture/notices.txt
+            runs/jev-aperture/runtime.json
+      - name: Check all emitted blocks against the projection
+        if: always() && hashFiles('runs/jev-aperture/notices.txt') != ''
+        run: |
+          python "$JUDGE" --panel "$PANEL" recover --lock "$LOCK" --partial runs/jev-aperture/notices.txt
