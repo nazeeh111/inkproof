@@ -4,6 +4,8 @@
 
 [**Try the three-reader challenge**](https://nazeeh111.github.io/inkproof/birr.html#challenge) · [Inspect a tenfold error and a wrong verification](https://nazeeh111.github.io/inkproof/wells.html#challenge) · [Predict a hidden cell in a 1922 scan](https://nazeeh111.github.io/inkproof/aberdeen.html#challenge) · [Try the blind challenge](https://nazeeh111.github.io/inkproof/#challenge) · [Check the scientific worksheet](https://nazeeh111.github.io/inkproof/science.html) · [Review the study design](benchmarks/STUDY.md) · [Explore the source evidence](benchmarks/extractors/README.md)
 
+Built by [Nazeeh Abdul-Hadi](https://nazeeh111.github.io/).
+
 ## Three readers, one thousandfold discrepancy
 
 PP-OCRv6, Apple Vision and Tesseract all read **197** in a [Birr Castle weather table](examples/birr/). Two scores exceed .99. Reveal the printed entry, inspect the other sixteen marks that predict its shape and replace a single source sample to overturn the visual comparison. [Check the proof](docs/research/samples.md) · [See where all three readers agreed](benchmarks/results/vision/)
