@@ -9,7 +9,7 @@ description = "Audit extracted text against the pixels of the original page"
 readme = "README.md"
 license = "Apache-2.0"
 license-files = ["LICENSE", "NOTICE"]
-requires-python = ">=3.10"
+requires-python = ">=3.11"
 authors = [{name = "InkProof contributors"}]
 dependencies = [
     "numpy>=1.26,<3",
