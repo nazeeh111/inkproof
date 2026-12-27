@@ -1,0 +1,611 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="light">
+<meta name="referrer" content="no-referrer">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; script-src 'unsafe-inline'; base-uri 'none'; form-action 'none'">
+<title>InkProof window replay: Relay A3 3x5 proof</title>
+<style>
+:root{
+  --bg:#f5f5f2;--paper:#fff;--ink:#181a1c;--muted:#5b6064;--faint:#64676b;
+  --edge:#e3e5e5;--line:#eceeed;--soft:#f5f6f6;--pressed:#e7e9e8;--control:#c7caca;
+  --accent:#125eb7;--ok:#20673e;--okbg:#e7f3ec;--bad:#ae2635;--badbg:#f8e8ea;
+  --warn:#915313;--win:#125eb7;--mono:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;
+  --sans:system-ui,-apple-system,Segoe UI,sans-serif;
+}
+*{box-sizing:border-box}
+html,body{margin:0;background:var(--bg);color:var(--ink);font:15px/1.5 var(--sans);font-variant-numeric:tabular-nums}
+body{min-height:100%}
+a{color:var(--accent)}
+button,input{font:inherit;color:inherit}
+button{cursor:pointer;white-space:normal;text-align:center}
+h1,h2,h3,p{margin:0}
+h1{font-size:clamp(1.35rem,2.4vw,1.85rem);line-height:1.25;font-weight:650}
+h2{font-size:1.05rem;font-weight:650}
+h3{font-size:.95rem;font-weight:650}
+.wrap{width:min(1120px,calc(100% - 32px));max-width:100%;margin:0 auto;padding:28px 0 48px;overflow-x:clip}
+.kicker{color:var(--muted);font-size:.82rem;letter-spacing:.04em;text-transform:uppercase;margin-bottom:8px}
+.lede{margin-top:12px;max-width:68ch;color:var(--ink)}
+.note{color:var(--muted);max-width:72ch}
+.facts{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px;margin:20px 0 8px}
+.fact{background:var(--paper);border:1px solid var(--edge);border-radius:8px;padding:12px 14px}
+.fact b{display:block;font-family:var(--mono);font-size:1.15rem;margin-top:4px}
+.layout{display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,.95fr);gap:18px;margin-top:22px}
+.card{background:var(--paper);border:1px solid var(--edge);border-radius:10px;padding:16px}
+.toolbar,.presets,.views{display:flex;flex-wrap:wrap;gap:8px;align-items:center}
+.views button,.presets button,.copy,.reset{
+  min-height:36px;padding:6px 12px;border:1px solid var(--control);border-radius:6px;background:#fff;
+  max-width:100%
+}
+.views button[aria-pressed=true],.presets button[aria-pressed=true]{
+  background:#1c2024;color:#fff;border-color:#1c2024
+}
+.views button:hover,.presets button:hover,.copy:hover,.reset:hover{background:var(--pressed)}
+.views button[aria-pressed=true]:hover,.presets button[aria-pressed=true]:hover{background:#353b43}
+.grid-wrap{margin-top:14px;display:flex;flex-direction:column;align-items:flex-start;gap:10px}
+.axis{display:grid;grid-template-columns:28px repeat(9,minmax(0,1fr));gap:3px;width:min(100%,396px);max-width:100%}
+.axis span,.axis b{font:11px/1 var(--mono);color:var(--muted);text-align:center}
+.axis b{display:flex;align-items:center;justify-content:flex-end;padding-right:4px}
+.grid{display:grid;grid-template-columns:repeat(9,minmax(0,1fr));gap:3px;width:min(100%,360px);max-width:100%}
+.cell{
+  aspect-ratio:1;border:1px solid #cfd3d4;border-radius:3px;padding:0;min-height:0;
+  display:flex;align-items:center;justify-content:center;font:10px/1 var(--mono);color:#111;
+  position:relative
+}
+.cell.adv{
+  background:
+    repeating-linear-gradient(135deg,#d9dde0 0 4px,#eef0f1 4px 8px);
+  color:#3d4348
+}
+.cell.inwin{outline:2px solid var(--win);outline-offset:-2px;z-index:1}
+.cell.sel{box-shadow:0 0 0 2px #1c2024}
+.cell:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+.readout{font-family:var(--mono);font-size:.86rem;color:var(--muted);min-height:2.6em}
+.legend{display:flex;flex-wrap:wrap;gap:12px;color:var(--muted);font-size:.82rem}
+.swatch{display:inline-block;width:12px;height:12px;border:1px solid #cfd3d4;border-radius:2px;vertical-align:-2px;margin-right:5px}
+.swatch.win{outline:2px solid var(--win);outline-offset:-2px}
+.swatch.adv{background:repeating-linear-gradient(135deg,#d9dde0 0 3px,#eef0f1 3px 6px)}
+.controls{display:flex;flex-direction:column;gap:14px}
+.slider-row{display:flex;align-items:center;gap:12px}
+.slider-row input[type=range]{flex:1;accent-color:var(--accent)}
+.tol-val{font-family:var(--mono);min-width:2ch}
+.badge{
+  display:inline-flex;align-items:center;min-height:32px;padding:0 10px;border-radius:999px;
+  font-weight:650;font-size:.9rem
+}
+.badge.ok{background:var(--okbg);color:var(--ok)}
+.badge.bad{background:var(--badbg);color:var(--bad)}
+.metrics{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px}
+.metrics div{background:var(--soft);border-radius:8px;padding:10px}
+.metrics b{display:block;font-family:var(--mono);font-size:1.05rem;margin-top:3px}
+.pairs{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:6px;margin-top:10px}
+.pair{
+  border:1px solid var(--edge);border-radius:6px;padding:7px 8px;background:#fff;
+  font-family:var(--mono);font-size:.78rem
+}
+.pair .jk{color:var(--muted);display:block;font-size:.72rem}
+.pair b{display:block;font-weight:650;margin-top:2px}
+.pair.tight{border-color:var(--accent);background:#eef4fb}
+.pair.fail{border-color:var(--bad);background:var(--badbg);color:var(--bad)}
+.cmd{margin-top:22px}
+pre{
+  margin:10px 0 0;padding:12px;background:#1c2024;color:#f4f6f7;border-radius:8px;
+  overflow:auto;font:12.5px/1.45 var(--mono);white-space:pre-wrap;word-break:break-word
+}
+.cmd-row{display:flex;gap:8px;align-items:flex-start;flex-wrap:wrap}
+.cmd-row pre{flex:1;min-width:0}
+.copy{flex:none}
+.meta{margin-top:14px;font-family:var(--mono);font-size:.78rem;color:var(--muted);word-break:break-all}
+footer{margin-top:28px;padding-top:16px;border-top:1px solid var(--edge);color:var(--muted);font-size:.9rem}
+footer p+p{margin-top:8px}
+nav.links{display:flex;flex-wrap:wrap;gap:8px 14px;margin-top:10px}
+noscript .card{margin-top:18px}
+@media (max-width:860px){
+  .layout,.facts,.metrics{grid-template-columns:1fr}
+  .pairs{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .wrap{width:calc(100% - 20px);padding-top:20px}
+  .views button,.presets button{flex:1 1 100%}
+}
+@media (max-width:400px){
+  .pairs{grid-template-columns:1fr 1fr}
+  .cell{font-size:9px}
+  .axis span,.axis b{font-size:9px}
+  .wrap{width:calc(100% - 16px)}
+}
+</style>
+</head>
+<body>
+<main class="wrap">
+  <p class="kicker">InkProof GitHub Pages</p>
+  <h1>Relay A3 vs B1: a 3x5 window is enough for .147</h1>
+  <p class="lede">PP-OCRv6 and Tesseract both read <code>147</code> at A3 and at B1. The printed A3 value is <code>.147</code>. Reading A3 as <code>147</code> is a 1,000x discrepancy. In the 9x9 comparison box <code>[736, 488, 745, 497]</code>, the 15 pixels in window <code>[739, 490, 742, 495]</code> suffice for a strict preference for <code>.147</code> under every shared convex blend of six fixed views, even if all 66 outside pixels are replaced with any values in 0 to 255.</p>
+  <p class="note" style="margin-top:10px">This page recomputes the 21 integer lower bounds from <code>examples/relay/window.json</code> with the same arithmetic as <code>tools/check_window.py</code>. Tolerance 0 and the recorded 3x5 window reproduce minimum gap 2354.</p>
+
+  <noscript>
+    <section class="card">
+      <h2>Summary without JavaScript</h2>
+      <p style="margin-top:8px">Recorded check: window <code>[739, 490, 742, 495]</code>, preference 1 for <code>.147</code>, minimum gap 2354. Labels are <code>147</code> and <code>.147</code>. Paper level 248. Rounding <code>half_even</code>. Crop SHA-256 <code>79648128d592ec4778ee4c30aebc716240b71d35082de21d0f360fa64d765e2c</code>. Witness source SHA-256 <code>75d12b3de314c0efd376b9216cb6033842a0532f758af2807ef0f4498f6f1387</code>.</p>
+      <p class="note" style="margin-top:8px">The 21 recorded lower bounds are 4280, 11091, 10864, 8915, 7371, 11740, 9199, 19141, 14417, 12856, 15095, 8845, 14146, 12585, 14960, 5510, 15215, 13829, 2354, 12291, 15069. Enable JavaScript to recompute them, change tolerance, and shrink the window.</p>
+    </section>
+  </noscript>
+
+  <div class="facts">
+    <div class="fact">A3 printed<b>.147</b></div>
+    <div class="fact">Both readers at A3 and B1<b>147</b></div>
+    <div class="fact">B1 printed<b>147</b></div>
+  </div>
+
+  <div class="layout">
+    <section class="card">
+      <h2>9x9 comparison box</h2>
+      <p class="note" style="margin-top:6px">Box <code>[736, 488, 745, 497]</code>. The active window is outlined. Hover or select a cell for its luminance.</p>
+      <div class="views" id="views" style="margin-top:12px" role="group" aria-label="Pixel view">
+        <button type="button" data-view="observed" aria-pressed="true">Observed 3x5 + adversarial outside</button>
+        <button type="button" data-view="dot" aria-pressed="false">.147 template</button>
+        <button type="button" data-view="plain" aria-pressed="false">147 template</button>
+      </div>
+      <div class="grid-wrap">
+        <div class="axis" id="xlabels" aria-hidden="true"></div>
+        <div style="display:flex;gap:3px;width:min(100%,396px)">
+          <div id="ylabels" style="display:grid;grid-template-rows:repeat(9,minmax(0,1fr));gap:3px;width:28px"></div>
+          <div class="grid" id="grid" role="grid" aria-label="Nine by nine luminance grid"></div>
+        </div>
+        <p class="readout" id="readout">Select a cell to pin its coordinates and luminance.</p>
+        <div class="legend">
+          <span><i class="swatch win"></i>Active window</span>
+          <span><i class="swatch adv"></i>Adversarial outside, any 0 to 255</span>
+        </div>
+      </div>
+    </section>
+
+    <section class="card controls">
+      <div>
+        <h2>Live certificate</h2>
+        <p class="note" style="margin-top:6px">Each of the 21 pairs takes the endpoint that minimizes its coefficient. A strictly positive minimum establishes the preference.</p>
+        <p style="margin-top:10px"><span class="badge ok" id="badge">Strict preference for .147</span></p>
+        <div class="metrics" style="margin-top:10px">
+          <div>Minimum gap<b id="minGap">2354</b></div>
+          <div>Active pixels<b id="pixCount">15</b></div>
+          <div>Outside pixels<b id="outCount">66</b></div>
+        </div>
+      </div>
+
+      <div>
+        <h3>Tolerance slider (0 to 30)</h3>
+        <p class="note" style="margin:6px 0 8px">Widens each observed window pixel to <code>[v - tol, v + tol]</code>, clipped to 0 to 255.</p>
+        <div class="slider-row">
+          <label for="tol">tol</label>
+          <input id="tol" type="range" min="0" max="30" value="0" step="1">
+          <span class="tol-val" id="tolVal">0</span>
+        </div>
+      </div>
+
+      <div>
+        <h3>Window presets</h3>
+        <p class="note" style="margin:6px 0 8px">Shrink the disclosed rectangle and watch the minimum gap. Reset restores the recorded 3x5 window and tolerance 0.</p>
+        <div class="presets" id="presets">
+          <button type="button" data-preset="full" aria-pressed="true">Full 3x5 window (15 px, min gap 2354)</button>
+          <button type="button" data-preset="trimLeft" aria-pressed="false">Trim left column (2x5, 10 px)</button>
+          <button type="button" data-preset="trimTop" aria-pressed="false">Trim top row (3x4, 12 px)</button>
+          <button type="button" data-preset="center" aria-pressed="false">Center 1x3 (3 px)</button>
+          <button type="button" class="reset" id="reset">Reset</button>
+        </div>
+      </div>
+
+      <div>
+        <h3>21 pair lower bounds</h3>
+        <p class="note" style="margin-top:6px">Pairs follow <code>combinations_with_replacement(range(6), 2)</code>. The tightest pair is marked. Any pair at or below 0 is marked as failing.</p>
+        <div class="pairs" id="pairs"></div>
+      </div>
+    </section>
+  </div>
+
+  <section class="card cmd">
+    <h2>Recorded verification command</h2>
+    <p class="note" style="margin-top:6px">Run from the repository root. Isolated Python, standard library only.</p>
+    <div class="cmd-row">
+      <pre id="cmd">python -I -S tools/check_window.py examples/relay/window.json --witness examples/relay/witness.json</pre>
+      <button type="button" class="copy" id="copy">Copy</button>
+    </div>
+    <p class="note" style="margin-top:10px">Exact JSON output:</p>
+    <pre id="out">{"window": [739, 490, 742, 495], "preference": 1, "minimum_gap": 2354}</pre>
+    <p class="meta" id="meta"></p>
+  </section>
+
+  <footer>
+    <p>This checks a strict preference for a supplied pair and shared convex blends of six fixed views. It cannot establish minimum area, factual truth, or document authenticity.</p>
+    <p>Apache-2.0. Built by <a href="https://nazeeh111.github.io/">Nazeeh Abdul-Hadi</a>.</p>
+    <nav class="links" aria-label="Other InkProof pages">
+      <a href="index.html#challenge">Blind challenge</a>
+      <a href="birr.html#challenge">Birr</a>
+      <a href="wells.html#challenge">Wells</a>
+      <a href="aberdeen.html#challenge">Aberdeen</a>
+      <a href="science.html">Science</a>
+      <a href="https://github.com/nazeeh111/inkproof">Source on GitHub</a>
+    </nav>
+  </footer>
+</main>
+<script>
+(function () {
+  "use strict";
+
+  var RECEIPT = {
+    schema: "inkproof.window/1",
+    box: [736, 488, 745, 497],
+    window: [739, 490, 742, 495],
+    labels: ["147", ".147"],
+    templates: [
+      "+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4",
+      "+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4+PjuzsDO7/j4+Pi3q6urt/j4+Pirq6urq/j4+Pi3q6uruPj4+PjuzsDO7/j4+Pj4+Pj4+Pj4+Pj4+Pj4+Pj4"
+    ],
+    paper: 248,
+    rounding: "half_even",
+    pixels: "5tnkvLW7tbm1t7e22szY",
+    crop_sha256: "79648128d592ec4778ee4c30aebc716240b71d35082de21d0f360fa64d765e2c",
+    witness_source_sha256: "75d12b3de314c0efd376b9216cb6033842a0532f758af2807ef0f4498f6f1387",
+    tolerance: 0,
+    preference: 1,
+    lower_bounds: [4280, 11091, 10864, 8915, 7371, 11740, 9199, 19141, 14417, 12856, 15095, 8845, 14146, 12585, 14960, 5510, 15215, 13829, 2354, 12291, 15069]
+  };
+
+  var PRESETS = {
+    full: [739, 490, 742, 495],
+    trimLeft: [740, 490, 742, 495],
+    trimTop: [739, 491, 742, 495],
+    center: [740, 491, 741, 494]
+  };
+
+  var VIEW_NAMES = ["identity", "shift left", "shift right", "shift up", "shift down", "blur"];
+
+  function decodePlane(text, size) {
+    var bin = atob(text);
+    if (bin.length !== size) throw new Error("Wrong plane length");
+    var data = new Array(size);
+    for (var i = 0; i < size; i++) data[i] = bin.charCodeAt(i);
+    return data;
+  }
+
+  function pairs() {
+    var out = [];
+    for (var j = 0; j < 6; j++) {
+      for (var k = j; k < 6; k++) out.push([j, k]);
+    }
+    return out;
+  }
+
+  function views(data, w, h, paper, rounding) {
+    function half(total) {
+      var lower = Math.trunc(total / 2);
+      var remainder = total % 2;
+      return lower + (remainder && (rounding === "half_up" || (lower % 2)) ? 1 : 0);
+    }
+    var horizontal = [];
+    var i, v, col, row, left, right, up, down, blur;
+    for (i = 0; i < data.length; i++) {
+      v = data[i];
+      col = i % w;
+      left = col ? i - 1 : i + (w > 1 ? 1 : 0);
+      right = col < w - 1 ? i + 1 : i - (w > 1 ? 1 : 0);
+      horizontal.push(49 * (data[left] + data[right]) + 158 * v);
+    }
+    var out = [];
+    for (i = 0; i < data.length; i++) {
+      v = data[i];
+      row = Math.trunc(i / w);
+      col = i % w;
+      up = row ? i - w : i + (h > 1 ? w : 0);
+      down = row < h - 1 ? i + w : i - (h > 1 ? w : 0);
+      blur = 49 * (horizontal[up] + horizontal[down]) + 158 * horizontal[i];
+      out.push([
+        v,
+        half(v + (col ? data[i - 1] : paper)),
+        half(v + (col < w - 1 ? data[i + 1] : paper)),
+        half(v + (row ? data[i - w] : paper)),
+        half(v + (row < h - 1 ? data[i + w] : paper)),
+        Math.trunc((blur + 32768) / 65536)
+      ]);
+    }
+    return out;
+  }
+
+  function cropMap(receipt) {
+    var left = receipt.window[0], top = receipt.window[1];
+    var right = receipt.window[2], bottom = receipt.window[3];
+    var ww = right - left;
+    var pixels = decodePlane(receipt.pixels, ww * (bottom - top));
+    var map = {};
+    var i = 0;
+    for (var y = top; y < bottom; y++) {
+      for (var x = left; x < right; x++) {
+        map[x + "," + y] = pixels[i++];
+      }
+    }
+    return map;
+  }
+
+  function lowerBounds(receipt, windowBox, tol) {
+    var x0 = receipt.box[0], y0 = receipt.box[1], x1 = receipt.box[2], y1 = receipt.box[3];
+    var left = windowBox[0], top = windowBox[1], right = windowBox[2], bottom = windowBox[3];
+    var w = x1 - x0, h = y1 - y0;
+    var observed = cropMap(receipt);
+    var viewA = views(decodePlane(receipt.templates[0], w * h), w, h, receipt.paper, receipt.rounding);
+    var viewB = views(decodePlane(receipt.templates[1], w * h), w, h, receipt.paper, receipt.rounding);
+    var PAIRS = pairs();
+    var bounds = [];
+    var n;
+    for (n = 0; n < PAIRS.length; n++) bounds[n] = 0;
+    var sign = receipt.preference;
+    for (var i = 0; i < w * h; i++) {
+      var row = Math.trunc(i / w);
+      var col = i % w;
+      var lo = 0, hi = 255;
+      var x = x0 + col, y = y0 + row;
+      if (left <= x && x < right && top <= y && y < bottom) {
+        var v = observed[x + "," + y];
+        lo = Math.max(0, v - tol);
+        hi = Math.min(255, v + tol);
+      }
+      var a = viewA[i], b = viewB[i];
+      for (var index = 0; index < PAIRS.length; index++) {
+        var j = PAIRS[index][0], k = PAIRS[index][1];
+        var slope = sign * (b[j] + b[k] - a[j] - a[k]);
+        var intercept = sign * (a[j] * a[k] - b[j] * b[k]);
+        bounds[index] += intercept + slope * (slope >= 0 ? lo : hi);
+      }
+    }
+    return bounds;
+  }
+
+  window.InkProofWindowReplay = {
+    receipt: RECEIPT,
+    lowerBounds: lowerBounds,
+    pairs: pairs
+  };
+
+  var state = {
+    view: "observed",
+    preset: "full",
+    window: PRESETS.full.slice(),
+    tol: 0,
+    selected: null
+  };
+
+  var templates = {
+    plain: decodePlane(RECEIPT.templates[0], 81),
+    dot: decodePlane(RECEIPT.templates[1], 81)
+  };
+  var observed = cropMap(RECEIPT);
+  var PAIRS = pairs();
+
+  function $(id) { return document.getElementById(id); }
+
+  function inRect(x, y, rect) {
+    return rect[0] <= x && x < rect[2] && rect[1] <= y && y < rect[3];
+  }
+
+  function gray(v) {
+    return "rgb(" + v + "," + v + "," + v + ")";
+  }
+
+  function textColor(v) {
+    return v < 140 ? "#f4f4f4" : "#1a1a1a";
+  }
+
+  function buildAxes() {
+    var xlabels = $("xlabels");
+    var ylabels = $("ylabels");
+    xlabels.innerHTML = "<span></span>";
+    for (var c = 0; c < 9; c++) {
+      var xs = document.createElement("span");
+      xs.textContent = String(RECEIPT.box[0] + c);
+      xlabels.appendChild(xs);
+    }
+    ylabels.innerHTML = "";
+    for (var r = 0; r < 9; r++) {
+      var ys = document.createElement("b");
+      ys.textContent = String(RECEIPT.box[1] + r);
+      ylabels.appendChild(ys);
+    }
+  }
+
+  function cellValue(x, y) {
+    var i = (y - RECEIPT.box[1]) * 9 + (x - RECEIPT.box[0]);
+    if (state.view === "plain") return { kind: "template", value: templates.plain[i], label: "147 template" };
+    if (state.view === "dot") return { kind: "template", value: templates.dot[i], label: ".147 template" };
+    if (inRect(x, y, state.window) && observed[x + "," + y] != null) {
+      return { kind: "observed", value: observed[x + "," + y], label: "observed window pixel" };
+    }
+    var recorded = observed[x + "," + y];
+    return {
+      kind: "adversarial",
+      value: null,
+      recorded: recorded,
+      label: recorded != null ? "recorded window pixel, now adversarial" : "adversarial outside pixel"
+    };
+  }
+
+  function describe(x, y) {
+    var info = cellValue(x, y);
+    var inside = inRect(x, y, state.window);
+    var bits = ["x=" + x + ", y=" + y];
+    if (info.kind === "adversarial") {
+      bits.push(info.label);
+      bits.push("interval [0, 255]");
+      if (info.recorded != null) bits.push("recorded luminance " + info.recorded);
+    } else {
+      bits.push(info.label);
+      bits.push("luminance " + info.value);
+      if (inside && state.view === "observed") {
+        bits.push("interval [" + Math.max(0, info.value - state.tol) + ", " + Math.min(255, info.value + state.tol) + "]");
+      }
+    }
+    bits.push(inside ? "inside active window" : "outside active window");
+    return bits.join(". ") + ".";
+  }
+
+  function renderGrid() {
+    var grid = $("grid");
+    grid.innerHTML = "";
+    for (var row = 0; row < 9; row++) {
+      for (var col = 0; col < 9; col++) {
+        var x = RECEIPT.box[0] + col;
+        var y = RECEIPT.box[1] + row;
+        var info = cellValue(x, y);
+        var btn = document.createElement("button");
+        btn.type = "button";
+        btn.className = "cell";
+        btn.setAttribute("role", "gridcell");
+        btn.dataset.x = String(x);
+        btn.dataset.y = String(y);
+        if (inRect(x, y, state.window)) btn.classList.add("inwin");
+        if (state.selected && state.selected[0] === x && state.selected[1] === y) btn.classList.add("sel");
+        if (info.kind === "adversarial") {
+          btn.classList.add("adv");
+          btn.textContent = "";
+          btn.setAttribute("aria-label", describe(x, y));
+        } else {
+          btn.style.background = gray(info.value);
+          btn.style.color = textColor(info.value);
+          btn.textContent = String(info.value);
+          btn.setAttribute("aria-label", describe(x, y));
+        }
+        btn.addEventListener("mouseenter", onHover);
+        btn.addEventListener("focus", onHover);
+        btn.addEventListener("click", onSelect);
+        grid.appendChild(btn);
+      }
+    }
+  }
+
+  function onHover(ev) {
+    var x = Number(ev.currentTarget.dataset.x);
+    var y = Number(ev.currentTarget.dataset.y);
+    $("readout").textContent = describe(x, y);
+  }
+
+  function onSelect(ev) {
+    state.selected = [Number(ev.currentTarget.dataset.x), Number(ev.currentTarget.dataset.y)];
+    $("readout").textContent = describe(state.selected[0], state.selected[1]);
+    renderGrid();
+  }
+
+  function renderBounds() {
+    var bounds = lowerBounds(RECEIPT, state.window, state.tol);
+    var min = Math.min.apply(null, bounds);
+    var tight = bounds.indexOf(min);
+    var ok = min > 0;
+    $("minGap").textContent = String(min);
+    var pix = (state.window[2] - state.window[0]) * (state.window[3] - state.window[1]);
+    $("pixCount").textContent = String(pix);
+    $("outCount").textContent = String(81 - pix);
+    var badge = $("badge");
+    badge.textContent = ok ? "Strict preference for .147" : "Preference broken";
+    badge.className = "badge " + (ok ? "ok" : "bad");
+    var host = $("pairs");
+    host.innerHTML = "";
+    for (var i = 0; i < bounds.length; i++) {
+      var el = document.createElement("div");
+      el.className = "pair";
+      if (i === tight) el.classList.add("tight");
+      if (bounds[i] <= 0) el.classList.add("fail");
+      var j = PAIRS[i][0], k = PAIRS[i][1];
+      el.title = VIEW_NAMES[j] + " / " + VIEW_NAMES[k];
+      el.innerHTML = "<span class='jk'>(" + j + "," + k + ") " + VIEW_NAMES[j] + " / " + VIEW_NAMES[k] + "</span><b>" + bounds[i] + "</b>";
+      host.appendChild(el);
+    }
+    return bounds;
+  }
+
+  function setView(view) {
+    state.view = view;
+    var buttons = $("views").querySelectorAll("button");
+    for (var i = 0; i < buttons.length; i++) {
+      buttons[i].setAttribute("aria-pressed", buttons[i].dataset.view === view ? "true" : "false");
+    }
+    renderGrid();
+    if (state.selected) $("readout").textContent = describe(state.selected[0], state.selected[1]);
+  }
+
+  function setPreset(name) {
+    state.preset = name;
+    state.window = PRESETS[name].slice();
+    var buttons = $("presets").querySelectorAll("button[data-preset]");
+    for (var i = 0; i < buttons.length; i++) {
+      buttons[i].setAttribute("aria-pressed", buttons[i].dataset.preset === name ? "true" : "false");
+    }
+    renderGrid();
+    renderBounds();
+  }
+
+  function setTol(tol) {
+    state.tol = tol;
+    $("tol").value = String(tol);
+    $("tolVal").textContent = String(tol);
+    renderBounds();
+    if (state.selected) $("readout").textContent = describe(state.selected[0], state.selected[1]);
+    if (state.view === "observed") renderGrid();
+  }
+
+  function resetAll() {
+    state.selected = null;
+    setView("observed");
+    setTol(0);
+    setPreset("full");
+    $("readout").textContent = "Select a cell to pin its coordinates and luminance.";
+  }
+
+  $("views").addEventListener("click", function (ev) {
+    var btn = ev.target.closest("button[data-view]");
+    if (btn) setView(btn.dataset.view);
+  });
+  $("presets").addEventListener("click", function (ev) {
+    var btn = ev.target.closest("button[data-preset]");
+    if (btn) setPreset(btn.dataset.preset);
+  });
+  $("tol").addEventListener("input", function () {
+    setTol(Number($("tol").value));
+  });
+  $("reset").addEventListener("click", resetAll);
+  $("copy").addEventListener("click", function () {
+    var text = $("cmd").textContent;
+    function done() { $("copy").textContent = "Copied"; setTimeout(function () { $("copy").textContent = "Copy"; }, 1200); }
+    if (navigator.clipboard && navigator.clipboard.writeText) {
+      navigator.clipboard.writeText(text).then(done, function () {
+        fallbackCopy(text); done();
+      });
+    } else {
+      fallbackCopy(text); done();
+    }
+  });
+
+  function fallbackCopy(text) {
+    var area = document.createElement("textarea");
+    area.value = text;
+    document.body.appendChild(area);
+    area.select();
+    try { document.execCommand("copy"); } catch (e) {}
+    document.body.removeChild(area);
+  }
+
+  $("meta").textContent = "schema " + RECEIPT.schema +
+    " | paper " + RECEIPT.paper +
+    " | rounding " + RECEIPT.rounding +
+    " | labels " + RECEIPT.labels.join(", ") +
+    " | crop_sha256 " + RECEIPT.crop_sha256 +
+    " | witness_source_sha256 " + RECEIPT.witness_source_sha256 +
+    " | preference " + RECEIPT.preference +
+    " | recorded tolerance " + RECEIPT.tolerance;
+
+  buildAxes();
+  renderGrid();
+  var initial = renderBounds();
+  if (JSON.stringify(initial) !== JSON.stringify(RECEIPT.lower_bounds)) {
+    $("badge").textContent = "Bound mismatch";
+    $("badge").className = "badge bad";
+  }
+})();
+</script>
+</body>
+</html>
